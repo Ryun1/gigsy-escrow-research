@@ -1,0 +1,59 @@
+id: Q48
+track: research
+title: 'R2 X6 refund as a degenerate award: one path, chosen by data'
+status: refuted
+created: '2026-12-28T22:40:24+00:00'
+updated: '2026-12-28T23:27:33+00:00'
+hypothesis: The refund's 240 bits can mostly be shared with the award's path
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.25
+impact: 0.06
+cost: 2.0
+mechanisms:
+- branch-unification
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q48-x6.md
+  at: '2026-12-28T23:27:33+00:00'
+  session: cli
+  summary: About 20 programs sharing code between refund and award. None exact beats 11,124; two tie by
+    reasoning (z1, z3). Refund-only code is 151 bits there, and the start time's 52 bits is the shortest
+    in an exhaustive search. The 10,992 and 11,022 files are unsafe.
+  closure_kind: cell
+  reopen_condition: Measured on the 11,253, 11,153 and 11,124 bases, with refunds unpriced; reopen for
+    a design where award and refund already read the same operands, or if the award's tag or missing extra
+    fields can be proved in under 15 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - branch-unification
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:18+00:00'
+  kind: queued->in-progress
+  who: x6
+  detail: 'x6: refund as a degenerate award, build and measure variants'
+  snapshot: {}
+- at: '2026-12-28T23:27:33+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,27 @@
+; I: the lock's search is its own loop that opens each input once and yields the value itself; S only ever compares whole items
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d (case [#unConstrData d] (\ _ f (case f (\ _ #headList)))))
+ S (\ x l [(\ s (case [#unListData l] [s s]))
+      (\ s h t (case [#equalsData x h] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case i (\ inf _
+ (case (case [#unConstrData tx] #dropList) (\ ins t
+ (let (D [P [C inf]])
+ (case [#dropList 6 t] (\ val u
+ (case u (\ sigs v
+ (case [#unConstrData red] (\ tag f
+ (case [#unConstrData [P [P (case f (\ w e
+   (case e error
+   (case [#tailList [#unMapData [#headList v]]] error
+   [S 
+        [#constrData tag [#mkCons w [#mkCons 
+           [(\ s (case [#unListData ins] [s s])) (\ s i n (case [#equalsData [P inf] [P i]] (case n [s s]) [C [C i]]))]
+           [#unListData (data 82d87980d87a80)]]]]
+        [#headList [#tailList t]]]))) val)]]] (\ g x
+ (case x (\ y _
+ (case [#equalsData y [S [P D] sigs]] 
+   (case (case tag g [#lessThanEqualsInteger [#unIData y] [#unIData [C D]]]) unit))
+ )))))))))))))))))))))

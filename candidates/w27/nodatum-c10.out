@@ -1,0 +1,10 @@
+=== candidates/w27/nodatum-c10.src
+  ok    price           award 11315  196 bytes (1544 bits, 8 spare)  29676 mem  13573380 cpu  287.8 steps  refund 10108
+  ok    fast.sh         0 WRONG      candidates/w27/nodatum-c10.src: kit engine: 0 of 30161 wrong (2501 allowed): lets out 0, refuses 0, 0 over budget or stopped [3.3s] (slow
+  ok    trap2           reference [0, 0, 0]; nodatum-c10.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; nodatum-c10.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    228 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run

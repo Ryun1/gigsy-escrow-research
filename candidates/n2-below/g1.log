@@ -1,0 +1,103 @@
+total weight 17.60
+[198ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[60s] archive after seeds 200
+library 3500
+[61s] lib 0 tried 0 priced 0 best 1.043
+better: parent 5 1.445 -> 1.064 award 12423.6 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 5 1.445 -> 1.064 award 12555.6 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 1 1.263 -> 1.064 award 11851.2 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 1 1.263 -> 1.194 award 12642.0 | no---bad-datum no-A-winner-malformed ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.527 award 12616.7 | no---bad-datum no-A-winner-malformed ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 14 1.655 -> 1.585 award 12513.7 | no---refund-extrafield no-A-self no-A-winner-malformed
+better: parent 18 1.758 -> 1.688 award 12616.7 | no---bad-datum no-A-winner-malformed no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.064 award 11743.4 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 1 1.263 -> 1.064 award 12642.2 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 1 1.263 -> 1.064 award 11631.2 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 1 1.263 -> 1.043 award 12633.0 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12607.7 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12607.7 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12642.7 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12617.4 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 14 1.655 -> 1.578 award 12514.4 | no---refund-extrafield no-A-self no-A-winner-malformed
+better: parent 18 1.758 -> 1.538 award 12617.4 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12636.8 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.380 award 12611.5 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 14 1.655 -> 1.599 award 12508.5 | no---bad-datum no---refund-extrafield no-A-self
+better: parent 18 1.758 -> 1.542 award 12611.5 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12634.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12609.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12609.0 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 7 1.538 -> 1.088 award 12648.6 | no---bad-datum no-R-early no-R-early-eq
+better: parent 10 1.597 -> 1.376 award 12706.7 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12706.7 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 18 1.758 -> 1.308 award 12686.4 | no---bad-datum no-A-winner-datum no-R-early no-R-early-eq
+better: parent 13 1.611 -> 1.376 award 12352.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 13 1.611 -> 1.376 award 12349.7 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 5 1.445 -> 1.064 award 11984.8 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 10 1.597 -> 1.376 award 12516.6 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12516.6 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 14 1.655 -> 1.599 award 12713.8 | no---bad-datum no---refund-extrafield no-A-self
+better: parent 13 1.611 -> 1.376 award 12352.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 13 1.611 -> 1.376 award 12534.9 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 5 1.445 -> 1.064 award 11987.1 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 10 1.597 -> 1.376 award 12709.3 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12709.3 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+[156s] lib 200 tried 624752 priced 32868 best 1.043
+better: parent 19 1.761 -> 1.376 award 12234.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 1 1.263 -> 1.043 award 12630.7 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12605.4 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12605.4 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 5 1.445 -> 1.061 award 12555.6 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 19 1.761 -> 1.376 award 12278.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 10 1.597 -> 1.376 award 12516.6 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12516.6 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+[219s] lib 400 tried 1080475 priced 51528 best 1.043
+better: parent 2 1.295 -> 1.064 award 11423.3 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 2 1.295 -> 1.064 award 11414.1 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 8 1.579 -> 1.376 award 12713.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 8 1.579 -> 1.376 award 12703.8 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 13 1.611 -> 1.376 award 12352.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 19 1.761 -> 1.376 award 12278.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 10 1.597 -> 1.376 award 12516.6 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12516.6 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 13 1.611 -> 1.376 award 12352.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+[233s] lib 600 tried 1364999 priced 61468 best 1.043
+better: parent 5 1.445 -> 1.064 award 12559.0 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 5 1.445 -> 1.064 award 12643.6 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 10 1.597 -> 1.376 award 12516.6 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12516.6 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12541.9 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 13 1.611 -> 1.376 award 12534.9 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 5 1.445 -> 1.064 award 11987.1 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 7 1.538 -> 1.064 award 12252.6 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 10 1.597 -> 1.064 award 12296.6 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 17 1.741 -> 1.295 award 12465.5 | no---award-extrafield no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 1 1.263 -> 1.043 award 12633.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12608.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12608.1 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12633.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12608.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12608.1 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12646.9 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12621.6 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12621.6 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12642.2 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12616.9 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12616.9 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 1 1.263 -> 1.043 award 12724.5 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 10 1.597 -> 1.376 award 12699.2 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 18 1.758 -> 1.538 award 12699.2 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+[253s] lib 800 tried 1762287 priced 78847 best 1.043
+better: parent 19 1.761 -> 1.376 award 12234.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 19 1.761 -> 1.376 award 12278.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 19 1.761 -> 1.376 award 12278.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 19 1.761 -> 1.376 award 12410.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 1 1.263 -> 1.064 award 12476.1 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 10 1.597 -> 1.376 award 12514.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 15 1.672 -> 1.472 award 12724.7 | no---award-extrafield no---award-nofield ok-A-scriptwinner-samehash
+better: parent 18 1.758 -> 1.538 award 12514.0 | no---bad-datum no-R-early no-R-early-eq no-R-refund-nofinite
+better: parent 19 1.761 -> 1.376 award 12586.1 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+better: parent 13 1.611 -> 1.376 award 12352.0 | no---bad-datum ok-R ok-R-otherscript ok-R-samehash-in ok-R-tokenlock
+[279s] lib 1000 tried 2262660 priced 101676 best 1.043
+stopped at library entry 1009
+tried 2289336 priced 102583

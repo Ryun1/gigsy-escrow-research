@@ -1,0 +1,5 @@
+170 (\ v0 (\ v1 [(\ v2 [(case [#unListData v1] v2) v2]) (\ v2 (\ v3 (\ v4 (case [v0 v2] [(case v3 v4) v4] RES))))]))
+170 (\ v0 (\ v1 [(\ v2 (case [#unListData v1] [v2 v2])) (\ v2 (\ v3 (\ v4 (case [v0 v3] (case v4 [v2 v2]) RES))))]))
+170 (\ v0 (\ v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v0 v3] (case v4 [v2 v2]) RES))))])))
+170 (\ v0 [(\ v1 (\ v2 [(case [#unListData v2] v1) v1])) (\ v1 (\ v2 (\ v3 (case [v0 v1] [(case v2 v3) v3] RES))))])
+170 (\ v0 [(\ v1 (\ v2 (case [#unListData v2] [v1 v1]))) (\ v1 (\ v2 (\ v3 (case [v0 v2] (case v3 [v1 v1]) RES))))])

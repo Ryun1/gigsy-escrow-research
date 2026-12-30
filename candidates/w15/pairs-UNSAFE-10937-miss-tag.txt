@@ -1,0 +1,26 @@
+== x0/try/UNSAFE-10937-miss-tag
+control (10937, 1494) positions 154 substitutes 52
+11126 swaps, 94 pass honest runs under 11038, 9 s
+base wrong (aimed, all): [(10, 150)]
+(10, 150) (10981, 1501) ) ) range15 ] << error >> -> #constrData
+(10, 150) (10981, 1501) ) ) range15 ] << error >> -> false
+(10, 150) (10981, 1501) ) ) range15 ] << error >> -> true
+(10, 150) (10981, 1502) ) ) range15 ] << error >> -> cr5
+(10, 150) (10981, 1502) ) ) range15 ] << error >> -> dl12
+(10, 150) (10981, 1502) ) ) range15 ] << error >> -> g16
+(10, 150) (10981, 1502) ) ) range15 ] << error >> -> ins3
+(10, 150) (10981, 1502) ) ) range15 ] << error >> -> more7
+(10, 150) (10981, 1502) ) ) range15 ] << error >> -> open2
+pairs from 45 singles: 632 tried, 623 honest, 417 s
+(23, 252) (10981, 1501) error @239 -> #constrData ; fields18 @154 -> kt22
+(23, 252) (10981, 1501) error @239 -> #constrData ; fields18 @154 -> false
+(23, 252) (10981, 1501) error @239 -> false ; fields18 @154 -> kt22
+(23, 252) (10981, 1501) error @239 -> false ; fields18 @154 -> false
+(23, 252) (10981, 1501) error @239 -> true ; fields18 @154 -> kt22
+(23, 252) (10981, 1501) error @239 -> true ; fields18 @154 -> false
+(23, 252) (10981, 1502) error @239 -> cr5 ; fields18 @154 -> kt22
+(23, 252) (10981, 1502) error @239 -> cr5 ; fields18 @154 -> false
+(23, 252) (10981, 1502) error @239 -> dl12 ; fields18 @154 -> kt22
+(23, 252) (10981, 1502) error @239 -> dl12 ; fields18 @154 -> false
+(23, 252) (10981, 1502) error @239 -> g16 ; fields18 @154 -> kt22
+(23, 252) (10981, 1502) error @239 -> g16 ; fields18 @154 -> false

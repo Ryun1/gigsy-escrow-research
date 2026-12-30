@@ -1,0 +1,5 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 3.040506417s
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 3.040812625s
+11 regions
+#6 region 104 bits, searched to 60 14.1s tests 18716506 tabs 77 sols 0 sharp 16 | [#unListData (data 82d87980d87a80)] | keep 
+1 regions tried, 0 complete, 96.073043167s

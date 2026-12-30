@@ -1,0 +1,58 @@
+id: Q51
+track: research
+title: 'R2 X9 tacit style: builtins themselves as case branches'
+status: refuted
+created: '2026-12-28T22:40:29+00:00'
+updated: '2026-12-28T23:55:34+00:00'
+hypothesis: Bare and partial builtins as branches and continuations replace lambdas and variables
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.35
+impact: 0.04
+cost: 2.0
+mechanisms:
+- tacit-branches
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q51-x9.md
+  at: '2026-12-28T23:55:34+00:00'
+  session: cli
+  summary: 'Builtins as branches: best 11,131 (ifThenElse checking not-poster and one-redeemer together)
+    against 11,124. 51 builtins run in the census; no unknown shorter term found for any job.'
+  closure_kind: cell
+  reopen_condition: 'Census covers the first-order terms found up to 60 to 90 bits; reopen for a design
+    whose refunds skip the redeemers case, where the ifThenElse train saves 7 bits, or for bare builtins
+    taking three waiting arguments (chooseList did win: 11,038 by another session)'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - tacit-branches
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:14+00:00'
+  kind: queued->in-progress
+  who: x9
+  detail: tacit/combinator census and search
+  snapshot: {}
+- at: '2026-12-28T23:55:34+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,22 @@
+8064 priced 0 fail
+13137 223 1766 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 1, 'miss': 'n', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13137 223 1766 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 1, 'miss': 'n', 'order': 'fog', 'fpos': 0, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 2, 'miss': 'n', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 2, 'miss': 'n', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 2, 'miss': 'n', 'order': 'fog', 'fpos': 0, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 2, 'miss': 'n', 'order': 'fog', 'fpos': 1, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd1', 'miss': 'n', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd1', 'miss': 'n', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd2', 'miss': 'n', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd2', 'miss': 'n', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd2', 'miss': 'n', 'order': 'fog', 'fpos': 0, 'lov': 0}
+13137 223 1767 365.0 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd2', 'miss': 'n', 'order': 'fog', 'fpos': 1, 'lov': 0}
+13138 220 1742 390.3 {'op': 'case', 'f0': 'op', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 1, 'miss': 'unit', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13138 220 1743 390.3 {'op': 'case', 'f0': 'op', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd1', 'miss': 'unit', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13138 220 1743 390.3 {'op': 'case', 'f0': 'op', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd1', 'miss': 'unit', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13138 220 1742 390.3 {'op': 'case', 'f0': 'op', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd3', 'miss': 'unit', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13138 220 1742 390.3 {'op': 'case', 'f0': 'op', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 'd3', 'miss': 'unit', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13140 223 1764 365.3 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 1, 'miss': 'unit', 'order': 'ofg', 'fpos': 0, 'lov': 0}
+13140 223 1762 365.3 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 1, 'miss': 'unit', 'order': 'ofg', 'fpos': 1, 'lov': 0}
+13140 223 1764 365.3 {'op': 'case', 'f0': 'd', 'f1': 'op', 'out': 'op', 'pur': 'op', 'dat': 'cr', 'ada': 1, 'miss': 'unit', 'order': 'fog', 'fpos': 0, 'lov': 0}
+smallest 13338 219 1732 400.3 {'op': 'snd', 'f0': 'op', 'f1': 'op', 'out': 'f', 'pur': 'op', 'dat': 'cr', 'ada': 'd1', 'miss': 'unit', 'order': 'ofg', 'fpos': 0, 'lov': 0}

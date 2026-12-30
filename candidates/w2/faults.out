@@ -1,0 +1,32 @@
+== bound, faults repaired: []
+JOIN 104 bytes < (ser (constr tag dl)) (ser bnd)
+JOIN 132 int < (unI (head dl)) (unI (first bnd))
+JOIN 132 bytes < (ser (head dl)) (ser (first bnd))
+int: 2196 values, 1853089 pairs, 1 hits, best 132
+bytes: 19682 values, 17560253 pairs, 2 hits, best 104
+== bound, faults repaired: [n]
+JOIN 132 int < (unI (head dl)) (unI (first bnd))
+int: 2320 values, 1868961 pairs, 1 hits, best 132
+bytes: 19682 values, 17560253 pairs, 0 hits, best 999
+== bound, faults repaired: [x]
+JOIN 132 int < (unI (head dl)) (unI (first bnd))
+JOIN 132 bytes < (ser (head dl)) (ser (first bnd))
+int: 2199 values, 1853473 pairs, 1 hits, best 132
+bytes: 19748 values, 17561261 pairs, 1 hits, best 132
+== bound, faults repaired: [c]
+JOIN 132 int < (unI (head dl)) (unI (first bnd))
+JOIN 132 bytes < (ser (head dl)) (ser (first bnd))
+int: 6235 values, 2373591 pairs, 1 hits, best 132
+bytes: 19819 values, 17561971 pairs, 1 hits, best 132
+== bound, faults repaired: [m]
+JOIN 104 bytes < (ser (constr tag dl)) (ser bnd)
+JOIN 132 int < (unI (head dl)) (unI (first bnd))
+JOIN 132 bytes < (ser (head dl)) (ser (first bnd))
+int: 2974 values, 1963448 pairs, 1 hits, best 132
+bytes: 19943 values, 17562863 pairs, 2 hits, best 104
+== bound, faults repaired: [xc]
+JOIN 132 int < (unI (head dl)) (unI (first bnd))
+JOIN 132 bytes < (ser (head dl)) (ser (first bnd))
+int: 6237 values, 2373847 pairs, 1 hits, best 132
+bytes: 19821 values, 17561991 pairs, 1 hits, best 132
+== bound, faults repaired: [xm]

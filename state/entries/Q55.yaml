@@ -1,0 +1,58 @@
+id: Q55
+track: research
+title: 'R2 Y3 right-fold loops: visit everything, decide on the way back'
+status: refuted
+created: '2026-12-28T22:43:15+00:00'
+updated: '2026-12-28T23:49:47+00:00'
+hypothesis: A strict right fold needs no not-found value, no boolean and a smaller helper
+prediction: an EXACT program under 11,140, or a measured reason it can't
+confidence: 0.2
+impact: 0.02
+cost: 6.0
+mechanisms:
+- right-fold
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q55-y3.md
+  at: '2026-12-28T23:49:47+00:00'
+  session: cli
+  summary: 16 fold programs built; best t3 11,818 (1606 bits, 321 steps) against the 11,153 base. A strict
+    fold costs 29 bits; letting the step decide saves 9 to 14 in the helper but adds about 60 to each
+    equality search. t1, s7 and s12 were never checked (cancelled in the queue).
+  closure_kind: slope
+  reopen_condition: Measured on the 11,153 design with three searches where two need the headList hit;
+    reopen for a design where most searches can use the found element itself as the hit
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - right-fold
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:45:00+00:00'
+  kind: queued->in-progress
+  who: y3
+  detail: 'Y3: recursion schemes, strict right folds'
+  snapshot: {}
+- at: '2026-12-28T23:49:47+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

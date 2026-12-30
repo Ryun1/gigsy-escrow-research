@@ -1,0 +1,10 @@
+145866 groups
+== seed 0 11126.2, helper-free 286 nodes, compressed 11126.2
+  level 0: 179 rewrites, 145 programs compressed so far, 12 new within 120, best 11126.2, kept [0, 0, 0, 39, 43, 82, 86, 111] 8s
+  level 1: 1344 rewrites, 1172 programs compressed so far, 43 new within 120, best 11126.2, kept [0, 0, 0, 39, 39, 39, 43, 43, 43, 82, 82, 82] 59s
+  level 2: out of time after 297 of 1944 rewrites
+  level 2: 297 rewrites, 1507 programs compressed so far, 26 new within 120, best 11126.2, kept [0, 0, 39, 39, 39, 43, 43, 43, 69, 82, 82, 82] 80s
+  histogram of (price - seed)/25: [(-1, 5), (0, 187), (1, 159), (2, 1), (3, 127), (4, 47), (5, 9), (6, 28), (7, 13), (8, 28)]
+  patterns opened 7841416 completed 1793584
+== seed 1 11174.3, helper-free 280 nodes, compressed 11174.3
+  level 0: 192 rewrites, 148 programs compressed so far, 20 new within 120, best 11174.3, kept [0, 0, 0, 39, 39, 39, 43, 50, 69, 86, 103] 12s

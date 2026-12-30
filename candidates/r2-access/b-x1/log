@@ -1,0 +1,4 @@
+start best-13135.src: 1767 bits rt 3322.9 smooth 13041.4 award 13134.9
+round 1: 10s tested 699 pool 32 best smooth 13041.4 award 13134.9
+     83s smooth 13035.9 award 13134.9 bits 1766 rt 3322.9 best-13135 mut local
+round 2: 87s tested 16818 pool 572 best smooth 13035.9 award 13134.9

@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 634.379792ms
+15 of 16 sharp cases agree with the base
+JOB|headList.h.tr@s2b|orig 10|to 12|least 10|0.5s|sharp 15
+SOL|headList.h.tr@s2b|10|20.8|20.8|3.00|(case (constr 210) (\ v21 (constr 211 v21)))
+JOB|cps.h@s2b|orig 10|to 36|none|0.0s|sharp 15
+END 1.002413208s

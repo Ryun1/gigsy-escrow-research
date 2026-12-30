@@ -1,0 +1,20 @@
+(\ ctx (let (P (\ d [#sndPair [#unConstrData d]]) H (\ d [#headList [P d]]))
+(case [P ctx] (\ tx a (case a (\ red b 
+(case [P [#headList b]] (\ ref c 
+(case [#unConstrData [H [#headList c]]] (\ td f (case td (case f (\ cr e (case e (\ dl z
+(case z error
+(case [P tx] (\ ins g (case g (\ _ g (case g (\ outs g
+(case [#dropList 4 g] (\ range g (case g (\ sigs g 
+(case [#unMapData [#headList g]] (\ _ m
+(let (W (\ p [(\ s [s s]) (\ s l (case l (\ h t (case [p h] [s s t] m))))])
+      q [#lessThanInteger [#unIData dl]]
+      C (\ r [#lookupCoin $ $ [#unValueData [#headList r]]]))
+(case [W [#equalsData cr] [#unListData sigs]] error
+(case (case [#unConstrData red] (\ t f (case t
+   (case f (\ w n (case n error
+     (case (case [#unConstrData [H w]] (\ tw wf (case tw [#equalsData [#headList wf] cr] unit)))
+       [W (\ i (case [P i] (\ k o (case [#equalsData k ref] false 
+              [W (\ o2 (case [P o2] (\ k v (case [#equalsData k w] false [#lessThanEqualsInteger [C [#tailList [P [#headList o]]]] [C v]])))) [#unListData outs]])))) [#unListData ins]]))))
+   (case f error [q [#unIData [H [H [H range]]]]]))))
+ error unit
+)))))))))))))))))))))))))))))))

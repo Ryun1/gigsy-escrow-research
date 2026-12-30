@@ -1,0 +1,27 @@
+; nested search; S answers unit, and the last thing run is the signature search, whose list is only handed over once the rest has passed
+(\ ctx
+(let (H #headList
+      L (\ l (case [#unConstrData [H l]] (\ _ fs fs)))
+      S (\ p [(\ g [g g]) (\ g l (case [#unListData l] (\ h t (case [p h] [g g [#listData t]] unit))))]))
+(case [#unConstrData ctx] (\ _ x
+(case [#tailList x] (\ red i
+(case [L i] (\ ref jd
+(case [L [L jd]] (\ creator dl
+(case [L x] (\ ins a
+(case [#dropList 7 a] (\ sigs c
+[S [#equalsData creator]
+ (case (case [#unConstrData red] (\ t fs
+  (case fs
+    (\ w rest
+      (case rest error
+      (case [#unConstrData [H [L fs]]] (\ ct ks
+      (case ct
+      (case [S (\ i (case [#unConstrData i] (\ _ f (case f (\ r o (case [#equalsData ref r] false
+         (case [S [#equalsData [#constrData t [#mkCons w [#mkCons [H [#tailList [L o]]]
+            [#unListData (data 82d87980d87a80)]]]]]
+          (case [#tailList [#unMapData [H c]]] error [H [#tailList a]])] true))))))) ins]
+        [#equalsData creator [H ks]]))))))
+    (case t error
+      [#lessThanEqualsInteger [#unIData [H [L [L [L [#dropList 6 a]]]]]] [#unIData [H dl]]]))))
+  sigs)]
+))))))))))))))

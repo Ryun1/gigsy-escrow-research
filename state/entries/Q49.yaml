@@ -1,0 +1,59 @@
+id: Q49
+track: research
+title: 'R2 X7 universal navigator: opening a record is a search that hits at once'
+status: refuted
+created: '2026-12-28T22:40:26+00:00'
+updated: '2026-12-28T23:09:10+00:00'
+hypothesis: One helper can replace both the opener and the search
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.25
+impact: 0.05
+cost: 2.0
+mechanisms:
+- universal-navigator
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q49-x7.md
+  at: '2026-12-28T23:09:09+00:00'
+  session: cli
+  summary: 'Eight whole programs merging opener, first and search: best 11,220 (g-chain, 1531 bits, 291.8
+    steps) against its 11,153 base. Fusing saves at most 34 bits and telling lists from records costs
+    more; one-function-only version 15,498.'
+  closure_kind: cell
+  reopen_condition: Measured on the 11,253 and 11,153 bases at protocol version 11 with program 1.1.0;
+    reopen if case works directly on Data (program 1.2.0, protocol version 12) or a design has more than
+    about 10 record openings
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - universal-navigator
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:12+00:00'
+  kind: queued->in-progress
+  who: x7
+  detail: 'x7: one universal navigator for open, first and search'
+  snapshot: {}
+- at: '2026-12-28T23:09:10+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

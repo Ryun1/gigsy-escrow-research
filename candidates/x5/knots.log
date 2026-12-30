@@ -1,0 +1,950 @@
+K () S SDL 0
+K () S SLD 14
+K () S DSL 14
+K () S DLS 14
+K () S LSD 14
+K () S LDS 14
+K () S SL 14
+K () S LS 14
+K () S SD 14
+K () S DS 14
+K () S SPDL 14
+K () S SPLD 14
+K () S SDPL 14
+K () S SDLP 14
+K () S SLPD 14
+K () S SLDP 14
+K () S PSDL 14
+K () S PSLD 14
+K () S PDSL 14
+K () S PDLS 14
+K () S PLSD 14
+K () S PLDS 14
+K () S DSPL 14
+K () S DSLP 14
+K () S DPSL 14
+K () S DPLS 14
+K () S DLSP 14
+K () S DLPS 14
+K () S LSPD 14
+K () S LSDP 14
+K () S LPSD 14
+K () S LPDS 14
+K () S LDSP 14
+K () S LDPS 14
+K () S SPL 14
+K () S SLP 14
+K () S PSL 14
+K () S PLS 14
+K () S LSP 14
+K () S LPS 14
+K () S SPD 14
+K () S SDP 14
+K () S PSD 14
+K () S PDS 14
+K () S DSP 14
+K () S DPS 14
+K () S SKPDL 14
+K () S SKPLD 14
+K () S SKDPL 14
+K () S SKDLP 14
+K () S SKLPD 14
+K () S SKLDP 14
+K () S SPKDL 14
+K () S SPKLD 14
+K () S SPDKL 14
+K () S SPDLK 14
+K () S SPLKD 14
+K () S SPLDK 14
+K () S SDKPL 14
+K () S SDKLP 14
+K () S SDPKL 14
+K () S SDPLK 14
+K () S SDLKP 14
+K () S SDLPK 14
+K () S SLKPD 14
+K () S SLKDP 14
+K () S SLPKD 14
+K () S SLPDK 14
+K () S SLDKP 14
+K () S SLDPK 14
+K () S KSPDL 14
+K () S KSPLD 14
+K () S KSDPL 14
+K () S KSDLP 14
+K () S KSLPD 14
+K () S KSLDP 14
+K () S KPSDL 14
+K () S KPSLD 14
+K () S KPDSL 14
+K () S KPDLS 14
+K () S KPLSD 14
+K () S KPLDS 14
+K () S KDSPL 14
+K () S KDSLP 14
+K () S KDPSL 14
+K () S KDPLS 14
+K () S KDLSP 14
+K () S KDLPS 14
+K () S KLSPD 14
+K () S KLSDP 14
+K () S KLPSD 14
+K () S KLPDS 14
+K () S KLDSP 14
+K () S KLDPS 14
+K () S PSKDL 14
+K () S PSKLD 14
+K () S PSDKL 14
+K () S PSDLK 14
+K () S PSLKD 14
+K () S PSLDK 14
+K () S PKSDL 14
+K () S PKSLD 14
+K () S PKDSL 14
+K () S PKDLS 14
+K () S PKLSD 14
+K () S PKLDS 14
+K () S PDSKL 14
+K () S PDSLK 14
+K () S PDKSL 14
+K () S PDKLS 14
+K () S PDLSK 14
+K () S PDLKS 14
+K () S PLSKD 14
+K () S PLSDK 14
+K () S PLKSD 14
+K () S PLKDS 14
+K () S PLDSK 14
+K () S PLDKS 14
+K () S DSKPL 14
+K () S DSKLP 14
+K () S DSPKL 14
+K () S DSPLK 14
+K () S DSLKP 14
+K () S DSLPK 14
+K () S DKSPL 14
+K () S DKSLP 14
+K () S DKPSL 14
+K () S DKPLS 14
+K () S DKLSP 14
+K () S DKLPS 14
+K () S DPSKL 14
+K () S DPSLK 14
+K () S DPKSL 14
+K () S DPKLS 14
+K () S DPLSK 14
+K () S DPLKS 14
+K () S DLSKP 14
+K () S DLSPK 14
+K () S DLKSP 14
+K () S DLKPS 14
+K () S DLPSK 14
+K () S DLPKS 14
+K () S LSKPD 14
+K () S LSKDP 14
+K () S LSPKD 14
+K () S LSPDK 14
+K () S LSDKP 14
+K () S LSDPK 14
+K () S LKSPD 14
+K () S LKSDP 14
+K () S LKPSD 14
+K () S LKPDS 14
+K () S LKDSP 14
+K () S LKDPS 14
+K () S LPSKD 14
+K () S LPSDK 14
+K () S LPKSD 14
+K () S LPKDS 14
+K () S LPDSK 14
+K () S LPDKS 14
+K () S LDSKP 14
+K () S LDSPK 14
+K () S LDKSP 14
+K () S LDKPS 14
+K () S LDPSK 14
+K () S LDPKS 14
+K () S SKDL 14
+K () S SKLD 14
+K () S SDKL 14
+K () S SDLK 14
+K () S SLKD 14
+K () S SLDK 14
+K () S KSDL 14
+K () S KSLD 14
+K () S KDSL 14
+K () S KDLS 14
+K () S KLSD 14
+K () S KLDS 14
+K () S DSKL 14
+K () S DSLK 14
+K () S DKSL 14
+K () S DKLS 14
+K () S DLSK 14
+K () S DLKS 14
+K () S LSKD 14
+K () S LSDK 14
+K () S LKSD 14
+K () S LKDS 14
+K () S LDSK 14
+K () S LDKS 14
+K ('D',) S SDL 14
+K ('D',) S SLD 40
+K ('D',) S DSL 40
+K ('D',) S DLS 40
+K ('D',) S LSD 40
+K ('D',) S LDS 40
+K ('D',) S SL 40
+K ('D',) S LS 40
+K ('D',) S SD 40
+K ('D',) S DS 40
+K ('D',) S SPDL 40
+K ('D',) S SPLD 40
+K ('D',) S SDPL 40
+K ('D',) S SDLP 40
+K ('D',) S SLPD 40
+K ('D',) S SLDP 40
+K ('D',) S PSDL 40
+K ('D',) S PSLD 40
+K ('D',) S PDSL 40
+K ('D',) S PDLS 40
+K ('D',) S PLSD 40
+K ('D',) S PLDS 40
+K ('D',) S DSPL 40
+K ('D',) S DSLP 40
+K ('D',) S DPSL 40
+K ('D',) S DPLS 40
+K ('D',) S DLSP 40
+K ('D',) S DLPS 40
+K ('D',) S LSPD 40
+K ('D',) S LSDP 40
+K ('D',) S LPSD 40
+K ('D',) S LPDS 40
+K ('D',) S LDSP 40
+K ('D',) S LDPS 40
+K ('D',) S SPL 40
+K ('D',) S SLP 40
+K ('D',) S PSL 40
+K ('D',) S PLS 40
+K ('D',) S LSP 40
+K ('D',) S LPS 40
+K ('D',) S SPD 40
+K ('D',) S SDP 40
+K ('D',) S PSD 40
+K ('D',) S PDS 40
+K ('D',) S DSP 40
+K ('D',) S DPS 40
+K ('D',) S SKPDL 40
+K ('D',) S SKPLD 40
+K ('D',) S SKDPL 40
+K ('D',) S SKDLP 40
+K ('D',) S SKLPD 40
+K ('D',) S SKLDP 40
+K ('D',) S SPKDL 40
+K ('D',) S SPKLD 40
+K ('D',) S SPDKL 40
+K ('D',) S SPDLK 40
+K ('D',) S SPLKD 40
+K ('D',) S SPLDK 40
+K ('D',) S SDKPL 40
+K ('D',) S SDKLP 40
+K ('D',) S SDPKL 40
+K ('D',) S SDPLK 40
+K ('D',) S SDLKP 40
+K ('D',) S SDLPK 40
+K ('D',) S SLKPD 40
+K ('D',) S SLKDP 40
+K ('D',) S SLPKD 40
+K ('D',) S SLPDK 40
+K ('D',) S SLDKP 40
+K ('D',) S SLDPK 40
+K ('D',) S KSPDL 40
+K ('D',) S KSPLD 40
+K ('D',) S KSDPL 40
+K ('D',) S KSDLP 40
+K ('D',) S KSLPD 40
+K ('D',) S KSLDP 40
+K ('D',) S KPSDL 40
+K ('D',) S KPSLD 40
+K ('D',) S KPDSL 40
+K ('D',) S KPDLS 40
+K ('D',) S KPLSD 40
+K ('D',) S KPLDS 40
+K ('D',) S KDSPL 40
+K ('D',) S KDSLP 40
+K ('D',) S KDPSL 40
+K ('D',) S KDPLS 40
+K ('D',) S KDLSP 40
+K ('D',) S KDLPS 40
+K ('D',) S KLSPD 40
+K ('D',) S KLSDP 40
+K ('D',) S KLPSD 40
+K ('D',) S KLPDS 40
+K ('D',) S KLDSP 40
+K ('D',) S KLDPS 40
+K ('D',) S PSKDL 40
+K ('D',) S PSKLD 40
+K ('D',) S PSDKL 40
+K ('D',) S PSDLK 40
+K ('D',) S PSLKD 40
+K ('D',) S PSLDK 40
+K ('D',) S PKSDL 40
+K ('D',) S PKSLD 40
+K ('D',) S PKDSL 40
+K ('D',) S PKDLS 40
+K ('D',) S PKLSD 40
+K ('D',) S PKLDS 40
+K ('D',) S PDSKL 40
+K ('D',) S PDSLK 40
+K ('D',) S PDKSL 40
+K ('D',) S PDKLS 40
+K ('D',) S PDLSK 40
+K ('D',) S PDLKS 40
+K ('D',) S PLSKD 40
+K ('D',) S PLSDK 40
+K ('D',) S PLKSD 40
+K ('D',) S PLKDS 40
+K ('D',) S PLDSK 40
+K ('D',) S PLDKS 40
+K ('D',) S DSKPL 40
+K ('D',) S DSKLP 40
+K ('D',) S DSPKL 40
+K ('D',) S DSPLK 40
+K ('D',) S DSLKP 40
+K ('D',) S DSLPK 40
+K ('D',) S DKSPL 40
+K ('D',) S DKSLP 40
+K ('D',) S DKPSL 40
+K ('D',) S DKPLS 40
+K ('D',) S DKLSP 40
+K ('D',) S DKLPS 40
+K ('D',) S DPSKL 40
+K ('D',) S DPSLK 40
+K ('D',) S DPKSL 40
+K ('D',) S DPKLS 40
+K ('D',) S DPLSK 40
+K ('D',) S DPLKS 40
+K ('D',) S DLSKP 40
+K ('D',) S DLSPK 40
+K ('D',) S DLKSP 40
+K ('D',) S DLKPS 40
+K ('D',) S DLPSK 40
+K ('D',) S DLPKS 40
+K ('D',) S LSKPD 40
+K ('D',) S LSKDP 40
+K ('D',) S LSPKD 40
+K ('D',) S LSPDK 40
+K ('D',) S LSDKP 40
+K ('D',) S LSDPK 40
+K ('D',) S LKSPD 40
+K ('D',) S LKSDP 40
+K ('D',) S LKPSD 40
+K ('D',) S LKPDS 40
+K ('D',) S LKDSP 40
+K ('D',) S LKDPS 40
+K ('D',) S LPSKD 40
+K ('D',) S LPSDK 40
+K ('D',) S LPKSD 40
+K ('D',) S LPKDS 40
+K ('D',) S LPDSK 40
+K ('D',) S LPDKS 40
+K ('D',) S LDSKP 40
+K ('D',) S LDSPK 40
+K ('D',) S LDKSP 40
+K ('D',) S LDKPS 40
+K ('D',) S LDPSK 40
+K ('D',) S LDPKS 40
+K ('D',) S SKDL 40
+K ('D',) S SKLD 40
+K ('D',) S SDKL 40
+K ('D',) S SDLK 40
+K ('D',) S SLKD 40
+K ('D',) S SLDK 40
+K ('D',) S KSDL 40
+K ('D',) S KSLD 40
+K ('D',) S KDSL 40
+K ('D',) S KDLS 40
+K ('D',) S KLSD 40
+K ('D',) S KLDS 40
+K ('D',) S DSKL 40
+K ('D',) S DSLK 40
+K ('D',) S DKSL 40
+K ('D',) S DKLS 40
+K ('D',) S DLSK 40
+K ('D',) S DLKS 40
+K ('D',) S LSKD 40
+K ('D',) S LSDK 40
+K ('D',) S LKSD 40
+K ('D',) S LKDS 40
+K ('D',) S LDSK 40
+K ('D',) S LDKS 40
+K ('L',) S SDL 40
+K ('L',) S SLD 54
+K ('L',) S DSL 54
+K ('L',) S DLS 54
+K ('L',) S LSD 54
+K ('L',) S LDS 54
+K ('L',) S SL 54
+K ('L',) S LS 54
+K ('L',) S SD 54
+K ('L',) S DS 54
+K ('L',) S SPDL 54
+K ('L',) S SPLD 54
+K ('L',) S SDPL 54
+K ('L',) S SDLP 54
+K ('L',) S SLPD 54
+K ('L',) S SLDP 54
+K ('L',) S PSDL 54
+K ('L',) S PSLD 54
+K ('L',) S PDSL 54
+K ('L',) S PDLS 54
+K ('L',) S PLSD 54
+K ('L',) S PLDS 54
+K ('L',) S DSPL 54
+K ('L',) S DSLP 54
+K ('L',) S DPSL 54
+K ('L',) S DPLS 54
+K ('L',) S DLSP 54
+K ('L',) S DLPS 54
+K ('L',) S LSPD 54
+K ('L',) S LSDP 54
+K ('L',) S LPSD 54
+K ('L',) S LPDS 54
+K ('L',) S LDSP 54
+K ('L',) S LDPS 54
+K ('L',) S SPL 54
+K ('L',) S SLP 54
+K ('L',) S PSL 54
+K ('L',) S PLS 54
+K ('L',) S LSP 54
+K ('L',) S LPS 54
+K ('L',) S SPD 54
+K ('L',) S SDP 54
+K ('L',) S PSD 54
+K ('L',) S PDS 54
+K ('L',) S DSP 54
+K ('L',) S DPS 54
+K ('L',) S SKPDL 54
+K ('L',) S SKPLD 54
+K ('L',) S SKDPL 54
+K ('L',) S SKDLP 54
+K ('L',) S SKLPD 54
+K ('L',) S SKLDP 54
+K ('L',) S SPKDL 54
+K ('L',) S SPKLD 54
+K ('L',) S SPDKL 54
+K ('L',) S SPDLK 54
+K ('L',) S SPLKD 54
+K ('L',) S SPLDK 54
+K ('L',) S SDKPL 54
+K ('L',) S SDKLP 54
+K ('L',) S SDPKL 54
+K ('L',) S SDPLK 54
+K ('L',) S SDLKP 54
+K ('L',) S SDLPK 54
+K ('L',) S SLKPD 54
+K ('L',) S SLKDP 54
+K ('L',) S SLPKD 54
+K ('L',) S SLPDK 54
+K ('L',) S SLDKP 54
+K ('L',) S SLDPK 54
+K ('L',) S KSPDL 54
+K ('L',) S KSPLD 54
+K ('L',) S KSDPL 54
+K ('L',) S KSDLP 54
+K ('L',) S KSLPD 54
+K ('L',) S KSLDP 54
+K ('L',) S KPSDL 54
+K ('L',) S KPSLD 54
+K ('L',) S KPDSL 54
+K ('L',) S KPDLS 54
+K ('L',) S KPLSD 54
+K ('L',) S KPLDS 54
+K ('L',) S KDSPL 54
+K ('L',) S KDSLP 54
+K ('L',) S KDPSL 54
+K ('L',) S KDPLS 54
+K ('L',) S KDLSP 54
+K ('L',) S KDLPS 54
+K ('L',) S KLSPD 54
+K ('L',) S KLSDP 54
+K ('L',) S KLPSD 54
+K ('L',) S KLPDS 54
+K ('L',) S KLDSP 54
+K ('L',) S KLDPS 54
+K ('L',) S PSKDL 54
+K ('L',) S PSKLD 54
+K ('L',) S PSDKL 54
+K ('L',) S PSDLK 54
+K ('L',) S PSLKD 54
+K ('L',) S PSLDK 54
+K ('L',) S PKSDL 54
+K ('L',) S PKSLD 54
+K ('L',) S PKDSL 54
+K ('L',) S PKDLS 54
+K ('L',) S PKLSD 54
+K ('L',) S PKLDS 54
+K ('L',) S PDSKL 54
+K ('L',) S PDSLK 54
+K ('L',) S PDKSL 54
+K ('L',) S PDKLS 54
+K ('L',) S PDLSK 54
+K ('L',) S PDLKS 54
+K ('L',) S PLSKD 54
+K ('L',) S PLSDK 54
+K ('L',) S PLKSD 54
+K ('L',) S PLKDS 54
+K ('L',) S PLDSK 54
+K ('L',) S PLDKS 54
+K ('L',) S DSKPL 54
+K ('L',) S DSKLP 54
+K ('L',) S DSPKL 54
+K ('L',) S DSPLK 54
+K ('L',) S DSLKP 54
+K ('L',) S DSLPK 54
+K ('L',) S DKSPL 54
+K ('L',) S DKSLP 54
+K ('L',) S DKPSL 54
+K ('L',) S DKPLS 54
+K ('L',) S DKLSP 54
+K ('L',) S DKLPS 54
+K ('L',) S DPSKL 54
+K ('L',) S DPSLK 54
+K ('L',) S DPKSL 54
+K ('L',) S DPKLS 54
+K ('L',) S DPLSK 54
+K ('L',) S DPLKS 54
+K ('L',) S DLSKP 54
+K ('L',) S DLSPK 54
+K ('L',) S DLKSP 54
+K ('L',) S DLKPS 54
+K ('L',) S DLPSK 54
+K ('L',) S DLPKS 54
+K ('L',) S LSKPD 54
+K ('L',) S LSKDP 54
+K ('L',) S LSPKD 54
+K ('L',) S LSPDK 54
+K ('L',) S LSDKP 54
+K ('L',) S LSDPK 54
+K ('L',) S LKSPD 54
+K ('L',) S LKSDP 54
+K ('L',) S LKPSD 54
+K ('L',) S LKPDS 54
+K ('L',) S LKDSP 54
+K ('L',) S LKDPS 54
+K ('L',) S LPSKD 54
+K ('L',) S LPSDK 54
+K ('L',) S LPKSD 54
+K ('L',) S LPKDS 54
+K ('L',) S LPDSK 54
+K ('L',) S LPDKS 54
+K ('L',) S LDSKP 54
+K ('L',) S LDSPK 54
+K ('L',) S LDKSP 54
+K ('L',) S LDKPS 54
+K ('L',) S LDPSK 54
+K ('L',) S LDPKS 54
+K ('L',) S SKDL 54
+K ('L',) S SKLD 54
+K ('L',) S SDKL 54
+K ('L',) S SDLK 54
+K ('L',) S SLKD 54
+K ('L',) S SLDK 54
+K ('L',) S KSDL 54
+K ('L',) S KSLD 54
+K ('L',) S KDSL 54
+K ('L',) S KDLS 54
+K ('L',) S KLSD 54
+K ('L',) S KLDS 54
+K ('L',) S DSKL 54
+K ('L',) S DSLK 54
+K ('L',) S DKSL 54
+K ('L',) S DKLS 54
+K ('L',) S DLSK 54
+K ('L',) S DLKS 54
+K ('L',) S LSKD 54
+K ('L',) S LSDK 54
+K ('L',) S LKSD 54
+K ('L',) S LKDS 54
+K ('L',) S LDSK 54
+K ('L',) S LDKS 54
+K ('D', 'L') S SDL 54
+K ('D', 'L') S SLD 54
+K ('D', 'L') S DSL 54
+K ('D', 'L') S DLS 54
+K ('D', 'L') S LSD 54
+K ('D', 'L') S LDS 54
+K ('D', 'L') S SL 54
+K ('D', 'L') S LS 54
+K ('D', 'L') S SD 54
+K ('D', 'L') S DS 54
+K ('D', 'L') S SPDL 54
+K ('D', 'L') S SPLD 54
+K ('D', 'L') S SDPL 54
+K ('D', 'L') S SDLP 54
+K ('D', 'L') S SLPD 54
+K ('D', 'L') S SLDP 54
+K ('D', 'L') S PSDL 54
+K ('D', 'L') S PSLD 54
+K ('D', 'L') S PDSL 54
+K ('D', 'L') S PDLS 54
+K ('D', 'L') S PLSD 54
+K ('D', 'L') S PLDS 54
+K ('D', 'L') S DSPL 54
+K ('D', 'L') S DSLP 54
+K ('D', 'L') S DPSL 54
+K ('D', 'L') S DPLS 54
+K ('D', 'L') S DLSP 54
+K ('D', 'L') S DLPS 54
+K ('D', 'L') S LSPD 54
+K ('D', 'L') S LSDP 54
+K ('D', 'L') S LPSD 54
+K ('D', 'L') S LPDS 54
+K ('D', 'L') S LDSP 54
+K ('D', 'L') S LDPS 54
+K ('D', 'L') S SPL 54
+K ('D', 'L') S SLP 54
+K ('D', 'L') S PSL 54
+K ('D', 'L') S PLS 54
+K ('D', 'L') S LSP 54
+K ('D', 'L') S LPS 54
+K ('D', 'L') S SPD 54
+K ('D', 'L') S SDP 54
+K ('D', 'L') S PSD 54
+K ('D', 'L') S PDS 54
+K ('D', 'L') S DSP 54
+K ('D', 'L') S DPS 54
+K ('D', 'L') S SKPDL 54
+K ('D', 'L') S SKPLD 54
+K ('D', 'L') S SKDPL 54
+K ('D', 'L') S SKDLP 54
+K ('D', 'L') S SKLPD 54
+K ('D', 'L') S SKLDP 54
+K ('D', 'L') S SPKDL 54
+K ('D', 'L') S SPKLD 54
+K ('D', 'L') S SPDKL 54
+K ('D', 'L') S SPDLK 54
+K ('D', 'L') S SPLKD 54
+K ('D', 'L') S SPLDK 54
+K ('D', 'L') S SDKPL 54
+K ('D', 'L') S SDKLP 54
+K ('D', 'L') S SDPKL 54
+K ('D', 'L') S SDPLK 54
+K ('D', 'L') S SDLKP 54
+K ('D', 'L') S SDLPK 54
+K ('D', 'L') S SLKPD 54
+K ('D', 'L') S SLKDP 54
+K ('D', 'L') S SLPKD 54
+K ('D', 'L') S SLPDK 54
+K ('D', 'L') S SLDKP 54
+K ('D', 'L') S SLDPK 54
+K ('D', 'L') S KSPDL 54
+K ('D', 'L') S KSPLD 54
+K ('D', 'L') S KSDPL 54
+K ('D', 'L') S KSDLP 54
+K ('D', 'L') S KSLPD 54
+K ('D', 'L') S KSLDP 54
+K ('D', 'L') S KPSDL 54
+K ('D', 'L') S KPSLD 54
+K ('D', 'L') S KPDSL 54
+K ('D', 'L') S KPDLS 54
+K ('D', 'L') S KPLSD 54
+K ('D', 'L') S KPLDS 54
+K ('D', 'L') S KDSPL 54
+K ('D', 'L') S KDSLP 54
+K ('D', 'L') S KDPSL 54
+K ('D', 'L') S KDPLS 54
+K ('D', 'L') S KDLSP 54
+K ('D', 'L') S KDLPS 54
+K ('D', 'L') S KLSPD 54
+K ('D', 'L') S KLSDP 54
+K ('D', 'L') S KLPSD 54
+K ('D', 'L') S KLPDS 54
+K ('D', 'L') S KLDSP 54
+K ('D', 'L') S KLDPS 54
+K ('D', 'L') S PSKDL 54
+K ('D', 'L') S PSKLD 54
+K ('D', 'L') S PSDKL 54
+K ('D', 'L') S PSDLK 54
+K ('D', 'L') S PSLKD 54
+K ('D', 'L') S PSLDK 54
+K ('D', 'L') S PKSDL 54
+K ('D', 'L') S PKSLD 54
+K ('D', 'L') S PKDSL 54
+K ('D', 'L') S PKDLS 54
+K ('D', 'L') S PKLSD 54
+K ('D', 'L') S PKLDS 54
+K ('D', 'L') S PDSKL 54
+K ('D', 'L') S PDSLK 54
+K ('D', 'L') S PDKSL 54
+K ('D', 'L') S PDKLS 54
+K ('D', 'L') S PDLSK 54
+K ('D', 'L') S PDLKS 54
+K ('D', 'L') S PLSKD 54
+K ('D', 'L') S PLSDK 54
+K ('D', 'L') S PLKSD 54
+K ('D', 'L') S PLKDS 54
+K ('D', 'L') S PLDSK 54
+K ('D', 'L') S PLDKS 54
+K ('D', 'L') S DSKPL 54
+K ('D', 'L') S DSKLP 54
+K ('D', 'L') S DSPKL 54
+K ('D', 'L') S DSPLK 54
+K ('D', 'L') S DSLKP 54
+K ('D', 'L') S DSLPK 54
+K ('D', 'L') S DKSPL 54
+K ('D', 'L') S DKSLP 54
+K ('D', 'L') S DKPSL 54
+K ('D', 'L') S DKPLS 54
+K ('D', 'L') S DKLSP 54
+K ('D', 'L') S DKLPS 54
+K ('D', 'L') S DPSKL 54
+K ('D', 'L') S DPSLK 54
+K ('D', 'L') S DPKSL 54
+K ('D', 'L') S DPKLS 54
+K ('D', 'L') S DPLSK 54
+K ('D', 'L') S DPLKS 54
+K ('D', 'L') S DLSKP 54
+K ('D', 'L') S DLSPK 54
+K ('D', 'L') S DLKSP 54
+K ('D', 'L') S DLKPS 54
+K ('D', 'L') S DLPSK 54
+K ('D', 'L') S DLPKS 54
+K ('D', 'L') S LSKPD 54
+K ('D', 'L') S LSKDP 54
+K ('D', 'L') S LSPKD 54
+K ('D', 'L') S LSPDK 54
+K ('D', 'L') S LSDKP 54
+K ('D', 'L') S LSDPK 54
+K ('D', 'L') S LKSPD 54
+K ('D', 'L') S LKSDP 54
+K ('D', 'L') S LKPSD 54
+K ('D', 'L') S LKPDS 54
+K ('D', 'L') S LKDSP 54
+K ('D', 'L') S LKDPS 54
+K ('D', 'L') S LPSKD 54
+K ('D', 'L') S LPSDK 54
+K ('D', 'L') S LPKSD 54
+K ('D', 'L') S LPKDS 54
+K ('D', 'L') S LPDSK 54
+K ('D', 'L') S LPDKS 54
+K ('D', 'L') S LDSKP 54
+K ('D', 'L') S LDSPK 54
+K ('D', 'L') S LDKSP 54
+K ('D', 'L') S LDKPS 54
+K ('D', 'L') S LDPSK 54
+K ('D', 'L') S LDPKS 54
+K ('D', 'L') S SKDL 54
+K ('D', 'L') S SKLD 54
+K ('D', 'L') S SDKL 54
+K ('D', 'L') S SDLK 54
+K ('D', 'L') S SLKD 54
+K ('D', 'L') S SLDK 54
+K ('D', 'L') S KSDL 54
+K ('D', 'L') S KSLD 54
+K ('D', 'L') S KDSL 54
+K ('D', 'L') S KDLS 54
+K ('D', 'L') S KLSD 54
+K ('D', 'L') S KLDS 54
+K ('D', 'L') S DSKL 54
+K ('D', 'L') S DSLK 54
+K ('D', 'L') S DKSL 54
+K ('D', 'L') S DKLS 54
+K ('D', 'L') S DLSK 54
+K ('D', 'L') S DLKS 54
+K ('D', 'L') S LSKD 54
+K ('D', 'L') S LSDK 54
+K ('D', 'L') S LKSD 54
+K ('D', 'L') S LKDS 54
+K ('D', 'L') S LDSK 54
+K ('D', 'L') S LDKS 54
+K ('L', 'D') S SDL 54
+K ('L', 'D') S SLD 54
+K ('L', 'D') S DSL 54
+K ('L', 'D') S DLS 54
+K ('L', 'D') S LSD 54
+K ('L', 'D') S LDS 54
+K ('L', 'D') S SL 54
+K ('L', 'D') S LS 54
+K ('L', 'D') S SD 54
+K ('L', 'D') S DS 54
+K ('L', 'D') S SPDL 54
+K ('L', 'D') S SPLD 54
+K ('L', 'D') S SDPL 54
+K ('L', 'D') S SDLP 54
+K ('L', 'D') S SLPD 54
+K ('L', 'D') S SLDP 54
+K ('L', 'D') S PSDL 54
+K ('L', 'D') S PSLD 54
+K ('L', 'D') S PDSL 54
+K ('L', 'D') S PDLS 54
+K ('L', 'D') S PLSD 54
+K ('L', 'D') S PLDS 54
+K ('L', 'D') S DSPL 54
+K ('L', 'D') S DSLP 54
+K ('L', 'D') S DPSL 54
+K ('L', 'D') S DPLS 54
+K ('L', 'D') S DLSP 54
+K ('L', 'D') S DLPS 54
+K ('L', 'D') S LSPD 54
+K ('L', 'D') S LSDP 54
+K ('L', 'D') S LPSD 54
+K ('L', 'D') S LPDS 54
+K ('L', 'D') S LDSP 54
+K ('L', 'D') S LDPS 54
+K ('L', 'D') S SPL 54
+K ('L', 'D') S SLP 54
+K ('L', 'D') S PSL 54
+K ('L', 'D') S PLS 54
+K ('L', 'D') S LSP 54
+K ('L', 'D') S LPS 54
+K ('L', 'D') S SPD 54
+K ('L', 'D') S SDP 54
+K ('L', 'D') S PSD 54
+K ('L', 'D') S PDS 54
+K ('L', 'D') S DSP 54
+K ('L', 'D') S DPS 54
+K ('L', 'D') S SKPDL 54
+K ('L', 'D') S SKPLD 54
+K ('L', 'D') S SKDPL 54
+K ('L', 'D') S SKDLP 54
+K ('L', 'D') S SKLPD 54
+K ('L', 'D') S SKLDP 54
+K ('L', 'D') S SPKDL 54
+K ('L', 'D') S SPKLD 54
+K ('L', 'D') S SPDKL 54
+K ('L', 'D') S SPDLK 54
+K ('L', 'D') S SPLKD 54
+K ('L', 'D') S SPLDK 54
+K ('L', 'D') S SDKPL 54
+K ('L', 'D') S SDKLP 54
+K ('L', 'D') S SDPKL 54
+K ('L', 'D') S SDPLK 54
+K ('L', 'D') S SDLKP 54
+K ('L', 'D') S SDLPK 54
+K ('L', 'D') S SLKPD 54
+K ('L', 'D') S SLKDP 54
+K ('L', 'D') S SLPKD 54
+K ('L', 'D') S SLPDK 54
+K ('L', 'D') S SLDKP 54
+K ('L', 'D') S SLDPK 54
+K ('L', 'D') S KSPDL 54
+K ('L', 'D') S KSPLD 54
+K ('L', 'D') S KSDPL 54
+K ('L', 'D') S KSDLP 54
+K ('L', 'D') S KSLPD 54
+K ('L', 'D') S KSLDP 54
+K ('L', 'D') S KPSDL 54
+K ('L', 'D') S KPSLD 54
+K ('L', 'D') S KPDSL 54
+K ('L', 'D') S KPDLS 54
+K ('L', 'D') S KPLSD 54
+K ('L', 'D') S KPLDS 54
+K ('L', 'D') S KDSPL 54
+K ('L', 'D') S KDSLP 54
+K ('L', 'D') S KDPSL 54
+K ('L', 'D') S KDPLS 54
+K ('L', 'D') S KDLSP 54
+K ('L', 'D') S KDLPS 54
+K ('L', 'D') S KLSPD 54
+K ('L', 'D') S KLSDP 54
+K ('L', 'D') S KLPSD 54
+K ('L', 'D') S KLPDS 54
+K ('L', 'D') S KLDSP 54
+K ('L', 'D') S KLDPS 54
+K ('L', 'D') S PSKDL 54
+K ('L', 'D') S PSKLD 54
+K ('L', 'D') S PSDKL 54
+K ('L', 'D') S PSDLK 54
+K ('L', 'D') S PSLKD 54
+K ('L', 'D') S PSLDK 54
+K ('L', 'D') S PKSDL 54
+K ('L', 'D') S PKSLD 54
+K ('L', 'D') S PKDSL 54
+K ('L', 'D') S PKDLS 54
+K ('L', 'D') S PKLSD 54
+K ('L', 'D') S PKLDS 54
+K ('L', 'D') S PDSKL 54
+K ('L', 'D') S PDSLK 54
+K ('L', 'D') S PDKSL 54
+K ('L', 'D') S PDKLS 54
+K ('L', 'D') S PDLSK 54
+K ('L', 'D') S PDLKS 54
+K ('L', 'D') S PLSKD 54
+K ('L', 'D') S PLSDK 54
+K ('L', 'D') S PLKSD 54
+K ('L', 'D') S PLKDS 54
+K ('L', 'D') S PLDSK 54
+K ('L', 'D') S PLDKS 54
+K ('L', 'D') S DSKPL 54
+K ('L', 'D') S DSKLP 54
+K ('L', 'D') S DSPKL 54
+K ('L', 'D') S DSPLK 54
+K ('L', 'D') S DSLKP 54
+K ('L', 'D') S DSLPK 54
+K ('L', 'D') S DKSPL 54
+K ('L', 'D') S DKSLP 54
+K ('L', 'D') S DKPSL 54
+K ('L', 'D') S DKPLS 54
+K ('L', 'D') S DKLSP 54
+K ('L', 'D') S DKLPS 54
+K ('L', 'D') S DPSKL 54
+K ('L', 'D') S DPSLK 54
+K ('L', 'D') S DPKSL 54
+K ('L', 'D') S DPKLS 54
+K ('L', 'D') S DPLSK 54
+K ('L', 'D') S DPLKS 54
+K ('L', 'D') S DLSKP 54
+K ('L', 'D') S DLSPK 54
+K ('L', 'D') S DLKSP 54
+K ('L', 'D') S DLKPS 54
+K ('L', 'D') S DLPSK 54
+K ('L', 'D') S DLPKS 54
+K ('L', 'D') S LSKPD 54
+K ('L', 'D') S LSKDP 54
+K ('L', 'D') S LSPKD 54
+K ('L', 'D') S LSPDK 54
+K ('L', 'D') S LSDKP 54
+K ('L', 'D') S LSDPK 54
+K ('L', 'D') S LKSPD 54
+K ('L', 'D') S LKSDP 54
+K ('L', 'D') S LKPSD 54
+K ('L', 'D') S LKPDS 54
+K ('L', 'D') S LKDSP 54
+K ('L', 'D') S LKDPS 54
+K ('L', 'D') S LPSKD 54
+K ('L', 'D') S LPSDK 54
+K ('L', 'D') S LPKSD 54
+K ('L', 'D') S LPKDS 54
+K ('L', 'D') S LPDSK 54
+K ('L', 'D') S LPDKS 54
+K ('L', 'D') S LDSKP 54
+K ('L', 'D') S LDSPK 54
+K ('L', 'D') S LDKSP 54
+K ('L', 'D') S LDKPS 54
+K ('L', 'D') S LDPSK 54
+K ('L', 'D') S LDPKS 54
+K ('L', 'D') S SKDL 54
+K ('L', 'D') S SKLD 54
+K ('L', 'D') S SDKL 54
+K ('L', 'D') S SDLK 54
+K ('L', 'D') S SLKD 54
+K ('L', 'D') S SLDK 54
+K ('L', 'D') S KSDL 54
+K ('L', 'D') S KSLD 54
+K ('L', 'D') S KDSL 54
+K ('L', 'D') S KDLS 54
+K ('L', 'D') S KLSD 54
+K ('L', 'D') S KLDS 54
+K ('L', 'D') S DSKL 54
+K ('L', 'D') S DSLK 54
+K ('L', 'D') S DKSL 54
+K ('L', 'D') S DKLS 54
+K ('L', 'D') S DLSK 54
+K ('L', 'D') S DLKS 54
+K ('L', 'D') S LSKD 54
+K ('L', 'D') S LSDK 54
+K ('L', 'D') S LKSD 54
+K ('L', 'D') S LKDS 54
+K ('L', 'D') S LDSK 54
+K ('L', 'D') S LDKS 54

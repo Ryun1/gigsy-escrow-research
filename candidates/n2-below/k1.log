@@ -1,0 +1,13 @@
+total weight 17.60
+WROTE found/UNVERIFIED-12755--1726.src
+[729ms] BEST loss 0.680 award 12534.2 bits 1710 n 3: no-A-twolocks-staked no-AR-twolocks-staked no-R-twolocks-staked
+[24s] archive after seeds 51
+library 903
+parents 2
+[31s] lib 0 tried 0 priced 0 best 0.680
+[42s] lib 200 tried 54172 priced 1143 best 0.680
+[48s] lib 400 tried 78050 priced 1628 best 0.680
+[54s] lib 600 tried 106377 priced 2210 best 0.680
+[57s] lib 800 tried 113552 priced 2264 best 0.680
+tried 113775 priced 2288
+exit 0

@@ -1,0 +1,9 @@
+candidates/y0/research/n4.src: award 11124 193B 1527 bits (1 spare) steps 282 exec 2632 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [211s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)

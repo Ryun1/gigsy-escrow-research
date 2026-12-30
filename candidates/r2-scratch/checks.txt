@@ -1,0 +1,3 @@
+s1-foldr.src: 20000 transactions, 1936 allowed, 5138 multi-lock, 0 differences
+s1-foldr.src: grid of 97740 transactions, 705 allowed, 0 differences
+s1-foldr-exact.src: 20000 transactions, 1936 allowed, 5138 multi-lock, 0 differences

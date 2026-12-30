@@ -1,0 +1,6 @@
+416670 groups, 39570 allowed, labelled in 90.3ms
+0/185 base 10942.1
+
+thread '<unnamed>' (106651356) panicked at src/search.rs:106:398:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

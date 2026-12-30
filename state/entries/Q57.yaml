@@ -1,0 +1,59 @@
+id: Q57
+track: research
+title: R2 Y5 learned helpers with function-shaped holes
+status: refuted
+created: '2026-12-28T22:43:17+00:00'
+updated: '2026-12-29T00:27:53+00:00'
+hypothesis: Compressing the helper-free program afresh finds better helpers than open, first and search
+prediction: an EXACT program under 11,140, or a measured reason it can't
+confidence: 0.25
+impact: 0.02
+cost: 6.0
+mechanisms:
+- library-learning
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q57-y5.md
+  at: '2026-12-29T00:27:53+00:00'
+  session: cli
+  summary: 'Learning helpers from the helper-free form finds the hand-picked ones again to the bit: open
+    and search, plus first in older designs. Nearest extra helper costs 48 to 106 more on c2/c3. Nothing
+    under 11,038; best own file a1.src 11,119 (quick check exact, full and judge not run). A search result
+    with estimate-based pruning, not a proof.'
+  closure_kind: slope
+  reopen_condition: Measured by learning helpers with up to 3 holes (4 on seven designs) from the leading
+    programs and their respellings; reopen for a design with different repeated parts
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - library-learning
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T22:45:03+00:00'
+  kind: queued->in-progress
+  who: y5
+  detail: library learning over helper-free forms of the exact designs
+  snapshot: {}
+- at: '2026-12-29T00:27:53+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

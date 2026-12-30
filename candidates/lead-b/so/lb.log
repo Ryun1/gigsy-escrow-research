@@ -1,0 +1,32 @@
+491707 groups, 68619 allowed, labelled in 4.1s
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1768 bits rt Some(3322.9046767500004) differences 0
+seed 1771 bits rt Some(3309.0673356500006) differences 0
+seed 1769 bits rt Some(3320.596810083334) differences 0
+seed 1772 bits rt Some(3309.0673356500006) differences 0
+seed 1785 bits rt Some(3238.6774023166668) differences 0
+seed 1756 bits rt Some(3400.218210083333) differences 0
+seed 1773 bits rt Some(3306.7594689833336) differences 0
+seed 1761 bits rt Some(3374.99562575) differences 0
+seed 1786 bits rt Some(3238.6774023166668) differences 0
+seed 1757 bits rt Some(3400.218210083333) differences 0
+seed 1787 bits rt Some(3236.3695356500007) differences 0
+seed 1762 bits rt Some(3374.99562575) differences 0
+seed 1760 bits rt Some(3386.380868983333) differences 0
+seed 1758 bits rt Some(3397.910343416667) differences 0
+seed 1779 bits rt Some(3283.8447513166666) differences 0
+seed 1765 bits rt Some(3361.15828465) differences 0
+seed 1763 bits rt Some(3372.6877590833333) differences 0
+seed 1784 bits rt Some(3259.4383434166666) differences 0
+seed 1761 bits rt Some(3386.380868983333) differences 0
+seed 1774 bits rt Some(3315.9909356499998) differences 0
+seed 1780 bits rt Some(3283.8447513166666) differences 0
+seed 1766 bits rt Some(3361.15828465) differences 0
+seed 1762 bits rt Some(3384.0730023166666) differences 0
+37s props 1255000 evals 346945 acc 15843 fulls 12 filt 21321 killers 256 elites 25 best smooth 13041.4 award 13134.9
+67s props 2577000 evals 830660 acc 30424 fulls 22 filt 47066 killers 261 elites 26 best smooth 13041.4 award 13134.9
+97s props 3922000 evals 1441389 acc 42493 fulls 30 filt 76656 killers 261 elites 26 best smooth 13041.4 award 13134.9
+127s props 5280000 evals 2167037 acc 51775 fulls 38 filt 108756 killers 261 elites 26 best smooth 13041.4 award 13134.9
+157s props 6829000 evals 2669598 acc 70746 fulls 48 filt 137658 killers 266 elites 28 best smooth 13041.4 award 13134.9
+187s props 8189000 evals 3285097 acc 82803 fulls 53 filt 167165 killers 266 elites 29 best smooth 13041.4 award 13134.9
+217s props 9347000 evals 3820577 acc 92268 fulls 60 filt 191271 killers 266 elites 30 best smooth 13041.4 award 13134.9

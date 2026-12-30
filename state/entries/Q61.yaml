@@ -1,0 +1,58 @@
+id: Q61
+track: research
+title: R2 Y9 blind design with at most one named helper
+status: refuted
+created: '2026-12-28T22:43:19+00:00'
+updated: '2026-12-29T00:01:22+00:00'
+hypothesis: A constraint pushes a designer who hasn't seen other entries into a new structure
+prediction: an EXACT program under 11,140, or a measured reason it can't
+confidence: 0.3
+impact: 0.02
+cost: 6.0
+mechanisms:
+- clean-room
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q61-y9.md
+  at: '2026-12-29T00:01:22+00:00'
+  session: cli
+  summary: 'One named helper: best one.src 12,057; relaxed to two helpers: two.src 11,790. The constraint
+    costs 267. Fast screen and 6,486 aimed cases only, 0 wrong; kit check, full and judge not run. a7
+    (12,968) has no large-set pass. Useful by-product: one shared descent for award and refund.'
+  closure_kind: slope
+  reopen_condition: Measured with one opener that hands out a searcher at every opening; reopen for a
+    single helper whose continuations don't have to throw the searcher away
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - clean-room
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:45:03+00:00'
+  kind: queued->in-progress
+  who: y9
+  detail: clean-room design
+  snapshot: {}
+- at: '2026-12-29T00:01:22+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

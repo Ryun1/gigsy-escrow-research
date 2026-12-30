@@ -1,0 +1,7 @@
+== funded+ada: complete to 128 bits, 3039 classes, 10261 terms
+   122 bits  [f0 (case [funded [ada [unValueData [f1 o]]]] datum o)]
+   122 bits  [f0 (case [funded [ada [unValueData [f1 o]]]] purpose o)]
+   122 bits  (case [funded [ada [unValueData [f1 o]]]] o [f0 o])
+   122 bits  (case [funded [ada [unValueData [f1 o]]]] red [f0 o])
+== int+ada: complete to 128 bits, 3704 classes, 14007 terms
+== own+ada: complete to 128 bits, 5123 classes, 16076 terms

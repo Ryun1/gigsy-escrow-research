@@ -1,0 +1,13 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 573.831084ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 574.067875ms
+before the constant: up to 1 more raw bits cost nothing, up to 9 cost 8, up to 17 cost 16
+7 regions
+#0 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 18 tabs 1 sols 0 back 0 sharp 16 | v2 | keep 
+#1 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 20 tabs 1 sols 0 back 0 sharp 16 | v4 | keep 
+#2 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 21 tabs 3 sols 0 back 0 sharp 16 | v1 | keep 
+#3 area 1 region 27 bits, searched to 27 COMPLETE 0.0s tests 289 tabs 1 sols 0 back 0 sharp 16 | [#unConstrData v2] | keep 
+#4 area 1 region 30 bits, searched to 30 COMPLETE 0.0s tests 870 tabs 1 sols 0 back 0 sharp 16 | (case v4 v1) | keep 
+#5 area 1 region 34 bits, searched to 34 COMPLETE 0.0s tests 3263 tabs 2 sols 0 back 0 sharp 16 | (\ v4 (case v4 v1)) | keep 
+#6 area 1 region 38 bits, searched to 38 COMPLETE 0.0s tests 8320 tabs 3 sols 0 back 0 sharp 16 | (\ v3 v4 (case v4 v1)) | keep 
+0 exact alternatives kept
+7 regions tried, 7 complete, 600.680042ms

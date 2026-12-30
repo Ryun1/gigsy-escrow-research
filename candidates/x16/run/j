@@ -1,0 +1,5 @@
+tailsnap-w tailsnap --repair 1503 --slack 0 --lo 12 --hi 24 --secs 1 --total 5
+tailc10-w tailc10 --repair 1503 --slack 0 --lo 12 --hi 24 --secs 1 --total 5
+dropsnap-w dropsnap --repair 1503 --slack 0 --lo 12 --hi 24 --secs 1 --total 5
+dropc10-w dropc10 --repair 1503 --slack 0 --lo 12 --hi 24 --secs 1 --total 5
+dropboth-w dropboth --repair 1503 --slack 0 --lo 12 --hi 24 --secs 1 --total 5

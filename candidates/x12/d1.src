@@ -1,0 +1,20 @@
+(let (O (\ k x (case [#unConstrData x] (\ _ f (case f k))))
+      L (\ test raw (case [#unListData raw] [(\ q [q q]) (\ s h t (case [test h] (case t [s s]) #headList))])))
+[O [O (\ inputs t1 r1
+ (case r1 (\ red r2
+ (case r2 [O (\ own r3 _
+ (case r3 [O [O (\ creator dl _ _
+ (case [#dropList 6 t1] [O [O (\ bound none _ t2
+ (case [#unMapData (case t2 [L [#equalsData creator]])] (\ _ rest
+ (case [#unConstrData red] (\ tag rf
+ (case (case rf
+   (\ winner extra
+     (case [#equalsData creator
+        [L [#equalsData [#constrData tag [#mkCons winner [#mkCons
+               [L [O (\ ref r (case [#equalsData ref own] false (case r [O (\ _ vt _ (constr 1 vt))])))] inputs]
+               [#mkCons [#constrData tag extra] none]]]]]
+           [#headList [#tailList t1]]
+           [O (\ cred _ (case [#unConstrData cred] #dropList)) winner]]]
+       rest))
+   [O (\ start _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList dl]]] tag)) bound])
+  error unit))))))]]))]]))]))))]])

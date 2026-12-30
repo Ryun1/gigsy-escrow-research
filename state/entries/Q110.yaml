@@ -1,0 +1,61 @@
+id: Q110
+track: research
+title: R2 W24 ledger facts from the source up
+status: refuted
+created: '2026-12-29T20:45:27+00:00'
+updated: '2026-12-29T20:58:31+00:00'
+hypothesis: A guarantee of the V3 context that we don't use yet makes a part of snap5 or c10 unnecessary,
+  or lets a cheaper value stand in for it, found by working from the ledger source
+prediction: The award tag proved for under 9 bits, or 4 real bits off c10 at no extra step
+confidence: 0.08
+impact: 0.012
+cost: 3.0
+mechanisms:
+- ledger-facts
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/Q52-x10.md
+result:
+  verdict: refuted
+  memo: inbox/Q110-w24.md
+  at: '2026-12-29T20:58:31+00:00'
+  session: cli
+  summary: 'Ledger facts from the source up: 7 new guarantees and 3 with sources added, none saves a bit
+    in snap5, c10 or e1. A named context value costs 12 bits and no guaranteed value replaces anything
+    dearer. Best new exact file 11,401 (w24/t1-none-extra); verify.sh run by the coordinator, all passed.'
+  closure_kind: slope
+  reopen_condition: a contract that doesn't build the payment whole or uses other helpers, where a guaranteed
+    context value replaces something dearer than 12 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - ledger-facts
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T20:45:56+00:00'
+  kind: queued->in-progress
+  who: w24
+  detail: 'W24: ledger guarantees not yet used'
+  snapshot: {}
+- at: '2026-12-29T20:58:31+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,18 @@
+S: 384756 contexts to 35 bits, 44 different behaviours [66s]
+R: 87541 terms to 36 bits, 52242 usable [73s]
+S with an R in budget: 12; least S + R: 33 bits [77s]
+E, extra waiting, 0 NILs: 1748839 terms to 44 bits, 87618 separate, 0 complete answers [106s]
+E, extra waiting, 1 NILs: 1748839 terms to 44 bits, 24286 separate, 0 complete answers [127s]
+E, extra waiting, 2 NILs: 1748839 terms to 44 bits, 8573 separate, 0 complete answers [145s]
+E, extra waiting, 3 NILs: 1748839 terms to 44 bits, 3193 separate, 0 complete answers [162s]
+E, extra named, 0 NILs: 399853 terms to 40 bits, 72756 separate, 0 complete answers [188s]
+E, extra named, 1 NILs: 399853 terms to 40 bits, 19000 separate, 0 complete answers [199s]
+E, extra named, 2 NILs: 399853 terms to 40 bits, 5885 separate, 0 complete answers [207s]
+E, extra named, 3 NILs: 399853 terms to 40 bits, 2085 separate, 0 complete answers [211s]
+  S + R 33 = 0 + 33: S X | R (case tag (error) (con unit ()))
+  S + R 33 = 21 + 12: S (case X (error) (con unit ())) | R tag
+  S + R 43 = 31 + 12: S (case X (lam v4 (con unit ())) (con unit ())) | R tag
+  S + R 47 = 35 + 12: S (case X (lam v4 (lam v5 (con unit ()))) (con unit ())) | R tag
+  S + R 49 = 16 + 33: S (case X (con unit ())) | R (case tag (error) (con unit ()))
+  S + R 49 = 33 + 16: S (case [X (lam v4 (error))] (error) (con unit ())) | R (lam v5 tag)
+answers in budget: 0

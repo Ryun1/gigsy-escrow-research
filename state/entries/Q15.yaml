@@ -1,0 +1,60 @@
+id: Q15
+track: research
+title: One-lock by symmetry breaking (leader election between locks)
+status: refuted
+created: '2026-12-28T17:54:29+00:00'
+updated: '2026-12-28T18:15:11+00:00'
+hypothesis: Since any one refusing run refuses the transaction, a one-sided order between two locks, reusing
+  a comparison the contract already makes, detects a second lock for less than the pairwise credential
+  check
+prediction: a candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.15
+impact: 0.05
+cost: 3.0
+mechanisms:
+- one-lock-order
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q15-n1-symmetry.md
+  at: '2026-12-28T18:15:11+00:00'
+  session: cli
+  summary: The record's one-lock check already elects a leader and the order costs 0 bits. Best variants
+    12,877 hash-only and 13,169 exact. Even a free removal of the signers/outputs flag would leave the
+    exact form near 13,034.
+  closure_kind: cell
+  reopen_condition: a skip comparison that is harmless on signers and outputs without any flag, or another
+    source for the lock's own credential
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - one-lock-order
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:44+00:00'
+  kind: queued->in-progress
+  who: n1-symmetry
+  detail: one-lock by symmetry breaking
+  snapshot: {}
+- at: '2026-12-28T18:15:11+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

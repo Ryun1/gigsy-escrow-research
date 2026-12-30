@@ -1,0 +1,13 @@
+exact-lov-both-sides-key.src: 144 cases, 0 differences
+exact-lov-both-sides-key.src: 567 fake winners, 0 differences
+exact-lov-both-sides-key.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+exact-lov-handler-arg.src: 144 cases, 0 differences
+exact-lov-handler-arg.src: 567 fake winners, 0 differences
+exact-lov-handler-arg.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+exact-lov-suffix-inline.src: 144 cases, 0 differences
+exact-lov-suffix-inline.src: 567 fake winners, 0 differences
+exact-lov-suffix-inline.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+exact-lov-first-of-credential-key.src: 144 cases, 0 differences
+exact-lov-first-of-credential-key.src: 567 fake winners, 0 differences
+exact-lov-first-of-credential-key.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+done

@@ -1,0 +1,3 @@
+#!/bin/zsh
+while pgrep -f "pairs/one.py pairs/l6.txt" >/dev/null; do sleep 3; done
+tail -1 BATTERY | grep -q "list finished" && exec python3 pairs/one.py pairs/l7.txt

@@ -1,0 +1,26 @@
+; nested search, and one list helper: L opens the first thing in a list
+(\ ctx
+(let (H #headList
+      L (\ l (case [#unConstrData [H l]] (\ _ fs fs)))
+      S [(\ g [g g]) (\ g p l (case [#unListData l] (\ h t (case [p h] [g g p [#listData t]] true))))])
+(case [#unConstrData ctx] (\ _ x
+(case [#tailList x] (\ red i
+(case [L i] (\ ref jd
+(case [L [L jd]] (\ creator dl
+(case [L x] (\ ins a
+(case [#dropList 7 a] (\ sigs c
+(case [(\ _
+  (case [#unConstrData red] (\ t fs
+  (case fs
+    (\ w rest
+      (case rest error
+      (case [#unConstrData [H [L fs]]] (\ ct ks
+      (case ct
+      [(\ _ [#equalsData creator [H ks]]) [S (\ i (case [#unConstrData i] (\ _ f (case f (\ r o (case [#equalsData ref r] false
+         [S [#equalsData [#constrData t [#mkCons w [#mkCons [H [#tailList [L o]]]
+            [#unListData (data 82d87980d87a80)]]]]]
+          (case [#tailList [#unMapData [H c]]] error [H [#tailList a]])])))))) ins]])))))
+    (case t error
+      [#lessThanEqualsInteger [#unIData [H [L [L [L [#dropList 6 a]]]]]] [#unIData [H dl]]]))))) [S [#equalsData creator] sigs]]
+  unit)
+))))))))))))))

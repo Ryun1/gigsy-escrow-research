@@ -1,0 +1,4 @@
+candidates/z1/g0.src: award 11429 197B 1556 bits (4 spare) steps 303 exec 2761 | EXACT | quick 0 diffs of 20416 (2039 allowed) [280s]
+candidates/z1/b4.src: award 11735 203B 1601 bits (7 spare) steps 308 exec 2803 | EXACT | quick 0 diffs of 20416 (2039 allowed) [280s]
+candidates/z1/c1.src: award 11937 205B 1623 bits (1 spare) steps 324 exec 2917 | EXACT | quick 0 diffs of 20416 (2039 allowed) [280s]
+quick test only: run again with --full before relying on it

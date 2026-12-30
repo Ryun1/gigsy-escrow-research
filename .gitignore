@@ -1,0 +1,43 @@
+# Per-machine state. Stopping work on one machine and resuming on another is a
+# supported workflow; everything below is exactly what must NOT travel with it.
+#
+# state/claims/ holds the claim lock. It names a holder and a pid that mean
+# nothing on the other machine, so a committed lock buys a stall until it goes
+# stale (claim_lock_stale_seconds) and a steal notice naming a session that was
+# never running here -- plus a merge conflict on every handoff, over a file
+# whose whole purpose is local mutual exclusion.
+state/claims/
+
+# state/.locks/ holds the per-entry write locks `Store.save` takes so its
+# compare and its replace cannot interleave, and the filing lock that
+# serialises new ids. Same argument as state/claims/: a
+# lock names a pid and a holder that mean nothing on another machine, and a
+# committed one buys a stall until it goes stale.
+state/.locks/
+
+# .ar/ holds the workspace pool: markers recording absolute paths that exist on
+# one machine only. The coordinator destroys its own slots in a `finally`;
+# retained evidence is recovered through `autoresearch workspace inspect NAME`
+# and `autoresearch workspace recover`, never by bulk branch deletion.
+.ar/
+
+# The domain-local toolkit venvs bin/ar probes: an interpreter and its
+# site-packages built for one machine.
+.venv/
+.venv312/
+
+# Recreated by bin/setup, never committed: the challenge clone and pinned Aiken.
+third_party/
+data/scratch/
+.DS_Store
+__pycache__/
+
+# Compiler output under candidates/: rebuilt with cargo or aiken.
+candidates/**/target*/
+candidates/**/build/
+
+# Third-party sources downloaded for reading.
+candidates/r2-review/ledger/
+
+# Recorded cases for the optimiser: large, rebuilt by candidates/r2fix-a/mk.sh and lab/r2/export.py.
+candidates/r2fix-*/so*/cases/

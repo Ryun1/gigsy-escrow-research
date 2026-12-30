@@ -1,0 +1,30 @@
+; refund-first: lower bound's closed flag is the award's "no script"
+(\ ctx
+(let (U (\ d (case [#unConstrData d] (\ t fs fs)))
+      F (\ d [#headList [U d]])
+      S (\ d [#headList [#tailList [U d]]])
+      find (\ p [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) h))]))
+(case [U ctx] (\ tx r
+(case r (\ red r2
+(case r2 (\ P z
+(let (D [F [S P]])
+(case [U tx] (\ ins l
+(case [#tailList l] (\ outs l
+(case [#dropList 4 l] (\ range l
+(case l (\ sigs l
+(case [U [F range]] (\ bound closed
+[(\ creator
+ (case [#unConstrData red] (\ tag fs
+ (case fs
+  (\ w rest
+   (case [#unMapData [#headList l]] (\ e t
+   (case [#unConstrData [F w]] (\ ct k
+   (case [#equalsData [#headList k] creator]
+   [(\ q (case tag (case t error unit)))
+     (case [#unListData outs] [find [#equalsData
+       [#constrData ct [#mkCons w [#mkCons
+          [S [S (case [#unListData ins] [find (\ i [#equalsData [F P] [F i]])])]]
+          [#mkCons [#constrData tag rest] closed]]]]]])]))))))
+  (case tag error (case [#lessThanEqualsInteger [#unIData [F bound]] [#unIData [S D]]] unit))))))
+ (case [#unListData sigs] [find [#equalsData [F D]]])]
+)))))))))))))))))))

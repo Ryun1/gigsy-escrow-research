@@ -1,0 +1,8 @@
+unit-scrutinee.src: 147200 redeemer cases, 144 allowed, 0 differences
+unit-scrutinee.src: 567 fake winners, 0 differences
+unit-scrutinee.src: grid of 97740 transactions, 705 allowed, 0 differences
+unit-scrutinee.src: 20000 transactions, 1933 allowed, 5322 multi-lock, 0 differences
+shared-f0f0.src: 147200 redeemer cases, 144 allowed, 0 differences
+shared-f0f0.src: 567 fake winners, 0 differences
+shared-f0f0.src: grid of 97740 transactions, 705 allowed, 0 differences
+shared-f0f0.src: 20000 transactions, 1933 allowed, 5322 multi-lock, 0 differences

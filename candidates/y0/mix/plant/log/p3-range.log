@@ -1,0 +1,25 @@
+427470 groups, 41846 allowed, labelled in 1.7ms
+4ms s0 jobs 0 depth 0 pri 0 tried 0 near 0 queue 0 killers 458
+EXACT found/11397-1561-p3-range-96.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-98.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-100.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-102.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-104.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-106.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-108.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-110.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-112.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-114.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-116.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-118.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-120.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+EXACT found/11397-1560-p3-range-122.src smooth 11264.1 (-11.0) raw 1560 award 11396.1 s0 d1
+EXACT found/11397-1561-p3-range-124.src smooth 11269.6 (-5.5) raw 1561 award 11396.1 s0 d1
+72s s0* jobs 1 depth 0 pri 0 tried 39583 near 2004 queue 2042 killers 458
+86s s0* jobs 2 depth 0 pri 0 tried 79171 near 4000 queue 4044 killers 458
+99s s0* jobs 3 depth 0 pri 0 tried 118759 near 5996 queue 6046 killers 458
+114s s0* jobs 4 depth 0 pri 0 tried 158347 near 7992 queue 8048 killers 458
+127s s0* jobs 5 depth 0 pri 0 tried 197935 near 9988 queue 10050 killers 458
+140s s0* jobs 6 depth 0 pri 0 tried 237523 near 11984 queue 12052 killers 458
+154s s0* jobs 7 depth 0 pri 0 tried 277111 near 13980 queue 14054 killers 458
+end: jobs 8 tried 315393 near 15955 queue 16036

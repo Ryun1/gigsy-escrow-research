@@ -1,0 +1,14 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 629.963041ms
+15 of 16 sharp cases agree with the base
+JOB|given-k-test-raw.h@out|orig 30|to 46 CUT|least 49|45.5s|sharp 15
+SOL|given-k-test-raw.h@out|49|146.0|41.5|6.00|(case (constr 210) (\ v21 [v2 #headList (constr 211 v21) (constr 212)]))
+JOB|given-test-k-raw.h@out|orig 30|to 46 CUT|least 49|45.5s|sharp 15
+SOL|given-test-k-raw.h@out|49|146.0|41.5|6.00|(case (constr 210) (\ v21 [v2 (constr 211 v21) #headList (constr 212)]))
+JOB|given-test-raw-k.h@out|orig 30|to 46 CUT|least 49|45.6s|sharp 15
+SOL|given-test-raw-k.h@out|49|146.0|41.5|6.00|(case (constr 210) (\ v21 [v2 (constr 211 v21) (constr 212) #headList]))
+JOB|given-h.h@out|orig 30|to 46|least 53|45.6s|sharp 16
+SOL|given-h.h@out|53|188.8|62.3|9.00|(case (constr 210) (\ v21 [v2 (\ v255 #headList) (constr 211 v21) (constr 212)]))
+JOB|id.h.tr@out|orig 30|to 46 CUT|least 49|46.1s|sharp 16
+SOL|id.h.tr@out|49|146.0|41.5|6.00|(case (constr 210) (\ v21 [v2 (constr 211 v21) (constr 212) #headList]))
+SOL|id.h.tr@out|53|168.0|41.5|6.00|(case (constr 210) (\ v21 [(\ v255 #headList) [v2 (constr 211 v21) (constr 212)]]))
+END 281.1605255s

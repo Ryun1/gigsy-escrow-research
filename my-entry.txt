@@ -1,0 +1,46 @@
+/cheaper
+```
+58d701010023232323299375400b57b0914800c8a40064526ea80124526ea802245266af61200e001911919499baf3012301299008c802c95d1266e24dd69809180918090021bad30110026401e602052600460206f8cc048006007301300140289003999808100098090012515261b89300e37c66021200933300f01130110094a03010300f00800cdefa45004881002222232937580073001001111499baf3008002007994803e4cdd798059805980500198059805800c0050014800cc00c00d90069804801401c23574326ea80064ae88526ea80064ae85
+```
+
+**217 bytes, 12,856 lovelace per award** in the local judge (36,651 mem, 16,542,060 cpu; refund 12,501). It agreed on all 274 transactions.
+
+This is our 221-byte entry with two changes. That one was built on @iamwilco's 224-byte entry, and through it on work by @ramosn, @Ennyw and @Posada-bot. Thank you all.
+
+**1. The refund's time check picks what gets searched**
+
+Awards and refunds used to be two separate branches. Now they share one line:
+
+`(case (case tag OUTPUTS TOO_EARLY) (case fields [find ..] purpose))`
+
+- **Award** (tag 0, one field): the outer `case` opens the list of outputs and hands it to the search, as before.
+- **Refund** (tag 1, no fields): the outer `case` is on a true/false instead. If the refund is too early, that's true, there's no branch for it, and it fails. If it's late enough, it's false, and the result is `purpose`, which always passes the self-award check that follows.
+- **Mismatches fail on their own.** Tag 0 with no fields tries to use `purpose` as a function. Tag 1 with fields leaves a search that never got its list, which can't be read as an address. Any other tag has no branch.
+
+So "a refund has no fields" is still enforced, with no code of its own. That saves 14 bits and costs no extra steps.
+
+**2. The search's flag is a plain true or false**
+
+Inputs pass `false` and signers pass `true`, so the branches don't need to throw away a head and tail. Payouts still pass the redeemer's leftover fields, which must be empty.
+
+**Checked with** the 274 judge transactions, and against the real contract's bytecode in our own evaluator: 100,000 random transactions, a grid of 97,740 awkward ones, 147,200 mixes of redeemer tag, fields, timing, signers and payouts, and 567 awards whose "winner" is some other piece of the transaction. No differences. That isn't an audit, and it shares Round 1's known hole, so please don't use it for real.
+
+<details>
+<summary>Source</summary>
+
+`[f x y]` applies, `(\ a b …)` is a function, `#name` is a builtin with its forces, `$` is an empty bytestring, and `let` is nested functions applied to their values, in order. `(case x A B)` on a boolean is false then true, on a list is not-empty (given the head and tail) then empty, on a whole number counts from 0, and on a pair has one branch. A branch that isn't there fails.
+
+```
+(\ ctx (let (f0 (\ x (case [#unConstrData x] (\ _ #headList))) f1 (\ x [#headList (case [#unConstrData x] (\ _ #tailList))]) find (\ k v c raw _ [(\ w (case [#unListData raw] [w w])) (\ s h t (case [#equalsData [k h] v] [(\ z (case c (case [#equalsData [f0 [f0 [f1 h]]] [f0 [f0 z]]] z) z)) (case t [s s])] (case c [f1 h] v)))]) ada [#lookupCoin $ $])
+ (case (case [#unConstrData ctx] #dropList) (\ tx rem (case rem (\ red more (case more (\ purpose nil
+ (case [#unConstrData red] (\ tag fields (case [#unConstrData tx] (\ _ ins (case [#dropList 7 ins] (\ range signers
+ (let (datum [f0 [f1 purpose]] funded [#lessThanEqualsInteger [ada [#unValueData [f1 (case ins [find f0 [f0 purpose] false])]]]])
+  (case [#equalsData
+     [f0 [f0 (case (case tag (case ins (\ _ #tailList)) [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 range]]]] [#unIData [f1 datum]]])
+                   (case fields [find (\ o (case [funded [ada [#unValueData [f1 o]]]] datum [f0 o]))] purpose))]]
+     (case signers [find (\ x x) [f0 datum] true])] unit))))))))))))))))
+```
+
+</details>
+
+Made with Claude Code.

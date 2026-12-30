@@ -1,0 +1,6 @@
+total weight 17.60
+[155ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[49s] archive after seeds 229
+[65s] archive after deletions 237
+[90s] chains 21 props 260553 evals 6546 fulls 991 panel 241 archive 237 (198 in budget) best 1.043 fewest classes 2 (pr 13038)
+exit 0

@@ -1,0 +1,952 @@
+## candidates/x8/e1.src: 1380 runs, 1254 transactions, 0 answers unlike the reference
+
+@ .search  [app ] visits 1380, in accepted runs 141; waiting 1..1 then []
+   search  fn test×1380   <<ONE VALUE KIND
+   ~1      data C0 3×1380   <<ONE VALUE KIND
+
+@ .search.open  [app ] visits 1380, in accepted runs 141; waiting 1..1 then []
+   search  fn test×1380   <<ONE VALUE KIND
+   open    fn k×1380   <<ONE VALUE KIND
+   ~1      data C0 3×1380   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr  [case ] visits 1380, in accepted runs 141; waiting 0..0 then []
+   search  fn test×1380   <<ONE VALUE KIND
+   open    fn k×1380   <<ONE VALUE KIND
+   ins     data L 2×1023; data L 4×181; data L 3×90; data L 1×76; data L 5×10
+   txr     list 4+×1380   <<ONE VALUE KIND
+   cr      list 2×1380   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more  [case ] visits 1380, in accepted runs 141; waiting 0..0 then []
+   search  fn test×1380   <<ONE VALUE KIND
+   open    fn k×1380   <<ONE VALUE KIND
+   ins     data L 2×1023; data L 4×181; data L 3×90; data L 1×76; data L 5×10
+   txr     list 4+×1380   <<ONE VALUE KIND
+   cr      list 2×1380   <<ONE VALUE KIND
+   red     data C0 1×726; data C1 0×204; data C0 2×111; data C1 1×65; data C2 2×36; data C1 2×33 …
+   more    list 1×1380   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0  [app ] visits 1380, in accepted runs 141; waiting 2..2 then []
+   search  fn test×1380   <<ONE VALUE KIND
+   open    fn k×1380   <<ONE VALUE KIND
+   ins     data L 2×1023; data L 4×181; data L 3×90; data L 1×76; data L 5×10
+   txr     list 4+×1380   <<ONE VALUE KIND
+   cr      list 2×1380   <<ONE VALUE KIND
+   red     data C0 1×726; data C1 0×204; data C0 2×111; data C1 1×65; data C2 2×36; data C1 2×33 …
+   more    list 1×1380   <<ONE VALUE KIND
+   ~1      data C1 2×1352; data C3 2×11; data C5 2×6; data C0 1×4; data C4 1×4; data C2 1×3
+   ~2      list 0 []×1380   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._  [case ] visits 1380, in accepted runs 141; waiting 0..0 then []
+   search  fn test×1380   <<ONE VALUE KIND
+   open    fn k×1380   <<ONE VALUE KIND
+   ins     data L 2×1023; data L 4×181; data L 3×90; data L 1×76; data L 5×10
+   txr     list 4+×1380   <<ONE VALUE KIND
+   cr      list 2×1380   <<ONE VALUE KIND
+   red     data C0 1×726; data C1 0×204; data C0 2×111; data C1 1×65; data C2 2×36; data C1 2×33 …
+   more    list 1×1380   <<ONE VALUE KIND
+   own     data C0 2×1352; data I×17; data C1 1×6; data B×4; data C0 1×1
+   opt     list 1×1346; list 0 []×11; list 1 [Constr1()]×9; list 1 [Constr0(Constr1(7))]×4; list 1 [Constr0(Constr2())]×2; list 1 [Constr0(3)]×2 …
+   _       list 0 []×1380   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0  [app ] visits 1369, in accepted runs 141; waiting 2..2 then []
+   search  fn test×1369   <<ONE VALUE KIND
+   open    fn k×1369   <<ONE VALUE KIND
+   ins     data L 2×1014; data L 4×181; data L 3×90; data L 1×74; data L 5×10
+   txr     list 4+×1369   <<ONE VALUE KIND
+   cr      list 2×1369   <<ONE VALUE KIND
+   red     data C0 1×723; data C1 0×200; data C0 2×111; data C1 1×65; data C2 2×36; data C1 2×33 …
+   more    list 1×1369   <<ONE VALUE KIND
+   own     data C0 2×1352; data I×17
+   opt     list 1×1346; list 1 [Constr1()]×9; list 1 [Constr0(Constr1(7))]×4; list 1 [Constr0(Constr2())]×2; list 1 [Constr0(3)]×2; list 1 [Constr0(9)]×2 …
+   _       list 0 []×1369   <<ONE VALUE KIND
+   ~1      data C0 1×1343; data C1 0×9; data C0 3×6; data C0 2×3; data C8 2×2; data C3 3×2 …
+   ~2      list 0 []×1369   <<ONE VALUE KIND
+   equal: [('_', '~2')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._  [case ] visits 1330, in accepted runs 141; waiting 0..0 then []
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 0 []×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._?  [force ] visits 1330, in accepted runs 141; waiting 0..0 then ['pend']
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 0 []×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0  [app ] visits 1330, in accepted runs 141; waiting 2..2 then []
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 0 []×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+   ~1      data C0 2×1330   <<ONE VALUE KIND
+   ~2      list 4+×1330   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g  [case ] visits 1330, in accepted runs 141; waiting 0..0 then []
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 1×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+   bnd     data C1 1×803; data C0 0×527
+   closed  list 1 [Constr1()]×1330   <<ONE VALUE KIND
+   g       list 4+×1330   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g??  [builtin unMapData] visits 1330, in accepted runs 141; waiting 0..0 then ['pend']
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 1×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+   bnd     data C1 1×803; data C0 0×527
+   closed  list 1 [Constr1()]×1330   <<ONE VALUE KIND
+   g       list 4+×1330   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g??@/0  [app ] visits 1330, in accepted runs 141; waiting 2..2 then ['fun']
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 1×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+   bnd     data C1 1×803; data C0 0×527
+   closed  list 1 [Constr1()]×1330   <<ONE VALUE KIND
+   g       list 4+×1330   <<ONE VALUE KIND
+   ~1      data L 1×1067; data L 2×197; data L 0×53; data L 3×13
+   ~2      list 4+×1330   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g??@/0@  [builtin equalsData] visits 1330, in accepted runs 141; waiting 0..0 then ['pend']
+   search  fn test×1330   <<ONE VALUE KIND
+   open    fn k×1330   <<ONE VALUE KIND
+   ins     data L 2×988; data L 4×178; data L 3×82; data L 1×72; data L 5×10
+   txr     list 4+×1330   <<ONE VALUE KIND
+   cr      list 2×1330   <<ONE VALUE KIND
+   red     data C0 1×701; data C1 0×190; data C0 2×111; data C1 1×62; data C2 2×36; data C1 2×33 …
+   more    list 1×1330   <<ONE VALUE KIND
+   own     data C0 2×1319; data I×11
+   opt     list 1×1326; list 1 [Constr0(Constr1(7))]×4
+   _       list 1×1330   <<ONE VALUE KIND
+   poster  data B×1253; data I×24; data C0 2×16; data C0 1×10; data L 1×6; data C0 0×4 …
+   dl      list 1 [1800172800000]×1076; list 2×45; list 0 []×44; list 1×37; list 2 [1800172800000, 1]×22; list 1 [-5]×22 …
+   nil     list 0 []×1319; list 1×5; list 1 [Constr0(2)]×2; list 2×2; list 1 [Constr1()]×2
+   bnd     data C1 1×803; data C0 0×527
+   closed  list 1 [Constr1()]×1330   <<ONE VALUE KIND
+   g       list 4+×1330   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._  [case ] visits 1069, in accepted runs 141; waiting 1..1 then ['pend']
+   search  fn test×1069   <<ONE VALUE KIND
+   open    fn k×1069   <<ONE VALUE KIND
+   ins     data L 2×757; data L 4×173; data L 3×70; data L 1×63; data L 5×6
+   txr     list 4+×1069   <<ONE VALUE KIND
+   cr      list 2×1069   <<ONE VALUE KIND
+   red     data C0 1×535; data C1 0×161; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33 …
+   more    list 1×1069   <<ONE VALUE KIND
+   own     data C0 2×1067; data I×2
+   opt     list 1×1069   <<ONE VALUE KIND
+   _       pair×1069   <<ONE VALUE KIND
+   poster  data B×1069   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×924; list 2×39; list 1 [-5]×19; list 1×14; list 0 []×13; list 2 [1800172800000, 1]×11 …
+   nil     list 0 []×1067; list 1×2
+   bnd     data C1 1×624; data C0 0×445
+   closed  list 1 [Constr1()]×1069   <<ONE VALUE KIND
+   g       list 4+×1069   <<ONE VALUE KIND
+   ~1      pairs 0×781; pairs 1×166; pairs 2×103; pairs 3+×19
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._?  [builtin unConstrData] visits 1069, in accepted runs 141; waiting 0..0 then ['pend']
+   search  fn test×1069   <<ONE VALUE KIND
+   open    fn k×1069   <<ONE VALUE KIND
+   ins     data L 2×757; data L 4×173; data L 3×70; data L 1×63; data L 5×6
+   txr     list 4+×1069   <<ONE VALUE KIND
+   cr      list 2×1069   <<ONE VALUE KIND
+   red     data C0 1×535; data C1 0×161; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33 …
+   more    list 1×1069   <<ONE VALUE KIND
+   own     data C0 2×1067; data I×2
+   opt     list 1×1069   <<ONE VALUE KIND
+   _       pair×1069   <<ONE VALUE KIND
+   poster  data B×1069   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×924; list 2×39; list 1 [-5]×19; list 1×14; list 0 []×13; list 2 [1800172800000, 1]×11 …
+   nil     list 0 []×1067; list 1×2
+   bnd     data C1 1×624; data C0 0×445
+   closed  list 1 [Constr1()]×1069   <<ONE VALUE KIND
+   g       list 4+×1069   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields  [case ] visits 1053, in accepted runs 141; waiting 1..1 then ['pend']
+   search  fn test×1053   <<ONE VALUE KIND
+   open    fn k×1053   <<ONE VALUE KIND
+   ins     data L 2×745; data L 4×171; data L 3×69; data L 1×63; data L 5×5
+   txr     list 4+×1053   <<ONE VALUE KIND
+   cr      list 2×1053   <<ONE VALUE KIND
+   red     data C0 1×535; data C1 0×161; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33 …
+   more    list 1×1053   <<ONE VALUE KIND
+   own     data C0 2×1051; data I×2
+   opt     list 1×1053   <<ONE VALUE KIND
+   _       pair×1053   <<ONE VALUE KIND
+   poster  data B×1053   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×911; list 2×39; list 1 [-5]×19; list 1×14; list 0 []×12; list 2 [1800172800000, 1]×10 …
+   nil     list 0 []×1051; list 1×2
+   bnd     data C1 1×612; data C0 0×441
+   closed  list 1 [Constr1()]×1053   <<ONE VALUE KIND
+   g       list 4+×1053   <<ONE VALUE KIND
+   tag     int 0×693; int 1×247; int 2×94; int 3×18; int big×1
+   fields  list 1×583; list 0 []×200; list 2×166; list 3×59; list 4+×21; list 1 [1800172800000]×2 …
+   ~1      pairs 0×769; pairs 1×162; pairs 2×103; pairs 3+×19
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w  [case ] visits 853, in accepted runs 46; waiting 2..2 then ['pend']
+   search  fn test×853   <<ONE VALUE KIND
+   open    fn k×853   <<ONE VALUE KIND
+   ins     data L 2×619; data L 4×131; data L 3×50; data L 1×49; data L 5×4
+   txr     list 4+×853   <<ONE VALUE KIND
+   cr      list 2×853   <<ONE VALUE KIND
+   red     data C0 1×535; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33; data C0 3×33 …
+   more    list 1×853   <<ONE VALUE KIND
+   own     data C0 2×852; data I×1
+   opt     list 1×853   <<ONE VALUE KIND
+   _       pair×853   <<ONE VALUE KIND
+   poster  data B×853   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×740; list 2×29; list 1 [-5]×12; list 1×11; list 0 []×11; list 2 [1800172800000, 1]×10 …
+   nil     list 0 []×852; list 1×1
+   bnd     data C1 1×481; data C0 0×372
+   closed  list 1 [Constr1()]×853   <<ONE VALUE KIND
+   g       list 4+×853   <<ONE VALUE KIND
+   tag     int 0×683; int 1×86; int 2×70; int 3×13; int big×1
+   fields  list 1×583; list 2×166; list 3×59; list 4+×21; list 1 [1800172800000]×2; list 1 [{#: {#: 5000000}}]×2 …
+   w       data C0 2×689; data C0 4×37; data B×22; data C0 3×19; data C0 1×16; data I×13 …
+   ~1      list 0 []×596; list 1×96; list 2×51; list 1 [0]×33; list 3×21; list 1 [#]×10 …
+   ~2      pairs 0×648; pairs 1×112; pairs 2×81; pairs 3+×12
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?  [builtin equalsData] visits 853, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×853   <<ONE VALUE KIND
+   open    fn k×853   <<ONE VALUE KIND
+   ins     data L 2×619; data L 4×131; data L 3×50; data L 1×49; data L 5×4
+   txr     list 4+×853   <<ONE VALUE KIND
+   cr      list 2×853   <<ONE VALUE KIND
+   red     data C0 1×535; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33; data C0 3×33 …
+   more    list 1×853   <<ONE VALUE KIND
+   own     data C0 2×852; data I×1
+   opt     list 1×853   <<ONE VALUE KIND
+   _       pair×853   <<ONE VALUE KIND
+   poster  data B×853   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×740; list 2×29; list 1 [-5]×12; list 1×11; list 0 []×11; list 2 [1800172800000, 1]×10 …
+   nil     list 0 []×852; list 1×1
+   bnd     data C1 1×481; data C0 0×372
+   closed  list 1 [Constr1()]×853   <<ONE VALUE KIND
+   g       list 4+×853   <<ONE VALUE KIND
+   tag     int 0×683; int 1×86; int 2×70; int 3×13; int big×1
+   fields  list 1×583; list 2×166; list 3×59; list 4+×21; list 1 [1800172800000]×2; list 1 [{#: {#: 5000000}}]×2 …
+   w       data C0 2×689; data C0 4×37; data B×22; data C0 3×19; data C0 1×16; data I×13 …
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@?  [builtin unConstrData] visits 853, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×853   <<ONE VALUE KIND
+   open    fn k×853   <<ONE VALUE KIND
+   ins     data L 2×619; data L 4×131; data L 3×50; data L 1×49; data L 5×4
+   txr     list 4+×853   <<ONE VALUE KIND
+   cr      list 2×853   <<ONE VALUE KIND
+   red     data C0 1×535; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33; data C0 3×33 …
+   more    list 1×853   <<ONE VALUE KIND
+   own     data C0 2×852; data I×1
+   opt     list 1×853   <<ONE VALUE KIND
+   _       pair×853   <<ONE VALUE KIND
+   poster  data B×853   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×740; list 2×29; list 1 [-5]×12; list 1×11; list 0 []×11; list 2 [1800172800000, 1]×10 …
+   nil     list 0 []×852; list 1×1
+   bnd     data C1 1×481; data C0 0×372
+   closed  list 1 [Constr1()]×853   <<ONE VALUE KIND
+   g       list 4+×853   <<ONE VALUE KIND
+   tag     int 0×683; int 1×86; int 2×70; int 3×13; int big×1
+   fields  list 1×583; list 2×166; list 3×59; list 4+×21; list 1 [1800172800000]×2; list 1 [{#: {#: 5000000}}]×2 …
+   w       data C0 2×689; data C0 4×37; data B×22; data C0 3×19; data C0 1×16; data I×13 …
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@?@?  [builtin unConstrData] visits 853, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×853   <<ONE VALUE KIND
+   open    fn k×853   <<ONE VALUE KIND
+   ins     data L 2×619; data L 4×131; data L 3×50; data L 1×49; data L 5×4
+   txr     list 4+×853   <<ONE VALUE KIND
+   cr      list 2×853   <<ONE VALUE KIND
+   red     data C0 1×535; data C0 2×104; data C1 1×38; data C2 2×36; data C1 2×33; data C0 3×33 …
+   more    list 1×853   <<ONE VALUE KIND
+   own     data C0 2×852; data I×1
+   opt     list 1×853   <<ONE VALUE KIND
+   _       pair×853   <<ONE VALUE KIND
+   poster  data B×853   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×740; list 2×29; list 1 [-5]×12; list 1×11; list 0 []×11; list 2 [1800172800000, 1]×10 …
+   nil     list 0 []×852; list 1×1
+   bnd     data C1 1×481; data C0 0×372
+   closed  list 1 [Constr1()]×853   <<ONE VALUE KIND
+   g       list 4+×853   <<ONE VALUE KIND
+   tag     int 0×683; int 1×86; int 2×70; int 3×13; int big×1
+   fields  list 1×583; list 2×166; list 3×59; list 4+×21; list 1 [1800172800000]×2; list 1 [{#: {#: 5000000}}]×2 …
+   w       data C0 2×689; data C0 4×37; data B×22; data C0 3×19; data C0 1×16; data I×13 …
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@?@/0._  [force ] visits 799, in accepted runs 46; waiting 1..1 then ['fun']
+   search  fn test×799   <<ONE VALUE KIND
+   open    fn k×799   <<ONE VALUE KIND
+   ins     data L 2×568; data L 4×131; data L 3×49; data L 1×47; data L 5×4
+   txr     list 4+×799   <<ONE VALUE KIND
+   cr      list 2×799   <<ONE VALUE KIND
+   red     data C0 1×518; data C0 2×88; data C2 2×34; data C0 3×33; data C1 2×30; data C1 1×28 …
+   more    list 1×799   <<ONE VALUE KIND
+   own     data C0 2×798; data I×1
+   opt     list 1×799   <<ONE VALUE KIND
+   _       int 0×767; int 1×21; int 2×9; int 3×1; int big×1
+   poster  data B×799   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×700; list 2×27; list 1×10; list 1 [-5]×10; list 0 []×9; list 2 [1800172800000, 1]×9 …
+   nil     list 0 []×798; list 1×1
+   bnd     data C1 1×449; data C0 0×350
+   closed  list 1 [Constr1()]×799   <<ONE VALUE KIND
+   g       list 4+×799   <<ONE VALUE KIND
+   tag     int 0×649; int 1×72; int 2×67; int 3×10; int big×1
+   fields  list 1×565; list 2×152; list 3×57; list 4+×19; list 2 [Constr1(), Constr0()]×1; list 2 [Constr1(), Constr1()]×1 …
+   w       data C0 2×689; data C0 4×37; data C0 3×19; data C0 1×16; data C1 0×9; data C1 2×9 …
+   ~1      list 2×705; list 4+×41; list 3×20; list 1×18; list 0 []×11; list 1 [0]×2 …
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt  [app ] visits 756, in accepted runs 46; waiting 1..1 then ['fun']
+   search  fn test×756   <<ONE VALUE KIND
+   open    fn k×756   <<ONE VALUE KIND
+   ins     data L 2×534; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×756   <<ONE VALUE KIND
+   cr      list 2×756   <<ONE VALUE KIND
+   red     data C0 1×499; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×756   <<ONE VALUE KIND
+   own     data C0 2×755; data I×1
+   opt     list 1×756   <<ONE VALUE KIND
+   _       pair×756   <<ONE VALUE KIND
+   poster  data B×756   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 0 []×9; list 2 [1800172800000, 1]×8; list 1×7 …
+   nil     list 0 []×755; list 1×1
+   bnd     data C1 1×421; data C0 0×335
+   closed  list 1 [Constr1()]×756   <<ONE VALUE KIND
+   g       list 4+×756   <<ONE VALUE KIND
+   tag     int 0×623; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×542; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×669; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×585; int 1×166; int big×2; int 2×2; int 3×1
+   ~1      list 1×684; list 2×55; list 3×7; list 4+×5; list 0 []×1; list 1 [200000]×1 …
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@  [builtin equalsData] visits 756, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×756   <<ONE VALUE KIND
+   open    fn k×756   <<ONE VALUE KIND
+   ins     data L 2×534; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×756   <<ONE VALUE KIND
+   cr      list 2×756   <<ONE VALUE KIND
+   red     data C0 1×499; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×756   <<ONE VALUE KIND
+   own     data C0 2×755; data I×1
+   opt     list 1×756   <<ONE VALUE KIND
+   _       pair×756   <<ONE VALUE KIND
+   poster  data B×756   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 0 []×9; list 2 [1800172800000, 1]×8; list 1×7 …
+   nil     list 0 []×755; list 1×1
+   bnd     data C1 1×421; data C0 0×335
+   closed  list 1 [Constr1()]×756   <<ONE VALUE KIND
+   g       list 4+×756   <<ONE VALUE KIND
+   tag     int 0×623; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×542; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×669; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×585; int 1×166; int big×2; int 2×2; int 3×1
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@  [builtin constrData] visits 756, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×756   <<ONE VALUE KIND
+   open    fn k×756   <<ONE VALUE KIND
+   ins     data L 2×534; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×756   <<ONE VALUE KIND
+   cr      list 2×756   <<ONE VALUE KIND
+   red     data C0 1×499; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×756   <<ONE VALUE KIND
+   own     data C0 2×755; data I×1
+   opt     list 1×756   <<ONE VALUE KIND
+   _       pair×756   <<ONE VALUE KIND
+   poster  data B×756   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 0 []×9; list 2 [1800172800000, 1]×8; list 1×7 …
+   nil     list 0 []×755; list 1×1
+   bnd     data C1 1×421; data C0 0×335
+   closed  list 1 [Constr1()]×756   <<ONE VALUE KIND
+   g       list 4+×756   <<ONE VALUE KIND
+   tag     int 0×623; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×542; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×669; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×585; int 1×166; int big×2; int 2×2; int 3×1
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@  [force ] visits 756, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×756   <<ONE VALUE KIND
+   open    fn k×756   <<ONE VALUE KIND
+   ins     data L 2×534; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×756   <<ONE VALUE KIND
+   cr      list 2×756   <<ONE VALUE KIND
+   red     data C0 1×499; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×756   <<ONE VALUE KIND
+   own     data C0 2×755; data I×1
+   opt     list 1×756   <<ONE VALUE KIND
+   _       pair×756   <<ONE VALUE KIND
+   poster  data B×756   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 0 []×9; list 2 [1800172800000, 1]×8; list 1×7 …
+   nil     list 0 []×755; list 1×1
+   bnd     data C1 1×421; data C0 0×335
+   closed  list 1 [Constr1()]×756   <<ONE VALUE KIND
+   g       list 4+×756   <<ONE VALUE KIND
+   tag     int 0×623; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×542; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×669; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×585; int 1×166; int big×2; int 2×2; int 3×1
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@  [force ] visits 756, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×756   <<ONE VALUE KIND
+   open    fn k×756   <<ONE VALUE KIND
+   ins     data L 2×534; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×756   <<ONE VALUE KIND
+   cr      list 2×756   <<ONE VALUE KIND
+   red     data C0 1×499; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×756   <<ONE VALUE KIND
+   own     data C0 2×755; data I×1
+   opt     list 1×756   <<ONE VALUE KIND
+   _       pair×756   <<ONE VALUE KIND
+   poster  data B×756   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 0 []×9; list 2 [1800172800000, 1]×8; list 1×7 …
+   nil     list 0 []×755; list 1×1
+   bnd     data C1 1×421; data C0 0×335
+   closed  list 1 [Constr1()]×756   <<ONE VALUE KIND
+   g       list 4+×756   <<ONE VALUE KIND
+   tag     int 0×623; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×542; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×669; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×585; int 1×166; int big×2; int 2×2; int 3×1
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@@._  [force ] visits 755, in accepted runs 46; waiting 1..1 then ['fun']
+   search  fn test×755   <<ONE VALUE KIND
+   open    fn k×755   <<ONE VALUE KIND
+   ins     data L 2×533; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×755   <<ONE VALUE KIND
+   cr      list 2×755   <<ONE VALUE KIND
+   red     data C0 1×498; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×755   <<ONE VALUE KIND
+   own     data C0 2×755   <<ONE VALUE KIND
+   opt     list 1×755   <<ONE VALUE KIND
+   _       data C0 2×755   <<ONE VALUE KIND
+   poster  data B×755   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 2 [1800172800000, 1]×8; list 0 []×8; list 1×7 …
+   nil     list 0 []×755   <<ONE VALUE KIND
+   bnd     data C1 1×420; data C0 0×335
+   closed  list 1 [Constr1()]×755   <<ONE VALUE KIND
+   g       list 4+×755   <<ONE VALUE KIND
+   tag     int 0×622; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×541; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×668; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×584; int 1×166; int big×2; int 2×2; int 3×1
+   ~1      list 3×755   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@@@@.r.res  [case ] visits 1257, in accepted runs 46; waiting 0..0 then ['case']
+   search  fn test×1257   <<ONE VALUE KIND
+   open    fn k×1257   <<ONE VALUE KIND
+   ins     data L 2×773; data L 4×330; data L 3×99; data L 1×42; data L 5×13
+   txr     list 4+×1257   <<ONE VALUE KIND
+   cr      list 2×1257   <<ONE VALUE KIND
+   red     data C0 1×894; data C0 2×132; data C0 3×44; data C2 2×39; data C1 2×35; data C1 1×33 …
+   more    list 1×1257   <<ONE VALUE KIND
+   own     data C0 2×1255; data I×2
+   opt     list 1×1257   <<ONE VALUE KIND
+   _       pair×1257   <<ONE VALUE KIND
+   poster  data B×1257   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×1123; list 2×35; list 1 [-5]×16; list 0 []×15; list 2 [1800172800000, 1]×13; list 3×11 …
+   nil     list 0 []×1255; list 1×2
+   bnd     data C1 1×715; data C0 0×542
+   closed  list 1 [Constr1()]×1257   <<ONE VALUE KIND
+   g       list 4+×1257   <<ONE VALUE KIND
+   tag     int 0×1084; int 1×84; int 2×74; int 3×13; int big×2
+   fields  list 1×955; list 2×209; list 3×69; list 4+×24
+   w       data C0 2×1144; data C0 4×46; data C0 3×22; data C0 1×12; data C1 2×12; data C2 2×8 …
+   kt      int 0×1000; int 1×251; int 2×3; int big×2; int 3×1
+   r       data C0 2×1257   <<ONE VALUE KIND
+   res     list 1×1257   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@@@@.r.res?  [builtin equalsData] visits 1257, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×1257   <<ONE VALUE KIND
+   open    fn k×1257   <<ONE VALUE KIND
+   ins     data L 2×773; data L 4×330; data L 3×99; data L 1×42; data L 5×13
+   txr     list 4+×1257   <<ONE VALUE KIND
+   cr      list 2×1257   <<ONE VALUE KIND
+   red     data C0 1×894; data C0 2×132; data C0 3×44; data C2 2×39; data C1 2×35; data C1 1×33 …
+   more    list 1×1257   <<ONE VALUE KIND
+   own     data C0 2×1255; data I×2
+   opt     list 1×1257   <<ONE VALUE KIND
+   _       pair×1257   <<ONE VALUE KIND
+   poster  data B×1257   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×1123; list 2×35; list 1 [-5]×16; list 0 []×15; list 2 [1800172800000, 1]×13; list 3×11 …
+   nil     list 0 []×1255; list 1×2
+   bnd     data C1 1×715; data C0 0×542
+   closed  list 1 [Constr1()]×1257   <<ONE VALUE KIND
+   g       list 4+×1257   <<ONE VALUE KIND
+   tag     int 0×1084; int 1×84; int 2×74; int 3×13; int big×2
+   fields  list 1×955; list 2×209; list 3×69; list 4+×24
+   w       data C0 2×1144; data C0 4×46; data C0 3×22; data C0 1×12; data C1 2×12; data C2 2×8 …
+   kt      int 0×1000; int 1×251; int 2×3; int big×2; int 3×1
+   r       data C0 2×1257   <<ONE VALUE KIND
+   res     list 1×1257   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@@@@.r.res/0  [con ] visits 502, in accepted runs 28; waiting 0..0 then ['case']
+   search  fn test×502   <<ONE VALUE KIND
+   open    fn k×502   <<ONE VALUE KIND
+   ins     data L 2×240; data L 4×201; data L 3×52; data L 5×9
+   txr     list 4+×502   <<ONE VALUE KIND
+   cr      list 2×502   <<ONE VALUE KIND
+   red     data C0 1×396; data C0 2×49; data C0 3×13; data C1 1×10; data C1 2×7; data C2 2×7 …
+   more    list 1×502   <<ONE VALUE KIND
+   own     data C0 2×500; data I×2
+   opt     list 1×502   <<ONE VALUE KIND
+   _       pair×502   <<ONE VALUE KIND
+   poster  data B×502   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×456; list 2×12; list 0 []×7; list 1 [-5]×6; list 2 [1800172800000, 1]×5; list 3×4 …
+   nil     list 0 []×500; list 1×2
+   bnd     data C1 1×295; data C0 0×207
+   closed  list 1 [Constr1()]×502   <<ONE VALUE KIND
+   g       list 4+×502   <<ONE VALUE KIND
+   tag     int 0×462; int 1×21; int 2×13; int 3×5; int big×1
+   fields  list 1×414; list 2×64; list 3×18; list 4+×6
+   w       data C0 2×476; data C0 4×9; data C0 3×4; data C1 2×3; data C2 2×3; data C0 1×2 …
+   kt      int 0×416; int 1×85; int 2×1
+   r       data C0 2×502   <<ONE VALUE KIND
+   res     list 1×502   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@@@@.r.res/1  [constr ] visits 755, in accepted runs 46; waiting 0..0 then ['case']
+   search  fn test×755   <<ONE VALUE KIND
+   open    fn k×755   <<ONE VALUE KIND
+   ins     data L 2×533; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×755   <<ONE VALUE KIND
+   cr      list 2×755   <<ONE VALUE KIND
+   red     data C0 1×498; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×755   <<ONE VALUE KIND
+   own     data C0 2×755   <<ONE VALUE KIND
+   opt     list 1×755   <<ONE VALUE KIND
+   _       pair×755   <<ONE VALUE KIND
+   poster  data B×755   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 2 [1800172800000, 1]×8; list 0 []×8; list 1×7 …
+   nil     list 0 []×755   <<ONE VALUE KIND
+   bnd     data C1 1×420; data C0 0×335
+   closed  list 1 [Constr1()]×755   <<ONE VALUE KIND
+   g       list 4+×755   <<ONE VALUE KIND
+   tag     int 0×622; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×541; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×668; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×584; int 1×166; int big×2; int 2×2; int 3×1
+   r       data C0 2×755   <<ONE VALUE KIND
+   res     list 1×755   <<ONE VALUE KIND
+   equal: [('own', 'r')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@  [force ] visits 755, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×755   <<ONE VALUE KIND
+   open    fn k×755   <<ONE VALUE KIND
+   ins     data L 2×533; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×755   <<ONE VALUE KIND
+   cr      list 2×755   <<ONE VALUE KIND
+   red     data C0 1×498; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×755   <<ONE VALUE KIND
+   own     data C0 2×755   <<ONE VALUE KIND
+   opt     list 1×755   <<ONE VALUE KIND
+   _       pair×755   <<ONE VALUE KIND
+   poster  data B×755   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 2 [1800172800000, 1]×8; list 0 []×8; list 1×7 …
+   nil     list 0 []×755   <<ONE VALUE KIND
+   bnd     data C1 1×420; data C0 0×335
+   closed  list 1 [Constr1()]×755   <<ONE VALUE KIND
+   g       list 4+×755   <<ONE VALUE KIND
+   tag     int 0×622; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×541; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×668; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×584; int 1×166; int big×2; int 2×2; int 3×1
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@@@@@@  [builtin constrData] visits 755, in accepted runs 46; waiting 0..0 then ['pend']
+   search  fn test×755   <<ONE VALUE KIND
+   open    fn k×755   <<ONE VALUE KIND
+   ins     data L 2×533; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×755   <<ONE VALUE KIND
+   cr      list 2×755   <<ONE VALUE KIND
+   red     data C0 1×498; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×755   <<ONE VALUE KIND
+   own     data C0 2×755   <<ONE VALUE KIND
+   opt     list 1×755   <<ONE VALUE KIND
+   _       pair×755   <<ONE VALUE KIND
+   poster  data B×755   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 2 [1800172800000, 1]×8; list 0 []×8; list 1×7 …
+   nil     list 0 []×755   <<ONE VALUE KIND
+   bnd     data C1 1×420; data C0 0×335
+   closed  list 1 [Constr1()]×755   <<ONE VALUE KIND
+   g       list 4+×755   <<ONE VALUE KIND
+   tag     int 0×622; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×541; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×668; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×584; int 1×166; int big×2; int 2×2; int 3×1
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w?@/0.kt@/0._  [force ] visits 755, in accepted runs 46; waiting 1..1 then ['fun']
+   search  fn test×755   <<ONE VALUE KIND
+   open    fn k×755   <<ONE VALUE KIND
+   ins     data L 2×533; data L 4×129; data L 3×47; data L 1×42; data L 5×4
+   txr     list 4+×755   <<ONE VALUE KIND
+   cr      list 2×755   <<ONE VALUE KIND
+   red     data C0 1×498; data C0 2×83; data C2 2×32; data C0 3×31; data C1 2×28; data C1 1×23 …
+   more    list 1×755   <<ONE VALUE KIND
+   own     data C0 2×755   <<ONE VALUE KIND
+   opt     list 1×755   <<ONE VALUE KIND
+   _       data L 0×738; data L 2×13; data L 1×4
+   poster  data B×755   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×667; list 2×23; list 1 [-5]×10; list 2 [1800172800000, 1]×8; list 0 []×8; list 1×7 …
+   nil     list 0 []×755   <<ONE VALUE KIND
+   bnd     data C1 1×420; data C0 0×335
+   closed  list 1 [Constr1()]×755   <<ONE VALUE KIND
+   g       list 4+×755   <<ONE VALUE KIND
+   tag     int 0×622; int 1×63; int 2×61; int 3×8; int big×1
+   fields  list 1×541; list 2×145; list 3×51; list 4+×18
+   w       data C0 2×668; data C0 4×37; data C0 3×18; data C0 1×10; data C1 2×9; data C2 2×5 …
+   kt      int 0×584; int 1×166; int big×2; int 2×2; int 3×1
+   ~1      list 4+×755   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/0.w/0  [force ] visits 125, in accepted runs 46; waiting 2..2 then ['pend']
+   search  fn test×125   <<ONE VALUE KIND
+   open    fn k×125   <<ONE VALUE KIND
+   ins     data L 2×53; data L 4×47; data L 3×21; data L 1×4
+   txr     list 4+×125   <<ONE VALUE KIND
+   cr      list 2×125   <<ONE VALUE KIND
+   red     data C0 1×104; data C0 2×15; data C0 3×6
+   more    list 1×125   <<ONE VALUE KIND
+   own     data C0 2×125   <<ONE VALUE KIND
+   opt     list 1×125   <<ONE VALUE KIND
+   _       pair×125   <<ONE VALUE KIND
+   poster  data B×125   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×119; list 1×2; list 1 [5]×1; list 1 [Constr0()]×1; list 1 [-5]×1; list 2 [1800172800000, #]×1
+   nil     list 0 []×125   <<ONE VALUE KIND
+   bnd     data C1 1×66; data C0 0×59
+   closed  list 1 [Constr1()]×125   <<ONE VALUE KIND
+   g       list 4+×125   <<ONE VALUE KIND
+   tag     int 0×125   <<ONE VALUE KIND
+   fields  list 1×104; list 2×15; list 3×6
+   w       data C0 2×125   <<ONE VALUE KIND
+   ~1      list 0 []×104; list 1 [0]×10; list 2×5; list 1×4; list 2 [Constr1(), Constr0()]×1; list 1 [#]×1
+   ~2      pairs 0×58; pairs 1×32; pairs 2×31; pairs 3+×4
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._  [app ] visits 200, in accepted runs 95; waiting 0..0 then ['pend']
+   search  fn test×200   <<ONE VALUE KIND
+   open    fn k×200   <<ONE VALUE KIND
+   ins     data L 2×126; data L 4×40; data L 3×19; data L 1×14; data L 5×1
+   txr     list 4+×200   <<ONE VALUE KIND
+   cr      list 2×200   <<ONE VALUE KIND
+   red     data C1 0×161; data C2 0×24; data C0 0×10; data C3 0×5
+   more    list 1×200   <<ONE VALUE KIND
+   own     data C0 2×199; data I×1
+   opt     list 1×200   <<ONE VALUE KIND
+   _       pairs 0×121; pairs 1×50; pairs 2×22; pairs 3+×7
+   poster  data B×200   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×171; list 2×10; list 1 [-5]×7; list 1 [0]×6; list 1×3; list 0 []×1 …
+   nil     list 0 []×199; list 1×1
+   bnd     data C1 1×131; data C0 0×69
+   closed  list 1 [Constr1()]×200   <<ONE VALUE KIND
+   g       list 4+×200   <<ONE VALUE KIND
+   tag     int 1×161; int 2×24; int 0×10; int 3×5
+   fields  list 0 []×200   <<ONE VALUE KIND
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._@.s._  [case ] visits 131, in accepted runs 95; waiting 0..0 then ['case']
+   search  fn test×131   <<ONE VALUE KIND
+   open    fn k×131   <<ONE VALUE KIND
+   ins     data L 2×83; data L 4×20; data L 3×16; data L 1×11; data L 5×1
+   txr     list 4+×131   <<ONE VALUE KIND
+   cr      list 2×131   <<ONE VALUE KIND
+   red     data C1 0×109; data C2 0×12; data C0 0×8; data C3 0×2
+   more    list 1×131   <<ONE VALUE KIND
+   own     data C0 2×130; data I×1
+   opt     list 1×131   <<ONE VALUE KIND
+   _       list 0 []×131   <<ONE VALUE KIND
+   poster  data B×131   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×115; list 1 [0]×4; list 2×3; list 1×3; list 1 [-5]×3; list 0 []×1 …
+   nil     list 0 []×130; list 1×1
+   bnd     data C1 1×131   <<ONE VALUE KIND
+   closed  list 1 [Constr1()]×131   <<ONE VALUE KIND
+   g       list 4+×131   <<ONE VALUE KIND
+   tag     int 1×109; int 2×12; int 0×8; int 3×2
+   fields  list 0 []×131   <<ONE VALUE KIND
+   s       data I×131   <<ONE VALUE KIND
+   equal: [('_', 'fields')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._@.s._?  [builtin lessThanEqualsInteger] visits 131, in accepted runs 95; waiting 0..0 then ['pend']
+   search  fn test×131   <<ONE VALUE KIND
+   open    fn k×131   <<ONE VALUE KIND
+   ins     data L 2×83; data L 4×20; data L 3×16; data L 1×11; data L 5×1
+   txr     list 4+×131   <<ONE VALUE KIND
+   cr      list 2×131   <<ONE VALUE KIND
+   red     data C1 0×109; data C2 0×12; data C0 0×8; data C3 0×2
+   more    list 1×131   <<ONE VALUE KIND
+   own     data C0 2×130; data I×1
+   opt     list 1×131   <<ONE VALUE KIND
+   _       list 0 []×131   <<ONE VALUE KIND
+   poster  data B×131   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×115; list 1 [0]×4; list 2×3; list 1×3; list 1 [-5]×3; list 0 []×1 …
+   nil     list 0 []×130; list 1×1
+   bnd     data C1 1×131   <<ONE VALUE KIND
+   closed  list 1 [Constr1()]×131   <<ONE VALUE KIND
+   g       list 4+×131   <<ONE VALUE KIND
+   tag     int 1×109; int 2×12; int 0×8; int 3×2
+   fields  list 0 []×131   <<ONE VALUE KIND
+   s       data I×131   <<ONE VALUE KIND
+   equal: [('_', 'fields')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._@.s._?@  [builtin unIData] visits 131, in accepted runs 95; waiting 0..0 then ['pend']
+   search  fn test×131   <<ONE VALUE KIND
+   open    fn k×131   <<ONE VALUE KIND
+   ins     data L 2×83; data L 4×20; data L 3×16; data L 1×11; data L 5×1
+   txr     list 4+×131   <<ONE VALUE KIND
+   cr      list 2×131   <<ONE VALUE KIND
+   red     data C1 0×109; data C2 0×12; data C0 0×8; data C3 0×2
+   more    list 1×131   <<ONE VALUE KIND
+   own     data C0 2×130; data I×1
+   opt     list 1×131   <<ONE VALUE KIND
+   _       list 0 []×131   <<ONE VALUE KIND
+   poster  data B×131   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×115; list 1 [0]×4; list 2×3; list 1×3; list 1 [-5]×3; list 0 []×1 …
+   nil     list 0 []×130; list 1×1
+   bnd     data C1 1×131   <<ONE VALUE KIND
+   closed  list 1 [Constr1()]×131   <<ONE VALUE KIND
+   g       list 4+×131   <<ONE VALUE KIND
+   tag     int 1×109; int 2×12; int 0×8; int 3×2
+   fields  list 0 []×131   <<ONE VALUE KIND
+   s       data I×131   <<ONE VALUE KIND
+   equal: [('_', 'fields')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._@.s._?@  [builtin unIData] visits 131, in accepted runs 95; waiting 0..0 then ['pend']
+   search  fn test×131   <<ONE VALUE KIND
+   open    fn k×131   <<ONE VALUE KIND
+   ins     data L 2×83; data L 4×20; data L 3×16; data L 1×11; data L 5×1
+   txr     list 4+×131   <<ONE VALUE KIND
+   cr      list 2×131   <<ONE VALUE KIND
+   red     data C1 0×109; data C2 0×12; data C0 0×8; data C3 0×2
+   more    list 1×131   <<ONE VALUE KIND
+   own     data C0 2×130; data I×1
+   opt     list 1×131   <<ONE VALUE KIND
+   _       list 0 []×131   <<ONE VALUE KIND
+   poster  data B×131   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×115; list 1 [0]×4; list 2×3; list 1×3; list 1 [-5]×3; list 0 []×1 …
+   nil     list 0 []×130; list 1×1
+   bnd     data C1 1×131   <<ONE VALUE KIND
+   closed  list 1 [Constr1()]×131   <<ONE VALUE KIND
+   g       list 4+×131   <<ONE VALUE KIND
+   tag     int 1×109; int 2×12; int 0×8; int 3×2
+   fields  list 0 []×131   <<ONE VALUE KIND
+   s       data I×131   <<ONE VALUE KIND
+   equal: [('_', 'fields')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._@.s._?@@  [force ] visits 131, in accepted runs 95; waiting 0..0 then ['pend']
+   search  fn test×131   <<ONE VALUE KIND
+   open    fn k×131   <<ONE VALUE KIND
+   ins     data L 2×83; data L 4×20; data L 3×16; data L 1×11; data L 5×1
+   txr     list 4+×131   <<ONE VALUE KIND
+   cr      list 2×131   <<ONE VALUE KIND
+   red     data C1 0×109; data C2 0×12; data C0 0×8; data C3 0×2
+   more    list 1×131   <<ONE VALUE KIND
+   own     data C0 2×130; data I×1
+   opt     list 1×131   <<ONE VALUE KIND
+   _       list 0 []×131   <<ONE VALUE KIND
+   poster  data B×131   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×115; list 1 [0]×4; list 2×3; list 1×3; list 1 [-5]×3; list 0 []×1 …
+   nil     list 0 []×130; list 1×1
+   bnd     data C1 1×131   <<ONE VALUE KIND
+   closed  list 1 [Constr1()]×131   <<ONE VALUE KIND
+   g       list 4+×131   <<ONE VALUE KIND
+   tag     int 1×109; int 2×12; int 0×8; int 3×2
+   fields  list 0 []×131   <<ONE VALUE KIND
+   s       data I×131   <<ONE VALUE KIND
+   equal: [('_', 'fields')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g?/0._/0.tag.fields/1._@.s._/0  [var 4] visits 116, in accepted runs 95; waiting 0..0 then ['case']
+   search  fn test×116   <<ONE VALUE KIND
+   open    fn k×116   <<ONE VALUE KIND
+   ins     data L 2×76; data L 4×19; data L 3×10; data L 1×10; data L 5×1
+   txr     list 4+×116   <<ONE VALUE KIND
+   cr      list 2×116   <<ONE VALUE KIND
+   red     data C1 0×95; data C2 0×12; data C0 0×8; data C3 0×1
+   more    list 1×116   <<ONE VALUE KIND
+   own     data C0 2×116   <<ONE VALUE KIND
+   opt     list 1×116   <<ONE VALUE KIND
+   _       list 0 []×116   <<ONE VALUE KIND
+   poster  data B×116   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×106; list 1 [0]×4; list 2×3; list 1 [-5]×3
+   nil     list 0 []×116   <<ONE VALUE KIND
+   bnd     data C1 1×116   <<ONE VALUE KIND
+   closed  list 1 [Constr1()]×116   <<ONE VALUE KIND
+   g       list 4+×116   <<ONE VALUE KIND
+   tag     int 1×95; int 2×12; int 0×8; int 3×1
+   fields  list 0 []×116   <<ONE VALUE KIND
+   s       data I×116   <<ONE VALUE KIND
+   equal: [('_', 'fields'), ('_', 'nil'), ('nil', 'fields')]
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g/0  [error ] visits 66, in accepted runs 0; waiting 0..2 then []
+   search  fn test×66   <<ONE VALUE KIND
+   open    fn k×66   <<ONE VALUE KIND
+   ins     data L 4×35; data L 3×16; data L 2×14; data L 1×1
+   txr     list 4+×66   <<ONE VALUE KIND
+   cr      list 2×66   <<ONE VALUE KIND
+   red     data C0 1×58; data C0 0×8
+   more    list 1×66   <<ONE VALUE KIND
+   own     data C0 2×66   <<ONE VALUE KIND
+   opt     list 1×66   <<ONE VALUE KIND
+   _       list 1×66   <<ONE VALUE KIND
+   poster  data B×66   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×64; list 1 [0]×1; list 1 [-5]×1
+   nil     list 0 []×66   <<ONE VALUE KIND
+   bnd     data C1 1×39; data C0 0×27
+   closed  list 1 [Constr1()]×66   <<ONE VALUE KIND
+   g       list 4+×66   <<ONE VALUE KIND
+   ~1      pair×58   <<ONE VALUE KIND
+   ~2      pairs 0×29; pairs 1×25; pairs 2×4
+
+@ .search.open@@.ins.txr.cr/0.red.more/0@.own.opt._/0@@.poster.dl.nil._/0@@.bnd.closed._.g/1  [con ] visits 141, in accepted runs 141; waiting 0..0 then []
+   search  fn test×141   <<ONE VALUE KIND
+   open    fn k×141   <<ONE VALUE KIND
+   ins     data L 2×98; data L 4×16; data L 3×13; data L 1×13; data L 5×1
+   txr     list 4+×141   <<ONE VALUE KIND
+   cr      list 2×141   <<ONE VALUE KIND
+   red     data C1 0×95; data C0 1×46
+   more    list 1×141   <<ONE VALUE KIND
+   own     data C0 2×141   <<ONE VALUE KIND
+   opt     list 1×141   <<ONE VALUE KIND
+   _       list 1×141   <<ONE VALUE KIND
+   poster  data B×141   <<ONE VALUE KIND
+   dl      list 1 [1800172800000]×129; list 2×3; list 1 [0]×3; list 1 [-5]×3; list 1 [5]×1; list 1×1 …
+   nil     list 0 []×141   <<ONE VALUE KIND
+   bnd     data C1 1×118; data C0 0×23
+   closed  list 1 [Constr1()]×141   <<ONE VALUE KIND
+   g       list 4+×141   <<ONE VALUE KIND
+
+@ .search@.k.x  [case ] visits 11741, in accepted runs 141; waiting 0..2 then ['case', 'fun']
+   search  fn test×11741   <<ONE VALUE KIND
+   k       fn x×4079; fn ins×1380; fn own×1380; fn poster×1360; fn bnd×1330; fn r×1257 …
+   x       data C0 2×5058; data C0 3×1454; data C1 2×1398; data C0 16×1380; data C0 1×1376; data C0 4×766 …
+   ~1      list 0 []×4092; list 2×1388; list 1×1335; list 4+×1330; list 1 [Constr0(2)]×2; list 1 [Constr1()]×2
+   ~2      list 0 []×1360; list 4+×1330
+
+@ .search@.k.x?  [builtin unConstrData] visits 11741, in accepted runs 141; waiting 0..0 then ['pend']
+   search  fn test×11741   <<ONE VALUE KIND
+   k       fn x×4079; fn ins×1380; fn own×1380; fn poster×1360; fn bnd×1330; fn r×1257 …
+   x       data C0 2×5058; data C0 3×1454; data C1 2×1398; data C0 16×1380; data C0 1×1376; data C0 4×766 …
+
+@ .search@.k.x/0._.fs  [case ] visits 11715, in accepted runs 141; waiting 0..2 then ['case', 'fun']
+   search  fn test×11715   <<ONE VALUE KIND
+   k       fn x×4079; fn ins×1380; fn own×1380; fn poster×1334; fn bnd×1330; fn r×1257 …
+   x       data C0 2×5058; data C0 3×1454; data C1 2×1398; data C0 16×1380; data C0 1×1376; data C0 4×766 …
+   _       int 0×10110; int 1×1557; int 3×17; int 2×12; int 5×6; int big×5 …
+   fs      list 2×5925; list 4+×2153; list 3×1457; list 1×1372; list 2 [Constr0(), Constr1()]×527; list 1 [1800172800001]×95 …
+   ~1      list 0 []×4072; list 2×1382; list 1×1335; list 4+×1330; list 1 [Constr0(2)]×2; list 1 [Constr1()]×2
+   ~2      list 0 []×1334; list 4+×1330
+
+@ .search@.k.x/0._.fs/0  [var 3] visits 11633, in accepted runs 141; waiting 2..4 then ['case', 'fun']
+   search  fn test×11633   <<ONE VALUE KIND
+   k       fn x×4070; fn ins×1380; fn own×1380; fn poster×1330; fn bnd×1330; fn r×1257 …
+   x       data C0 2×5058; data C0 3×1454; data C1 2×1398; data C0 16×1380; data C0 1×1376; data C0 4×766 …
+   _       int 0×10041; int 1×1546; int 3×17; int 2×10; int 5×6; int big×5 …
+   fs      list 2×5925; list 4+×2153; list 3×1457; list 1×1372; list 2 [Constr0(), Constr1()]×527; list 1 [1800172800001]×95 …
+   ~1      data C0 2×5848; data C0 16×1380; data B×1261; data L 2×1023; data C1 1×827; data C0 0×531 …
+   ~2      list 1×3975; list 0 []×1529; list 2×1433; list 4+×1387; list 1 [Constr1()]×1345; list 1 [1800172800000]×1076 …
+   ~3      list 0 []×4059; list 2×1382; list 1×1335; list 4+×1330; list 1 [Constr0(2)]×2; list 1 [Constr1()]×2
+   ~4      list 0 []×1330; list 4+×1330
+
+@ @.test.raw  [case ] visits 2841, in accepted runs 141; waiting 0..1 then ['fun']
+   test    builtin equalsData/1×2085; fn x×756
+   raw     data L 1×1401; data L 2×1048; data L 3×152; data L 4×137; data L 0×99; data L 5×4
+   ~1      list 4+×1335; list 1×683; list 2×55; list 3×7; list 0 []×1; list 1 [200000]×1 …
+
+@ @.test.raw?  [builtin unListData] visits 2841, in accepted runs 141; waiting 0..0 then ['pend']
+   test    builtin equalsData/1×2085; fn x×756
+   raw     data L 1×1401; data L 2×1048; data L 3×152; data L 4×137; data L 0×99; data L 5×4
+
+@ @.test.raw/0  [app ] visits 2742, in accepted runs 141; waiting 2..3 then ['fun']
+   test    builtin equalsData/1×1986; fn x×756
+   raw     data L 1×1401; data L 2×1048; data L 3×152; data L 4×137; data L 5×4
+   ~1      data B×1277; data C0 2×756; data C0 4×709
+   ~2      list 0 []×1401; list 1×1048; list 2×152; list 3×137; list 4+×4
+   ~3      list 4+×1281; list 1×642; list 2×52; list 3×7; list 1 [200000]×1; list 1 [Constr0()]×1 …
+
+@ @.test.raw/0.p  [app ] visits 2742, in accepted runs 141; waiting 2..3 then ['fun']
+   test    builtin equalsData/1×1986; fn x×756
+   raw     data L 1×1401; data L 2×1048; data L 3×152; data L 4×137; data L 5×4
+   p       fn s×2742   <<ONE VALUE KIND
+   ~1      data B×1277; data C0 2×756; data C0 4×709
+   ~2      list 0 []×1401; list 1×1048; list 2×152; list 3×137; list 4+×4
+   ~3      list 4+×1281; list 1×642; list 2×52; list 3×7; list 1 [200000]×1; list 1 [Constr0()]×1 …
+
+@ @.test.raw/0@.s.h.t  [case ] visits 3771, in accepted runs 141; waiting 0..1 then ['fun']
+   test    builtin equalsData/1×2514; fn x×1257
+   raw     data L 2×1639; data L 1×1401; data L 3×359; data L 4×359; data L 5×13
+   s       fn s×3771   <<ONE VALUE KIND
+   h       data B×1384; data C0 2×1257; data C0 4×1130
+   t       list 0 []×2120; list 1×1245; list 2×261; list 3×141; list 4+×4
+   ~1      list 4+×1392; list 1×1020; list 2×85; list 3×11; list 1 [Constr0()]×2; list 1 [Constr1()]×2 …
+
+@ @.test.raw/0@.s.h.t/0  [case ] visits 1780, in accepted runs 43; waiting 0..1 then ['fun']
+   test    builtin equalsData/1×1278; fn x×502
+   raw     data L 2×839; data L 1×428; data L 3×275; data L 4×229; data L 5×9
+   s       fn s×1780   <<ONE VALUE KIND
+   h       data C0 4×963; data C0 2×502; data B×315
+   t       list 0 []×751; list 1×719; list 2×197; list 3×109; list 4+×4
+   ~1      list 1×853; list 4+×323; list 2×85; list 3×11; list 1 [Constr0()]×2; list 1 [Constr1()]×2 …
+
+@ @.test.raw/0@.s.h.t/0/0  [app ] visits 1029, in accepted runs 43; waiting 2..3 then ['fun']
+   test    builtin equalsData/1×528; fn x×501
+   raw     data L 2×591; data L 4×222; data L 3×207; data L 5×9
+   s       fn s×1029   <<ONE VALUE KIND
+   h       data C0 2×501; data C0 4×421; data B×107
+   t       list 1×719; list 2×197; list 3×109; list 4+×4
+   ~1      data C0 2×501; data C0 4×421; data B×107
+   ~2      list 0 []×719; list 1×197; list 2×109; list 3×4
+   ~3      list 1×378; list 4+×111; list 2×33; list 3×4; list 1 [Constr0()]×1; list 1 [Constr1()]×1
+
+@ @.test.raw/0@.s.h.t/1  [force ] visits 1991, in accepted runs 141; waiting 1..1 then ['fun']
+   test    builtin equalsData/1×1236; fn x×755
+   raw     data L 1×973; data L 2×800; data L 4×130; data L 3×84; data L 5×4
+   s       fn s×1991   <<ONE VALUE KIND
+   h       data B×1069; data C0 2×755; data C0 4×167
+   t       list 0 []×1369; list 1×526; list 2×64; list 3×32
+   ~1      list 4+×1069; list 1×922

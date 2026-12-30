@@ -1,0 +1,11 @@
+[(\ G [(\ S (\ c [(\ x [(\ i [(\ d [(\ p (case [S [#equalsData p] [x 8]] error
+ (case [#unConstrData [G c 1]] (\ t f (case f
+   (\ w r (case r error
+     (case [#equalsData (case [#unConstrData [G w 0]] (\ k (case k #headList))) p]
+       (case [#unMapData [x 9]] (\ _ r (case r error
+         (case [S (\ j (case [#equalsData [G j 0] [G i 0]] false
+            [S [#equalsData [#constrData t [#mkCons w [#mkCons [G [G j 1] 1] [#unListData (data 82d87980d87a80)]]]]] [x 2]])) [x 0]] error unit)))))))
+   (case [#lessThanEqualsInteger [#unIData [G [G [G [x 7] 0] 0] 0]] [#unIData [G d 1]]] (case t error unit)))))))
+  [G d 0]]) [G [G i 1] 0]]) [G c 2]]) [G [G c 0]]]))
+ (\ test raw (case [#unListData raw] [(\ s [s s]) (\ s h t (case [test h] (case t [s s]) true))]))])
+ (\ x n [#headList [#dropList n (case [#unConstrData x] (\ _ f f))]])]

@@ -1,0 +1,7 @@
+start final-f.src: 1722 bits rt 3176.6 smooth 12647.6 award 12768.6
+start clean7-d4.src: 1726 bits rt 3162.8 smooth 12655.8 award 12754.8
+start e2-by-fields-tagcase.src: 1742 bits rt 3135.1 smooth 12716.1 award 12815.1
+    163s smooth 12509.9 award 12608.9 bits 1702 rt 3148.9 clean7-d4 mut
+round 1: 184s tested 2737 pool 44 best smooth 12509.9 award 12608.9
+    274s smooth 12487.9 award 12608.9 bits 1698 rt 3148.9 clean7-d4 mut local
+round 2: 330s tested 2425 pool 69 best smooth 12487.9 award 12608.9

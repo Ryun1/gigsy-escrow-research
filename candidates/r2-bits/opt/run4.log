@@ -1,0 +1,11 @@
+416670 groups, 39570 allowed, labelled in 4.4ms
+seed 1472 bits rt Some(2862.6133962666668) differences 0
+seed 1472 bits rt Some(2862.6133962666668) differences 0
+seed 1471 bits rt Some(2931.849396266667) differences 0
+seed 1480 bits rt Some(2848.7661962666666) differences 0
+4 safe seeds
+NEW found/11091-1472-b4.src smooth 10958.6 bits 1472 rt 2862.6 award 11090.61
+51s props 242000 evals 31003 acc 613 sr 167000 fulls 3 filt 1599 killers 267 elites 4 best smooth 10958.6 award 11090.6
+81s props 652000 evals 112346 acc 2296 sr 369000 fulls 5 filt 5885 killers 267 elites 4 best smooth 10958.6 award 11090.6
+111s props 1212000 evals 215432 acc 4609 sr 644000 fulls 8 filt 11322 killers 267 elites 4 best smooth 10958.6 award 11090.6
+141s props 1915000 evals 318372 acc 7851 sr 968000 fulls 12 filt 16358 killers 267 elites 4 best smooth 10958.6 award 11090.6

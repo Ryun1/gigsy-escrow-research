@@ -1,0 +1,28 @@
+candidates/y7/UNSAFE-inv-a-rebuild-two-eq.hex: award 12667 218B 1726 bits (2 spare) steps 326 exec 3075 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [90s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y7/UNSAFE-inv-b-rebuild-one-eq.hex: award 12893 220B 1737 bits (7 spare) steps 347 exec 3213 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [90s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y7/UNSAFE-inv-c-rebuild-from-red.hex: award 12538 214B 1694 bits (2 spare) steps 322 exec 3122 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [90s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y7/UNSAFE-inv-d-rebuild-entry.hex: award 13059 225B 1778 bits (6 spare) steps 327 exec 3159 | EXACT | quick 0 diffs of 19216 (1784 allowed) [90s]

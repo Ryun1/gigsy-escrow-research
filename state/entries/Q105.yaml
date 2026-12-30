@@ -1,0 +1,61 @@
+id: Q105
+track: research
+title: 'R2 W19 follow-up: shorten n1, the contract inside the own-input test'
+status: refuted
+created: '2026-12-29T19:30:19+00:00'
+updated: '2026-12-29T19:41:12+00:00'
+hypothesis: n1 (11,103) can lose the 2 real bits and 3 steps that separate it from 11,038, and more, because
+  the loop now judges the answer and own, res, txr and red are all in scope in the test
+prediction: An exact version of n1 under 11,038
+confidence: 0.15
+impact: 0.012
+cost: 3.0
+mechanisms:
+- contract-in-test
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/Q102-w19.md
+result:
+  verdict: refuted
+  memo: inbox/Q105-w19.md
+  at: '2026-12-29T19:41:12+00:00'
+  session: cli
+  summary: 'The contract-in-test layout can''t be saved: with the refund budget fault its best is 11,068
+    (not exact); nesting only the award is exact at 11,214 (w19/p-hashs). Nesting leaves one search hit
+    idle, about 19 bits. Prices, fast, trap2 and batch tests on p-hashs repeated by the coordinator.'
+  closure_kind: slope
+  reopen_condition: a nested layout where refunds walk no inputs and no search hit is left idle, counted
+    under 11,038
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - contract-in-test
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:31:09+00:00'
+  kind: queued->in-progress
+  who: w19
+  detail: shorten n1 (whole contract inside the lock's test) by hand
+  snapshot: {}
+- at: '2026-12-29T19:41:12+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,20 @@
+491707 groups, 68619 allowed, labelled in 4.6s
+seed 1719 bits rt Some(3152.3896847166666) differences 0
+seed 1719 bits rt Some(3166.227025816667) differences 0
+seed 1759 bits rt Some(3065.844684716667) differences 0
+seed 1736 bits rt Some(3065.8348258166666) differences 0
+seed 1736 bits rt Some(3065.8348258166666) differences 0
+5 safe seeds
+NEW found/12701-1719-rs.src smooth 12606.9 bits 1719 rt 3152.4 award 12700.39
+NEW found/12715-1715-rs.src smooth 12598.7 bits 1715 rt 3166.2 award 12714.23
+35s props 2061000 evals 430019 acc 10764 sr 1035000 fulls 18 filt 27985 killers 268 elites 6 best smooth 12598.7 award 12700.4
+65s props 3458000 evals 620205 acc 20507 sr 1690000 fulls 30 filt 42617 killers 268 elites 7 best smooth 12598.7 award 12700.4
+95s props 4707000 evals 893678 acc 26888 sr 2315000 fulls 39 filt 60339 killers 268 elites 8 best smooth 12598.7 award 12700.4
+125s props 5725000 evals 1077891 acc 33049 sr 2814000 fulls 45 filt 74650 killers 268 elites 8 best smooth 12598.7 award 12700.4
+155s props 6973000 evals 1316790 acc 40408 sr 3432000 fulls 54 filt 92705 killers 268 elites 9 best smooth 12598.7 award 12700.4
+185s props 8036000 evals 1595150 acc 45102 sr 3948000 fulls 63 filt 110945 killers 268 elites 9 best smooth 12598.7 award 12700.4
+215s props 9235000 evals 1856782 acc 51364 sr 4538000 fulls 70 filt 128163 killers 268 elites 9 best smooth 12598.7 award 12700.4
+245s props 10257000 evals 1985416 acc 58398 sr 5027000 fulls 78 filt 139602 killers 268 elites 9 best smooth 12598.7 award 12700.4
+275s props 11120000 evals 2112968 acc 64299 sr 5448000 fulls 84 filt 150255 killers 268 elites 9 best smooth 12598.7 award 12700.4
+305s props 12046000 evals 2332523 acc 68658 sr 5916000 fulls 91 filt 164234 killers 268 elites 9 best smooth 12598.7 award 12700.4
+335s props 13181000 evals 2517599 acc 75726 sr 6448000 fulls 97 filt 177437 killers 268 elites 9 best smooth 12598.7 award 12700.4

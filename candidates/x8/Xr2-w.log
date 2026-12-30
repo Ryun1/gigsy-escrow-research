@@ -1,0 +1,9 @@
+base price 10936.1 bits 1494 steps 279.8 wrong None in 88.541µs
+the seed is wrong on 54 groups (54 let through); 51 sharp cases
+0 mutants, 0 exact, 0 cheaper; 51 sharp cases (6 allowed) in 257.030583ms
+before the constant: up to 1 more raw bits cost nothing, up to 9 cost 8, up to 17 cost 16
+2 regions
+#0 area 99 region 52 bits, searched to 61 COMPLETE 31.5s tests 6700329 tabs 31 sols 0 back 0 sharp 51 | (case [#unConstrData v19] (\ v20 #headList)) | keep 
+#1 area 99 region 67 bits, searched to 0 200.0s tests 128832996 tabs 347 sols 0 back 0 sharp 51 | [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] | keep 
+0 exact alternatives kept
+2 regions tried, 1 complete, 238.552709333s

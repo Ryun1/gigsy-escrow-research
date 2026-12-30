@@ -1,0 +1,71 @@
+id: Q3
+track: research
+title: Different recursion shape for find
+status: refuted
+created: '2026-12-28T17:36:50+00:00'
+updated: '2026-12-28T17:55:34+00:00'
+hypothesis: Another fixpoint or a single pass over several lists beats the shared find
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.25
+impact: 0.05
+cost: 4.0
+mechanisms:
+- recursion
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q3-recursion-shapes.md
+  at: '2026-12-28T17:55:34+00:00'
+  session: orch
+  summary: 110 recursion shapes priced; best ties the record at 12,856, none at or under 12,727
+  closure_kind: cell
+  reopen_condition: Holds for find-by-key designs that keep the unwinding double-lock check with two credential
+    paths; reopen for a double-lock check needing one path or none, or a chained walk actually built
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - recursion
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:38:00+00:00'
+  kind: queued->in-progress
+  who: r2-recur
+  detail: design work
+  snapshot: {}
+- at: '2026-12-28T17:55:02+00:00'
+  kind: in-progress->queued
+  who: r2-recur
+  detail: 111 recursion/call-site shapes priced; none beats 12,856 (tie only). See candidates/r2-recur/
+  snapshot: {}
+- at: '2026-12-28T17:55:02.077220+00:00'
+  kind: released
+  who: r2-recur
+  detail: 111 recursion/call-site shapes priced; none beats 12,856 (tie only). See candidates/r2-recur/
+  snapshot: {}
+- at: '2026-12-28T17:55:34+00:00'
+  kind: queued->in-progress
+  who: orch
+  detail: record the verdict from r2-recur
+  snapshot: {}
+- at: '2026-12-28T17:55:34+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

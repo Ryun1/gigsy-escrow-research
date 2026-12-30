@@ -1,0 +1,6 @@
+var k #f0 | #f0 | #f1
+var h C0(C0(Baa I1) C0(C0(C0(B22) C1) M(B M(B I5) ) C0 C1)) | C0(C0(Bab I1) C0(C0(C1(B5c) C0(C0(C0(B77)))) M(B M(B I5) ) C0 C1)) | C0(C0(Baa I0) C0(C0(C1(B5c) C1) M(B M(B I6) ) C0 C1))
+var v C0(Baa I1) | C0(Baa I7) | I6
+var f0 #f0
+var f1 #f1
+goal true | false | false

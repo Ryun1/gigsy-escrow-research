@@ -1,0 +1,14 @@
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+total weight 16.60
+[103ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[11s] archive after seeds 32
+WROTE found/ZERO-13133--1767.src
+WROTE found/UNSAFE-12694-no-A-self-1703.src
+[167s] archive after deletions 142

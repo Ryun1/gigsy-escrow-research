@@ -1,0 +1,150 @@
+# gigsy-escrow-research -- an `autoresearch` domain.
+#
+# A domain supplies four things and the core owns the rest:
+#   1. measurement      bin/measure
+#   2. goal + constants goal.yaml
+#   3. safety policy    [policy] below
+#   4. knowledge        guides/, listed in `knowledge`, plus the
+#                       skills the loop distils under [skills]
+
+knowledge = ["guides/challenge.md", "guides/landscape.md", "guides/submission.md"]
+
+# Distilled skills: one directory each, cited to the entries that back
+# them, checked by `ar skill check` and by `ar validate`. Written by the
+# loop's distil phase and by `ar skill distil`; read by every role, as a
+# name-and-description index rather than inlined prose.
+[skills]
+dir       = "docs/skills"
+max_lines = 500
+
+[domain]
+name = "gigsy-escrow-research"
+description = "Gigsy's Cardano escrow at <= 99% of the record cost per award, behaving exactly like the real contract."
+goal = "goal.yaml"
+
+[state]
+entries    = "state/entries"
+claims     = "state/claims"
+runs       = "data/runs"
+memos      = "inbox"
+iterations = "state/iterations"
+
+[[tracks]]
+id     = "research"
+prefix = "Q"
+title  = "Hypothesis Queue"
+view   = "docs/log/Hypothesis Queue.md"
+# The hypothesis tree drawn from the records: a generated mermaid view
+# that renders in Obsidian or GitHub. Delete the line (or set it empty)
+# to turn the graph off; either way `ar validate` stops checking it.
+graph_view = "docs/log/Hypothesis Graph.md"
+description = "Leads on the score. Nothing here is about the harness."
+
+[[tracks]]
+id     = "harness"
+prefix = "H"
+title  = "Harness Debt"
+view   = "docs/log/Harness Debt.md"
+description = "The scaffolding's own defects, kept separate so an agent booting into research never reads them as a lead on the score."
+# A defect here must carry `core`, `repro` and `observed`, so it can be
+# reproduced by someone who has never seen this project. `ar validate`
+# refuses an entry missing them; `ar harness export` refuses to publish
+# one -- naming the missing field -- until `ar entry amend` completes it.
+requires_defect_evidence = true
+[tracks.terminal]
+fixed   = { requires_evidence = true }
+wontfix = { requires_evidence = true }
+refuted = { requires_evidence = true, requires_closure_kind = true }
+
+[lanes]
+# Default-deny: anything not matching is scaffolding and takes review.
+findings = "^(data/runs|data/artifacts|inbox|docs|state/entries|state/iterations)/"
+
+[policy]
+# Above this, a person approves. Rented compute is charged here.
+spend_ceiling = 0.0
+currency = "USD"
+
+# Defects found in the core itself are recorded here and exported with
+# `ar harness export`; a person publishes the bundle upstream. An agent
+# may prepare it, never take the publishing step.
+[[policy.human_only]]
+pattern = "gh issue create"
+reason  = "filing upstream is public and irreversible; run `ar harness export`, prepare the issue body, and hand both to a person"
+example = "gh issue create -R Ryun1/auto-research-toolkit --title defect --body '...'"
+
+[[policy.never_push_remotes]]
+pattern = "*Ennyw/Gigsy*"
+reason  = "the challenge repo is upstream; entries go in as issue comments, never pushes"
+
+[[policy.human_only]]
+pattern = "gh pr create*Ennyw/Gigsy*"
+reason  = "nobody asked for changes to the challenge's own code"
+example = "gh pr create -R Ennyw/Gigsy --title x"
+
+# Declare anything else an agent must never do. Every rule states WHY, and
+# `ar policy` proves each one refuses something -- a rule whose
+# enforcement can be deleted without a test failing is a comment.
+# [[policy.human_only]]
+# pattern = "mytool submit"
+# reason  = "irreversible and public; an agent may prepare it, never run it"
+# example = "mytool submit"
+
+[budgets]
+claim_wall_clock_hours = 4
+claim_max_runs         = 12
+claim_ttl_hours        = 6
+iteration_fanout       = 3
+iteration_max_spawns   = 10
+iteration_max_seconds  = 3600
+domain_max_runs        = 500
+
+[commands]
+measure = "bin/measure"
+probe_target = "bin/probe-target"   # only if your target moves
+
+[upstream]
+# Where the core comes from, for `ar harness check` (what changed
+# upstream?) and `ar harness update` (take it, validated, with
+# rollback). A fork or a mirror changes the url; pin `ref` to a tag to
+# make updates opt-in.
+url = "https://github.com/Ryun1/auto-research-toolkit"
+ref  = "main"
+
+# [challenge]
+# A public challenge's shared intel: its leaderboard, its published
+# measurement policy, what other solvers tried. Adds `ar challenge
+# pull|show|check|target` and a `challenge` block to the generator,
+# judge and scout briefs. The loop never fetches: `bin/probe-target`
+# can be one line -- `exec ar challenge target` -- and `Target`'s own
+# refresh TTL governs the cadence.
+# source          = "provablyfast"   # or "yukon"
+# url             = "https://provably.fast/data/index.json"
+# refresh_seconds = 1800
+
+[coordinator]
+workers_per_iteration    = 3
+generators_per_iteration = 2
+max_parallel             = 3
+# Share of each shortlist aimed at novel branches (entries with no
+# parent -- new territory) versus refining the incumbent (branches off
+# work already in the record). 0.5 is the neutral stance; raise it
+# while the frontier is moving, lower it once a direction is winning
+# and every slot is better spent deepening it.
+risk                     = 0.5
+# The tree. Branches are filed with a `parent`; these caps keep one
+# lineage from growing unbounded. 0 disables either cap.
+tree_max_depth           = 3
+tree_max_children        = 4
+# Prune stalled lineages: when this many of a parent's children have
+# closed `refuted` and none `confirmed`, its remaining children drop
+# out of ranking and a new child is refused at filing. 0 disables.
+# branch_stagnation       = 3
+# Valid run rows a `confirmed` experiment closure must leave in the
+# ledger before it is accepted; 2+ demands a replication run. 0 or 1
+# keeps the default contract.
+# confirm_runs            = 2
+# Distil closed work into skills every N iterations. Not every one:
+# a librarian asked to distil after a single verdict writes a skill
+# that says what one entry already says. 0 turns distillation off.
+distil_every             = 5

@@ -1,0 +1,3 @@
+candidates/r2-blind-b2/w2.src: award 12646 224B 1771 bits (5 spare) steps 296 exec 2790 | EXACT | full 0 diffs of 440544 (42658 allowed) [154s]
+candidates/r2-blind-b2/h1.src: award 12755 227B 1792 bits (8 spare) steps 290 exec 2767 | EXACT | full 0 diffs of 440544 (42658 allowed) [154s]
+Mon 28 Dec 2026 23:59:30 UTC

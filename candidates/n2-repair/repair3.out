@@ -1,0 +1,10 @@
+candidates/n2-repair/ram-base.src seed fails 0 probes
+bit cap 1743 seed bits 1750
+600668 edits
+time limit at 94445
+tried 16914 of 94445 hits 0 110s
+candidates/n2-repair/UNSAFE-ram-W.src seed fails 2 probes
+bit cap 1767 seed bits 1718
+82722 edits
+time limit at 32679
+tried 32679 of 32679 hits 0 150s

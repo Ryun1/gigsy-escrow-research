@@ -1,0 +1,22 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 1.2441955s
+15 of 16 sharp cases agree with the base
+JOB|miss-unit@inA.snd|orig 10|to 32|least 26|0.6s|sharp 15
+SOL|miss-unit@inA.snd|26|108.8|20.8|3.00|(constr 1 v23)
+JOB|miss-unit@inA.none|orig 10|to 56|none|0.0s|sharp 15
+JOB|miss-unit@inA.head|orig 10|to 56|none|0.0s|sharp 15
+JOB|miss-unit@inWhole|orig 71|to 63 CUT|least 71|30.6s|sharp 15
+SOL|miss-unit@inWhole|71|20.8|20.8|3.00|[v1 (\ v255 #headList) [v2 (constr 210) v3]]
+JOB|miss-unit@inTest|orig 111|to 71 CUT|none|15.1s|sharp 15
+JOB|empty-unit@inA.snd|orig 10|to 32|least 26|0.6s|sharp 15
+SOL|empty-unit@inA.snd|26|108.8|20.8|3.00|(constr 1 v23)
+JOB|empty-unit@inA.none|orig 10|to 56|none|0.0s|sharp 15
+JOB|empty-unit@inA.head|orig 10|to 56|none|0.0s|sharp 15
+JOB|empty-unit@inWhole|orig 71|to 63 CUT|least 71|30.6s|sharp 15
+SOL|empty-unit@inWhole|71|20.8|20.8|3.00|[v1 (\ v255 #headList) [v2 (constr 210) v3]]
+JOB|empty-unit@inTest|orig 111|to 71 CUT|none|15.0s|sharp 15
+JOB|branch-self@inA.snd|orig 10|to 56|none|0.0s|sharp 15
+JOB|branch-self@inA.none|orig 10|to 56|none|0.0s|sharp 15
+JOB|branch-self@inA.head|orig 10|to 56|none|0.0s|sharp 15
+JOB|branch-self@inWhole|orig 71|to 63 CUT|none|30.0s|sharp 15
+JOB|branch-self@inTest|orig 111|to 71 CUT|none|9.9s|sharp 15
+END 201.70802025s

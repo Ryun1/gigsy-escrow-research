@@ -1,0 +1,19 @@
+(let (open (\ k x (case [#unConstrData x] (\ _ fields (case fields k))))
+      first [open (\ a _ a)]
+      value (\ v _ [#lookupCoin $ $ [#unValueData v]])
+      walk (\ step raw (case [#unListData raw] [step step]))
+      search (\ test [walk (\ self head tail (case [test head] (case tail [self self]) (\ _ unit)))]))
+ [open [open (\ ins txrest ctxrest (case ctxrest (\ red more (case more
+  [open (\ own option _ (case option [open [open (\ poster deadline _ _
+   (case [#dropList 6 txrest] (\ range signers
+    [(\ _ (case signers [search [#equalsData poster]]))
+     [walk (\ self [open (\ ref resolved (case resolved [open [open (\ lock _ money _ tail
+       (case [#equalsData ref own]
+         [(\ found (case [#equalsData found lock] found)) (case tail [self self])]
+         (case (case [#unConstrData red] (\ tag fields (case tag
+            (case fields (\ winner extra
+              (case [#equalsData poster (case [#unConstrData [first winner]] (\ kind (case kind #headList #listData)))]
+              (case (case [#tailList txrest] [search [open (\ address paid
+                  (case [#equalsData address winner] false [#lessThanEqualsInteger (case money value) (case paid value)]))]]) extra))))
+            (case [#lessThanEqualsInteger [#unIData [first [first [first range]]]] [#unIData [#headList deadline]]] fields))))
+          error lock)))]]))]) ins]])))]]))]))))]])

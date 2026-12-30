@@ -1,0 +1,2 @@
+[(\ p [p p]) (\ s k ps xs (case ps (\ p pt (case xs (\ x xt [s s
+  (case [#unListData p] (\ _ _ (case [#unConstrData x] (\ _ [s s k [#unListData p]]))) [k x]) pt xt]))) [k xs]))]

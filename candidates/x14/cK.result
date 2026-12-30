@@ -1,0 +1,254 @@
+{
+ "winner": [
+  "P63"
+ ],
+ "defs": {
+  "P0": "(\\ x k (case [#unConstrData x] (\\ t fs t)))",
+  "P1": "(\\ x k (case [#unConstrData x] (\\ t fs fs)))",
+  "P2": "(\\ x k (case [#unConstrData x] (\\ t fs x)))",
+  "P3": "(\\ x k (case [#unConstrData x] (\\ t fs k)))",
+  "P4": "(\\ x k (case [#unConstrData x] (\\ t fs [t t])))",
+  "P5": "(\\ x k (case [#unConstrData x] (\\ t fs [t fs])))",
+  "P6": "(\\ x k (case [#unConstrData x] (\\ t fs [t x])))",
+  "P7": "(\\ x k (case [#unConstrData x] (\\ t fs [t k])))",
+  "P8": "(\\ x k (case [#unConstrData x] (\\ t fs [fs t])))",
+  "P9": "(\\ x k (case [#unConstrData x] (\\ t fs [fs fs])))",
+  "P10": "(\\ x k (case [#unConstrData x] (\\ t fs [fs x])))",
+  "P11": "(\\ x k (case [#unConstrData x] (\\ t fs [fs k])))",
+  "P12": "(\\ x k (case [#unConstrData x] (\\ t fs [x t])))",
+  "P13": "(\\ x k (case [#unConstrData x] (\\ t fs [x fs])))",
+  "P14": "(\\ x k (case [#unConstrData x] (\\ t fs [x x])))",
+  "P15": "(\\ x k (case [#unConstrData x] (\\ t fs [x k])))",
+  "P16": "(\\ x k (case [#unConstrData x] (\\ t fs [k t])))",
+  "P17": "(\\ x k (case [#unConstrData x] (\\ t fs [k fs])))",
+  "P18": "(\\ x k (case [#unConstrData x] (\\ t fs [k x])))",
+  "P19": "(\\ x k (case [#unConstrData x] (\\ t fs [k k])))",
+  "P20": "(\\ x k (case [#unConstrData x] (\\ t fs (case t t))))",
+  "P21": "(\\ x k (case [#unConstrData x] (\\ t fs (case t fs))))",
+  "P22": "(\\ x k (case [#unConstrData x] (\\ t fs (case t x))))",
+  "P23": "(\\ x k (case [#unConstrData x] (\\ t fs (case t k))))",
+  "P24": "(\\ x k (case [#unConstrData x] (\\ t fs (case fs t))))",
+  "P25": "(\\ x k (case [#unConstrData x] (\\ t fs (case fs fs))))",
+  "P26": "(\\ x k (case [#unConstrData x] (\\ t fs (case fs x))))",
+  "P27": "(\\ x k (case [#unConstrData x] (\\ t fs (case fs k))))",
+  "P28": "(\\ x k (case [#unConstrData x] (\\ t fs (case x t))))",
+  "P29": "(\\ x k (case [#unConstrData x] (\\ t fs (case x fs))))",
+  "P30": "(\\ x k (case [#unConstrData x] (\\ t fs (case x x))))",
+  "P31": "(\\ x k (case [#unConstrData x] (\\ t fs (case x k))))",
+  "P32": "(\\ x k (case [#unConstrData x] (\\ t fs (case k t))))",
+  "P33": "(\\ x k (case [#unConstrData x] (\\ t fs (case k fs))))",
+  "P34": "(\\ x k (case [#unConstrData x] (\\ t fs (case k x))))",
+  "P35": "(\\ x k (case [#unConstrData x] (\\ t fs (case k k))))",
+  "P36": "(\\ k x (case [#unConstrData x] (\\ t fs t)))",
+  "P37": "(\\ k x (case [#unConstrData x] (\\ t fs fs)))",
+  "P38": "(\\ k x (case [#unConstrData x] (\\ t fs x)))",
+  "P39": "(\\ k x (case [#unConstrData x] (\\ t fs k)))",
+  "P40": "(\\ k x (case [#unConstrData x] (\\ t fs [t t])))",
+  "P41": "(\\ k x (case [#unConstrData x] (\\ t fs [t fs])))",
+  "P42": "(\\ k x (case [#unConstrData x] (\\ t fs [t x])))",
+  "P43": "(\\ k x (case [#unConstrData x] (\\ t fs [t k])))",
+  "P44": "(\\ k x (case [#unConstrData x] (\\ t fs [fs t])))",
+  "P45": "(\\ k x (case [#unConstrData x] (\\ t fs [fs fs])))",
+  "P46": "(\\ k x (case [#unConstrData x] (\\ t fs [fs x])))",
+  "P47": "(\\ k x (case [#unConstrData x] (\\ t fs [fs k])))",
+  "P48": "(\\ k x (case [#unConstrData x] (\\ t fs [x t])))",
+  "P49": "(\\ k x (case [#unConstrData x] (\\ t fs [x fs])))",
+  "P50": "(\\ k x (case [#unConstrData x] (\\ t fs [x x])))",
+  "P51": "(\\ k x (case [#unConstrData x] (\\ t fs [x k])))",
+  "P52": "(\\ k x (case [#unConstrData x] (\\ t fs [k t])))",
+  "P53": "(\\ k x (case [#unConstrData x] (\\ t fs [k fs])))",
+  "P54": "(\\ k x (case [#unConstrData x] (\\ t fs [k x])))",
+  "P55": "(\\ k x (case [#unConstrData x] (\\ t fs [k k])))",
+  "P56": "(\\ k x (case [#unConstrData x] (\\ t fs (case t t))))",
+  "P57": "(\\ k x (case [#unConstrData x] (\\ t fs (case t fs))))",
+  "P58": "(\\ k x (case [#unConstrData x] (\\ t fs (case t x))))",
+  "P59": "(\\ k x (case [#unConstrData x] (\\ t fs (case t k))))",
+  "P60": "(\\ k x (case [#unConstrData x] (\\ t fs (case fs t))))",
+  "P61": "(\\ k x (case [#unConstrData x] (\\ t fs (case fs fs))))",
+  "P62": "(\\ k x (case [#unConstrData x] (\\ t fs (case fs x))))",
+  "P63": "(\\ k x (case [#unConstrData x] (\\ t fs (case fs k))))",
+  "P64": "(\\ k x (case [#unConstrData x] (\\ t fs (case x t))))",
+  "P65": "(\\ k x (case [#unConstrData x] (\\ t fs (case x fs))))",
+  "P66": "(\\ k x (case [#unConstrData x] (\\ t fs (case x x))))",
+  "P67": "(\\ k x (case [#unConstrData x] (\\ t fs (case x k))))",
+  "P68": "(\\ k x (case [#unConstrData x] (\\ t fs (case k t))))",
+  "P69": "(\\ k x (case [#unConstrData x] (\\ t fs (case k fs))))",
+  "P70": "(\\ k x (case [#unConstrData x] (\\ t fs (case k x))))",
+  "P71": "(\\ k x (case [#unConstrData x] (\\ t fs (case k k))))"
+ },
+ "info": [
+  {
+   "region": "(\\ xa [[open xa] (\\ xb [[open xb] (\\ ins (\\ txr (\\ cr (case cr (\\ red (\\ more (case more (\\ xa [[open xa] (\\ own (\\ opt (\\ _ (case opt (\\ xa [[open xa] (\\ xb [[open xb] (\\ poster (\\ dl (\\ _ (\\ _ (case",
+   "bits": 1387,
+   "kept": [
+    "(\\ xb [[open xb] (\\ ins (\\ txr (\\ cr (case cr (\\ red (\\ more (case more (\\ xa [["
+   ],
+   "around": 32
+  },
+  {
+   "region": "(\\ xb [[open xb] (\\ ins (\\ txr (\\ cr (case cr (\\ red (\\ more (case more (\\ xa [[open xa] (\\ own (\\ opt (\\ _ (case opt (\\ xa [[open xa] (\\ xb [[open xb] (\\ poster (\\ dl (\\ _ (\\ _ (case [[#dropList 6] t",
+   "bits": 1355,
+   "kept": [
+    "(\\ ins (\\ txr (\\ cr (case cr (\\ red (\\ more (case more (\\ xa [[open xa] (\\ own ("
+   ],
+   "around": 40
+  },
+  {
+   "region": "(\\ xa [[open xa] (\\ own (\\ opt (\\ _ (case opt (\\ xa [[open xa] (\\ xb [[open xb] (\\ poster (\\ dl (\\ _ (\\ _ (case [[#dropList 6] txr] (\\ range (\\ g (case [(case [#unMapData (case g [search [#equalsData ",
+   "bits": 1265,
+   "kept": [
+    "(\\ own (\\ opt (\\ _ (case opt (\\ xa [[open xa] (\\ xb [[open xb] (\\ poster (\\ dl ("
+   ],
+   "around": 40
+  },
+  {
+   "region": "(\\ xa [[open xa] (\\ xb [[open xb] (\\ poster (\\ dl (\\ _ (\\ _ (case [[#dropList 6] txr] (\\ range (\\ g (case [(case [#unMapData (case g [search [#equalsData poster]])] (\\ _ (case [#unConstrData red] (\\ t",
+   "bits": 1196,
+   "kept": [
+    "(\\ xb [[open xb] (\\ poster (\\ dl (\\ _ (\\ _ (case [[#dropList 6] txr] (\\ range (\\"
+   ],
+   "around": 40
+  },
+  {
+   "region": "(\\ xb [[open xb] (\\ poster (\\ dl (\\ _ (\\ _ (case [[#dropList 6] txr] (\\ range (\\ g (case [(case [#unMapData (case g [search [#equalsData poster]])] (\\ _ (case [#unConstrData red] (\\ tag (\\ fields (cas",
+   "bits": 1156,
+   "kept": [
+    "(\\ poster (\\ dl (\\ _ (\\ _ (case [[#dropList 6] txr] (\\ range (\\ g (case [(case ["
+   ],
+   "around": 32
+  },
+  {
+   "region": "[[open [[search (\\ xa [[open xa] (\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))])] ins]] (\\ _ #headList)]",
+   "bits": 202,
+   "kept": [
+    "[[search (\\ xa [[open xa] (\\ r (\\ res (case [[#equalsData r] own] false (constr ",
+    "(\\ _ #headList)"
+   ],
+   "around": 20
+  },
+  {
+   "region": "(\\ xa [[open xa] (\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))])",
+   "bits": 131,
+   "kept": [
+    "(\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))"
+   ],
+   "around": 36
+  },
+  {
+   "region": "(\\ xa [[open xa] (\\ xb [[open xb] (\\ xc [[open xc] (\\ s (\\ _ (\\ _ (\\ _ (case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields)))))])])])",
+   "bits": 234,
+   "kept": [
+    "(\\ xb [[open xb] (\\ xc [[open xc] (\\ s (\\ _ (\\ _ (\\ _ (case [[#lessThanEqualsInt"
+   ],
+   "around": 36
+  },
+  {
+   "region": "(\\ xb [[open xb] (\\ xc [[open xc] (\\ s (\\ _ (\\ _ (\\ _ (case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields)))))])])",
+   "bits": 198,
+   "kept": [
+    "(\\ xc [[open xc] (\\ s (\\ _ (\\ _ (\\ _ (case [[#lessThanEqualsInteger [#unIData s]"
+   ],
+   "around": 36
+  },
+  {
+   "region": "(\\ xc [[open xc] (\\ s (\\ _ (\\ _ (\\ _ (case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields)))))])",
+   "bits": 162,
+   "kept": [
+    "(\\ s (\\ _ (\\ _ (\\ _ (case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#hea"
+   ],
+   "around": 36
+  }
+ ],
+ "sols": {
+  "P63@c0": [
+   [
+    "16",
+    "-110.0",
+    "0.0",
+    "0.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c1": [
+   [
+    "16",
+    "-110.0",
+    "0.0",
+    "0.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c2": [
+   [
+    "16",
+    "-110.0",
+    "0.0",
+    "0.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c3": [
+   [
+    "16",
+    "-110.0",
+    "0.0",
+    "0.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c4": [
+   [
+    "16",
+    "-110.0",
+    "0.0",
+    "0.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c5": [
+   [
+    "20",
+    "20.8",
+    "20.8",
+    "3.00",
+    "[v2 (constr 211) (constr 210)]"
+   ]
+  ],
+  "P63@c6": [
+   [
+    "16",
+    "-130.8",
+    "-20.8",
+    "-3.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c7": [
+   [
+    "16",
+    "-89.2",
+    "20.8",
+    "3.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c8": [
+   [
+    "16",
+    "-89.2",
+    "20.8",
+    "3.00",
+    "[v2 (constr 210)]"
+   ]
+  ],
+  "P63@c9": [
+   [
+    "16",
+    "-89.2",
+    "20.8",
+    "3.00",
+    "[v2 (constr 210)]"
+   ]
+  ]
+ }
+}

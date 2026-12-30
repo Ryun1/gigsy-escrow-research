@@ -1,0 +1,59 @@
+id: Q69
+track: research
+title: 'R2 X11 trick-aware, shape-blind designer: fewest bits'
+status: refuted
+created: '2026-12-28T23:47:29+00:00'
+updated: '2026-12-29T00:39:49+00:00'
+hypothesis: Someone who knows every proven trick but has seen no program finds a structure our lineage
+  can't reach
+prediction: an EXACT program at or under 10,900, or a new shape within 2% of 11,038
+confidence: 0.35
+impact: 0.06
+cost: 2.0
+mechanisms:
+- trick-aware-blind
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q69-x11.md
+  at: '2026-12-29T00:39:48+00:00'
+  session: cli
+  summary: 'Trick-aware, shape-blind design for fewest bits: best exact 11,300 (1540 bits, 293.8 steps,
+    0 wrong on about 150,000 transactions; --full and judge not run) against 11,038. Constant tail and
+    lower-bound tail again land within 10 lovelace of each other.'
+  closure_kind: cell
+  reopen_condition: One trick-aware designer starting from size; 160 placements of one family priced.
+    Reopen for a design that merges two of the four whole-value comparisons
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - trick-aware-blind
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T23:48:22+00:00'
+  kind: queued->in-progress
+  who: x11
+  detail: trick-aware blind design
+  snapshot: {}
+- at: '2026-12-29T00:39:49+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

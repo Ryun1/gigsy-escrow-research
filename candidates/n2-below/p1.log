@@ -1,0 +1,11 @@
+total weight 17.60
+[123ms] BEST loss 0.399 award 12657.8 bits 1726 n 2: no---red-tag no---refund-extrafield
+WROTE found/UNVERIFIED-12760--1742.src
+WROTE found/UNSAFE-12576-ok-A-scriptwinner-samehash-1707.src
+[1s] BEST loss 0.385 award 12652.9 bits 1710 n 2: no---red-tag no---refund-extrafield
+WROTE found/UNVERIFIED-12755--1726.src
+[5s] archive after seeds 16
+[35s] chains 10 props 107996 evals 6974 fulls 41 panel 164 archive 18 (12 in budget) best 0.385 fewest classes 1 (pr 12755)
+[61s] chains 16 props 185872 evals 12025 fulls 50 panel 172 archive 21 (15 in budget) best 0.385 fewest classes 1 (pr 12769)
+[87s] chains 26 props 302319 evals 21784 fulls 73 panel 172 archive 25 (19 in budget) best 0.385 fewest classes 1 (pr 1198)
+exit 0

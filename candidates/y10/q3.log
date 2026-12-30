@@ -1,0 +1,11 @@
+== judge f11 b12 23:31:05
+candidates/y10/f11.hex: award 11596 refund 10218 199B mem 31112 cpu 14485284 | SAFE on 50789 [315.4s]
+candidates/y10/b12.hex: award 11819 refund 10429 203B mem 31847 cpu 14554081 | SAFE on 50789 [345.7s]
+== check f11 b12 i3 s2 n1 23:47:30
+candidates/y10/f11.src: award 11596 199B 1573 bits (3 spare) steps 299 exec 2840 | EXACT | quick 0 diffs of 20416 (2039 allowed) [187s]
+candidates/y10/b12.src: award 11819 203B 1601 bits (7 spare) steps 306 exec 2887 | EXACT | quick 0 diffs of 20416 (2039 allowed) [187s]
+candidates/y10/i3.src: award 12163 213B 1687 bits (1 spare) steps 291 exec 2791 | EXACT | quick 0 diffs of 20416 (2039 allowed) [187s]
+candidates/y10/s2.src: award 12153 210B 1663 bits (1 spare) steps 306 exec 2913 | EXACT | quick 0 diffs of 20416 (2039 allowed) [187s]
+candidates/y10/n1.src: award 14787 236B 1866 bits (6 spare) steps 502 exec 4403 | EXACT | quick 0 diffs of 20416 (2039 allowed) [187s]
+quick test only: run again with --full before relying on it
+== full f11 b12 23:57:24

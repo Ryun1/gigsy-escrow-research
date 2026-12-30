@@ -1,0 +1,29 @@
+region 145, own 31, kept 0, budget 31, contexts reaching it 16125 (8606 pass), base wrong 0 of 143416 groups
+  [#headList dl]
+  FOUND 31 new bits (+0): [#headList dl]
+  complete: 3213 fillings, 2 finished, 13 tests used, 1 found, 0.0 s cpu
+region 140, own 27, kept 0, budget 27, contexts reaching it 16125 (8606 pass), base wrong 0 of 143416 groups
+  [#unIData s]
+  FOUND 27 new bits (+0): [#unIData s]
+  complete: 1030 fillings, 1 finished, 12 tests used, 1 found, 0.0 s cpu
+region 71, own 52, kept 0, budget 52, contexts reaching it 80189 (3954 pass), base wrong 0 of 143416 groups
+  (case [#unConstrData w] (\ _20 #headList))
+  FOUND 52 new bits (+0): [[open (\ f0 (\ f1 f0))] w]
+  FOUND 52 new bits (+0): (case [#unConstrData w] (\ f0 #headList))
+  complete: 829147 fillings, 3 finished, 13 tests used, 2 found, 1.0 s cpu
+region 119, own 37, kept 0, budget 37, contexts reaching it 71982 (3954 pass), base wrong 0 of 143416 groups
+  (case txr (\ _25 #headList))
+  FOUND 37 new bits (+0): (case txr (\ f0 #headList))
+  complete: 7425 fillings, 1 finished, 12 tests used, 1 found, 0.2 s cpu
+region 137, own 61, kept 1, budget 61, contexts reaching it 16125 (8606 pass), base wrong 0 of 143416 groups
+  [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]]
+  FOUND 61 new bits (+0): [[#lessThanEqualsInteger [#unIData s]] [#unIData {[#headList dl]}]]
+  complete: 72799821 fillings, 3 finished, 14 tests used, 1 found, 7.9 s cpu
+region 126, own 64, kept 1, budget 64, contexts reaching it 24771 (8606 pass), base wrong 0 of 143416 groups
+  [open [open [open (\ s (\ _28 (\ _29 (\ _30 (case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields)))))]]]
+  FOUND 64 new bits (+0): [open [open [open (\ f0 (\ f1 (\ f2 (\ f3 {(case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields) s:=f0}))))]]]
+  TIMED OUT: 491143251 fillings, 1 finished, 12 tests used, 1 found, 40.0 s cpu
+region 125, own 68, kept 1, budget 68, contexts reaching it 24771 (8606 pass), base wrong 0 of 143416 groups
+  (\ _26 [open [open [open (\ s (\ _28 (\ _29 (\ _30 (case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields)))))]]])
+  FOUND 68 new bits (+0): (\ f0 [open [open [open (\ f1 (\ f2 (\ f3 (\ f4 {(case [[#lessThanEqualsInteger [#unIData s]] [#unIData [#headList dl]]] fields) s:=f1}))))]]])
+  TIMED OUT: 488476755 fillings, 1 finished, 12 tests used, 1 found, 40.0 s cpu

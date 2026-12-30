@@ -1,0 +1,30 @@
+480667 groups, 68619 allowed, labelled in 2.7s
+0/666 base 13041.4
++0.0 seed 0 bits 1767 award 13134.9 | (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))] => (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))]
++0.0 seed 0 bits 1767 award 13134.9 | (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))] => (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))]
++0.0 seed 0 bits 1767 award 13134.9 | (case [funded1 [ada2 [#unValueData [fo3 o4]]]] red5 [fz6 o4]) => (case [funded1 [ada2 [#unValueData [fo3 o4]]]] ctx5 [fz6 o4])
++0.0 seed 0 bits 1767 award 13134.9 | (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))] => (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))]
++0.0 seed 0 bits 1767 award 13134.9 | (case [funded1 [ada2 [#unValueData [fo3 o4]]]] red5 [fz6 o4]) => (case [funded1 [ada2 [#unValueData [fo3 o4]]]] tx5 [fz6 o4])
++0.0 seed 0 bits 1767 award 13134.9 | (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))] => (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] red7 [fz8 o3]))]
+100/666 base 13041.4
++0.0 seed 0 bits 1767 award 13134.9 | [#constrData z1] => [#constrData tag1]
++5.5 seed 0 bits 1768 award 13178.9 | (case c1 [#equalsData [fz2 [fz2 [fo3 h4]]] [fz2 [fz2 z5]]] unit) => (case c1 [#equalsData [fz2 [fz2 [fo3 h4]]] [fz2 [fz2 z5]]] false)
++0.0 seed 0 bits 1767 award 13134.9 | fz1 => k1
++0.0 seed 0 bits 1767 award 13134.9 | fz1 => k1
++0.0 seed 0 bits 1767 award 13134.9 | [fz1 [fz1 z2]] => [fz1 [k2 z3]]
++0.0 seed 0 bits 1767 award 13134.9 | fz1 => k1
+200/666 base 13041.4
++0.0 seed 0 bits 1767 award 13134.9 | [fz1 [fz1 z2]] => [k1 [k1 z2]]
+300/666 base 13043.3
++0.0 seed 1 bits 1771 award 13158.8 | (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] datum7 [fz8 o3]) => (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] datum7 [fz8 o3])
++0.0 seed 1 bits 1771 award 13158.8 | (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] datum7 [fz8 o3]) => (case fields1 [find2 (\ o3 (case [funded4 [ada5 [#unValueData [fo6 o3]]]] datum7 [fz8 o3])
++6.2 seed 1 bits 1771 award 13165.1 | (case [funded1 [ada2 [#unValueData [fo3 o4]]]] datum5 [fz6 o4]) => (case [funded1 [ada2 [#unValueData [fo3 o4]]]] ctx5 [fz6 o4])
++6.2 seed 1 bits 1771 award 13165.1 | (case [funded1 [ada2 [#unValueData [fo3 o4]]]] datum5 [fz6 o4]) => (case [funded1 [ada2 [#unValueData [fo3 o4]]]] tx5 [fz6 o4])
++6.2 seed 1 bits 1771 award 13165.1 | (case [funded1 [ada2 [#unValueData [fo3 o4]]]] datum5 [fz6 o4]) => (case [funded1 [ada2 [#unValueData [fo3 o4]]]] red5 [fz6 o4])
+400/666 base 13043.3
++0.0 seed 1 bits 1771 award 13158.8 | fz1 => k1
++0.0 seed 1 bits 1771 award 13158.8 | fz1 => k1
++0.0 seed 1 bits 1771 award 13158.8 | fz1 => k1
++0.0 seed 1 bits 1771 award 13158.8 | [fz1 [fz1 z2]] => [fz1 [k2 z3]]
++0.0 seed 1 bits 1771 award 13158.8 | [fz1 [fz1 z2]] => [k1 [k1 z2]]
+500/666 base 13052.0

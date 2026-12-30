@@ -1,0 +1,29 @@
+tl fdb 0/1 budget 125 : 0 solutions, best 9999, 161398961 nodes, 153.4s complete
+lt fdb 0/1 budget 125 : 0 solutions, best 9999, 105040684 nodes, 112.1s complete
+thu fdb 0/1 budget 119 : 0 solutions, best 9999, 52466360 nodes, 48.9s complete
+sthu fdb 0/1 budget 71 : 0 solutions, best 9999, 86 nodes, 0.0s complete
+str fdb 0/1 budget 122 : 0 solutions, best 9999, 1629521 nodes, 2.0s complete
+srt fdb 0/1 budget 122 : 0 solutions, best 9999, 1211388 nodes, 1.5s complete
+stl fdb 0/1 budget 77 : 0 solutions, best 9999, 487 nodes, 0.0s complete
+trf fdb 0/1 budget 132 : 0 solutions, best 9999, 45363554 nodes, 58.4s complete
+tfr fdb 0/1 budget 132 : 0 solutions, best 9999, 43741623 nodes, 41.8s complete
+tr fdb 0/4 budget 140 : 0 solutions, best 9999, 75001956 nodes, 104.8s complete
+tr fdb 1/4 budget 140 : 0 solutions, best 9999, 74449957 nodes, 115.3s complete
+tr fdb 2/4 budget 140 : 0 solutions, best 9999, 75060412 nodes, 106.2s complete
+tr fdb 3/4 budget 140 : 0 solutions, best 9999, 75258409 nodes, 101.6s complete
+tr fdqb 0/2 budget 148 : 0 solutions, best 9999, 66283138 nodes, 73.4s complete
+tr fdqb 1/2 budget 148 : 0 solutions, best 9999, 65809112 nodes, 54.4s complete
+rt fdqb 0/2 budget 148 : 0 solutions, best 9999, 59454114 nodes, 45.7s complete
+rt fdqb 1/2 budget 148 : 0 solutions, best 9999, 59199834 nodes, 52.5s complete
+tr fdqb 0/8 budget 156 : 0 solutions, best 9999, 87055489 nodes, 87.7s complete
+tr fdqb 1/8 budget 156 : 0 solutions, best 9999, 87092130 nodes, 82.5s complete
+tr fdqb 2/8 budget 156 : 0 solutions, best 9999, 87860007 nodes, 97.8s complete
+tr fdqb 3/8 budget 156 : 0 solutions, best 9999, 87820000 nodes, 116.1s complete
+tr fdqb 4/8 budget 156 : 0 solutions, best 9999, 86829352 nodes, 105.9s complete
+tr fdqb 5/8 budget 156 : 0 solutions, best 9999, 69009451 nodes, 175.1s TIMED OUT
+tr fdqb 6/8 budget 156 : 0 solutions, best 9999, 66846771 nodes, 175.1s TIMED OUT
+tr fdqb 5/16 budget 156 : 0 solutions, best 9999, 44539163 nodes, 100.1s complete
+tr fdqb 13/16 budget 156 : 0 solutions, best 9999, 44386803 nodes, 103.8s complete
+tr fdqb 7/8 budget 156 : 0 solutions, best 9999, 77987874 nodes, 175.1s TIMED OUT
+tr fdqb 6/16 budget 156 : 0 solutions, best 9999, 44676898 nodes, 160.1s complete
+tr fdqb 14/16 budget 156 : 0 solutions, best 9999, 44451215 nodes, 105.1s complete

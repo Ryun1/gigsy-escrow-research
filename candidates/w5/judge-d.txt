@@ -1,0 +1,2 @@
+candidates/w5/d1-end-omega.hex: award 11390 refund 10247 199B mem 29008 cpu 13317487 | SAFE on 50789 [114.6s]
+candidates/w5/d2-miss-omega.hex: award 11434 refund 10291 200B mem 29008 cpu 13317487 | SAFE on 50789 [204.0s]

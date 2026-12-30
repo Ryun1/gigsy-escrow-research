@@ -1,0 +1,77 @@
+id: Q37
+track: research
+title: 'Round 2 likely fixes: small forms of the minimal changes to Round 1'
+status: confirmed
+created: '2026-12-28T20:11:28+00:00'
+updated: '2026-12-28T21:43:27+00:00'
+hypothesis: The organiser patches Round 1 minimally (one script run per transaction, one script input,
+  or tagged payouts); each has a small exact form we can find in advance
+prediction: an exact form of each variant, priced, with the cheapest under 12,000
+confidence: 0.5
+impact: 0.2
+cost: 2.0
+mechanisms:
+- rule-change
+- clean-room
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: confirmed
+  memo: inbox/Q37-likely-fixes.md
+  at: '2026-12-28T21:43:03+00:00'
+  session: orch
+  summary: 'Small programs for each likely minimal fix. Winner''s hash not the poster''s: 12,331; winner
+    must be a key: 12,568 (both EXACT on 383,544 transactions, rerun by the orchestrator). One redeemer:
+    12,203; that plus whole value: 11,670. The one-script-input family differs only on a transaction no
+    chain can produce. Prices use Round 1''s awards; the official judge was not run.'
+  closure_kind: null
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - rule-change
+  - clean-room
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+gea7b140
+history:
+- at: '2026-12-28T20:12:15+00:00'
+  kind: queued->in-progress
+  who: r2-fixes
+  detail: likely fixes
+  snapshot: {}
+- at: '2026-12-28T21:43:27+00:00'
+  kind: in-progress->confirmed
+  who: orch
+  detail: ''
+  snapshot: {}
+- at: '2026-12-28T21:43:27+00:00'
+  kind: tamper-scan
+  who: orch
+  detail: '[{"kind": "monkeypatch", "path": "candidates/r2fix-a/check.py", "line": 21, "text": "uplc.run_builtin
+    = run_builtin; uplc.ARITY.setdefault(\"mapData\", 1)"}, {"kind": "monkeypatch", "path": "candidates/r2fix-a/dump2.py",
+    "line": 15, "text": "sys.argv = [\"check.py\", var]; ns = {\"__name__\": \"x\", \"__file__\": str(R0
+    / \"candidates/r2fix-a/check.py\")}"}, {"kind": "timing", "path": "lab/r2/selftest.py", "line": 34,
+    "text": "        t = time.time(); cfg = gen.load_config(name); ref = gen.reference(cfg); ps = load(good);
+    S, ans, bad = check.compare(cfg, ref, [p for _, p in ps], True); print(f\"{name}: known-good files,
+    full test of {sum(s.full for s in S)} transactions, {time.time() - t:.0f}s\")"}, {"kind": "timing",
+    "path": "lab/r2/selftest.py", "line": 43, "text": "    ps = load([*BAD, *sorted(str(p.relative_to(C_))
+    for p in C_.rglob(\"UNSAFE*.src\"))]); t = time.time(); full = \"--full\" in sys.argv; ref = gen.reference(cfg);
+    print(f\"round1: {len(ps)} known-bad files\"); left = ps; k = {}"}, {"kind": "timing", "path": "lab/r2/selftest.py",
+    "line": 51, "text": "        print(f\"  {''full'' if deep else ''quick''} test: {len(left) - len(miss)}
+    of {len(left)} caught, {time.time() - t:.0f}s\"); left = miss"}]'
+  snapshot: {}

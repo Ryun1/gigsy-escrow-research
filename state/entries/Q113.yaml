@@ -1,0 +1,63 @@
+id: Q113
+track: research
+title: R2 W27 prove the leftover redeemer fields empty before the award's ending
+status: refuted
+created: '2026-12-29T21:19:19+00:00'
+updated: '2026-12-29T21:30:46+00:00'
+hypothesis: In the whole-map form, some step that already consumes the redeemer's fields can fail by itself
+  when more than the winner is there, or one comparison can prove the tag and the empty leftover together
+prediction: 'A check within 2 bits and no step on c10''s whole-map form, or tag and leftover together
+  within 17 bits: about 10,982'
+confidence: 0.08
+impact: 0.005
+cost: 3.0
+mechanisms:
+- ledger-facts
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/Q112-w26.md
+result:
+  verdict: refuted
+  memo: inbox/Q113-w27.md
+  at: '2026-12-29T21:30:46+00:00'
+  session: cli
+  summary: 'Proving the leftover redeemer fields empty before the ending doesn''t fit: naming them costs
+    16 bits before anything reads them, against 6 or 14 bits of room on c10''s whole-map form (3 or 11
+    on snap5''s). Tag and leftover together cost 42 against 29 at most. Best exact 11,167 (w27/gate-null-snap),
+    passes the eight quick checks.'
+  closure_kind: slope
+  reopen_condition: a place where a named empty list costs at most 10 bits more than today's code (7 on
+    snap5), a tag proof under 15 bits, or another helper set
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - ledger-facts
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T21:19:24+00:00'
+  kind: queued->in-progress
+  who: w27
+  detail: Prove extra=[] earlier than the ending, on c10's whole-map form
+  snapshot: {}
+- at: '2026-12-29T21:30:46+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

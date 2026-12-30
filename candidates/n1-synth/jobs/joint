@@ -1,0 +1,3 @@
+var lv M(B M(B I5) ) | M(B M(B I7) B33 M(B44 I1)) | M(B M(B I7) B33 M(B44 I1)) | M(B M(B I5) ) | M(B M(B I100) B33 M(B44 I3 B45 I2) B34 M(B I9)) | M(B M(B I6) B33 M(B44 I3 B45 I2) B34 M(B I9)) | M(B M(B I7) ) | M(B M(B I5) B33 M(B44 I1)) | M(B M(B I5) )
+var ov M(B M(B I5) ) | M(B M(B I7) ) | M(B M(B I6) B33 M(B44 I3 B45 I2) B34 M(B I9)) | M(B M(B I100) B33 M(B44 I3 B45 I2) B34 M(B I9)) | M(B M(B I5) B33 M(B44 I3 B45 I2) B34 M(B I9)) | M(B M(B I6) B33 M(B44 I1)) | M(B M(B I6) B33 M(B44 I1)) | M(B M(B I9) B32 M(B46 I50)) | M(B M(B I4) )
+goal true | true | false | true | false | true | false | true | false

@@ -1,0 +1,7 @@
+(let (open (\ k x (case [#unConstrData x] (\ n fs (case fs k))))
+ first [open (\ a b a)]
+ value (\ v y [#lookupCoin $ $ [#unValueData v]])
+ start (\ p raw (case [#unListData raw] [p p]))
+ search (\ g [start (\ s h t (case [g h] (case t [s s]) (\ y unit)))]))
+[open [open (\ ins txr rem (case rem (\ red more (case more [open (\ own opt pp (case opt [open [open (\ poster dl x1 x2 (case [#dropList 6 txr] (\ range sg
+[(\ sw (case sg [search [#equalsData poster]])) [start (\ s [open (\ r res (case res [open [open (\ lock x3 money x4 tl (case [#equalsData r own] [(\ z (case [#equalsData z lock] z)) (case tl [s s])] (case (case [#unConstrData red] (\ tag fields (case tag (case fields (\ win extra (case [#equalsData poster (case [#unConstrData [first win]] (\ ct (case ct #headList #listData)))] (case (case [#tailList txr] [search [open (\ a p (case [#equalsData a win] false [#lessThanEqualsInteger (case money value) (case p value)]))]]) extra)))) (case [#lessThanEqualsInteger [#unIData [first [first [first range]]]] [#unIData [#headList dl]]] fields)))) error lock)))]]))]) ins]])))]]))]))))]])

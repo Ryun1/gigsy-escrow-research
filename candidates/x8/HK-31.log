@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 200.797667ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 200.92125ms
+41 regions
+#31 area 4 region 20 bits, searched to 29 COMPLETE 0.0s tests 1483 tabs 2 sols 1 back 2 sharp 16 | [v1 (\ v21 #headList)] | keep (\ v21 #headList)
+0 exact alternatives kept
+1 regions tried, 1 complete, 234.456042ms

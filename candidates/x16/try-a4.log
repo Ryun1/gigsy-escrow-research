@@ -1,0 +1,7 @@
+base price 11022.1 bits 1466 steps 309.8 wrong None in 108.833µs
+the seed is wrong on 6 groups (6 let through); 89 sharp cases
+0 mutants, 0 exact, 0 cheaper; 89 sharp cases (6 allowed) in 520.295958ms
+
+thread 'main' (114403318) panicked at src/main.rs:329:60:
+called `Option::unwrap()` on a `None` value
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

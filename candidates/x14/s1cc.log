@@ -1,0 +1,8 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 720.261458ms
+15 of 16 sharp cases agree with the base
+JOB|unit.h.tr@s1c|orig 34|to 58 CUT|none|7.5s|sharp 16
+JOB|h.h.tr@s1c|orig 34|to 58 CUT|none|7.4s|sharp 16
+JOB|tailList.h.tr@s1c|orig 34|to 58 CUT|none|7.6s|sharp 16
+JOB|K-headList.h.tr@s1c|orig 34|to 58|least 56|1.0s|sharp 16
+SOL|K-headList.h.tr@s1c|56|169.5|48.5|7.00|(case v16 (\ v17 (case v16 [v2 (constr 210)])))
+END 35.166841958s

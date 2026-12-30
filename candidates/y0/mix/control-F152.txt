@@ -1,0 +1,2 @@
+152 [[#equalsData poster] [[[search E] (case txr (\ v5 #headList))] (case [#unConstrData cred] #dropList)]]
+F budget 152 : 1 solutions, 516344678 nodes, 794.5s complete

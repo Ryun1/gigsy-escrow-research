@@ -1,0 +1,9 @@
+candidates/n2-cleanroom/best-12850.src: award 12850 (-6 vs record) 221B 1746 bits (+27) steps 348 exec 3126 | EXACT | quick 0 diffs of 3463 [14s]
+   best-12850.src: grid of 97740 transactions, 705 allowed, 0 differences
+   best-12850.src: 147200 redeemer cases, 144 allowed, 0 differences
+   best-12850.src: 567 fake winners, 0 differences
+   best-12850.src: 5000 transactions, 503 allowed, 1294 multi-lock, 0 differences
+   best-12850.src: 5000 transactions, 456 allowed, 1308 multi-lock, 0 differences
+   best-12850.src: 8000 ledger-shaped transactions, 774 allowed, 4113 other contracts' inputs, 0 differences
+   best-12850.src: 15000 token transactions, 4500 allowed, 0 differences
+   best-12850.src: 11040 datum-as-winner cases, 0 allowed, 0 differences

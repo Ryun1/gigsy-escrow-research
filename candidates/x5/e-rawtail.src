@@ -1,0 +1,10 @@
+(let (open (\ k x (case (case [#unConstrData x] (\ _ fs fs)) k))
+      first [open (\ a _ a)]
+      search (\ s p d (case [#unListData d] (\ h t (case [p h] [s s p [#listData t]] (\ z z))))))
+[open [open (\ ins txr cr (case cr (\ red more (case more [open (\ own opt _ (case opt [open [open (\ poster dl _ _
+ (case (case [#dropList 6 txr] (\ range g (case (case g [search search [#equalsData poster]]) (\ rd _ (case [#unConstrData red] (\ tag fields
+   (case fields
+     (\ w (case [#equalsData (case [#unConstrData [first w]] (\ kt (case kt #headList))) poster]
+        [search search [open (\ r res (case [#equalsData r own] false (case res [open (\ _ money _
+           (case [#unMapData rd] (\ _ [search search [#equalsData [#constrData tag [#mkCons w [#mkCons [#headList money] [#unListData (data 82d87980d87a80)]]]]] (case txr (\ _ #headList))])))])))] ins]))
+     (case [#lessThanEqualsInteger [#unIData [first [first [first range]]]] [#unIData [#headList dl]]] tag)))))))) error unit))]]))]))))]])

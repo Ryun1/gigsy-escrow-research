@@ -1,0 +1,2 @@
+P1: 1 found; 10944.5 1511 11038.0 seed 0 pos 177 54f6eba0852b0c77   (case [test1 h2] (case t3 [s4 s4]) (\ a5 [#headList a5])) => (case [test1 h2] (case t3 [s4 s4]) #headList) done 113s
+P2: 1 found; 10944.5 1511 11038.0 seed 0 pos 143 54f6eba0852b0c77   [#unIData (case dl1 (\ a2 u3 a2))] => [#unIData [#headList dl1]] done 135s

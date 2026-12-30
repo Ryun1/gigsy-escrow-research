@@ -1,0 +1,3 @@
+kr budget 172 : 0 solutions, best 9999, 27087765 nodes, 34.8s complete
+rk budget 172 : 0 solutions, best 9999, 28710190 nodes, 24.4s complete
+pkr budget 168 : 0 solutions, best 9999, 132382746 nodes, 170.1s TIMED OUT

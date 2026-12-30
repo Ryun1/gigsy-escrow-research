@@ -1,0 +1,16 @@
+481106 groups, 42840 allowed, labelled in 8.6s
+seed 1622 bits rt Some(3105.3757349166663) differences 0
+1 safe seeds
+NEW found/12126-1622-r1.src smooth 12026.4 bits 1622 rt 3105.4 award 12125.38
+NEW found/12083-1614-r1.src smooth 11983.2 bits 1614 rt 3106.2 award 12082.19
+NEW found/12104-1618-r1.src smooth 11982.8 bits 1618 rt 3083.8 award 12103.79
+NEW found/12104-1618-r1.src smooth 11982.8 bits 1618 rt 3083.8 award 12103.79
+NEW found/12060-1612-r1.src smooth 11949.8 bits 1612 rt 3083.8 award 12059.79
+NEW found/12061-1608-r1.src smooth 11928.6 bits 1608 rt 3084.6 award 12060.60
+NEW found/12060-1612-r1.src smooth 11949.8 bits 1612 rt 3083.8 award 12059.79
+NEW found/12017-1604-r1.src smooth 11906.6 bits 1604 rt 3084.6 award 12016.60
+39s props 137000 evals 40810 acc 1803 sr 0 fulls 14 filt 2798 killers 256 elites 7 best smooth 11906.6 award 12016.6
+NEW found/12017-1602-r1.src smooth 11895.6 bits 1602 rt 3084.6 award 12016.60
+NEW found/12017-1601-r1.src smooth 11890.1 bits 1601 rt 3084.6 award 12016.60
+69s props 560000 evals 166614 acc 7065 sr 0 fulls 20 filt 11073 killers 256 elites 11 best smooth 11890.1 award 12016.6
+99s props 822000 evals 256711 acc 10103 sr 0 fulls 22 filt 16541 killers 256 elites 11 best smooth 11890.1 award 12016.6

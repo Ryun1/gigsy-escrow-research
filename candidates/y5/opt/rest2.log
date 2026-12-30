@@ -1,0 +1,47 @@
+190866 groups
+== seed 0 11126.2, helper-free 286 nodes, compressed 11126.2
+  level 0: 179 rewrites, 145 programs compressed so far, 12 new within 120, best 11126.2, kept [0, 0, 0, 0, 0, 39, 43, 82, 86, 111] 4s
+  level 1: 1688 rewrites, 1426 programs compressed so far, 51 new within 120, best 11126.2, kept [0, 0, 0, 0, 0, 39, 39, 39, 39, 39, 43, 43] 40s
+  level 2: out of time after 1314 of 3996 rewrites
+  level 2: 1314 rewrites, 2727 programs compressed so far, 72 new within 120, best 11126.2, kept [0, 0, 0, 0, 0, 39, 39, 39, 39, 39, 43, 43] 75s
+  histogram of (price - seed)/25: [(-1, 7), (0, 338), (1, 298), (2, 34), (3, 222), (4, 50), (5, 25), (6, 40), (7, 21), (8, 56)]
+  patterns opened 17660748 completed 3334668
+== seed 1 11174.3, helper-free 280 nodes, compressed 11174.3
+  level 0: 192 rewrites, 148 programs compressed so far, 20 new within 120, best 11174.3, kept [0, 0, 0, 0, 0, 39, 39, 39, 43, 50, 69, 86] 5s
+  level 1: out of time after 2125 of 2461 rewrites
+  level 1: 2125 rewrites, 1787 programs compressed so far, 138 new within 120, best 11174.3, kept [0, 0, 0, 0, 0, 33, 38, 39, 39, 39, 39, 39] 75s
+  histogram of (price - seed)/25: [(-4, 8), (-3, 2), (-2, 2), (-1, 2), (0, 271), (1, 257), (2, 75), (3, 68), (4, 62), (5, 49)]
+  patterns opened 8042284 completed 2171805
+== seed 2 11350.0, helper-free 290 nodes, compressed 11350.0
+  level 0: 187 rewrites, 146 programs compressed so far, 15 new within 120, best 11350.0, kept [0, 0, 0, 0, 0, 38, 39, 43, 50, 69, 82, 86] 9s
+  level 1: out of time after 1316 of 2209 rewrites
+  level 1: 1316 rewrites, 1190 programs compressed so far, 67 new within 120, best 11350.0, kept [0, 0, 0, 0, 0, 38, 38, 38, 38, 38, 39, 39] 76s
+  histogram of (price - seed)/25: [(-2, 4), (0, 178), (1, 138), (2, 44), (3, 76), (4, 9), (5, 14), (6, 22), (7, 11), (8, 27)]
+  patterns opened 6512180 completed 1310110
+== seed 3 11971.5, helper-free 302 nodes, compressed 11971.5
+  level 0 4s: 11967.1 bits 1690 award 12088.1
+  level 0: 217 rewrites, 159 programs compressed so far, 29 new within 120, best 11967.1, kept [-4, 0, 0, 0, 0, 0, 2, 6, 22, 28, 28, 33] 13s
+  level 1: out of time after 1289 of 4593 rewrites
+  level 1: 1289 rewrites, 1368 programs compressed so far, 200 new within 120, best 11967.1, kept [-4, -4, -4, -4, 0, 0, 0, 0, 0, 1, 2, 2] 76s
+  histogram of (price - seed)/25: [(-191, 5), (-190, 1), (-189, 2), (-101, 4), (-99, 3), (-2, 2), (-1, 29), (0, 253), (1, 289), (2, 21)]
+  patterns opened 8020487 completed 1380836
+== seed 4 12080.1, helper-free 276 nodes, compressed 12156.0
+  level 0: 426 rewrites, 162 programs compressed so far, 26 new within 120, best 12080.1, kept [54, 65, 70, 76, 76, 76, 76, 76, 89, 109, 114, 114] 13s
+  level 1: out of time after 955 of 4600 rewrites
+  level 1: 955 rewrites, 1112 programs compressed so far, 96 new within 120, best 12080.1, kept [54, 54, 54, 54, 54, 59, 65, 65, 65, 65, 65, 67] 75s
+  histogram of (price - seed)/25: [(2, 64), (3, 195), (4, 275), (5, 20), (6, 60), (7, 11), (8, 23), (9, 25), (10, 6), (11, 34)]
+  patterns opened 9258241 completed 1014790
+== seed 5 12125.8, helper-free 293 nodes, compressed 12125.8
+  level 0 5s: 12121.2 bits 1707 award 12236.7
+  level 0: 197 rewrites, 153 programs compressed so far, 23 new within 120, best 12121.2, kept [-5, 0, 0, 0, 0, 0, 33, 39, 43, 43, 43, 43] 13s
+  level 1 37s: 12103.4 bits 1708 award 12213.4
+  level 1: out of time after 1221 of 4299 rewrites
+  level 1: 1221 rewrites, 1338 programs compressed so far, 104 new within 120, best 12103.4, kept [-22, -16, -5, -5, -5, -5, 0, 0, 0, 0, 0, 23] 75s
+  histogram of (price - seed)/25: [(-1, 26), (0, 133), (1, 165), (2, 72), (3, 136), (4, 19), (5, 38), (6, 24), (7, 24), (8, 53)]
+  patterns opened 7544274 completed 1695660
+== seed 6 12351.6, helper-free 292 nodes, compressed 12416.5
+  level 0: 452 rewrites, 171 programs compressed so far, 27 new within 120, best 12351.6, kept [59, 65, 65, 65, 65, 65, 76, 78, 81, 92, 98, 103] 16s
+  level 1: out of time after 922 of 5038 rewrites
+  level 1: 922 rewrites, 1075 programs compressed so far, 101 new within 120, best 12351.6, kept [59, 59, 59, 59, 59, 61, 65, 65, 65, 65, 65, 70] 75s
+  histogram of (price - seed)/25: [(2, 174), (3, 105), (4, 247), (5, 46), (6, 19), (7, 15), (8, 7), (9, 27), (10, 12), (11, 35)]
+  patterns opened 9991384 completed 1103523

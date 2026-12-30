@@ -1,0 +1,4 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 1.23834075s
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 1.238950708s
+the marked program without its marks is the base
+regions of [47, 29, 4] bits, 80 in all; looking for 81 or less

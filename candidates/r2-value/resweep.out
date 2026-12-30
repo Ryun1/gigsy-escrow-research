@@ -1,0 +1,24 @@
+2700 programs
+13135 ada 0 unit 0 223 1767 352.7 {'ada': 1}
+13135 ada 0 unit 1 223 1767 352.7 {'ada': 1}
+13138 ada-int 0 unit 0 223 1767 353.0 {'ada': 1}
+13138 ada-int 0 unit 1 223 1767 353.0 {'ada': 1}
+13166 lov 0 twice 0 222 1758 363.5 {'lov': 3}
+13166 lov 0 twice 1 222 1758 363.5 {'lov': 3}
+13169 lov 0 unit 0 222 1756 363.8 {'lov': 3}
+13169 lov 0 unit 1 222 1756 363.8 {'lov': 3}
+13177 ada 0 twice 0 224 1769 352.3 {'ada': 1}
+13177 ada 0 twice 1 224 1769 352.3 {'ada': 1}
+13179 ada-int 0 twice 0 224 1769 352.7 {'ada': 1}
+13179 ada-int 0 twice 1 224 1769 352.7 {'ada': 1}
+best of each form
+   13135 ada 0 unit 0 223 1767 352.7 {'ada': 1}
+   13166 lov 0 twice 0 222 1758 363.5 {'lov': 3}
+   13208 lov-own 0 twice 0 222 1758 367.7 {'lov': 3}
+   13138 ada-int 0 unit 0 223 1767 353.0 {'ada': 1}
+   13375 val 0 twice 0 227 1794 361.8 {'val': 0, 'ada': 3}
+   13195 strip 0 twice 0 223 1764 355.3 {}
+   13421 union-scale 0 twice 0 228 1805 356.7 {}
+   13431 union-scale-flip 0 twice 0 228 1805 357.7 {}
+   13714 serialise 0 twice 0 221 1749 370.0 {'ser': 0}
+   13667 le-under 0 twice 0 233 1842 364.2 {'cmp': 0}

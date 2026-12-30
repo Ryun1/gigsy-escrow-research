@@ -1,0 +1,59 @@
+id: Q22
+track: research
+title: One recursion over Data itself (catamorphism instead of accessors)
+status: refuted
+created: '2026-12-28T17:54:32+00:00'
+updated: '2026-12-28T18:06:46+00:00'
+hypothesis: A single recursive descent that treats Constr fields and lists alike replaces f0, f1 and the
+  list opener
+prediction: a candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.1
+impact: 0.05
+cost: 3.0
+mechanisms:
+- data-fold
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q22-n1-datafold.md
+  at: '2026-12-28T18:06:46+00:00'
+  session: cli
+  summary: Best 12,874 hash-only and 13,166 exact. Only five accessor calls repeat along a longer path,
+    so a descent can save at most 80 bits and costs more than that; dropping f1 costs 19 bits at each
+    of six places.
+  closure_kind: cell
+  reopen_condition: an accessor assignment where one descent depth serves every place and the exactly-one-field
+    redeemer check stays free
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - data-fold
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:43+00:00'
+  kind: queued->in-progress
+  who: n1-datafold
+  detail: uniform Data descent replacing accessors
+  snapshot: {}
+- at: '2026-12-28T18:06:46+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

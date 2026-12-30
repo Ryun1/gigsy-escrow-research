@@ -1,0 +1,59 @@
+id: Q84
+track: research
+title: R2 W6 the transaction as association lists
+status: refuted
+created: '2026-12-29T00:54:02+00:00'
+updated: '2026-12-29T01:34:19+00:00'
+hypothesis: Inputs, outputs and redeemers are all key-to-rest lists, so one lookup by first field, with
+  backtracking, replaces tests as functions
+prediction: an exact program whose searches take keys and not tests, under 11,300
+confidence: 0.07
+impact: 0.02
+cost: 2.0
+mechanisms:
+- association-lists
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q84-w6.md
+  at: '2026-12-29T01:34:19+00:00'
+  session: w6
+  summary: Best exact 11,524 with two loops, 11,774 with one keyed lookup, against 11,038. Only the inputs
+    gain from a key (83 to 99 bits); letting signers and outputs in costs more.
+  closure_kind: slope
+  reopen_condition: 'Band: signers compared as whole items. Lists with a common shape for free.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - association-lists
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T01:07:09+00:00'
+  kind: queued->in-progress
+  who: w6
+  detail: keyed lookup over association lists; Q83 settled bar a queued check
+  snapshot: {}
+- at: '2026-12-29T01:34:19+00:00'
+  kind: in-progress->refuted
+  who: w6
+  detail: ''
+  snapshot: {}

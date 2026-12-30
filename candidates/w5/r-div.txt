@@ -1,0 +1,14 @@
+tr dqb 0/1 budget 169 : 0 solutions, best 9999, 131792921 nodes, 175.0s TIMED OUT
+rt dqb 0/1 budget 169 : 0 solutions, best 9999, 201654308 nodes, 175.1s TIMED OUT
+tr db 0/4 budget 156 : 0 solutions, best 9999, 60162542 nodes, 68.6s complete
+tr db 1/4 budget 156 : 0 solutions, best 9999, 59788459 nodes, 80.6s complete
+tr db 2/4 budget 156 : 0 solutions, best 9999, 60061388 nodes, 99.7s complete
+tr db 3/4 budget 156 : 0 solutions, best 9999, 60491634 nodes, 100.1s complete
+rt db 0/2 budget 148 : 0 solutions, best 9999, 16149847 nodes, 35.2s complete
+rt db 1/2 budget 148 : 0 solutions, best 9999, 16439502 nodes, 23.0s complete
+tr dqb 0/3 budget 169 : 0 solutions, best 9999, 80073183 nodes, 79.5s complete
+tr dqb 1/3 budget 169 : 0 solutions, best 9999, 78961873 nodes, 75.2s complete
+tr dqb 2/3 budget 169 : 0 solutions, best 9999, 79008759 nodes, 104.8s complete
+rt dqb 0/3 budget 169 : 0 solutions, best 9999, 75021011 nodes, 97.4s complete
+rt dqb 1/3 budget 169 : 0 solutions, best 9999, 75209912 nodes, 91.1s complete
+rt dqb 2/3 budget 169 : 0 solutions, best 9999, 76212954 nodes, 91.7s complete

@@ -1,0 +1,60 @@
+id: Q74
+track: research
+title: 'R2 W1 tree membership: find a key anywhere below a node'
+status: refuted
+created: '2026-12-29T00:53:49+00:00'
+updated: '2026-12-29T01:22:40+00:00'
+hypothesis: One recursive 'occurs directly inside' test replaces the search helper, the input test and
+  the openings that lead to them, where ledger types rule out planted copies
+prediction: an exact program with one recursive helper, under 11,300
+confidence: 0.04
+impact: 0.02
+cost: 2.0
+mechanisms:
+- tree-membership
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q74-w1.md
+  at: '2026-12-29T01:22:40+00:00'
+  session: w1
+  summary: Best exact 12,328 against 11,038. The nested call is 118 bits, the input test it replaces 111;
+    the exact depth limit for all three searches is 1.
+  closure_kind: slope
+  reopen_condition: 'Band: one helper for all three searches. A tree helper that needs no type test on
+    signers.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - tree-membership
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T01:05:01+00:00'
+  kind: queued->in-progress
+  who: w1
+  detail: 'W1: tree membership helper'
+  snapshot: {}
+- at: '2026-12-29T01:22:40+00:00'
+  kind: in-progress->refuted
+  who: w1
+  detail: ''
+  snapshot: {}

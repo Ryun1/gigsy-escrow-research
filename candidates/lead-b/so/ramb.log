@@ -1,0 +1,37 @@
+491707 groups, 68619 allowed, labelled in 4.8s
+seed 1736 bits rt Some(3355.243271116667) differences 0
+seed 1742 bits rt Some(3355.243271116667) differences 0
+seed 1750 bits rt Some(3277.9297377833336) differences 0
+NEW found/13002-1750-ramb.src smooth 12902.9 bits 1750 rt 3277.9 award 13001.93
+35s props 1868000 evals 782125 acc 17186 fulls 9 filt 34207 killers 266 elites 4 best smooth 12902.9 award 13001.9
+65s props 3267000 evals 1441206 acc 27880 fulls 13 filt 58513 killers 266 elites 5 best smooth 12902.9 award 13001.9
+95s props 5143000 evals 2248967 acc 43538 fulls 21 filt 88450 killers 266 elites 5 best smooth 12902.9 award 13001.9
+125s props 6538000 evals 2806629 acc 56201 fulls 33 filt 109570 killers 266 elites 9 best smooth 12902.9 award 13001.9
+155s props 7902000 evals 3330592 acc 68460 fulls 38 filt 129057 killers 266 elites 10 best smooth 12902.9 award 13001.9
+185s props 8910000 evals 3708057 acc 79092 fulls 46 filt 146460 killers 266 elites 12 best smooth 12902.9 award 13001.9
+215s props 9737000 evals 4006437 acc 87197 fulls 52 filt 159584 killers 266 elites 13 best smooth 12902.9 award 13001.9
+245s props 10587000 evals 4283050 acc 96281 fulls 59 filt 172629 killers 266 elites 13 best smooth 12902.9 award 13001.9
+275s props 11441000 evals 4469306 acc 107111 fulls 67 filt 184150 killers 266 elites 13 best smooth 12902.9 award 13001.9
+305s props 12395000 evals 4778262 acc 117651 fulls 77 filt 199548 killers 266 elites 15 best smooth 12902.9 award 13001.9
+335s props 13195000 evals 5109770 acc 124883 fulls 83 filt 212925 killers 266 elites 15 best smooth 12902.9 award 13001.9
+365s props 14356000 evals 5560952 acc 136317 fulls 94 filt 233507 killers 266 elites 16 best smooth 12902.9 award 13001.9
+395s props 17010000 evals 6609345 acc 159704 fulls 113 filt 273675 killers 266 elites 16 best smooth 12902.9 award 13001.9
+425s props 19125000 evals 7475161 acc 179994 fulls 133 filt 309716 killers 266 elites 17 best smooth 12902.9 award 13001.9
+455s props 21403000 evals 8236452 acc 204225 fulls 150 filt 347532 killers 266 elites 18 best smooth 12902.9 award 13001.9
+485s props 23329000 evals 9007978 acc 222775 fulls 165 filt 380781 killers 266 elites 19 best smooth 12902.9 award 13001.9
+515s props 25730000 evals 9982134 acc 244442 fulls 181 filt 419586 killers 266 elites 20 best smooth 12902.9 award 13001.9
+545s props 27651000 evals 10761802 acc 261348 fulls 196 filt 448386 killers 266 elites 20 best smooth 12902.9 award 13001.9
+575s props 29522000 evals 11533966 acc 277114 fulls 213 filt 476029 killers 266 elites 20 best smooth 12902.9 award 13001.9
+605s props 31394000 evals 12403716 acc 291225 fulls 218 filt 506141 killers 266 elites 20 best smooth 12902.9 award 13001.9
+635s props 33275000 evals 12961603 acc 311450 fulls 232 filt 532116 killers 266 elites 20 best smooth 12902.9 award 13001.9
+665s props 35354000 evals 13610987 acc 332905 fulls 250 filt 560499 killers 266 elites 22 best smooth 12902.9 award 13001.9
+695s props 37066000 evals 14271475 acc 349137 fulls 261 filt 588620 killers 266 elites 22 best smooth 12902.9 award 13001.9
+725s props 38718000 evals 14845418 acc 365081 fulls 273 filt 612876 killers 266 elites 22 best smooth 12902.9 award 13001.9
+755s props 40176000 evals 15362251 acc 379714 fulls 287 filt 635640 killers 266 elites 24 best smooth 12902.9 award 13001.9
+785s props 41583000 evals 15849872 acc 394769 fulls 297 filt 659831 killers 266 elites 24 best smooth 12902.9 award 13001.9
+815s props 42820000 evals 16162601 acc 409020 fulls 310 filt 676486 killers 266 elites 24 best smooth 12902.9 award 13001.9
+845s props 43981000 evals 16577510 acc 420566 fulls 319 filt 694947 killers 266 elites 24 best smooth 12902.9 award 13001.9
+875s props 44976000 evals 17052132 acc 428229 fulls 322 filt 712752 killers 266 elites 24 best smooth 12902.9 award 13001.9
+905s props 45733000 evals 17369244 acc 434659 fulls 328 filt 724641 killers 266 elites 24 best smooth 12902.9 award 13001.9
+935s props 46528000 evals 17645871 acc 442801 fulls 336 filt 737282 killers 266 elites 25 best smooth 12902.9 award 13001.9
+965s props 47304000 evals 17939446 acc 449701 fulls 339 filt 748555 killers 266 elites 25 best smooth 12902.9 award 13001.9

@@ -1,0 +1,1 @@
+G budget 113 : 0 solutions, 2721319 nodes, 4.0s complete

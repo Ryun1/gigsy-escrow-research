@@ -1,0 +1,9 @@
+candidates/n2-product/v02.src: award 12755 (-101 vs record) 218B 1726 bits (+7) steps 355 exec 3163 | EXACT | quick 0 diffs of 3463 [11s]
+   v02.src: grid of 97740 transactions, 705 allowed, 0 differences
+   v02.src: 147200 redeemer cases, 144 allowed, 0 differences
+   v02.src: 567 fake winners, 0 differences
+   v02.src: 5000 transactions, 503 allowed, 1294 multi-lock, 0 differences
+   v02.src: 5000 transactions, 456 allowed, 1308 multi-lock, 0 differences
+   v02.src: 8000 ledger-shaped transactions, 774 allowed, 4113 other contracts' inputs, 0 differences
+   v02.src: 15000 token transactions, 4500 allowed, 0 differences
+   v02.src: 11040 datum-as-winner cases, 0 allowed, 0 differences

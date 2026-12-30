@@ -1,0 +1,9 @@
+(\ ctx (let (
+  H #headList
+  E (\ l (case [#unConstrData [H l]] (\ _ f f)))
+  G (\ l p (case [#unListData l] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) unit))])))
+ (case [#unConstrData ctx] (\ _ c
+ (case [#tailList c] (\ red r2
+ (case [E r2] (\ own o
+ (case [E c] (\ ins x
+ (case [E [E o]] (\ cr dl (case [#dropList 7 x] (\ sigs z (case [G sigs [#equalsData cr]] (case [#unConstrData red] (\ a f (case f (\ w u (case a (case [#unConstrData [H [E f]]] (\ tag k (case [#equalsData [H k] cr] [G ins (\ i (case [#unConstrData i] (\ _ j (case j (\ ref q (case [#equalsData ref own] false (case [G [H [#tailList x]] [#equalsData [#constrData tag [#mkCons w [#mkCons [H [#tailList [E q]]] [#unListData (data 82d87980d87a80)]]]]]] (case [#tailList [#unMapData [H z]]] error u))))))))]))))) (case a error (case [#lessThanEqualsInteger [#unIData [H [E [E [E [#dropList 6 x]]]]]] [#unIData [H dl]]] unit))))))))))))))))))))

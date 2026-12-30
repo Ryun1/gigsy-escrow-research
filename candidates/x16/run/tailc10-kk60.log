@@ -1,0 +1,14 @@
+base price 83341911.2 bits 1504 steps 248.8 wrong None in 103.166µs
+the seed is wrong on 1770 groups (0 let through); 90 sharp cases
+0 mutants, 0 exact, 0 cheaper; 90 sharp cases (7 allowed) in 1.392440291s
+before the constant: up to 7 more raw bits cost nothing, up to 15 cost 8, up to 23 cost 16
+91 regions
+#60 area 99 region 34 bits, searched to 48 COMPLETE 2.1s tests 1115935 tabs 28 sols 0 back 0 sharp 90 | (\ v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unConstrData v5] (\ v16 v17 (case v17 (\ v18 (case [#equalsData [v0 [#equalsData [#constrData .. | keep [#dropList 6] ~ (\ v14 v15 (case [(case [#unConstrData v5] (\ v16 v17 (case v17 (\ v18 (case [#equalsData [v0 [#equalsData [#constrData v16 [#mkCons v18 [#mkCons [v1 ..
+#61 area 99 region 34 bits, searched to 0 3.0s tests 217846 tabs 389 sols 0 back 0 sharp 90 | (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unConstrData v5] (\ v16 v17 (case v17 (\ v18 (case [#equalsData [v0 [#equalsData [#constrData v16 [#m.. | keep [#dropList 6] ~ (\ v15 (case [(case [#unConstrData v5] (\ v16 v17 (case v17 (\ v18 (case [#equalsData [v0 [#equalsData [#constrData v16 [#mkCons v18 [#mkCons [v1 (\ v..
+#62 area 99 region 34 bits, searched to 0 3.0s tests 228664 tabs 855 sols 0 back 0 sharp 90 | (\ v19 v20 (case [#equalsData v19 v7] false (constr 1 v20))) | keep [#equalsData v19 v7] ~ (constr 1 v20)
+#63 area 99 region 34 bits, searched to 48 COMPLETE 0.2s tests 714720 tabs 28 sols 107 back 2 sharp 90 | (\ v22 (case [#lessThanEqualsInteger [#unIData v19] [#unIData [#headList v11]]] v16)) | keep [#lessThanEqualsInteger [#unIData v19]] ~ [#unIData [#headList v11]]
+#64 area 99 region 34 bits, searched to 0 3.0s tests 101560 tabs 338 sols 0 back 0 sharp 90 | (\ v4 (case [v0 v3] (case v4 [v2 v2]) #headList)) | keep [v0 v3] ~ (case v4 [v2 v2])
+#65 area 99 region 35 bits, searched to 0 3.0s tests 109552 tabs 83 sols 0 back 0 sharp 90 | (\ v16 v17 (case v17 (\ v18 (case [#equalsData [v0 [#equalsData [#constrData v16 [#mkCons v18 [#mkCons [v1 (\ v19 #headList) [v0 [v1 (\ v19 v20 (case .. | keep (\ v18 (case [#equalsData [v0 [#equalsData [#constrData v16 [#mkCons v18 [#mkCons [v1 (\ v19 #headList) [v0 [v1 (\ v19 v20 (case [#equalsData v19 v7] .. ~ (\ v18 [v1 [v1 [v1 (\ v19 v20 v21 v22 (case [#lessThanEqualsInteger [#unIData v19] [#unIData [#headList v11]]] v16))]] v14])
+stopped before region 66
+0 exact alternatives kept
+6 regions tried, 2 complete, 58.046958125s

@@ -1,0 +1,19 @@
+; different shape: a plain has-loop S for signers and payments, and a loop of its own for the inputs
+(\ ctx (let (
+  H #headList
+  E (\ l (case [#unConstrData [H l]] (\ _ f f)))
+  S (\ s x h t (case [#equalsData h x] (case t [s s x]) unit)))
+ (case [#unConstrData ctx] (\ _ c
+ (case [#tailList c] (\ red r2
+ (case [E r2] (\ own o
+ (case [E c] (\ ins x
+ (case [E [E o]] (\ cr dl
+ (case [#dropList 7 x] (\ sigs z
+ (case (case [#unConstrData red] (\ a f (case f
+     (\ w u (case a (case [#unConstrData [H [E f]]] (\ tag k (case [#equalsData [H k] cr]
+       [(\ s (case [#unListData ins] [s s])) (\ s i t (case [#unConstrData i] (\ _ j (case j (\ ref q
+          (case [#equalsData ref own] (case t [s s])
+            (case (case [#unListData [H [#tailList x]]] [S S [#constrData tag [#mkCons w [#mkCons [H [#tailList [E q]]] [#unListData (data 82d87980d87a80)]]]]])
+              (case [#tailList [#unMapData [H z]]] error u))))))))])))))
+     (case [#lessThanEqualsInteger [#unIData [H [E [E [E [#dropList 6 x]]]]]] [#unIData [H dl]]] a))))
+   error (case [#unListData sigs] [S S cr] ))))))))))))))))

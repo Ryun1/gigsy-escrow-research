@@ -1,0 +1,6 @@
+base price 11521.2 bits 1550 steps 317.8 wrong None in 1.633525375s
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 1.633898708s
+2 regions
+#0 region 71 bits, searched to 45 0.0s tests 26353 tabs 2 sols 0 sharp 16 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep 
+#1 region 72 bits, searched to 45 0.0s tests 55545 tabs 2 sols 0 sharp 16 | [v1 [v1 (\ v21 v22 v23 v22)] v14] | keep 
+2 regions tried, 0 complete, 1.832363291s

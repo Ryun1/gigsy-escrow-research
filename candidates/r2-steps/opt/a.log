@@ -1,0 +1,10 @@
+370470 groups, 39215 allowed, labelled in 86.9ms
+seed 1484 bits rt Some(2851.988831166667) differences 0
+seed 1481 bits rt Some(2860.634494266667) differences 0
+seed 1487 bits rt Some(2851.1781288666666) differences 0
+seed 1484 bits rt Some(2859.8237919666667) differences 0
+seed 1519 bits rt Some(2704.682406266666) differences 0
+seed 1517 bits rt Some(2713.3280693666666) differences 0
+6 safe seeds
+44s props 129000 evals 24681 acc 1930 sr 0 fulls 1 filt 2174 killers 262 elites 6 best smooth 11006.1 award 11123.2
+74s props 246000 evals 50757 acc 3442 sr 0 fulls 3 filt 4034 killers 262 elites 6 best smooth 11006.1 award 11123.2

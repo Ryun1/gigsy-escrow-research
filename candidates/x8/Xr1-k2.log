@@ -1,0 +1,7 @@
+base price 10936.1 bits 1494 steps 279.8 wrong None in 113.041µs
+the seed is wrong on 94 groups (94 let through); 88 sharp cases
+0 mutants, 0 exact, 0 cheaper; 88 sharp cases (6 allowed) in 390.068583ms
+before the constant: up to 2 more raw bits cost nothing, up to 10 cost 8, up to 18 cost 16
+18 regions
+#9 area 99 region 50 bits, searched to 0 60.1s tests 11503289 tabs 216 sols 174 back 0 sharp 89 | [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v7 v21] false (constr 1 v22)))] v2]] [.. | keep [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v7 v21] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a..
+#10 area 99 region 50 bits, searched to 59 COMPLETE 5.1s tests 7038607 tabs 65 sols 8 back 2 sharp 89 | [#lessThanEqualsInteger [#unIData v20] [#unIData [#headList v11]]] | keep [#unIData [#headList v11]]

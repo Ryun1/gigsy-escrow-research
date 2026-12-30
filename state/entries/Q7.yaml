@@ -1,0 +1,78 @@
+id: Q7
+track: research
+title: Automated superoptimiser from the 217 seed
+status: refuted
+created: '2026-12-28T17:36:50+00:00'
+updated: '2026-12-28T19:56:01+00:00'
+hypothesis: Equality saturation, abstraction search or annealing over the 217-byte seed finds a non-local
+  gain
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.3
+impact: 0.03
+cost: 4.0
+mechanisms:
+- search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q7-superoptimiser.md
+  at: '2026-12-28T19:56:00+00:00'
+  session: orch
+  summary: No non-local gain from our 217-byte seed. The search alone saved 109 lovelace, on the clean-room
+    design (13,047 to 12,938); later gains came from hand edits and other sessions. Its 12,715 file is
+    under 12,727 with 0 differences, but was seeded from ramosn's 12,701 and costs more than that seed,
+    so it does not support the hypothesis.
+  closure_kind: cell
+  reopen_condition: 'Band: 1 to 8 minutes per late seed on a loaded machine. Reopen for a longer search
+    seeded from ramosn-1941 and n2-cleanroom/m1 together.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - search
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T17:38:04+00:00'
+  kind: queued->in-progress
+  who: r2-super
+  detail: design work
+  snapshot: {}
+- at: '2026-12-28T19:52:00+00:00'
+  kind: in-progress->queued
+  who: r2-super
+  detail: round over; search stopped; best own exact result 12,769 (walk/search design), 12,715 at 1715
+    bits from ramosn-1941; no exact file at or under the 12,573 target
+  snapshot: {}
+- at: '2026-12-28T19:52:00.330166+00:00'
+  kind: released
+  who: r2-super
+  detail: round over; search stopped; best own exact result 12,769 (walk/search design), 12,715 at 1715
+    bits from ramosn-1941; no exact file at or under the 12,573 target
+  snapshot: {}
+- at: '2026-12-28T19:55:27+00:00'
+  kind: queued->in-progress
+  who: r2-super
+  detail: re-claimed at the coordinator's request so it can close Q7 with inbox/Q7-superoptimiser.md;
+    no more search runs
+  snapshot: {}
+- at: '2026-12-28T19:56:01+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

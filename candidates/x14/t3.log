@@ -1,0 +1,6 @@
+base price 11822.6 bits 1628 steps 299.8 wrong None in 1.95599475s
+15 of 16 sharp cases agree with the base
+JOB|headList.h.tr@s3b|orig 55|to 40|least 36|0.7s|sharp 15
+SOL|headList.h.tr@s3b|36|-125.3|-20.8|-3.00|[(constr 210) [v2 (constr 211) v3]]
+JOB|headList.h.tr@s3c|orig 90|to -111 CUT|none|4.9s|sharp 15
+END 22.640352s

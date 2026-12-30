@@ -1,0 +1,27 @@
+c3 prefix 492.00, bound at the start 462.00
+helpers A : best 492.00 bits-equivalent, 249689 states, 3 endings within slack
+  492.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \range ; \tx_8 => [BODY range] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+  492.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; open ; \lb ; \_ ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \tx_8 => [BODY lb] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+  492.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; open ; open ; \ft ; \_ ; \_ ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \tx_8 => [BODY ft] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+c3 prefix 484.00, bound at the start 502.00
+helpers AF : best 492.00 bits-equivalent, 0 states, 0 endings within slack
+c3 prefix 485.00, bound at the start 464.00
+helpers A2 : best 492.00 bits-equivalent, 114778 states, 3 endings within slack
+  498.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \range ; \tx_8 => [BODY range] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+  498.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; open ; \lb ; \_ ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \tx_8 => [BODY lb] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+  498.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; open ; open ; \ft ; \_ ; \_ ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \tx_8 => [BODY ft] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+c3 prefix 492.00, bound at the start 482.00
+helpers AS : best 492.00 bits-equivalent, 43320 states, 0 endings within slack
+c3 prefix 492.00, bound at the start 458.00
+helpers AO : best 484.00 bits-equivalent, 91479 states, 2 endings within slack
+  484.00  open2 ; \ins ; \tx_1 ; \ctx_1 ; case  ; open2 ; \ft ; \_ ; \_ ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open2 ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \tx_8 => [BODY ft] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8
+  496.00  open2 ; \ins ; \tx_1 ; \ctx_1 ; case  ; open2 ; \ft ; \_ ; \_ ; case  ; open ; \own ; \sinfo_1 ; case  ; open2 ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \tx_8 => [BODY ft] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=[#headList ctx_1] g=tx_8
+c3 prefix 492.00, bound at the start 465.00
+helpers AM : best 492.00 bits-equivalent, 2538 states, 0 endings within slack
+c3 prefix 492.00, bound at the start 483.00
+helpers AL : best 492.00 bits-equivalent, 965 states, 0 endings within slack
+c3 prefix 492.00, bound at the start 521.00
+helpers AB : best 492.00 bits-equivalent, 0 states, 0 endings within slack
+c3 prefix 630.92, bound at the start 582.25
+helpers A : best 623.37 bits-equivalent, 75104 states, 1 endings within slack
+  623.37  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \range ; \tx_8 => [BODY range] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8

@@ -1,0 +1,1 @@
+0 WRONG      candidates/w11/a10.src: approx 11191.8 bits 1485 steps 321.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 0 [2.3s]

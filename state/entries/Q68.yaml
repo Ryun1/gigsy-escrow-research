@@ -1,0 +1,59 @@
+id: Q68
+track: research
+title: 'R2 Z2 from principles: three facts without three separate searches'
+status: refuted
+created: '2026-12-28T23:47:26+00:00'
+updated: '2026-12-29T01:26:41+00:00'
+hypothesis: A designer given proved principles but no programs finds cheaper use of the search loop
+prediction: an EXACT program at 10,900 or less, or a measured reason it can't
+confidence: 0.25
+impact: 0.02
+cost: 6.0
+mechanisms:
+- search-protocol
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q68-z2.md
+  at: '2026-12-29T01:26:41+00:00'
+  session: cli
+  summary: 'Search-centred design from principles: best a6 11,478 (1,535 bits, 326.8 steps), full test
+    exact on 440,544 and judge SAFE on 50,789. Running everything inside one search: 11,639. Its spare-argument
+    loop, tried in c11, gives 11,416 against 11,038 (fast check only).'
+  closure_kind: slope
+  reopen_condition: Measured with one shared loop called for signers, inputs and outputs; reopen for a
+    loop that needs no dummy argument at the other calls, or a way to get two of the three facts from
+    one search
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - search-protocol
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T23:48:05+00:00'
+  kind: queued->in-progress
+  who: z2
+  detail: design from principles
+  snapshot: {}
+- at: '2026-12-29T01:26:41+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

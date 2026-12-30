@@ -1,0 +1,8 @@
+depth 1: 28 new, best +0.0 ('abstract [find_2 (\\x_23 x_23)]',) 1s
+depth 2: 187 new, best +0.0 ('abstract [find_2 (\\x_23 x_23)]', 'inline g_88') 17s
+depth 3: 413 new, best +0.0 ('abstract [find_2 (\\x_23 x_23)]', 'float-arg', 'swap-eq') 34s
+depth 4: 469 new, best +0.0 ('abstract [find_2 (\\x_23 x_23)]', 'float-arg', 'swap-eq', 'swap-eq') 45s
++0.0 bits 1774 rt 3521 award 13378 :: 
++0.0 bits 1774 rt 3521 award 13378 :: abstract [find_2 (\x_23 x_23)]
++0.0 bits 1774 rt 3521 award 13378 :: swap-params find_2
++0.0 bits 1774 rt 3521 award 13378 :: float-arg

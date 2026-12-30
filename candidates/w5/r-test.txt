@@ -1,0 +1,8 @@
+plain
+T budget 111 : 2 solutions, 2198256 nodes, 1.3s complete
+111 [open (\ v3 (\ v4 (case [[#equalsData own] v3] false (constr 1 v4))))]
+111 [open (\ v3 (\ v4 (case [[#equalsData v3] own] false (constr 1 v4))))]
+T budget 110 : 0 solutions, 11833935 nodes, 8.7s complete
+T budget 123 : 2 solutions, 239534108 nodes, 175.0s TIMED OUT
+123 [open (\ v3 (\ v4 (! (case [[#equalsData own] v3] (~ false) (~ (constr 1 v4))))))]
+123 [open (\ v3 (\ v4 (! (case [[#equalsData v3] own] (~ false) (~ (constr 1 v4))))))]

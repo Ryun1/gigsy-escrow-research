@@ -1,0 +1,24 @@
+; iamwilco's 224-byte record (13,295), decoded and named by us. Public entry, MIT.
+(\ ctx (let (
+  f0 (\ x (case [#unConstrData x] (\ _ #headList)))
+  f1 (\ x [#headList (case [#unConstrData x] (\ _ #tailList))])
+  ada (\ o [#lookupCoin $ $ [#unValueData [f1 o]]])
+  ; first h in raw with (k h) == v. Coming back up, every skipped item must differ from it under cmp.
+  find (\ cmp k v raw _ [(\ w (case [#unListData raw] [w w]))
+     (\ s h t (case [#equalsData [k h] v]
+        [(\ z (case [#equalsData [cmp h] [cmp z]] z)) (case t [s s])]
+        h))]))
+ (case (case [#unConstrData ctx] #dropList) (\ tx rem
+ (case rem (\ red more (case more (\ purpose _
+ (case [#unConstrData red] (\ tag fields
+ (case [#unConstrData tx] (\ _ ins
+ (case [#dropList 7 ins] (\ range signers
+ (let (datum [f0 [f1 purpose]]
+       funded [#lessThanEqualsInteger [ada [f1 (case ins [find (\ i [f0 [f0 [f1 i]]]) f0 [f0 purpose]])]]])
+ (case [(case tag
+     (case fields (\ addr end (case end error
+        [#equalsData [(\ _ [f0 [f0 addr]])
+           (case (case ins (\ _ #tailList)) [find (\ x x) (\ o (case [funded [ada o]] datum [f0 o])) addr])]])))
+     (\ _ (case fields error [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 range]]]] [#unIData [f1 datum]]])))
+   (case signers [find (\ x x) (\ x x) [f0 datum]])]
+  unit))))))))))))))))

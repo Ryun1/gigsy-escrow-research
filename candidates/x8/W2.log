@@ -1,0 +1,9 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 646.744125ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 659.621916ms
+8 regions
+#0 area 1 region 61 bits, searched to 62 COMPLETE 12.4s tests 6672761 tabs 37 sols 1 back 2 sharp 16 | (case v15 [v0 [#equalsData v10]]) | keep 
+#1 area 1 region 67 bits, searched to 0 60.2s tests 32344540 tabs 168 sols 2 back 2 sharp 16 | [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] | keep 
+#2 area 1 region 76 bits, searched to 0 60.0s tests 125764926 tabs 128 sols 0 back 0 sharp 16 | [#unMapData (case v15 [v0 [#equalsData v10]])] | keep 
+stopped before region 3
+0 exact alternatives kept
+3 regions tried, 1 complete, 390.879588833s

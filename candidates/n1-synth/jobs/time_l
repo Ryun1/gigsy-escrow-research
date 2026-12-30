@@ -1,0 +1,4 @@
+var range C0(C0(C1(I999) C1) C0(C2 C1)) | C0(C0(C1(I1000) C1) C0(C2 C1)) | C0(C0(C1(I1001) C1) C0(C2 C1)) | C0(C0(C1(I5000) C1) C0(C2 C1)) | C0(C0(C0 C1) C0(C2 C1)) | C0(C0(C1(I5) C1) C0(C2 C1))
+var f0 #f0
+var f1 #f1
+goal i999 | i1000 | i1001 | i5000 | F | i5

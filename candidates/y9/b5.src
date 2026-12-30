@@ -1,0 +1,18 @@
+; relaxed: opener H and "any" g (g predicate list-as-Data), true or failure
+[(\ H [(\ g [H [H (\ ins t c2
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 (case i2 [H [H (\ creator d2 _ _ _
+ (case [#dropList 6 t] [H [H (\ ext ltl _ r (case r (\ sigs r2
+  (case
+   (case [#unConstrData red] (\ tg f (case f
+    (\ w rt [H (\ cred _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      [g [H (\ rf o (case [#equalsData rf ref] false
+          (case o [H (\ _ v _ [g 
+             [#equalsData [#constrData tg [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] ltl]]]]] [#headList [#tailList t]]])])))] (case at ins)]))))
+      ) w])
+    (case tg error [H (\ start _ [#lessThanInteger [#unIData [#headList d2]] [#unIData start]]) ext]))))
+   error [(\ _ unit) [g [#equalsData creator] sigs]])
+ )))]]))]]))])))
+ )]]) (\ p d (case [#unListData d] [(\ s [s s]) (\ s x xs (case [p x] (case xs [s s]) true))]))])
+ (\ k d (case [#unConstrData d] (\ t f (case f k))))]

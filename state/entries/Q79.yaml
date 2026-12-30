@@ -1,0 +1,60 @@
+id: Q79
+track: research
+title: R2 W4 Value builtins as a set engine
+status: refuted
+created: '2026-12-29T00:53:56+00:00'
+updated: '2026-12-29T01:37:31+00:00'
+hypothesis: valueContains compares many keys in one call, so signers, reference and payment facts can
+  be settled together at one builtin's price
+prediction: an exact program with fewer than three equalsData calls, under 11,300
+confidence: 0.04
+impact: 0.02
+cost: 2.0
+mechanisms:
+- value-algebra
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q79-w4.md
+  at: '2026-12-29T01:37:31+00:00'
+  session: w4
+  summary: Best exact 12,161 against 11,038 (one fact by lookupCoin), 13,356 with two facts in one set.
+    At best 14 bits of run time saved against over 100 bits of glue.
+  closure_kind: slope
+  reopen_condition: 'Band: keys that arrive as Data. A builtin that turns a list of keys into a Value,
+    or keys already unwrapped.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - value-algebra
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:58:21+00:00'
+  kind: queued->in-progress
+  who: w4
+  detail: 'Value builtins as a set engine: paper costing then variants'
+  snapshot: {}
+- at: '2026-12-29T01:37:31+00:00'
+  kind: in-progress->refuted
+  who: w4
+  detail: ''
+  snapshot: {}

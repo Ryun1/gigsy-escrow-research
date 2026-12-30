@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 262.091ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 262.402083ms
+178 regions
+#168 area 99 region 50 bits, searched to 51 COMPLETE 67.6s tests 2026007 tabs 2001 sols 1 back 2 sharp 16 | (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equal.. | keep (\ v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (cas..
+0 exact alternatives kept
+1 regions tried, 1 complete, 83.387207541s

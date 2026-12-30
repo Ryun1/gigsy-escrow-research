@@ -1,0 +1,68 @@
+id: Q101
+track: research
+title: 'R2 X14 helper protocols: search over how search and open talk to their callers, all callers refitted'
+status: refuted
+created: '2026-12-29T19:18:29+00:00'
+updated: '2026-12-29T21:42:38+00:00'
+hypothesis: A different calling convention for the search helper or the record opener, with every caller
+  refitted to it, gives an exact contract cheaper than 11,038
+prediction: Helper size plus the least code for each caller totals at most 1,503 bits at about today's
+  steps for at least one convention
+bar: 'Confirm: an exact program under 11,038 (fast.sh 0 WRONG, then the full kit and judge). Refute: every
+  listed convention priced with its callers and none under 11,038, after the control passes (from candidates/w0/plant-blind2.src
+  the method finds today''s convention again)'
+why_filed: The joint-move search failed plant-blind2 because no tool could change a helper and all its
+  callers together; Y8 (Q60) searched the loop but refitted callers only by hand
+confidence: 0.12
+impact: 0.004
+cost: 1.0
+mechanisms:
+- calling-protocol
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+parent: Q60
+result:
+  verdict: refuted
+  memo: inbox/Q101-x14.md
+  at: '2026-12-29T21:42:38+00:00'
+  session: 92df5d
+  summary: 'No calling convention for search or open beats today''s. Nearest others: +11 bits (a different
+    miss or empty ending), 11,126 built; nearest different program 11,082. Identity hit +58 bits, 11,453.
+    Second helper beside the first: +6 at best. Both controls passed from the plant file alone (plant-blind2
+    and an open with k last, each back to 11,038). Figures marked ''at least'' bound refitting a caller
+    in the region searched, not the convention.'
+  closure_kind: cell
+  reopen_condition: Callers nested differently from snap5's or c10's, a new search and a new open together
+    (tried only weakly), or a base with another layout
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - calling-protocol
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:19:30+00:00'
+  kind: queued->in-progress
+  who: x14
+  detail: Joint search of helper conventions (search, open) with callers refitted one at a time via hybrids
+  snapshot: {}
+- at: '2026-12-29T21:42:38+00:00'
+  kind: in-progress->refuted
+  who: 92df5d
+  detail: ''
+  snapshot: {}

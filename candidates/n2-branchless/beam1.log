@@ -1,0 +1,6 @@
+start b-sweep.src: 1751 bits rt 3411.8 smooth 13042.3 award 13135.8
+start c-sweep.src: 1751 bits rt 3411.8 smooth 13042.3 award 13135.8
+round 1: 47s tested 1566 pool 50 best smooth 13042.3 award 13135.8
+round 2: 233s tested 9458 pool 287 best smooth 13042.3 award 13135.8
+round 3: 270s tested 5501 pool 356 best smooth 13042.3 award 13135.8
+.venv/bin/python candidates/n2-branchless/beam.py 270 12 80    73.50s user 0.51s system 27% cpu 4:30.41 total

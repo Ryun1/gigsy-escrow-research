@@ -1,0 +1,5 @@
++0.0 seed 0 bits 1472 award 11090.6 | nil1 => u1
++0.0 seed 0 bits 1472 award 11090.6 | nil1 => u1
++0.0 seed 1 bits 1509 award 11046.6 | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] tag3 (constr 1 res4))
++0.0 seed 2 bits 1511 award 11038.0 | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] tag3 (constr 1 res4))
++0.0 seed 2 bits 1511 award 11038.0 | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] kt3 (constr 1 res4))

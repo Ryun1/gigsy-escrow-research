@@ -1,0 +1,6 @@
+a4-w a4 --repair 1471 --slack 5 --lo 12 --hi 60 --secs 4 --total 50
+a4-k a4 --repair 1471 --slack 5 --kept 1 --lo 12 --hi 48 --secs 3 --total 50
+a1-w a1 --repair 1471 --slack 5 --lo 12 --hi 60 --secs 4 --total 50
+e1-w e1 --slack 0 --lo 12 --hi 60 --secs 4 --total 50
+e1-k e1 --slack 0 --kept 1 --lo 12 --hi 48 --secs 3 --total 50
+a2-w a2 --slack 0 --lo 12 --hi 60 --secs 4 --total 50

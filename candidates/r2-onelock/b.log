@@ -1,0 +1,16 @@
+UNSAFE-poison-v.src: 5000 transactions, 452 allowed, 1257 multi-lock, 109 differences
+UNSAFE-poison-v.src: grid of 97740 transactions, 705 allowed, 60 differences
+suffix-inline.src: 5000 transactions, 452 allowed, 1257 multi-lock, 0 differences
+suffix-inline.src: grid of 97740 transactions, 705 allowed, 0 differences
+both-sides-key.src: 5000 transactions, 452 allowed, 1257 multi-lock, 0 differences
+both-sides-key.src: grid of 97740 transactions, 705 allowed, 18 differences
+handler-arg.src: 5000 transactions, 452 allowed, 1257 multi-lock, 0 differences
+handler-arg.src: grid of 97740 transactions, 705 allowed, 18 differences
+first-of-credential-key.src: 5000 transactions, 452 allowed, 1257 multi-lock, 0 differences
+first-of-credential-key.src: grid of 97740 transactions, 705 allowed, 0 differences
+two-pass.src: 5000 transactions, 452 allowed, 1257 multi-lock, 0 differences
+two-pass.src: grid of 97740 transactions, 705 allowed, 0 differences
+UNSAFE-nolock.src: 5000 transactions, 452 allowed, 1257 multi-lock, 74 differences
+UNSAFE-nolock.src: grid of 97740 transactions, 705 allowed, 4150 differences
+UNSAFE-nolock-flagged.src: 5000 transactions, 452 allowed, 1257 multi-lock, 74 differences
+UNSAFE-nolock-flagged.src: grid of 97740 transactions, 705 allowed, 4132 differences

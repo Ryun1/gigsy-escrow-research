@@ -1,0 +1,4 @@
+var h C0(C0(C0(B5c) C1) M(B M(B I5) ) C0(B22 I1000) C1) | C0(C0(C0(B5c) C1) M(B M(B I7) B33 M(B44 I1)) C0(B22 I1000) C1) | C0(C0(C0(B5c) C1) M(B M(B I100) B33 M(B44 I3 B45 I2) B34 M(B I9)) C0(B22 I1000) C1) | C0(C0(C0(B5c) C1) M(B M(B I3) B32 M(B46 I50)) C0(B22 I1000) C1)
+var f0 #f0
+var f1 #f1
+goal v(B B i5) | v(B B i7) | v(B B i100) | v(B B i3)

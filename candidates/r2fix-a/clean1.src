@@ -1,0 +1,22 @@
+; clean-room 1: W p l = first element passing p, answers m (the redeemers' rest, so nil or refused)
+(\ ctx (let (P (\ d [#sndPair [#unConstrData d]]) H (\ d [#headList [P d]]))
+(case [P ctx] (\ tx a (case a (\ red b (case b (\ info _
+(case [P info] (\ ref c (case c (\ mb _
+(case [#unConstrData [H mb]] (\ td f (case td (case f (\ cr e (case e (\ dl z
+(case z error
+(case [P tx] (\ ins g (case g (\ _ g (case g (\ outs g
+(case [#dropList 4 g] (\ range g (case g (\ sigs g (case g (\ reds _
+(case [#unMapData reds] (\ _ m
+(let (W (\ p [(\ s [s s]) (\ s l (case l (\ h t (case [p h] [s s t] m))))])
+      q [#lessThanInteger [#unIData dl]]
+      C (\ v [#lookupCoin $ $ [#unValueData [#headList v]]]))
+(case [W [#equalsData cr] [#unListData sigs]] error
+(case (case [#unConstrData red] (\ t f (case t
+   (case f (\ w n (case n error
+     (case (case [#unConstrData [H w]] (\ tw wf (case tw [#equalsData [#headList wf] cr] unit)))
+       [W (\ i (case [P i] (\ k o (case [#equalsData k ref] false
+            (case [P [#headList o]] (\ _ v (let (lock [C v])
+              [W (\ o (case [P o] (\ k v (case [#equalsData k w] false [#lessThanEqualsInteger lock [C v]])))) [#unListData outs]]))))))) [#unListData ins]]))))
+   (case f error [q [#unIData [H [H [H range]]]]]))))
+ error unit
+)))))))))))))))))))))))))))))))))))))

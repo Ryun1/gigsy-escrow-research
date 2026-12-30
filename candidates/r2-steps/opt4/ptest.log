@@ -1,0 +1,16 @@
+P1: 1 found; 10944.5 1511 11038.0 seed 0 pos 177 54f6eba0852b0c77   (case [test1 h2] (case t3 [s4 s4]) (\ a5 [#headList a5])) => (case [test1 h2] (case t3 [s4 s4]) #headList) done 12s
+P2: 1 found; 10944.5 1511 11038.0 seed 0 pos 145 54f6eba0852b0c77   (case dl1 (\ a2 u3 a2)) => [#headList dl1] done 35s
+P3: 1 found; 10944.5 1511 11038.0 seed 0 pos 121 54f6eba0852b0c77   (\ u1 b2 [#headList b2]) => (\ search1 #headList) done 23s
+P4: 1 found; 10944.5 1511 11038.0 seed 0 pos 78 54f6eba0852b0c77   [(\ z1 z1) [search2 [#equalsData [#constrData kt3 [#mkCons w4 [#mkCons [open5 (\ u6 #headL => [search1 [#equalsData [#constrData  done 21s
+P5: 1 found; 10944.5 1511 11038.0 seed 0 pos 143 54f6eba0852b0c77   (case dl1 (\ a2 u3 [#unIData a2])) => [#unIData [#headList dl1]] done 54s
+P6: 1 found; 10944.5 1511 11038.0 seed 0 pos 183 54f6eba0852b0c77   (\ a1 b2 [s3 s3 a1 b2]) => [s1 s1] done 13s
+P7: 1 found; 10944.5 1511 11038.0 seed 0 pos 61 54f6eba0852b0c77   (case [(\ z1 z1) fields2] (\ w3 (case [#equalsData (case [#unConstrData (case [#unConstrDa => (case fields1 (\ w2 (case [#equalsD done 22s
+P1+P3 stage 1: 8 exact, cheapest: 11075.2 1531 11190.7;11116.8 1531 11232.3;11229.6 1549 11334.1; done 54s
+P1+P3 stage 2: 1 found; 10944.5 1511 11038.0 seed 0 pos 121 54f6eba0852b0c77  done 25s
+P2+P4 stage 1: 7 exact, cheapest: 10983.0 1518 11082.0;11097.2 1535 11190.7;11135.7 1542 11234.7; done 52s
+P2+P4 stage 2: 1 found; 10944.5 1511 11038.0 seed 0 pos 145 54f6eba0852b0c77  done 40s
+P5+P6 stage 1: 7 exact, cheapest: 10983.0 1518 11082.0;11106.8 1538 11227.8;11192.1 1551 11285.6; done 67s
+P5+P6 stage 2: 1 found; 10944.5 1511 11038.0 seed 0 pos 143 54f6eba0852b0c77  done 63s
+P3+P7 stage 1: 11 exact, cheapest: 11075.2 1531 11190.7;11097.2 1535 11190.7;11210.1 1553 11336.6; done 60s
+P3+P7 stage 2: 1 found; 10944.5 1511 11038.0 seed 0 pos 121 54f6eba0852b0c77  done 19s
+end

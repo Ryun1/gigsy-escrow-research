@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 284.949791ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 285.342541ms
+41 regions
+#7 area 1 region 48 bits, searched to 0 200.0s tests 2479012 tabs 246 sols 0 back 0 sharp 16 | [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))] | keep (\ v4 (case [v0 v3] (case v4 [v2 v2]) #headList))
+0 exact alternatives kept
+1 regions tried, 0 complete, 258.619598041s

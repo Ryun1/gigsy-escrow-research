@@ -1,0 +1,60 @@
+id: Q26
+track: research
+title: Don't-care minimisation from ledger invariants
+status: refuted
+created: '2026-12-28T18:27:20+00:00'
+updated: '2026-12-28T19:06:21+00:00'
+hypothesis: Facts the ledger guarantees (sorted inputs and signers, ADA first and present, own input present,
+  one redeemer per script input) make some answers don't-cares, as in logic minimisation, and code that
+  only distinguishes them can go
+prediction: an exact candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.12
+impact: 0.05
+cost: 3.0
+mechanisms:
+- dont-care
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q26-n2-dontcare.md
+  at: '2026-12-28T19:06:21+00:00'
+  session: cli
+  summary: Ten ledger facts proven from source; the skeleton already uses those that pay. No single-subterm
+    replacement (about 12,000 mutants on each of three bases) gives a smaller contract that agrees on
+    ledger-valid contexts. Best 13,036.
+  closure_kind: cell
+  reopen_condition: a proven ledger fact not in the memo's table, or two simultaneous replacements (search
+    cut short)
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - dont-care
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T18:28:43+00:00'
+  kind: queued->in-progress
+  who: n2-dontcare
+  detail: don't-care minimisation from ledger invariants
+  snapshot: {}
+- at: '2026-12-28T19:06:21+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

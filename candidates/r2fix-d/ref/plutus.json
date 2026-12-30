@@ -1,0 +1,228 @@
+{
+  "preamble": {
+    "title": "gigsy/bounty",
+    "description": "Gigsy bounty escrow",
+    "version": "0.0.0",
+    "plutusVersion": "v3",
+    "compiler": {
+      "name": "Aiken",
+      "version": "v1.1.24+bacbeb3"
+    },
+    "license": "MIT"
+  },
+  "validators": [
+    {
+      "title": "escrow.escrow.spend",
+      "datum": {
+        "title": "datum",
+        "schema": {
+          "$ref": "#/definitions/escrow~1BountyDatum"
+        }
+      },
+      "redeemer": {
+        "title": "redeemer",
+        "schema": {
+          "$ref": "#/definitions/escrow~1BountyRedeemer"
+        }
+      },
+      "compiledCode": "59057801010029800aba2aba1aba0aab9faab9eaab9dab9a488888896600264653001300800198041804800cdc3a400530080024888966002600460106ea800e2664466453001159800980198061baa0018999119912cc004c01cc040dd5000c4cc88cc8966002601c64660020026eacc064c068c068c068c068c068c068c068c068c068c058dd5007112cc0040062900044cdc02400466004004603600280c22b3001300e323300100137586032602c6ea8038896600200314800226644b30013375e603860326ea8c070c064dd51803980c9baa002006899b8048008006200280b8c068004cc008008c06c005018456600264660020026eb0c064c068c068c068c068c068c068c068c068c058dd5007112cc00400629422b30013371e6eb8c0680040222946266004004603600280a90184566002601660286ea8042264b3001980099baf3019301637540026010660306ea401d2f5c14a14a280a2264660020026eb0c068c06cc06cc05cdd5007912cc00400629422b3001325980099baf301c30193754002009132330010010062259800800c528c566002646466e24dd698101810800cc004dd59805980e9baa0059bae30200029bae30200014888c966002603460406ea80062900044dd6981218109baa001407c64b3001301a3020375400314c0103d87a8000899198008009bab30253022375400444b30010018a6103d87a8000899192cc004cdc8803000c56600266e3c0180062602e6604e604a00497ae08a60103d87a8000408d1330040043029003408c6eb8c08c004c098005024203e32330010010042259800800c5300103d87a8000899192cc004cdc8803000c56600266e3c0180062602c6604c604800497ae08a60103d87a80004089133004004302800340886eb8c088004c0940050230c080004dd6180f000c4cc008008c07c006294101920388a50405c603600314a3133002002301c001405880ca2941014180c180a9baa0108992cc004c03cc054dd5000c4cdc41bad3019301a009375a6032602c6ea80062941014180c180a9baa30183015375460306032603260326032603260326032602a6ea8035013452820268a50404d14a08098c058c04cdd5180b18099baa30013013375400464660020026eacc008c050dd51801180a1baa0032259800800c52f5c113233223322330020020012259800800c400e2646603a6e9ccc074dd48029980e980d0009980e980d800a5eb80cc00c00cc07c008c07400501b1bab3018003375c602a002660060066034004603000280b0c050c044dd50009180a980b000c5900f1bae301200232330010013758602660206ea8020896600200314c103d87a80008992cc004cdd7980a98091baa001007898021980a000a5eb82266006006602c0048080c05000501218069baa3010300d37540026e9520008b201698061baa00891192cc004c01800626464b300130160028024590131bae3014001301037540071598009804800c4c8c966002602c0050048b2026375c602800260206ea800e2c807100e18071baa002488966002600c00513259800980a800c4c966002601060226ea80062646464b30013019002899803180c0018992cc004c030006264b3001301b001899192cc004c03c006264b3001301e001899805980e800806c5901b180c9baa0028acc004c04800626464653001375a603e003375a603e007375a603e0049112cc004c08c012025164080301f001301e0013019375400516405c80b8c05cdd5000980d000c59018180b1baa0028acc004c03c0062b3001301637540050098b202e8b2028405060286ea80062c80b0c05c004c05c004c048dd5000c59010180a000c5901218081baa00b8acc004c02400a2b3001301037540170038b20228b201c4038300e002300e300f002300937540066e1d20008b200e180400098019baa0088a4d13656400401",
+      "hash": "ddff2d8b673ebb441dc0ea4b71d02824acbdf0eb60bd37f5ecb3fc76"
+    },
+    {
+      "title": "escrow.escrow.else",
+      "redeemer": {
+        "schema": {}
+      },
+      "compiledCode": "59057801010029800aba2aba1aba0aab9faab9eaab9dab9a488888896600264653001300800198041804800cdc3a400530080024888966002600460106ea800e2664466453001159800980198061baa0018999119912cc004c01cc040dd5000c4cc88cc8966002601c64660020026eacc064c068c068c068c068c068c068c068c068c068c058dd5007112cc0040062900044cdc02400466004004603600280c22b3001300e323300100137586032602c6ea8038896600200314800226644b30013375e603860326ea8c070c064dd51803980c9baa002006899b8048008006200280b8c068004cc008008c06c005018456600264660020026eb0c064c068c068c068c068c068c068c068c068c058dd5007112cc00400629422b30013371e6eb8c0680040222946266004004603600280a90184566002601660286ea8042264b3001980099baf3019301637540026010660306ea401d2f5c14a14a280a2264660020026eb0c068c06cc06cc05cdd5007912cc00400629422b3001325980099baf301c30193754002009132330010010062259800800c528c566002646466e24dd698101810800cc004dd59805980e9baa0059bae30200029bae30200014888c966002603460406ea80062900044dd6981218109baa001407c64b3001301a3020375400314c0103d87a8000899198008009bab30253022375400444b30010018a6103d87a8000899192cc004cdc8803000c56600266e3c0180062602e6604e604a00497ae08a60103d87a8000408d1330040043029003408c6eb8c08c004c098005024203e32330010010042259800800c5300103d87a8000899192cc004cdc8803000c56600266e3c0180062602c6604c604800497ae08a60103d87a80004089133004004302800340886eb8c088004c0940050230c080004dd6180f000c4cc008008c07c006294101920388a50405c603600314a3133002002301c001405880ca2941014180c180a9baa0108992cc004c03cc054dd5000c4cdc41bad3019301a009375a6032602c6ea80062941014180c180a9baa30183015375460306032603260326032603260326032602a6ea8035013452820268a50404d14a08098c058c04cdd5180b18099baa30013013375400464660020026eacc008c050dd51801180a1baa0032259800800c52f5c113233223322330020020012259800800c400e2646603a6e9ccc074dd48029980e980d0009980e980d800a5eb80cc00c00cc07c008c07400501b1bab3018003375c602a002660060066034004603000280b0c050c044dd50009180a980b000c5900f1bae301200232330010013758602660206ea8020896600200314c103d87a80008992cc004cdd7980a98091baa001007898021980a000a5eb82266006006602c0048080c05000501218069baa3010300d37540026e9520008b201698061baa00891192cc004c01800626464b300130160028024590131bae3014001301037540071598009804800c4c8c966002602c0050048b2026375c602800260206ea800e2c807100e18071baa002488966002600c00513259800980a800c4c966002601060226ea80062646464b30013019002899803180c0018992cc004c030006264b3001301b001899192cc004c03c006264b3001301e001899805980e800806c5901b180c9baa0028acc004c04800626464653001375a603e003375a603e007375a603e0049112cc004c08c012025164080301f001301e0013019375400516405c80b8c05cdd5000980d000c59018180b1baa0028acc004c03c0062b3001301637540050098b202e8b2028405060286ea80062c80b0c05c004c05c004c048dd5000c59010180a000c5901218081baa00b8acc004c02400a2b3001301037540170038b20228b201c4038300e002300e300f002300937540066e1d20008b200e180400098019baa0088a4d13656400401",
+      "hash": "ddff2d8b673ebb441dc0ea4b71d02824acbdf0eb60bd37f5ecb3fc76"
+    }
+  ],
+  "definitions": {
+    "Int": {
+      "dataType": "integer"
+    },
+    "Option<cardano/address/StakeCredential>": {
+      "title": "Option",
+      "anyOf": [
+        {
+          "title": "Some",
+          "description": "An optional value.",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/cardano~1address~1StakeCredential"
+            }
+          ]
+        },
+        {
+          "title": "None",
+          "description": "Nothing.",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    },
+    "aiken/crypto/ScriptHash": {
+      "title": "ScriptHash",
+      "dataType": "bytes"
+    },
+    "aiken/crypto/VerificationKeyHash": {
+      "title": "VerificationKeyHash",
+      "dataType": "bytes"
+    },
+    "cardano/address/Address": {
+      "title": "Address",
+      "description": "A Cardano `Address` typically holding one or two credential references.\n\n Note that legacy bootstrap addresses (a.k.a. 'Byron addresses') are\n completely excluded from Plutus contexts. Thus, from an on-chain\n perspective only exists addresses of type 00, 01, ..., 07 as detailed\n in [CIP-0019 :: Shelley Addresses](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0019/#shelley-addresses).",
+      "anyOf": [
+        {
+          "title": "Address",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "payment_credential",
+              "$ref": "#/definitions/cardano~1address~1PaymentCredential"
+            },
+            {
+              "title": "stake_credential",
+              "$ref": "#/definitions/Option<cardano~1address~1StakeCredential>"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/address/Credential": {
+      "title": "Credential",
+      "description": "A general structure for representing an on-chain `Credential`.\n\n Credentials are always one of two kinds: a direct public/private key\n pair, or a script (native or Plutus).",
+      "anyOf": [
+        {
+          "title": "VerificationKey",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            }
+          ]
+        },
+        {
+          "title": "Script",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1ScriptHash"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/address/PaymentCredential": {
+      "title": "PaymentCredential",
+      "description": "A general structure for representing an on-chain `Credential`.\n\n Credentials are always one of two kinds: a direct public/private key\n pair, or a script (native or Plutus).",
+      "anyOf": [
+        {
+          "title": "VerificationKey",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            }
+          ]
+        },
+        {
+          "title": "Script",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "$ref": "#/definitions/aiken~1crypto~1ScriptHash"
+            }
+          ]
+        }
+      ]
+    },
+    "cardano/address/StakeCredential": {
+      "title": "StakeCredential",
+      "description": "Represent a type of object that can be represented either inline (by hash)\n or via a reference (i.e. a pointer to an on-chain location).\n\n This is mainly use for capturing pointers to a stake credential\n registration certificate in the case of so-called pointer addresses.",
+      "anyOf": [
+        {
+          "title": "Inline",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "$ref": "#/definitions/cardano~1address~1Credential"
+            }
+          ]
+        },
+        {
+          "title": "Pointer",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": [
+            {
+              "title": "slot_number",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "transaction_index",
+              "$ref": "#/definitions/Int"
+            },
+            {
+              "title": "certificate_index",
+              "$ref": "#/definitions/Int"
+            }
+          ]
+        }
+      ]
+    },
+    "escrow/BountyDatum": {
+      "title": "BountyDatum",
+      "anyOf": [
+        {
+          "title": "BountyDatum",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "creator",
+              "description": "Payment key hash of the bounty creator.",
+              "$ref": "#/definitions/aiken~1crypto~1VerificationKeyHash"
+            },
+            {
+              "title": "deadline",
+              "description": "POSIX time in milliseconds after which the creator may refund.",
+              "$ref": "#/definitions/Int"
+            }
+          ]
+        }
+      ]
+    },
+    "escrow/BountyRedeemer": {
+      "title": "BountyRedeemer",
+      "anyOf": [
+        {
+          "title": "Award",
+          "dataType": "constructor",
+          "index": 0,
+          "fields": [
+            {
+              "title": "winner",
+              "$ref": "#/definitions/cardano~1address~1Address"
+            }
+          ]
+        },
+        {
+          "title": "Refund",
+          "dataType": "constructor",
+          "index": 1,
+          "fields": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 466.648625ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 466.891166ms
+86 regions
+#80 area 1 region 51 bits, searched to 52 COMPLETE 16.0s tests 667813 tabs 6342 sols 1 back 2 sharp 16 | (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCo.. | keep [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ ..
+0 exact alternatives kept
+1 regions tried, 1 complete, 49.84977575s

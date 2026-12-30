@@ -1,0 +1,119 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 1.129322s
+15 of 16 sharp cases agree with the base
+JOB|listData.h.tr@s1|orig 34|to 60|none|3.8s|sharp 16
+JOB|listData.h.tr@s1b|orig 20|to 48|least 45|0.6s|sharp 16
+SOL|listData.h.tr@s1b|45|204.1|66.6|9.00|(case v16 [(\ v255 v255 #headList) (constr 210)])
+JOB|listData.h.tr@s2b|orig 10|to 36|least 33|0.6s|sharp 17
+SOL|listData.h.tr@s2b|33|168.0|41.5|6.00|(case (constr 210) (\ v21 [(\ v255 #headList) (constr 211 v21)]))
+JOB|headList.u.tr@s1|orig 34|to 60|none|3.8s|sharp 17
+JOB|headList.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|headList.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|tailList.u.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|tailList.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|tailList.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|id.u.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|id.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|id.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|h.u.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|h.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|h.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|t.u.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|t.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|t.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|unit.u.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|unit.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|unit.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|snd.u.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|snd.u.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|snd.u.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|headList.o.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|headList.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|headList.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|tailList.o.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|tailList.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|tailList.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|id.o.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|id.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|id.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|h.o.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|h.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|h.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|t.o.tr@s1|orig 34|to 60|none|3.8s|sharp 17
+JOB|t.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|t.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|unit.o.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|unit.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|unit.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|snd.o.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|snd.o.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|snd.o.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|headList.uh.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|headList.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|headList.uh.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|tailList.uh.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|tailList.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|tailList.uh.tr@s2b|orig 10|to 36|none|0.1s|sharp 17
+JOB|id.uh.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|id.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|id.uh.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|h.uh.tr@s1|orig 34|to 60|none|4.1s|sharp 17
+JOB|h.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|h.uh.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|t.uh.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|t.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|t.uh.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|unit.uh.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|unit.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|unit.uh.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|snd.uh.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|snd.uh.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|snd.uh.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|headList.ho.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|headList.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|headList.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|tailList.ho.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|tailList.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|tailList.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|id.ho.tr@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|id.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|id.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|h.ho.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|h.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|h.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|t.ho.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|t.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|t.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|unit.ho.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|unit.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|unit.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|snd.ho.tr@s1|orig 34|to 60|none|4.0s|sharp 17
+JOB|snd.ho.tr@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|snd.ho.tr@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|branch@s1|orig 34|to 60|none|4.2s|sharp 17
+JOB|branch@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|branch@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|branch-self@s1|orig 34|to 60|none|4.2s|sharp 17
+JOB|branch-self@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|branch-self@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|list@s1|orig 34|to 60|none|3.9s|sharp 17
+JOB|list@s1b|orig 20|to 48|none|0.0s|sharp 17
+JOB|list@s2b|orig 10|to 36|none|0.0s|sharp 17
+JOB|miss-unit@s1|orig 34|to 36|least 34|0.6s|sharp 17
+SOL|miss-unit@s1|34|20.8|20.8|3.00|(case v16 [v2 (constr 210)])
+JOB|miss-unit@s1b|orig 20|to 8|least 0|0.6s|sharp 17
+SOL|miss-unit@s1b|0|-89.2|20.8|3.00|(constr 210)
+JOB|miss-unit@s2b|orig 10|to 12|least 10|0.6s|sharp 17
+SOL|miss-unit@s2b|10|20.8|20.8|3.00|(case (constr 210) (\ v21 (constr 211 v21)))
+JOB|empty-unit@s1|orig 34|to 36|least 34|0.6s|sharp 17
+SOL|empty-unit@s1|34|20.8|20.8|3.00|(case v16 [v2 (constr 210)])
+JOB|empty-unit@s1b|orig 20|to 8|least 0|0.6s|sharp 17
+SOL|empty-unit@s1b|0|-89.2|20.8|3.00|(constr 210)
+JOB|empty-unit@s2b|orig 10|to 12|least 10|0.5s|sharp 17
+SOL|empty-unit@s2b|10|20.8|20.8|3.00|(case (constr 210) (\ v21 (constr 211 v21)))
+JOB|knot-test@s1|orig 34|to 36|least 34|0.6s|sharp 17
+SOL|knot-test@s1|34|41.5|41.5|6.00|(case v16 [v2 (constr 210)])
+JOB|knot-test@s1b|orig 20|to 8|least 0|0.6s|sharp 17
+SOL|knot-test@s1b|0|-68.5|41.5|6.00|(constr 210)
+JOB|knot-test@s2b|orig 10|to 12|least 10|0.6s|sharp 17
+SOL|knot-test@s2b|10|51.0|51.0|7.17|(case (constr 210) (\ v21 (constr 211 v21)))
+END 220.051450875s

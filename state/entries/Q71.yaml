@@ -1,0 +1,59 @@
+id: Q71
+track: research
+title: 'R2 X12 trick-aware, shape-blind designer: fewest steps'
+status: refuted
+created: '2026-12-28T23:47:33+00:00'
+updated: '2026-12-29T00:28:03+00:00'
+hypothesis: Same, starting from run time instead of size
+prediction: an EXACT program at or under 10,900, or a new shape within 2% of 11,038
+confidence: 0.3
+impact: 0.06
+cost: 2.0
+mechanisms:
+- trick-aware-blind
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q71-x12.md
+  at: '2026-12-29T00:28:03+00:00'
+  session: cli
+  summary: 'Trick-aware, shape-blind design for fewest steps: best exact 11,258 (d5b, 1532 bits, 294.8
+    steps, 0 wrong on about 150,000 transactions; --full and judge not run) against 11,038. It converged
+    on the lineage''s own structure: chained openings, one search helper, own-input search, deferred range.'
+  closure_kind: cell
+  reopen_condition: One trick-aware designer starting from run time, about 40 minutes; its floor of 280
+    to 295 steps is an estimate for designs with three searches and four whole-value comparisons. Reopen
+    for a design with fewer comparisons or fewer searches
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - trick-aware-blind
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T23:48:24+00:00'
+  kind: queued->in-progress
+  who: x12
+  detail: trick-aware blind design, steps
+  snapshot: {}
+- at: '2026-12-29T00:28:03+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

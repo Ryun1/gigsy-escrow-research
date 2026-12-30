@@ -1,0 +1,3 @@
+candidates/r2-blind-b2/w2.hex: award 12646 refund 11367 224B mem 30664 cpu 14152852 | SAFE on 50789 [154.3s]
+candidates/r2-blind-b2/h1.hex: award 12755 refund 11499 227B mem 30161 cpu 14227742 | SAFE on 50789 [149.4s]
+Tue 29 Dec 2026 00:05:37 UTC

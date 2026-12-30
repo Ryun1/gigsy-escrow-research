@@ -1,0 +1,58 @@
+id: Q44
+track: research
+title: 'R2 X2 arithmetisation: fold checks into integers as zero-knowledge circuits do'
+status: refuted
+created: '2026-12-28T22:40:17+00:00'
+updated: '2026-12-28T23:48:14+00:00'
+hypothesis: Several tag and shape checks can be one integer, checked once
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.3
+impact: 0.04
+cost: 2.0
+mechanisms:
+- arithmetisation
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q44-x2.md
+  at: '2026-12-28T23:48:13+00:00'
+  session: cli
+  summary: 'Folding checks into one integer loses: summing the two tags costs 31 bits or more against
+    15 for a tag fed straight to a builtin. Best new file 11,132 (d1-fields, own 14,008-transaction grid
+    only, kit check never ran) against 11,124. It found the chooseList ending independently.'
+  closure_kind: cell
+  reopen_condition: Measured on the 11,253, 11,307, 11,153 and 11,124 bases, whose tag checks already
+    ride on the payment; reopen for a design that must pay separately for two or more tag checks
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - arithmetisation
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:17+00:00'
+  kind: queued->in-progress
+  who: x2
+  detail: arithmetisation experiment x2
+  snapshot: {}
+- at: '2026-12-28T23:48:14+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

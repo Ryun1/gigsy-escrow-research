@@ -1,0 +1,58 @@
+id: Q20
+track: research
+title: Searches threaded by continuation
+status: refuted
+created: '2026-12-28T17:54:31+00:00'
+updated: '2026-12-28T18:09:06+00:00'
+hypothesis: If each search calls the next one with what it found, results stay on the stack and the lets,
+  the selector flag and the final comparison plumbing disappear
+prediction: a candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.15
+impact: 0.04
+cost: 3.0
+mechanisms:
+- search-cps
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q20-n1-cps.md
+  at: '2026-12-28T18:09:05+00:00'
+  session: cli
+  summary: Fully threaded searches 13,918; best related safe form 13,163. Threading saves about 35 bits
+    and costs over 120; the credential comparison itself, 123 of the 172 flag bits, stays.
+  closure_kind: cell
+  reopen_condition: a threaded search whose continuation costs under about 40 bits in total and keeps
+    the exactly-one-field check
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - search-cps
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:45+00:00'
+  kind: queued->in-progress
+  who: n1-cps
+  detail: thread the searches by continuation
+  snapshot: {}
+- at: '2026-12-28T18:09:06+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

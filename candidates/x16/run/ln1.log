@@ -1,0 +1,7 @@
+base price 11022.1 bits 1466 steps 309.8 wrong None in 101.792µs
+the seed is wrong on 6 groups (6 let through); 90 sharp cases
+0 mutants, 0 exact, 0 cheaper; 90 sharp cases (6 allowed) in 560.013542ms
+the marked program without its marks is the base
+regions of [18, 43] bits, 61 in all; looking for 66 or less
+  region 1: 8795 fillings, 1 different for the later regions
+round 0: 6 fillings pass the sharp cases, 0 new exact, 1 new sharp cases, original not among them; per region (searches, fillings, cut short) [(1, 8795, 1), (1, 6, 0)]; cpu 30s, 55.236621667s

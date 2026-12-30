@@ -1,0 +1,21 @@
+; one helper H; the loop M is H's own continuation, everything after it is a chain of phases (constr 1 list predicate)
+[(\ H [H [H (\ ins t _ c2 _
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 
+ [(\ _ _ _ unit) [H (\ x xs s p (case [p x] [(case xs s) s p] (\ d [(case [#unListData d] s) s])))
+   [#headList i2]
+   [H (\ creator d2 _
+ (case [#dropList 6 t] [H [H (\ ext ltl _ _ _ r (case r (\ sigs r2
+  (case [#unConstrData red] (\ tg f (case f
+    (\ w rt [H (\ cred _ _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      (constr 1 sigs (\ s (case [#equalsData s creator] false (constr 1 ins 
+        [H (\ rf o _ (case [#equalsData rf ref] false
+          (case o [H (\ _ v _ _ (constr 1 [#headList [#tailList t]]
+             [#equalsData [#constrData at [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] ltl]]]]]))])))]))))
+        )))))
+      w])
+    (case tg error [H (\ start _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList d2]]] (constr 1 sigs [#equalsData creator]))) ext])))))))]]))]
+ ]])])))
+ )]])
+ (\ k d (case [#unConstrData d] (\ t f [(case f k) k])))]

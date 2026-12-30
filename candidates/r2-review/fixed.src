@@ -1,0 +1,20 @@
+(\ ctx (let (hd #headList)
+ (let (f0 (\ x (case [#unConstrData x] (\ _ hd)))
+       f1 (\ x [hd (case [#unConstrData x] (\ _ #tailList))]))
+ (case (case [#unConstrData ctx] #dropList) (\ tx rem
+ (case rem (\ red more
+ (case (case [#unConstrData tx] #dropList) (\ inputs ins1
+ (case [#dropList 6 ins1] (\ range rest
+ (case rest (\ sigs rest1
+ (case more (\ purpose _
+ (let (datum [f0 [f1 purpose]])
+ (let (isme [#equalsData [f0 datum]])
+ (case [isme [hd [#unListData sigs]]] error
+ (case [#tailList [#unMapData [hd rest1]]] error
+ (case [#dropList [#unIData red] [#unListData inputs]]
+  (\ own
+   (case [#unListData (case ins1 (\ _ hd))] (\ o _ _
+   (case [#equalsData [f1 [f1 own]] [f1 o]] error
+   (case [#equalsData [f0 purpose] [f0 own]] error
+   (case (case [#unConstrData [f0 [f0 o]]] (\ tag fields (case tag [isme [hd fields]]))) unit))))))
+  (case [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 range]]]] [#unIData [f1 datum]]] unit)))))))))))))))))))))

@@ -1,0 +1,3 @@
+; exact: as w3 without the helper
+(\ c (case [#tailList [#sndPair [#unConstrData c]]] (\ red h (case [#unConstrData [#headList h]] (\ p i (case p error
+  (case [#equalsData red [#headList [#sndPair [#unConstrData [#headList [#tailList i]]]]]] error unit)))))))

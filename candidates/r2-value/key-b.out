@@ -1,0 +1,11 @@
+== lov+funded: complete to 128 bits, 5594 classes, 18474 terms
+   91 bits  [f0 (case [funded [lov o]] datum o)]
+   91 bits  [f0 (case [funded [lov o]] purpose o)]
+   91 bits  (case [funded [lov o]] o [f0 o])
+   91 bits  (case [funded [lov o]] red [f0 o])
+== strip: complete to 128 bits, 3829 classes, 12004 terms
+   121 bits  [f0 (case [valueContains [unValueData [f1 o]] locked] datum o)]
+   121 bits  [f0 (case [valueContains [unValueData [f1 o]] locked] purpose o)]
+   121 bits  (case [valueContains [unValueData [f1 o]] locked] o [f0 o])
+   121 bits  (case [valueContains [unValueData [f1 o]] locked] red [f0 o])
+== whole lock value: complete to 128 bits, 4492 classes, 14570 terms

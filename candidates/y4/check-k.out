@@ -1,0 +1,33 @@
+candidates/y4/k1-nulllist.src: award 11213 193B 1520 bits (8 spare) steps 295 exec 2721 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [132s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y4/h2.src: award 11214 188B 1480 bits (8 spare) steps 326 exec 2942 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [132s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y4/UNSAFE-k2-serialise.src: award 11169 192B 1516 bits (4 spare) steps 295 exec 2721 | NOT EXACT | quick 44 diffs of 19216 (1784 allowed) [132s]
+   15 x UNSAFE: allows what the reference refuses   [impossible 7, datum 4, times 3, wild 1]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr1[POSTER]
+         redeemer Constr1[]
+      input 0: #0101..(32 bytes)/0 from <address: poster> 77 ADA
+      input 1: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      no outputs
+      signed by [POSTER], valid from deadline until forever
+   29 x refuses what the reference allows   [times 25, wild 2, impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, -1606938044258990275541962092341162602522202993782792835301376]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      no outputs
+      signed by [POSTER], valid from deadline+1ms until deadline+1ms

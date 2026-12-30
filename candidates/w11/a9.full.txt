@@ -1,0 +1,9 @@
+candidates/w11/a9.src: award 11194 188B 1484 bits (4 spare) steps 323 exec 2922 | EXACT on everything the chain can produce | full 8 diffs of 440544 (42658 allowed) [464s]
+   8 x refuses what the reference allows   [impossible 8]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0101..(32 bytes)/0 from <address: poster> 77 ADA
+      input 1: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      no outputs
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)

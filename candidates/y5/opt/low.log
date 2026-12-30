@@ -1,0 +1,56 @@
+190866 groups
+seed Some(11350.046078566667) bits 1562 quick true
+seed Some(11971.511305866667) bits 1693 quick true
+seed Some(12080.073805166667) bits 1703 quick true
+seed Some(12125.819149833333) bits 1708 quick true
+seed Some(12351.566670833334) bits 1743 quick true
+   AWARD 12235.82 bits 1708 seed 3
+   AWARD 12173.57 bits 1703 seed 2
+   AWARD 12076.01 bits 1693 seed 1
+   AWARD 11471.05 bits 1562 seed 0
+30s n 738 learn 340 acc 41 evals 5264 kinds [[37, 13], [101, 22], [47, 6]] cur [11350, 11977, 12080, 12125, 12351] best [11350, 11972, 12080, 12126, 12352]
+64s seed 3 12125.8 -> 12121.2 bits 1707 award 12236.7 kind 1
+68s seed 1 11971.5 -> 11911.4 bits 1686 award 12010.4 kind 2
+80s seed 3 12125.8 -> 12110.2 bits 1705 award 12236.7 kind 1
+91s seed 1 11971.5 -> 11878.4 bits 1680 award 12010.4 kind 2
+91s n 3080 learn 1463 acc 131 evals 19068 kinds [[165, 53], [423, 63], [171, 15]] cur [11387, 11878, 12183, 12110, 12351] best [11350, 11878, 12080, 12110, 12352]
+123s seed 2 12080.1 -> 12064.8 bits 1701 award 12169.3 kind 1
+136s seed 2 12080.1 -> 12046.7 bits 1701 award 12151.2 kind 0
+140s seed 2 12080.1 -> 12024.7 bits 1697 award 12151.2 kind 1
+150s n 8593 learn 4001 acc 360 evals 46494 kinds [[465, 154], [1025, 153], [416, 53]] cur [11387, 11945, 12024, 12191, 12444] best [11350, 11878, 12025, 12110, 12352]
+166s seed 2 12080.1 -> 11987.0 bits 1690 award 12108.0 kind 1
+210s n 17032 learn 7803 acc 685 evals 81578 kinds [[926, 296], [1884, 276], [707, 113]] cur [11387, 12064, 12246, 12147, 12416] best [11350, 11878, 11987, 12110, 12352]
+224s seed 3 12125.8 -> 12097.9 bits 1707 award 12213.4 kind 0
+229s seed 4 12351.6 -> 12350.9 bits 1739 award 12466.4 kind 0
+233s seed 3 12125.8 -> 12092.4 bits 1706 award 12213.4 kind 0
+240s seed 3 12125.8 -> 12060.2 bits 1700 award 12170.2 kind 1
+244s seed 3 12125.8 -> 12054.7 bits 1699 award 12170.2 kind 1
+248s seed 3 12125.8 -> 12011.7 bits 1691 award 12127.2 kind 0
+257s seed 4 12351.6 -> 12347.1 bits 1734 award 12446.1 kind 1
+260s seed 4 12351.6 -> 12282.1 bits 1731 award 12397.6 kind 1
+270s n 22287 learn 10169 acc 891 evals 101875 kinds [[1182, 384], [2343, 359], [878, 148]] cur [11457, 11921, 12291, 12011, 12347] best [11350, 11878, 11987, 12012, 12282]
+296s seed 4 12351.6 -> 12276.6 bits 1730 award 12397.6 kind 1
+303s seed 4 12351.6 -> 12258.5 bits 1730 award 12379.5 kind 1
+330s n 27881 learn 12677 acc 1119 evals 125566 kinds [[1460, 480], [2903, 459], [1093, 180]] cur [11457, 11914, 12264, 12081, 12258] best [11350, 11878, 11987, 12012, 12258]
+390s n 31368 learn 14248 acc 1261 evals 144506 kinds [[1643, 543], [3252, 513], [1213, 205]] cur [11350, 11883, 12436, 12075, 12319] best [11350, 11878, 11987, 12012, 12258]
+450s n 36319 learn 16506 acc 1482 evals 175912 kinds [[1905, 625], [3777, 614], [1399, 243]] cur [11350, 11927, 12317, 12081, 12460] best [11350, 11878, 11987, 12012, 12258]
+seed 0: 11350.0 -> 11350.0
+    8 uses, 79 bits: (\ k1 x2 (case [#unConstrData x2] (\ u3 fs4 (case fs4 k1))))
+    4 uses, 36 bits: [open1 (\ a2 u3 a2)]
+    3 uses, 186 bits: (\ test1 raw2 [(\ p3 [(case [#unListData raw2] p3) p3]) (\ h4 t5 s6 (case [test1 h4] [(case t5 s6) s6] (\ x7 x7)))])
+    2 uses, 109 bits: (\ h1 t2 s3 (case [test4 h1] [(case t2 s3) s3] (\ x5 x5)))
+seed 1: 11971.5 -> 11878.4
+    8 uses, 61 bits: (\ p1 u2 (case [#unConstrData p1] (\ u3 f4 f4)))
+    3 uses, 243 bits: (\ p1 p2 (case [#dropList p1 tf3] (\ a4 b5 (case [#unListData a4] [(\ g6 [g6 g6]) (\ p7 x8 t9 (case [p2 x8] (case t9 [p7 p7]) b5))]))))
+    0 uses, 518 bits: [g1 ct2 (\ x3 (case [#unConstrData x3] (\ u4 f5 (case f5 (\ r6 o7 (case [#equalsData own8 r6] false [(\ u9 #tailList) [g1 2 [#equalsData [#constrData tag10 [#mkCons w11 [#mkCons (case (case o7 g12) (\ h13 #headList)) [#unListData (data 82d87980d87a80)]]]]]] [#unMapData reds14]]))))))]
+    0 uses, 296 bits: [g1 2 [#equalsData [#constrData tag2 [#mkCons w3 [#mkCons (case (case o4 g5) (\ h6 #headList)) [#unListData (data 82d87980d87a80)]]]]]]
+    2 uses, 105 bits: (\ p1 x2 t3 (case [p4 x2] (case t3 [p1 p1]) b5))
+seed 2: 12080.1 -> 11987.0
+    3 uses, 180 bits: (\ p1 p2 (case [#unListData p2] [(\ s3 [s3 s3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) unit))]))
+    2 uses, 103 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) unit))
+seed 3: 12125.8 -> 12011.7
+    7 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ open3 open4 (case open4 p1))))
+    2 uses, 142 bits: (\ p1 [g2 (\ open3 open4 open5 (case [#equalsData open3 p1] [(case open4 open5) open5] (\ skip6 unit)))])
+seed 4: 12351.6 -> 12258.5
+    9 uses, 73 bits: (\ p1 (case [#unConstrData [g2 p1]] (\ open3 open4 open4)))
+    2 uses, 153 bits: (\ open1 open2 (case [#unListData open2] (\ open3 open4 (case [p5 open3] [open1 open1 [#listData open4]] unit))))

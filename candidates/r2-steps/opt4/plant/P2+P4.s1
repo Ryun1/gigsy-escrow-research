@@ -1,0 +1,7 @@
+11135.7 1542 11234.7 seed 0 pos 1 ee6c0b0cdee1744e | (\ search1 [(\ open2 [open2 [open2 (\ ins3 txr4 cr5 (case cr5 (\ red6 more7 (case more7 [o => (\ search1 [(\ open2 [open2 [open2 (\ ins3 txr4 cr5 (case cr5 (\ red6 more7 (case more7 [o
+11135.7 1542 11234.7 seed 0 pos 57 e629035e2e27b0ea | (\ tag1 fields2 (case tag1 (case fields2 (\ w3 (case [#equalsData (case [#unConstrData (ca => (\ fields1 tag2 (case tag2 (case fields1 (\ w3 (case [#equalsData (case [#unConstrData (ca
+10983.0 1518 11082.0 seed 0 pos 78 fdc10ed462c7415a | [(\ z1 z1) [search2 [#equalsData [#constrData kt3 [#mkCons w4 [#mkCons [open5 (\ u6 #headL => [search1 [#equalsData [#constrData kt2 [#mkCons w3 [#mkCons [open4 (\ u5 #headList) [searc
+11135.7 1542 11234.7 seed 0 pos 109 9e80180610c4b1da | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] tag3 (constr 1 res4))
+11135.7 1542 11234.7 seed 0 pos 109 c5b2684bc1d4ddac | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] kt3 (constr 1 res4))
+11135.7 1542 11234.7 seed 0 pos 115 57cd438c97648e7a | false => (constr 0)
+11097.2 1535 11190.7 seed 0 pos 148 fb831debc6bf373d | (case dl1 (\ a2 u3 a2)) => [#headList dl1]

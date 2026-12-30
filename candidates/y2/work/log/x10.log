@@ -1,0 +1,7 @@
+427470 groups, 41846 allowed, labelled in 2.2ms
+0:154 1:88 2:105 3:93 4:92 5:93 6:106 7:84 8:79 9:71 10:94 11:86 12:98 13:142 14:125 15:81 16:88 17:88 18:82 19:113 20:77 21:119 22:79 23:101 24:69 25:102 26:86 27:80 28:83 29:80 30:84 31:69 32:74 33:76 34:102 35:94 36:73 37:100 38:81 39:107 40:87 41:93 42:104 43:71 44:89 45:94 46:65 47:82 48:83 49:80 50:62 51:78 52:81 53:58 54:85 55:108 56:92 2 recipients, 57 donors, 5110 subterms, 947ms
+gen 0 r0 10925.6: 741 exact splices, best 10925.6, tried 539003 [561s]
+   helper swaps: 9 foreign helpers, 6 exact within 350, lowest smooth 11000 (base bits 1506) [566s]
+   pairs 7102 exact 3991, triples 6471 exact 3737, best so far 10925.6 [1088s]
+gen 0 r1 10958.6: 831 exact splices, best 10925.6, tried 1140568 [1466s]
+   helper swaps: 9 foreign helpers, 6 exact within 350, lowest smooth 11057 (base bits 1472) [1471s]

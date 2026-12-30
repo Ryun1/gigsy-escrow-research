@@ -1,0 +1,6 @@
+Xr1-w.log|./refill20 cases/q7.txt r1.tok --sharp cases/r1.sharp --repair 1503 --pre 10 --slack 9 --cap 100000 --deep 18 --lo 48 --hi 72 --secs 200 --total 380 --tag r1xw
+Xr1-kk.log|./refill20 cases/q7.txt r1.tok --sharp cases/r1.sharp --repair 1503 --pre 10 --slack 9 --cap 100000 --deep 18 --kept 2 --lo 34 --hi 44 --secs 90 --total 490 --tag r1xkk
+Xr1-k.log|./refill20 cases/q7.txt r1.tok --sharp cases/r1.sharp --repair 1503 --pre 10 --slack 9 --cap 100000 --deep 18 --kept 1 --lo 40 --hi 50 --secs 100 --total 480 --tag r1xk
+Xr2-w.log|./refill20 cases/q7.txt r2.tok --sharp cases/r2.sharp --repair 1503 --pre 9 --slack 9 --cap 100000 --deep 18 --lo 48 --hi 72 --secs 200 --total 380 --tag r2xw
+Xr2-kk.log|./refill20 cases/q7.txt r2.tok --sharp cases/r2.sharp --repair 1503 --pre 9 --slack 9 --cap 100000 --deep 18 --kept 2 --lo 34 --hi 44 --secs 90 --total 490 --tag r2xkk
+Xr2-k.log|./refill20 cases/q7.txt r2.tok --sharp cases/r2.sharp --repair 1503 --pre 9 --slack 9 --cap 100000 --deep 18 --kept 1 --lo 40 --hi 50 --secs 100 --total 480 --tag r2xk

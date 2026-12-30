@@ -1,0 +1,32 @@
+3501 terms tried, 251 work
+score  def  total bits  first step  each step  use order  self order  hit gets | term
+   2660  186  254     316   151  DP    SDL   id   | (\ v0 (\ v1 (case [#unListData v0] [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v1 v3] (case v4 [v2 v2]) (\ z z)))))])))
+   2660  186  254     316   151  PD    SDL   id   | (\ v0 (\ v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v0 v3] (case v4 [v2 v2]) (\ z z)))))])))
+   2814  206  274     316   172  DP    SDL   id   | (\ v0 (\ v1 (case [#unListData v0] [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v1 v3] (case v4 (\ v5 [[v2 v2] v5])) (\ z z)))))])))
+   2814  206  274     316   172  PD    SDL   id   | (\ v0 (\ v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v0 v3] (case v4 (\ v5 [[v2 v2] v5])) (\ z z)))))])))
+   2825  171  284     316   151  LP    SDL   id   | (\ v0 (\ v1 (case v0 [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v1 v3] (case v4 [v2 v2]) (\ z z)))))])))
+   2825  171  284     316   151  PL    SDL   id   | (\ v0 (\ v1 (case v1 [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v0 v3] (case v4 [v2 v2]) (\ z z)))))])))
+   2833  206  274     336   151  DP    SDL   id   | (\ v0 (\ v1 (case [#unListData v0] (\ v2 [(\ v3 [[v3 v3] v2]) (\ v3 (\ v4 (\ v5 (case [v1 v4] (case v5 [v3 v3]) (\ z z)))))]))))
+   2833  206  274     336   151  PD    SDL   id   | (\ v0 (\ v1 (case [#unListData v1] (\ v2 [(\ v3 [[v3 v3] v2]) (\ v3 (\ v4 (\ v5 (case [v0 v4] (case v5 [v3 v3]) (\ z z)))))]))))
+   2858  169  282     316   172  PL    SL    id   | (\ v0 [(\ v1 [v1 v1]) (\ v1 (\ v2 (case v2 (\ v3 (\ v4 (case [v0 v3] [[v1 v1] v4] (\ z z)))))))])
+   2872  168  281     316   179  PL    SL    id   | (\ v0 [(\ v1 [v1 v1]) (\ v1 (\ v2 (case [v0 [#headList v2]] (case v2 (\ v3 [v1 v1])) (\ z z))))])
+   2964  222  290     336   172  DP    PSDL  id   | (\ v0 (\ v1 (case [#unListData v0] [(\ v2 [[v2 v1] v2]) (\ v2 (\ v3 (\ v4 (\ v5 (case [v1 v4] (case v5 [[v3 v1] v3]) (\ z z))))))])))
+   2964  222  290     336   172  DP    SPDL  id   | (\ v0 (\ v1 (case [#unListData v0] [(\ v2 [[v2 v2] v1]) (\ v2 (\ v3 (\ v4 (\ v5 (case [v1 v4] (case v5 [[v2 v2] v1]) (\ z z))))))])))
+   2964  222  290     336   172  PD    PSDL  id   | (\ v0 (\ v1 (case [#unListData v1] [(\ v2 [[v2 v0] v2]) (\ v2 (\ v3 (\ v4 (\ v5 (case [v0 v4] (case v5 [[v3 v0] v3]) (\ z z))))))])))
+   2964  222  290     336   172  PD    SPDL  id   | (\ v0 (\ v1 (case [#unListData v1] [(\ v2 [[v2 v2] v0]) (\ v2 (\ v3 (\ v4 (\ v5 (case [v0 v4] (case v5 [[v2 v2] v0]) (\ z z))))))])))
+   2979  191  304     316   172  LP    SDL   id   | (\ v0 (\ v1 (case v0 [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v1 v3] (case v4 (\ v5 [[v2 v2] v5])) (\ z z)))))])))
+   2979  191  304     316   172  PL    SDL   id   | (\ v0 (\ v1 (case v1 [(\ v2 [v2 v2]) (\ v2 (\ v3 (\ v4 (case [v0 v3] (case v4 (\ v5 [[v2 v2] v5])) (\ z z)))))])))
+   2986  226  294     336   172  DP    DSL   id   | (\ v0 (\ v1 (case [#unListData v0] (\ v2 [(\ v3 [[v3 v2] v3]) (\ v3 (\ v4 (\ v5 (case [v1 v3] (case v5 (\ v6 [[v4 v6] v4])) (\ z z)))))]))))
+   2986  226  294     336   172  PD    DSL   id   | (\ v0 (\ v1 (case [#unListData v1] (\ v2 [(\ v3 [[v3 v2] v3]) (\ v3 (\ v4 (\ v5 (case [v0 v3] (case v5 (\ v6 [[v4 v6] v4])) (\ z z)))))]))))
+   2989  181  294     316   201  PL    SL    id   | (\ v0 [(\ v1 [v1 v1]) (\ v1 (\ v2 (case [v0 [#headList v2]] [[v1 v1] [#tailList v2]] (\ z z))))])
+   2990  185  298     316   192  LP    SLP   id   | [(\ v0 [v0 v0]) (\ v0 (\ v1 (\ v2 (case v1 (\ v3 (\ v4 (case [v2 v3] [[[v0 v0] v4] v2] (\ z z))))))))]
+   2990  185  298     316   192  PL    SPL   id   | [(\ v0 [v0 v0]) (\ v0 (\ v1 (\ v2 (case v2 (\ v3 (\ v4 (case [v1 v3] [[[v0 v0] v1] v4] (\ z z))))))))]
+   2998  191  304     336   151  LP    SDL   id   | (\ v0 (\ v1 (case v0 (\ v2 [(\ v3 [[v3 v3] v2]) (\ v3 (\ v4 (\ v5 (case [v1 v4] (case v5 [v3 v3]) (\ z z)))))]))))
+   2998  191  304     336   151  PL    SDL   id   | (\ v0 (\ v1 (case v1 (\ v2 [(\ v3 [[v3 v3] v2]) (\ v3 (\ v4 (\ v5 (case [v0 v4] (case v5 [v3 v3]) (\ z z)))))]))))
+   3003  184  297     316   200  PL    SPL   id   | [(\ v0 [v0 v0]) (\ v0 (\ v1 (\ v2 (case [v1 [#headList v2]] (case v2 (\ v3 [[v0 v0] v1])) (\ z z)))))]
+   3030  189  302     336   172  LP    LS    id   | (\ v0 (\ v1 [(\ v2 [[v2 v0] v2]) (\ v2 (\ v3 (case v2 (\ v4 (\ v5 (case [v1 v4] [[v3 v5] v3] (\ z z)))))))]))
+   3030  189  302     336   172  LP    SL    id   | (\ v0 (\ v1 [(\ v2 [[v2 v2] v0]) (\ v2 (\ v3 (case v3 (\ v4 (\ v5 (case [v1 v4] [[v2 v2] v5] (\ z z)))))))]))
+   3030  189  302     336   172  PL    LS    id   | (\ v0 (\ v1 [(\ v2 [[v2 v1] v2]) (\ v2 (\ v3 (case v2 (\ v4 (\ v5 (case [v0 v4] [[v3 v5] v3] (\ z z)))))))]))
+   3044  188  301     337   179  LP    SL    id   | (\ v0 (\ v1 [(\ v2 [[v2 v2] v0]) (\ v2 (\ v3 (case [v1 [#headList v3]] (case v3 (\ v4 [v2 v2])) (\ z z))))]))
+   3118  242  310     336   192  DP    PSDL  id   | (\ v0 (\ v1 (case [#unListData v0] [(\ v2 [[v2 v1] v2]) (\ v2 (\ v3 (\ v4 (\ v5 (case [v1 v4] (case v5 (\ v6 [[[v3 v1] v3] v6])) (\ z z))))))])))
+   3118  242  310     336   192  DP    SPDL  id   | (\ v0 (\ v1 (case [#unListData v0] [(\ v2 [[v2 v2] v1]) (\ v2 (\ v3 (\ v4 (\ v5 (case [v1 v4] (case v5 (\ v6 [[[v2 v2] v1] v6])) (\ z z))))))])))

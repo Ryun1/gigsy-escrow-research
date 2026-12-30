@@ -1,0 +1,24 @@
+; d6 with its checks reordered so the Data constant needs only one bit of filler: every check is still run, in another order
+(\ ctx
+(let (H #headList
+      L (\ l (case [#unConstrData [H l]] (\ _ fs fs)))
+      S (\ p [(\ g [g g]) (\ g l (case [#unListData l] (\ h t (case [p h] [g g [#listData t]] unit))))]))
+(case [#unConstrData ctx] (\ _ x
+(case [#tailList x] (\ red i
+(case [L i] (\ ref jd
+(case [L [L jd]] (\ creator dl
+(case [L x] (\ ins a
+(case [#dropList 7 a] (\ sigs c
+(case (case [#unConstrData red] (\ t fs
+  (case fs
+    (\ w rest
+      (case [#unConstrData [H [L fs]]] (\ ct ks
+      (case ct
+      [S (\ i (case [#unConstrData i] (\ _ f (case f (\ r o (case [#equalsData ref r] false
+         (case [S [#equalsData [#constrData t [#mkCons w [#mkCons [H [#tailList [L o]]]
+            [#unListData (data 82d87980d87a80)]]]]]
+          (case [#tailList [#unMapData [H c]]] error [H [#tailList a]])] true))))))) (case rest error (case [#equalsData creator [H ks]] ins))]))))
+    (case t error
+      [#lessThanEqualsInteger [#unIData [H [L [L [L [#dropList 6 a]]]]]] [#unIData [H dl]]]))))
+  [S [#equalsData creator] sigs])
+))))))))))))))

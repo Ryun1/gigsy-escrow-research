@@ -1,0 +1,14 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 755.784792ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 756.526ms
+before the constant: up to 1 more raw bits cost nothing, up to 9 cost 8, up to 17 cost 16
+8 regions
+#0 area 1 region 16 bits, searched to 16 COMPLETE 0.0s tests 69 tabs 4 sols 1 back 2 sharp 16 | (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList)) | keep (case [v1 v4] (case v5 [v3 v3]) #headList)
+#1 area 1 region 22 bits, searched to 22 COMPLETE 0.0s tests 154 tabs 1 sols 2 back 2 sharp 16 | (case v5 [v3 v3]) | keep [v3 v3]
+#2 area 1 region 37 bits, searched to 37 COMPLETE 0.0s tests 13124 tabs 4 sols 1 back 2 sharp 16 | (case [#unListData v2] [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))]) | keep [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))]
+#3 area 1 region 40 bits, searched to 40 COMPLETE 0.1s tests 45080 tabs 22 sols 774 back 2 sharp 16 | [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))] | keep (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))
+#4 area 1 region 41 bits, searched to 41 COMPLETE 0.0s tests 46974 tabs 14 sols 1 back 2 sharp 16 | (\ v2 (case [#unListData v2] [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))])) | keep [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))]
+#5 area 1 region 44 bits, searched to 44 COMPLETE 0.4s tests 87260 tabs 106 sols 1 back 2 sharp 16 | [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))] | keep (\ v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))
+#6 area 1 region 45 bits, searched to 45 COMPLETE 0.2s tests 23443 tabs 53 sols 0 back 0 sharp 16 | (\ v1 v2 (case [#unListData v2] [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))])) | keep [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))]
+#7 area 1 region 48 bits, searched to 48 COMPLETE 8.7s tests 638907 tabs 446 sols 1 back 2 sharp 16 | [(\ v3 [v3 v3]) (\ v3 v4 v5 (case [v1 v4] (case v5 [v3 v3]) #headList))] | keep (\ v5 (case [v1 v4] (case v5 [v3 v3]) #headList))
+0 exact alternatives kept
+8 regions tried, 8 complete, 11.618342667s

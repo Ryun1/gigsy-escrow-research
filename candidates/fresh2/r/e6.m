@@ -1,0 +1,12 @@
+@MAIN = (let (U @U L @L) [U [U (\ ins a y @Y)]])
+@U = (\ k d (case [#unConstrData d] (\ _ f (case f k))))
+@L = (\ p d k (case [#unListData d] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) k))]))
+@Y = (case y (\ red p (case p [U (\ ref ds (case ds [U [U (\ creator dl @T)]]))])))
+@T = (case [#dropList 6 a] (\ range z (case (case z [L [#equalsData creator]]) (\ rdm _ @TAG))))
+@TAG = (case [#unConstrData red] (\ tag fs (case (case tag @A @R) error (\ _ _ _ unit))))
+@A = (case fs [U (\ cred _ @CRED)])
+@CRED = (case [#unConstrData cred] (\ ct h (case [#equalsData [#headList h] creator] @INS)))
+@INS = [L [U (\ r o (case [#equalsData ref r] false @OUT))] ins]
+@OUT = (case o [U (\ _ vs _ (case [#unMapData rdm] (\ _ [L [#equalsData @PAY] [#headList [#tailList a]]])))])
+@PAY = [#constrData ct [#mkCons [#headList fs] [#mkCons [#headList vs] [#unListData (data 82d87980d87a80)]]]]
+@R = [U [U [U (\ st _ _ _ (case [#lessThanEqualsInteger [#unIData st] [#unIData [#headList dl]]] fs))]] range]

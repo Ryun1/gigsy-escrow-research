@@ -1,0 +1,8 @@
+depth 1: 26 new, best +0.0 ('abstract [find_2 (\\x_22 x_22)]',) 1s
+depth 2: 151 new, best +0.0 ('abstract [find_2 (\\x_22 x_22)]', 'inline g_132') 16s
+depth 3: 342 new, best +0.0 ('abstract [find_2 (\\x_22 x_22)]', 'swap-eq', 'swap-eq') 33s
+depth 4: 455 new, best +0.0 ('inline datum_17', 'abstract [f0_1 [f1_4 purpose_9]]', 'abstract [find_2 (\\x_22 x_22)]', 'swap-eq') 45s
++0.0 bits 1766 rt 3506 award 13318 :: 
++0.0 bits 1766 rt 3506 award 13318 :: abstract [find_2 (\x_22 x_22)]
++0.0 bits 1766 rt 3506 award 13318 :: swap-params find_2
++0.0 bits 1766 rt 3506 award 13318 :: swap-eq

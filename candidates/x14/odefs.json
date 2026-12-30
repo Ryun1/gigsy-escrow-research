@@ -1,0 +1,1606 @@
+{
+"ht": [
+"(\\ k x (case [#unConstrData x] (\\ _ fs (case fs k))))",
+79
+],
+"ht-nest": [
+"(\\ k x (case (case [#unConstrData x] (\\ _ f f)) k))",
+79
+],
+"t-ht": [
+"(\\ k x (case [#unConstrData x] (\\ t fs (case fs [k t]))))",
+95
+],
+"ht-t": [
+"(\\ k x (case [#unConstrData x] (\\ t fs [(case fs k) t])))",
+95
+],
+"t-f": [
+"(\\ k x (case [#unConstrData x] k))",
+53
+],
+"f-t": [
+"(\\ k x (case [#unConstrData x] (\\ t f [k f t])))",
+93
+],
+"f": [
+"(\\ k x (case [#unConstrData x] (\\ _ f [k f])))",
+77
+],
+"fval": [
+"(\\ x (case [#unConstrData x] (\\ _ f f)))",
+57
+],
+"drop": [
+"(\\ x (case [#unConstrData x] #dropList))",
+52
+],
+"drop-k": [
+"(\\ k x (case (case [#unConstrData x] #dropList) k))",
+74
+],
+"h": [
+"(\\ k x (case [#unConstrData x] (\\ _ f [k [#headList f]])))",
+96
+],
+"th": [
+"(\\ k x (case [#unConstrData x] (\\ t f [k t [#headList f]])))",
+112
+],
+"hval": [
+"(\\ x (case [#unConstrData x] (\\ _ #headList)))",
+56
+],
+"tl": [
+"(\\ x (case [#unConstrData x] (\\ _ #tailList)))",
+56
+],
+"tl-h": [
+"(\\ k x (case [#unConstrData x] (\\ _ fs (case fs (\\ h tl [k tl h])))))",
+119
+],
+"kl-ht": [
+"(\\ x k (case [#unConstrData x] (\\ _ fs (case fs k))))",
+79
+],
+"kl-tht": [
+"(\\ x k (case [#unConstrData x] (\\ t fs (case fs [k t]))))",
+95
+],
+"kl-tf": [
+"(\\ x k (case [#unConstrData x] k))",
+53
+],
+"kl-f": [
+"(\\ x k (case [#unConstrData x] (\\ _ f [k f])))",
+77
+],
+"t0-ht": [
+"(\\ k x (case [#unConstrData x] (\\ t fs (case t (case fs k)))))",
+97
+],
+"t0-f": [
+"(\\ k x (case [#unConstrData x] (\\ t f (case t [k f]))))",
+95
+],
+"t0-fval": [
+"(\\ x (case [#unConstrData x] (\\ t f (case t f))))",
+75
+],
+"tag-ab": [
+"(\\ a b x (case [#unConstrData x] (\\ t fs (case t (case fs a) (case fs b)))))",
+132
+],
+"tag-ab-f": [
+"(\\ a b x (case [#unConstrData x] (\\ t fs (case t [a fs] [b fs]))))",
+128
+],
+"tag-a-ht": [
+"(\\ a b x (case [#unConstrData x] (\\ t fs (case t (case fs a) b))))",
+114
+],
+"tag-ab0": [
+"(\\ a b x (case [#unConstrData x] (\\ t fs (case t a b))))",
+96
+],
+"tag-fs2": [
+"(\\ a b x (case [#unConstrData x] (\\ _ fs (case fs a b))))",
+96
+],
+"ab-t": [
+"(\\ a b x (case [#unConstrData x] (\\ t fs [(case fs a b) t])))",
+112
+],
+"dbl": [
+"(\\ k [open [open k]])",
+48
+],
+"dbl-x": [
+"(\\ k x [open [open k] x])",
+68
+],
+"tri": [
+"(\\ k [open [open [open k]]])",
+64
+],
+"dblown": [
+"(\\ k x (case [#unConstrData x] (\\ _ fs (case fs [open k]))))",
+95
+],
+"snd": [
+"[open (\\ _ #headList)]",
+35
+],
+"fst": [
+"[open (\\ h _ h)]",
+36
+],
+"sec": [
+"(\\ _ #headList)",
+19
+],
+"sndl": [
+"(\\ l (case l (\\ _ #headList)))",
+41
+],
+"flip": [
+"(\\ k l (case l k))",
+38
+],
+"c-open": [
+"(\\ k l (case l [open k]))",
+54
+],
+"c-dbl": [
+"(\\ k l (case l [open [open k]]))",
+70
+],
+"open-self": [
+"(\\ k x (case x [open k]))",
+54
+],
+"skip1": [
+"(\\ k [open (\\ _ k)])",
+36
+],
+"only": [
+"(\\ k [open (\\ h _ [k h])])",
+56
+],
+"drop1": [
+"(\\ k [open (\\ h _ k)])",
+40
+],
+"case-raw": [
+"(\\ k r (case [#unListData r] k))",
+53
+],
+"unw": [
+"(\\ f k x (case [f x] k))",
+58
+],
+"w0": [
+"(\\ q2 (\\ q3 (\\ q4 (case [#unConstrData q4] (\\ q5 (\\ q6 (case q6 q3)))))))",
+83
+],
+"w1": [
+"(\\ q2 (\\ q3 (case [#unConstrData q2] (\\ q4 (\\ q5 (case q5 q3))))))",
+79
+],
+"w2": [
+"[#headList (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))))]",
+98
+],
+"w3": [
+"[#tailList (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))))]",
+98
+],
+"w4": [
+"[#unListData (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))))]",
+94
+],
+"w5": [
+"[#listData (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))))]",
+94
+],
+"w6": [
+"[#unConstrData (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))))]",
+94
+],
+"w7": [
+"(case (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))) #headList)",
+100
+],
+"w8": [
+"(constr 0 (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w9": [
+"(constr 1 (\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w10": [
+"(\\ q2 (\\ q3 (\\ q4 (case [#unConstrData q4] (\\ q5 (\\ q6 (case q6 q2)))))))",
+83
+],
+"w11": [
+"(\\ q2 [(\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))) q2])",
+95
+],
+"w12": [
+"(\\ q2 [q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))])",
+95
+],
+"w13": [
+"(\\ q2 [#headList (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))])",
+98
+],
+"w14": [
+"(\\ q2 [#tailList (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))])",
+98
+],
+"w15": [
+"(\\ q2 [#unListData (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))])",
+94
+],
+"w16": [
+"(\\ q2 [#listData (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))])",
+94
+],
+"w17": [
+"(\\ q2 [#unConstrData (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))])",
+94
+],
+"w18": [
+"(\\ q2 (case (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))) q2))",
+97
+],
+"w19": [
+"(\\ q2 (case q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w20": [
+"(\\ q2 (case (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))) #headList))",
+100
+],
+"w21": [
+"(\\ q2 (constr 0 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w22": [
+"(\\ q2 (constr 1 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w23": [
+"(\\ q2 (\\ q3 (\\ q4 (case [#unConstrData q3] (\\ q5 (\\ q6 (case q6 q2)))))))",
+83
+],
+"w24": [
+"(\\ q2 (\\ q3 [(case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))) q3]))",
+95
+],
+"w25": [
+"(\\ q2 (\\ q3 [(case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))) q2]))",
+95
+],
+"w26": [
+"(\\ q2 (\\ q3 [q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+95
+],
+"w27": [
+"(\\ q2 (\\ q3 [q2 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+95
+],
+"w28": [
+"(\\ q2 (\\ q3 [#headList (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+98
+],
+"w29": [
+"(\\ q2 (\\ q3 [#tailList (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+98
+],
+"w30": [
+"(\\ q2 (\\ q3 [#unListData (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+94
+],
+"w31": [
+"(\\ q2 (\\ q3 [#listData (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+94
+],
+"w32": [
+"(\\ q2 (\\ q3 [#unConstrData (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))))]))",
+94
+],
+"w33": [
+"(\\ q2 (\\ q3 (case (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))) q3)))",
+97
+],
+"w34": [
+"(\\ q2 (\\ q3 (case (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))) q2)))",
+97
+],
+"w35": [
+"(\\ q2 (\\ q3 (case q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w36": [
+"(\\ q2 (\\ q3 (case q2 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w37": [
+"(\\ q2 (\\ q3 (case (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))) #headList)))",
+100
+],
+"w38": [
+"(\\ q2 (\\ q3 (constr 0 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w39": [
+"(\\ q2 (\\ q3 (constr 1 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w40": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) unit)))",
+90
+],
+"w41": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) false)))",
+91
+],
+"w42": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) true)))",
+91
+],
+"w43": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) #headList)))",
+95
+],
+"w44": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) #chooseList)))",
+99
+],
+"w45": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) q3)))",
+92
+],
+"w46": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2))) q2)))",
+92
+],
+"w47": [
+"(\\ q2 (\\ q3 (case error (\\ q4 (\\ q5 (case q5 q2))))))",
+56
+],
+"w48": [
+"(\\ q2 (\\ q3 (case unit (\\ q4 (\\ q5 (case q5 q2))))))",
+62
+],
+"w49": [
+"(\\ q2 (\\ q3 (case false (\\ q4 (\\ q5 (case q5 q2))))))",
+63
+],
+"w50": [
+"(\\ q2 (\\ q3 (case true (\\ q4 (\\ q5 (case q5 q2))))))",
+63
+],
+"w51": [
+"(\\ q2 (\\ q3 (case #headList (\\ q4 (\\ q5 (case q5 q2))))))",
+67
+],
+"w52": [
+"(\\ q2 (\\ q3 (case #tailList (\\ q4 (\\ q5 (case q5 q2))))))",
+67
+],
+"w53": [
+"(\\ q2 (\\ q3 (case #chooseList (\\ q4 (\\ q5 (case q5 q2))))))",
+71
+],
+"w54": [
+"(\\ q2 (\\ q3 (case #listData (\\ q4 (\\ q5 (case q5 q2))))))",
+63
+],
+"w55": [
+"(\\ q2 (\\ q3 (case #unListData (\\ q4 (\\ q5 (case q5 q2))))))",
+63
+],
+"w56": [
+"(\\ q2 (\\ q3 (case #unConstrData (\\ q4 (\\ q5 (case q5 q2))))))",
+63
+],
+"w57": [
+"(\\ q2 (\\ q3 (case #mkCons (\\ q4 (\\ q5 (case q5 q2))))))",
+67
+],
+"w58": [
+"(\\ q2 (\\ q3 (case #nullList (\\ q4 (\\ q5 (case q5 q2))))))",
+67
+],
+"w59": [
+"(\\ q2 (\\ q3 (case q3 (\\ q4 (\\ q5 (case q5 q2))))))",
+64
+],
+"w60": [
+"(\\ q2 (\\ q3 (case q2 (\\ q4 (\\ q5 (case q5 q2))))))",
+64
+],
+"w61": [
+"(\\ q2 (\\ q3 (case (\\ q4 q3) (\\ q4 (\\ q5 (case q5 q2))))))",
+68
+],
+"w62": [
+"(\\ q2 (\\ q3 (case (\\ q4 q2) (\\ q4 (\\ q5 (case q5 q2))))))",
+68
+],
+"w63": [
+"(\\ q2 (\\ q3 (case (\\ q4 q4) (\\ q4 (\\ q5 (case q5 q2))))))",
+68
+],
+"w64": [
+"(\\ q2 (\\ q3 (case (\\ q4 #headList) (\\ q4 (\\ q5 (case q5 q2))))))",
+71
+],
+"w65": [
+"(\\ q2 (\\ q3 (case (\\ q4 unit) (\\ q4 (\\ q5 (case q5 q2))))))",
+66
+],
+"w66": [
+"(\\ q2 (\\ q3 (case (\\ q4 [#unConstrData q3]) (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w67": [
+"(\\ q2 (\\ q3 (case [[#unConstrData q3] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w68": [
+"(\\ q2 (\\ q3 (case [[#unConstrData q3] q2] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w69": [
+"(\\ q2 (\\ q3 (case [q3 [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w70": [
+"(\\ q2 (\\ q3 (case [q2 [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w71": [
+"(\\ q2 (\\ q3 (case [#headList [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+98
+],
+"w72": [
+"(\\ q2 (\\ q3 (case [#tailList [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+98
+],
+"w73": [
+"(\\ q2 (\\ q3 (case [#unListData [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w74": [
+"(\\ q2 (\\ q3 (case [#listData [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w75": [
+"(\\ q2 (\\ q3 (case [#unConstrData [#unConstrData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w76": [
+"(\\ q2 (\\ q3 (case (case [#unConstrData q3] q3) (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w77": [
+"(\\ q2 (\\ q3 (case (case [#unConstrData q3] q2) (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w78": [
+"(\\ q2 (\\ q3 (case (case q3 [#unConstrData q3]) (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w79": [
+"(\\ q2 (\\ q3 (case (case q2 [#unConstrData q3]) (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w80": [
+"(\\ q2 (\\ q3 (case (case [#unConstrData q3] #headList) (\\ q4 (\\ q5 (case q5 q2))))))",
+100
+],
+"w81": [
+"(\\ q2 (\\ q3 (case (constr 0 [#unConstrData q3]) (\\ q4 (\\ q5 (case q5 q2))))))",
+93
+],
+"w82": [
+"(\\ q2 (\\ q3 (case (constr 1 [#unConstrData q3]) (\\ q4 (\\ q5 (case q5 q2))))))",
+93
+],
+"w83": [
+"(\\ q2 (\\ q3 (case [q3 #unConstrData] (\\ q4 (\\ q5 (case q5 q2))))))",
+79
+],
+"w84": [
+"(\\ q2 (\\ q3 (case [error q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+72
+],
+"w85": [
+"(\\ q2 (\\ q3 (case [unit q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+78
+],
+"w86": [
+"(\\ q2 (\\ q3 (case [false q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+79
+],
+"w87": [
+"(\\ q2 (\\ q3 (case [true q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+79
+],
+"w88": [
+"(\\ q2 (\\ q3 (case [#headList q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w89": [
+"(\\ q2 (\\ q3 (case [#tailList q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w90": [
+"(\\ q2 (\\ q3 (case [#chooseList q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+87
+],
+"w91": [
+"(\\ q2 (\\ q3 (case [#listData q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+79
+],
+"w92": [
+"(\\ q2 (\\ q3 (case [#unListData q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+79
+],
+"w93": [
+"(\\ q2 (\\ q3 (case [#mkCons q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w94": [
+"(\\ q2 (\\ q3 (case [#nullList q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w95": [
+"(\\ q2 (\\ q3 (case [q3 q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+80
+],
+"w96": [
+"(\\ q2 (\\ q3 (case [q2 q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+80
+],
+"w97": [
+"(\\ q2 (\\ q3 (case [(\\ q4 q3) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+84
+],
+"w98": [
+"(\\ q2 (\\ q3 (case [(\\ q4 q2) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+84
+],
+"w99": [
+"(\\ q2 (\\ q3 (case [(\\ q4 q4) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+84
+],
+"w100": [
+"(\\ q2 (\\ q3 (case [(\\ q4 #headList) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+87
+],
+"w101": [
+"(\\ q2 (\\ q3 (case [(\\ q4 unit) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+82
+],
+"w102": [
+"(\\ q2 (\\ q3 (case [(\\ q4 #unConstrData) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w103": [
+"(\\ q2 (\\ q3 (case [[#unConstrData q2] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w104": [
+"(\\ q2 (\\ q3 (case [[q3 #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w105": [
+"(\\ q2 (\\ q3 (case [[q2 #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w106": [
+"(\\ q2 (\\ q3 (case [[#headList #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+98
+],
+"w107": [
+"(\\ q2 (\\ q3 (case [[#tailList #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+98
+],
+"w108": [
+"(\\ q2 (\\ q3 (case [[#unListData #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w109": [
+"(\\ q2 (\\ q3 (case [[#listData #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w110": [
+"(\\ q2 (\\ q3 (case [[#unConstrData #unConstrData] q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w111": [
+"(\\ q2 (\\ q3 (case [(case #unConstrData q3) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w112": [
+"(\\ q2 (\\ q3 (case [(case #unConstrData q2) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w113": [
+"(\\ q2 (\\ q3 (case [(case q3 #unConstrData) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w114": [
+"(\\ q2 (\\ q3 (case [(case q2 #unConstrData) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w115": [
+"(\\ q2 (\\ q3 (case [(case #unConstrData #headList) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+100
+],
+"w116": [
+"(\\ q2 (\\ q3 (case [(constr 0 #unConstrData) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+93
+],
+"w117": [
+"(\\ q2 (\\ q3 (case [(constr 1 #unConstrData) q3] (\\ q4 (\\ q5 (case q5 q2))))))",
+93
+],
+"w118": [
+"(\\ q2 (\\ q3 (case [#unConstrData error] (\\ q4 (\\ q5 (case q5 q2))))))",
+71
+],
+"w119": [
+"(\\ q2 (\\ q3 (case [#unConstrData unit] (\\ q4 (\\ q5 (case q5 q2))))))",
+77
+],
+"w120": [
+"(\\ q2 (\\ q3 (case [#unConstrData false] (\\ q4 (\\ q5 (case q5 q2))))))",
+78
+],
+"w121": [
+"(\\ q2 (\\ q3 (case [#unConstrData true] (\\ q4 (\\ q5 (case q5 q2))))))",
+78
+],
+"w122": [
+"(\\ q2 (\\ q3 (case [#unConstrData #headList] (\\ q4 (\\ q5 (case q5 q2))))))",
+82
+],
+"w123": [
+"(\\ q2 (\\ q3 (case [#unConstrData #tailList] (\\ q4 (\\ q5 (case q5 q2))))))",
+82
+],
+"w124": [
+"(\\ q2 (\\ q3 (case [#unConstrData #chooseList] (\\ q4 (\\ q5 (case q5 q2))))))",
+86
+],
+"w125": [
+"(\\ q2 (\\ q3 (case [#unConstrData #listData] (\\ q4 (\\ q5 (case q5 q2))))))",
+78
+],
+"w126": [
+"(\\ q2 (\\ q3 (case [#unConstrData #unListData] (\\ q4 (\\ q5 (case q5 q2))))))",
+78
+],
+"w127": [
+"(\\ q2 (\\ q3 (case [#unConstrData #unConstrData] (\\ q4 (\\ q5 (case q5 q2))))))",
+78
+],
+"w128": [
+"(\\ q2 (\\ q3 (case [#unConstrData #mkCons] (\\ q4 (\\ q5 (case q5 q2))))))",
+82
+],
+"w129": [
+"(\\ q2 (\\ q3 (case [#unConstrData #nullList] (\\ q4 (\\ q5 (case q5 q2))))))",
+82
+],
+"w130": [
+"(\\ q2 (\\ q3 (case [#unConstrData q2] (\\ q4 (\\ q5 (case q5 q2))))))",
+79
+],
+"w131": [
+"(\\ q2 (\\ q3 (case [#unConstrData (\\ q4 q3)] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w132": [
+"(\\ q2 (\\ q3 (case [#unConstrData (\\ q4 q2)] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w133": [
+"(\\ q2 (\\ q3 (case [#unConstrData (\\ q4 q4)] (\\ q4 (\\ q5 (case q5 q2))))))",
+83
+],
+"w134": [
+"(\\ q2 (\\ q3 (case [#unConstrData (\\ q4 #headList)] (\\ q4 (\\ q5 (case q5 q2))))))",
+86
+],
+"w135": [
+"(\\ q2 (\\ q3 (case [#unConstrData (\\ q4 unit)] (\\ q4 (\\ q5 (case q5 q2))))))",
+81
+],
+"w136": [
+"(\\ q2 (\\ q3 (case [#unConstrData [q3 q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w137": [
+"(\\ q2 (\\ q3 (case [#unConstrData [q3 q2]] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w138": [
+"(\\ q2 (\\ q3 (case [#unConstrData [q2 q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+95
+],
+"w139": [
+"(\\ q2 (\\ q3 (case [#unConstrData [#headList q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+98
+],
+"w140": [
+"(\\ q2 (\\ q3 (case [#unConstrData [#tailList q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+98
+],
+"w141": [
+"(\\ q2 (\\ q3 (case [#unConstrData [#unListData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w142": [
+"(\\ q2 (\\ q3 (case [#unConstrData [#listData q3]] (\\ q4 (\\ q5 (case q5 q2))))))",
+94
+],
+"w143": [
+"(\\ q2 (\\ q3 (case [#unConstrData (case q3 q3)] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w144": [
+"(\\ q2 (\\ q3 (case [#unConstrData (case q3 q2)] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w145": [
+"(\\ q2 (\\ q3 (case [#unConstrData (case q2 q3)] (\\ q4 (\\ q5 (case q5 q2))))))",
+97
+],
+"w146": [
+"(\\ q2 (\\ q3 (case [#unConstrData (case q3 #headList)] (\\ q4 (\\ q5 (case q5 q2))))))",
+100
+],
+"w147": [
+"(\\ q2 (\\ q3 (case [#unConstrData (constr 0 q3)] (\\ q4 (\\ q5 (case q5 q2))))))",
+93
+],
+"w148": [
+"(\\ q2 (\\ q3 (case [#unConstrData (constr 1 q3)] (\\ q4 (\\ q5 (case q5 q2))))))",
+93
+],
+"w149": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] false)))",
+52
+],
+"w150": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] true)))",
+52
+],
+"w151": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #headList)))",
+56
+],
+"w152": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #tailList)))",
+56
+],
+"w153": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #chooseList)))",
+60
+],
+"w154": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #listData)))",
+52
+],
+"w155": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #unListData)))",
+52
+],
+"w156": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #unConstrData)))",
+52
+],
+"w157": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #mkCons)))",
+56
+],
+"w158": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] #nullList)))",
+56
+],
+"w159": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] q3)))",
+53
+],
+"w160": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] q2)))",
+53
+],
+"w161": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 q3))))",
+57
+],
+"w162": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 q2))))",
+57
+],
+"w163": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 q4))))",
+57
+],
+"w164": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #headList))))",
+60
+],
+"w165": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 unit))))",
+55
+],
+"w166": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 (case q6 q2)))))))",
+83
+],
+"w167": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case q4 q2)))))",
+75
+],
+"w168": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q4 q2))))))",
+79
+],
+"w169": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [(\\ q4 (\\ q5 (case q5 q2))) q3])))",
+95
+],
+"w170": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [(\\ q4 (\\ q5 (case q5 q2))) q2])))",
+95
+],
+"w171": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [q3 (\\ q4 (\\ q5 (case q5 q2)))])))",
+95
+],
+"w172": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [q2 (\\ q4 (\\ q5 (case q5 q2)))])))",
+95
+],
+"w173": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [#headList (\\ q4 (\\ q5 (case q5 q2)))])))",
+98
+],
+"w174": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [#tailList (\\ q4 (\\ q5 (case q5 q2)))])))",
+98
+],
+"w175": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [#unListData (\\ q4 (\\ q5 (case q5 q2)))])))",
+94
+],
+"w176": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [#listData (\\ q4 (\\ q5 (case q5 q2)))])))",
+94
+],
+"w177": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] [#unConstrData (\\ q4 (\\ q5 (case q5 q2)))])))",
+94
+],
+"w178": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (case (\\ q4 (\\ q5 (case q5 q2))) q3))))",
+97
+],
+"w179": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (case (\\ q4 (\\ q5 (case q5 q2))) q2))))",
+97
+],
+"w180": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (case q3 (\\ q4 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w181": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (case q2 (\\ q4 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w182": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (case (\\ q4 (\\ q5 (case q5 q2))) #headList))))",
+100
+],
+"w183": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (constr 0 (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w184": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (constr 1 (\\ q4 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w185": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 false))))",
+56
+],
+"w186": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 true))))",
+56
+],
+"w187": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #tailList))))",
+60
+],
+"w188": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #chooseList))))",
+64
+],
+"w189": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #listData))))",
+56
+],
+"w190": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #unListData))))",
+56
+],
+"w191": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #unConstrData))))",
+56
+],
+"w192": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #mkCons))))",
+60
+],
+"w193": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 #nullList))))",
+60
+],
+"w194": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 q4)))))",
+61
+],
+"w195": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 q3)))))",
+61
+],
+"w196": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 q2)))))",
+61
+],
+"w197": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 q5)))))",
+61
+],
+"w198": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #headList)))))",
+64
+],
+"w199": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 unit)))))",
+59
+],
+"w200": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [(\\ q5 (case q5 q2)) q4]))))",
+95
+],
+"w201": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [(\\ q5 (case q5 q2)) q3]))))",
+95
+],
+"w202": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [(\\ q5 (case q5 q2)) q2]))))",
+95
+],
+"w203": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [q4 (\\ q5 (case q5 q2))]))))",
+95
+],
+"w204": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [q3 (\\ q5 (case q5 q2))]))))",
+95
+],
+"w205": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [q2 (\\ q5 (case q5 q2))]))))",
+95
+],
+"w206": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [#headList (\\ q5 (case q5 q2))]))))",
+98
+],
+"w207": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [#tailList (\\ q5 (case q5 q2))]))))",
+98
+],
+"w208": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [#unListData (\\ q5 (case q5 q2))]))))",
+94
+],
+"w209": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [#listData (\\ q5 (case q5 q2))]))))",
+94
+],
+"w210": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 [#unConstrData (\\ q5 (case q5 q2))]))))",
+94
+],
+"w211": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case (\\ q5 (case q5 q2)) q4)))))",
+97
+],
+"w212": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case (\\ q5 (case q5 q2)) q3)))))",
+97
+],
+"w213": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case (\\ q5 (case q5 q2)) q2)))))",
+97
+],
+"w214": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case q4 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w215": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case q3 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w216": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case q2 (\\ q5 (case q5 q2)))))))",
+97
+],
+"w217": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (case (\\ q5 (case q5 q2)) #headList)))))",
+100
+],
+"w218": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (constr 0 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w219": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (constr 1 (\\ q5 (case q5 q2)))))))",
+93
+],
+"w220": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 error)))))",
+53
+],
+"w221": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 false)))))",
+60
+],
+"w222": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 true)))))",
+60
+],
+"w223": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #tailList)))))",
+64
+],
+"w224": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #chooseList)))))",
+68
+],
+"w225": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #listData)))))",
+60
+],
+"w226": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #unListData)))))",
+60
+],
+"w227": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #unConstrData)))))",
+60
+],
+"w228": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #mkCons)))))",
+64
+],
+"w229": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 #nullList)))))",
+64
+],
+"w230": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 q5))))))",
+65
+],
+"w231": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 q4))))))",
+65
+],
+"w232": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 q3))))))",
+65
+],
+"w233": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 q2))))))",
+65
+],
+"w234": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 q6))))))",
+65
+],
+"w235": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 #headList))))))",
+68
+],
+"w236": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 unit))))))",
+63
+],
+"w237": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (\\ q6 (case q5 q2)))))))",
+83
+],
+"w238": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [(case q5 q2) q5])))))",
+95
+],
+"w239": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [(case q5 q2) q4])))))",
+95
+],
+"w240": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [(case q5 q2) q3])))))",
+95
+],
+"w241": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [(case q5 q2) q2])))))",
+95
+],
+"w242": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [q5 (case q5 q2)])))))",
+95
+],
+"w243": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [q4 (case q5 q2)])))))",
+95
+],
+"w244": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [q3 (case q5 q2)])))))",
+95
+],
+"w245": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [q2 (case q5 q2)])))))",
+95
+],
+"w246": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [#headList (case q5 q2)])))))",
+98
+],
+"w247": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [#tailList (case q5 q2)])))))",
+98
+],
+"w248": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [#unListData (case q5 q2)])))))",
+94
+],
+"w249": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [#listData (case q5 q2)])))))",
+94
+],
+"w250": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 [#unConstrData (case q5 q2)])))))",
+94
+],
+"w251": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q2) q5))))))",
+97
+],
+"w252": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q2) q4))))))",
+97
+],
+"w253": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q2) q3))))))",
+97
+],
+"w254": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q2) q2))))))",
+97
+],
+"w255": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q5 q2)))))))",
+97
+],
+"w256": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q4 (case q5 q2)))))))",
+97
+],
+"w257": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q3 (case q5 q2)))))))",
+97
+],
+"w258": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q2 (case q5 q2)))))))",
+97
+],
+"w259": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q2) #headList))))))",
+100
+],
+"w260": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (constr 0 (case q5 q2)))))))",
+93
+],
+"w261": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (constr 1 (case q5 q2)))))))",
+93
+],
+"w262": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 unit))))))",
+90
+],
+"w263": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 false))))))",
+91
+],
+"w264": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 true))))))",
+91
+],
+"w265": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 #headList))))))",
+95
+],
+"w266": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 #chooseList))))))",
+99
+],
+"w267": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 q5))))))",
+92
+],
+"w268": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 q4))))))",
+92
+],
+"w269": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 q3))))))",
+92
+],
+"w270": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q2 q2))))))",
+92
+],
+"w271": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case error q2))))))",
+71
+],
+"w272": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case unit q2))))))",
+77
+],
+"w273": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case false q2))))))",
+78
+],
+"w274": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case true q2))))))",
+78
+],
+"w275": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #headList q2))))))",
+82
+],
+"w276": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #tailList q2))))))",
+82
+],
+"w277": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #chooseList q2))))))",
+86
+],
+"w278": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #listData q2))))))",
+78
+],
+"w279": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #unListData q2))))))",
+78
+],
+"w280": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #unConstrData q2))))))",
+78
+],
+"w281": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #mkCons q2))))))",
+82
+],
+"w282": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case #nullList q2))))))",
+82
+],
+"w283": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q3 q2))))))",
+79
+],
+"w284": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q2 q2))))))",
+79
+],
+"w285": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 q5) q2))))))",
+83
+],
+"w286": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 q4) q2))))))",
+83
+],
+"w287": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 q3) q2))))))",
+83
+],
+"w288": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 q2) q2))))))",
+83
+],
+"w289": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 q6) q2))))))",
+83
+],
+"w290": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 #headList) q2))))))",
+86
+],
+"w291": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (\\ q6 unit) q2))))))",
+81
+],
+"w292": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q5 q5] q2))))))",
+95
+],
+"w293": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q5 q4] q2))))))",
+95
+],
+"w294": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q5 q3] q2))))))",
+95
+],
+"w295": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q5 q2] q2))))))",
+95
+],
+"w296": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q4 q5] q2))))))",
+95
+],
+"w297": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q3 q5] q2))))))",
+95
+],
+"w298": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [q2 q5] q2))))))",
+95
+],
+"w299": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [#headList q5] q2))))))",
+98
+],
+"w300": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [#tailList q5] q2))))))",
+98
+],
+"w301": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [#unListData q5] q2))))))",
+94
+],
+"w302": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [#listData q5] q2))))))",
+94
+],
+"w303": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case [#unConstrData q5] q2))))))",
+94
+],
+"w304": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q5) q2))))))",
+97
+],
+"w305": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q4) q2))))))",
+97
+],
+"w306": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 q3) q2))))))",
+97
+],
+"w307": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q4 q5) q2))))))",
+97
+],
+"w308": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q3 q5) q2))))))",
+97
+],
+"w309": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q2 q5) q2))))))",
+97
+],
+"w310": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (case q5 #headList) q2))))))",
+100
+],
+"w311": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (constr 0 q5) q2))))))",
+93
+],
+"w312": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case (constr 1 q5) q2))))))",
+93
+],
+"w313": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 error))))))",
+71
+],
+"w314": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 unit))))))",
+77
+],
+"w315": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 false))))))",
+78
+],
+"w316": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 true))))))",
+78
+],
+"w317": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #headList))))))",
+82
+],
+"w318": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #tailList))))))",
+82
+],
+"w319": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #chooseList))))))",
+86
+],
+"w320": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #listData))))))",
+78
+],
+"w321": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #unListData))))))",
+78
+],
+"w322": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #unConstrData))))))",
+78
+],
+"w323": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #mkCons))))))",
+82
+],
+"w324": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 #nullList))))))",
+82
+],
+"w325": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q5))))))",
+79
+],
+"w326": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q4))))))",
+79
+],
+"w327": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 q3))))))",
+79
+],
+"w328": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 q5)))))))",
+83
+],
+"w329": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 q4)))))))",
+83
+],
+"w330": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 q3)))))))",
+83
+],
+"w331": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 q2)))))))",
+83
+],
+"w332": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 q6)))))))",
+83
+],
+"w333": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 #headList)))))))",
+86
+],
+"w334": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (\\ q6 unit)))))))",
+81
+],
+"w335": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q2 q5]))))))",
+95
+],
+"w336": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q2 q4]))))))",
+95
+],
+"w337": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q2 q3]))))))",
+95
+],
+"w338": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q2 q2]))))))",
+95
+],
+"w339": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q5 q2]))))))",
+95
+],
+"w340": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q4 q2]))))))",
+95
+],
+"w341": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [q3 q2]))))))",
+95
+],
+"w342": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [#headList q2]))))))",
+98
+],
+"w343": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [#tailList q2]))))))",
+98
+],
+"w344": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [#unListData q2]))))))",
+94
+],
+"w345": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [#listData q2]))))))",
+94
+],
+"w346": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 [#unConstrData q2]))))))",
+94
+],
+"w347": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q2 q5)))))))",
+97
+],
+"w348": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q2 q4)))))))",
+97
+],
+"w349": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q2 q3)))))))",
+97
+],
+"w350": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q2 q2)))))))",
+97
+],
+"w351": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q4 q2)))))))",
+97
+],
+"w352": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q3 q2)))))))",
+97
+],
+"w353": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (case q2 #headList)))))))",
+100
+],
+"w354": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (constr 0 q2)))))))",
+93
+],
+"w355": [
+"(\\ q2 (\\ q3 (case [#unConstrData q3] (\\ q4 (\\ q5 (case q5 (constr 1 q2)))))))",
+93
+]
+}

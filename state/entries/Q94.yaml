@@ -1,0 +1,80 @@
+id: Q94
+track: research
+title: 'R2 W13 leftovers with a fixed value: which values are free constants, and what can eat them'
+status: refuted
+created: '2026-12-29T02:07:51+00:00'
+updated: '2026-12-29T13:51:53+00:00'
+hypothesis: At some point in 11,038 or e1 a leftover value with a guaranteed content can replace a constant,
+  a name or a check that is paid for today
+prediction: a table of guaranteed leftovers with ledger rules, and an exact program under 11,038 from
+  a replacement nobody has tried
+confidence: 0.15
+impact: 0.02
+cost: 3.0
+mechanisms:
+- leftover-values
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- asked for by session 556f4d, 29 Dec 02:05 UTC
+derived_from: Q53
+result:
+  verdict: refuted
+  memo: inbox/Q94-w13.md
+  at: '2026-12-29T13:51:53+00:00'
+  session: w13
+  summary: 'Table of guaranteed leftovers done for 11,038 and e1. No replacement pays: the best use of
+    the free empty lists on 11,038 costs 23 bits or more, no second join was found by hand, and the cheapest
+    proof that the award''s tag is 0 costs 3 bits and 2 steps (e1).'
+  closure_kind: slope
+  reopen_condition: 'Band: hand search over the values in the table, with search and open unchanged. A
+    fifth place that proves something free, or joint edits found by machine (Q95).'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - leftover-values
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T02:08:27+00:00'
+  kind: queued->in-progress
+  who: w13
+  detail: table of guaranteed leftovers and joint edits using them
+  snapshot: {}
+- at: '2026-12-29T13:46:14+00:00'
+  kind: in-progress->queued
+  who: w13
+  detail: machine asleep or paused from about 02:15 to 13:41 UTC used up the 4-hour claim; reclaiming
+    to finish
+  snapshot: {}
+- at: '2026-12-29T13:46:14.766163+00:00'
+  kind: released
+  who: w13
+  detail: machine asleep or paused from about 02:15 to 13:41 UTC used up the 4-hour claim; reclaiming
+    to finish
+  snapshot: {}
+- at: '2026-12-29T13:46:16+00:00'
+  kind: queued->in-progress
+  who: w13
+  detail: 'finish: e1 table, second joins, free lists, two standing questions'
+  snapshot: {}
+- at: '2026-12-29T13:51:53+00:00'
+  kind: in-progress->refuted
+  who: w13
+  detail: ''
+  snapshot: {}

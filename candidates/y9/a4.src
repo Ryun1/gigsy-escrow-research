@@ -1,0 +1,15 @@
+[(\ H [H [H (\ ins t _ c2 _
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 (case i2 [H [H (\ creator d2 _ _ _ _ _ _
+ (case [#dropList 7 t] (\ sigs r2 (case [#unConstrData red] (\ tg f 
+  [(\ M (case f
+    (\ w rt [H (\ cred _ _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      (case [#unListData ins] [H (\ rf o s xs (case [#equalsData rf ref] (case xs [H s])
+          (case o [H (\ _ v _ _ [(\ _ unit) [(case [#unListData [#headList [#tailList t]]] M) M
+             [#constrData at [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] [#unListData (data 81d87a80)]]]]]]])])))]))))))
+      w])
+    (case tg error [H [H [H (\ start _ _ _ _ _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList d2]]] unit))]] [#headList [#dropList 6 t]]])))
+   [H (\ x xs s i (case [#equalsData x i] [(case xs s) s i] s)) [#constrData tg [#unListData sigs]] creator]]
+ )))))]]))]))))]])
+ (\ k d (case [#unConstrData d] (\ t f [(case f k) k])))]

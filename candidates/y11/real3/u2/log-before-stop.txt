@@ -1,0 +1,7 @@
+427470 groups, 12 priced awards, 4 refunds, 52 other allowed, 455 killers, loaded at 0.8 cpu s
+start 1494 bits, true 10936.1, smooth 10826.1
+start is INEXACT: 334 wrong of 427470, 9 killers
+  EXACT true 11082.0 bits 1514 smooth 10939.0 by feed
+depth 1: opened 1 of 1, priced candidates 209, exact kept 2 [0, 0, 2, 0], unsafe waypoints kept 36 (of 36), cut 154; best true 11082.0, best smooth 10939.0; dearest kept +112.8; 2 cpu s
+  EXACT true 11038.0 bits 1510 smooth 10933.5 by feed swap
+depth 2: opened 38 of 38, priced candidates 3572, exact kept 15 [0, 0, 6, 9], unsafe waypoints kept 126 (of 989), cut 1018; best true 11038.0, best smooth 10933.5; dearest kept +174.2; 45 cpu s

@@ -1,0 +1,27 @@
+candidates/y8/p1-knotfirst.src: award 11153 192B 1519 bits (1 spare) steps 295 exec 2705 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [130s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y8/p2-rawtest.src: award 11306 195B 1538 bits (6 spare) steps 298 exec 2726 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [130s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y8/p3-branch.src: award 11332 197B 1558 bits (2 spare) steps 289 exec 2664 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [130s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)

@@ -1,0 +1,13 @@
+== candidates/x0/base-11153.src: original 11059 (1519 bits, run 2705); expanded 12922 (1903 bits, run 2455)
+  depth 1: best here 12358, overall 12358 (1793 bits, run 2497)  4s
+  depth 2: best here 11323, overall 11323 (1567 bits, run 2705)  38s
+  depth 3: best here 11059, overall 11059 (1519 bits, run 2705)  80s
+  depth 4: best here 11200, overall 11059 (1519 bits, run 2705)  119s
+  best: (1519, 2704.682406266667)
+  f6538=(\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0)))) | f7983=[f6538 (\ v0 v1 v0)] | loop0=(\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))
+== candidates/r2-cross/y5.src: original 11057 (1517 bits, run 2713); expanded 12936 (1904 bits, run 2464)
+  depth 1: best here 12356, overall 12356 (1791 bits, run 2506)  5s
+  depth 2: best here 11321, overall 11321 (1565 bits, run 2713)  66s
+  depth 3: best here 11057, overall 11057 (1517 bits, run 2713)  123s
+  best: (1517, 2713.3280693666666)
+  f29810=(\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0)))) | f30747=[f29810 (\ v0 v1 v0)] | loop0=(\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))

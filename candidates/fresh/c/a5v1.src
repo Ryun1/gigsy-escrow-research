@@ -1,0 +1,21 @@
+; as a3, but the inputs' search result (headList) takes the head of the winner's hash list
+(let (F (\ g d (case [#unConstrData d] (\ _ f (case f g))))
+      L (\ p d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) #headList))]))
+ [F [F (\ ins t1 r1
+   (case r1 (\ rdm r2
+    (case r2 [F (\ own r3
+     (case r3 [F [F (\ c dl _ _ _
+       (case [#dropList 6 t1] (\ range u
+         [(\ m
+          (case (case [#unConstrData rdm] (\ tag fs (case tag
+             (case fs [F (\ cred _ lo
+                 (case [#unConstrData cred] (\ ct hs
+                    (case [#equalsData
+                      [L [F (\ r o (case [#equalsData own r] false
+                         (case o [F (\ _ r2 _
+                         [(\ _ lo) (case [#tailList t1] [L [#equalsData [#constrData ct [#mkCons [#headList fs] [#mkCons [#headList r2] [#unListData (data 82d87980d87a80)]]]]]])])])))] ins hs] c]
+                     [#tailList [#unMapData m]]
+                        ))))])
+             (case fs error [#lessThanInteger [#unIData [#headList dl]] [F [F [F (\ t _ _ _ [#unIData t])]] range]]))))
+            error unit)) (case u [L [#equalsData c]])]))
+      )]]))]))))]])

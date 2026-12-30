@@ -1,0 +1,73 @@
+id: Q4
+track: research
+title: Cheaper field access and context opening
+status: refuted
+created: '2026-12-28T17:36:50+00:00'
+updated: '2026-12-28T18:35:46+00:00'
+hypothesis: f0/f1/unConstrData plumbing can be replaced by a denser accessor or a continuation style
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.25
+impact: 0.05
+cost: 4.0
+mechanisms:
+- access
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q4-field-access.md
+  at: '2026-12-28T18:35:46+00:00'
+  session: orch
+  summary: 'Accessor and opener rewrites: none under 12,856 or, exact, under 13,135'
+  closure_kind: cell
+  reopen_condition: Holds at PV11 for designs with about 14 field reads an award; reopen for PV12 (case
+    on Data) or an algorithm with fewer reads
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - access
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T17:37:59+00:00'
+  kind: queued->in-progress
+  who: r2-access
+  detail: design work
+  snapshot: {}
+- at: '2026-12-28T18:32:47+00:00'
+  kind: in-progress->queued
+  who: r2-access
+  detail: 'plumbing explored: 71k+24k+8k generated variants and rewrite searches; best exact 13,135 (same
+    price as lead-b/zero-best), nothing cheaper from accessors'
+  snapshot: {}
+- at: '2026-12-28T18:32:47.681774+00:00'
+  kind: released
+  who: r2-access
+  detail: 'plumbing explored: 71k+24k+8k generated variants and rewrite searches; best exact 13,135 (same
+    price as lead-b/zero-best), nothing cheaper from accessors'
+  snapshot: {}
+- at: '2026-12-28T18:35:45+00:00'
+  kind: queued->in-progress
+  who: orch
+  detail: record the verdict from r2-access
+  snapshot: {}
+- at: '2026-12-28T18:35:46+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

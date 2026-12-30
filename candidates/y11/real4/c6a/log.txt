@@ -1,0 +1,7 @@
+427470 groups, 12 priced awards, 4 refunds, 52 other allowed, 455 killers, loaded at 0.9 cpu s
+start 1554 bits, true 11402.0, smooth 11253.5
+NOHIT=headList: programs with a search hit that is headList are thrown away
+depth 1: opened 1 of 1, priced candidates 210, exact kept 37 [4, 11, 6, 16], unsafe waypoints kept 19 (of 25), cut 103; best true 11402.0, best smooth 11253.5; dearest kept +192.5; 3 cpu s
+  EXACT true 11292.4 bits 1541 smooth 11160.4 by local local
+depth 2: opened 56 of 56, priced candidates 14690, exact kept 281 [5, 36, 68, 172], unsafe waypoints kept 88 (of 3781), cut 2618; best true 11292.4, best smooth 11160.4; dearest kept +198.2; 149 cpu s
+depth 3: opened 369 of 369, priced candidates 81602, exact kept 268 [4, 9, 15, 240], unsafe waypoints kept 114 (of 8102), cut 28390; best true 11292.4, best smooth 11160.4; dearest kept +112.7; 1072 cpu s

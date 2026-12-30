@@ -1,0 +1,9 @@
+DIFF val-zero judge (False, 1856, 752790) lab (True, 1958, 1051466) Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 0}}))), caused by scalus.uplc.eval.BuiltinException: unValueData: zero quantity
+DIFF val-emptyinner judge (False, 1834, 560908) lab (True, 1936, 840696) Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {}}))), caused by scalus.uplc.eval.BuiltinException: unValueData: empty inner map
+DIFF val-unsorted judge (False, 1900, 1136578) lab (True, 2002, 1444698) Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"62": {"": 1}, "61": {"": 1}}))), caused by scalus.uplc.eval.BuiltinException: unValueData: currency symbols not strictly ascending
+DIFF val-dup judge (False, 1900, 1136578) lab (True, 2002, 1435254) Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 1}, "": {"": 1}}))), caused by scalus.uplc.eval.BuiltinException: unValueData: currency symbols not strictly ascending
+77 probes, 4 differences
+gigsy-217 size lab 217 aiken 217
+gigsy-221 size lab 221 aiken 221
+record-224 size lab 224 aiken 224
+python3 $D/diff.py  0.97s user 0.38s system 60% cpu 2.214 total

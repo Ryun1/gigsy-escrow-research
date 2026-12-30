@@ -1,0 +1,1 @@
+TM budget 149 : 0 solutions, 258211864 nodes, 580.0s TIMED OUT

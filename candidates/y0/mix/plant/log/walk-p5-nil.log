@@ -1,0 +1,12 @@
+427470 groups, 41846 allowed, labelled in 2.5ms
+seed 1481 bits rt Some(2860.634494266667) differences 0
+1 safe seeds
+NEW found/11119-1486-walk-p5-nil.src smooth 11019.8 bits 1486 raw 1486 rt 2846.8 award 11118.79
+32s props 10000 evals 4687 acc 126 sr 0 fulls 1 filt 291 killers 404 elites 2 best smooth 11006.1 award 11118.8
+73s props 329000 evals 132945 acc 3156 sr 0 fulls 5 filt 7220 killers 404 elites 3 best smooth 11006.1 award 11118.8
+103s props 679000 evals 243589 acc 6623 sr 0 fulls 9 filt 13164 killers 404 elites 3 best smooth 11006.1 award 11118.8
+133s props 1001000 evals 307977 acc 10841 sr 0 fulls 13 filt 17736 killers 404 elites 3 best smooth 11006.1 award 11118.8
+163s props 1310000 evals 364265 acc 14377 sr 0 fulls 15 filt 20530 killers 404 elites 3 best smooth 11006.1 award 11118.8
+193s props 1503000 evals 400325 acc 16673 sr 0 fulls 17 filt 22249 killers 404 elites 3 best smooth 11006.1 award 11118.8
+223s props 1656000 evals 430337 acc 18445 sr 0 fulls 19 filt 24030 killers 404 elites 3 best smooth 11006.1 award 11118.8
+253s props 1737000 evals 446496 acc 19233 sr 0 fulls 20 filt 25026 killers 404 elites 3 best smooth 11006.1 award 11118.8

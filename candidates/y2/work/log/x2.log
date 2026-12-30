@@ -1,0 +1,13 @@
+415470 groups, 39312 allowed, labelled in 5.5ms
+donor 0 smooth 11030 new subterms 158
+donor 1 smooth 11022 new subterms 81
+donor 2 smooth 11082 new subterms 92
+donor 3 smooth 11091 new subterms 103
+donor 4 smooth 11059 new subterms 90
+donor 5 smooth 11057 new subterms 76
+donor 6 smooth 11246 new subterms 85
+donor 7 smooth 11174 new subterms 101
+donor 8 smooth 11059 new subterms 74
+donor 9 smooth 11126 new subterms 126
+4 recipients, 10 donors, 986 subterms, 146s
+gen 0 r0 11029.7: 1174 exact splices, best 11021.8, tried 146366 [284s]

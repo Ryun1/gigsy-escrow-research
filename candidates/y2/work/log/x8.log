@@ -1,0 +1,17 @@
+427470 groups, 41846 allowed, labelled in 3.0ms
+0:154 1:85 2:87 3:78 4:75 5:123 6:88 7:92 2 recipients, 8 donors, 782 subterms, 16s
+gen 0 r0 10925.6: 160 exact splices, best 10925.6, tried 92285 [62s]
+NEW smooth 10933.5 bits 1511 award 11038.0 r0<1@1
+   helper swaps: 1 foreign helpers, 0 exact within 350, lowest smooth 1000000000 (base bits 1506) [71s]
+   pairs 1869 exact 1839, triples 1838 exact 849, best so far 10925.6 [301s]
+gen 0 r1 10958.6: 164 exact splices, best 10925.6, tried 205382 [366s]
+   helper swaps: 1 foreign helpers, 0 exact within 350, lowest smooth 1000000000 (base bits 1472) [366s]
+   pairs 2452 exact 2429, triples 2034 exact 988, best so far 10925.6 [678s]
+generation 0: 6151 new exact programs, cheapest ["10926 r0<3@1", "10926 r0<0@94", "10931 r0<0@101", "10933 r0<1@1", "10933 r0<4@1", "10948 r0<6@149"]
+gen 1 r0<3@1 10925.6: 160 exact splices, best 10925.6, tried 298412 [783s]
+   helper swaps: 1 foreign helpers, 0 exact within 350, lowest smooth 1000000000 (base bits 1506) [783s]
+   pairs 1833 exact 1803, triples 2128 exact 1058, best so far 10925.6 [1063s]
+gen 1 r0<0@94 10925.6: 161 exact splices, best 10925.6, tried 390699 [1120s]
+   helper swaps: 1 foreign helpers, 0 exact within 350, lowest smooth 1000000000 (base bits 1506) [1120s]
+   pairs 1970 exact 1940, triples 2431 exact 1295, best so far 10925.6 [1348s]
+generation 1: 4154 new exact programs, cheapest ["10926 r0<3@1<0@94", "10931 r0<3@1<0@101", "10931 r0<0@94<0@101", "10948 r0<3@1<6@149", "10948 r0<3@1<6@149+0@94", "10953 r0<3@1<6@149+0@101"]

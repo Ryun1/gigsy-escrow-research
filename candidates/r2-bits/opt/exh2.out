@@ -1,0 +1,1 @@
++0.0 seed 0 bits 1509 award 11046.6 | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] tag3 (constr 1 res4))

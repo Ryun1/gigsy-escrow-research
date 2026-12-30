@@ -1,0 +1,1 @@
+cd "$(dirname "$0")"; CARGO_TARGET_DIR=/private/tmp/claude-501/s/892217154466/scratchpad/t14 nice -n 15 cargo build --release --offline 2>&1 | grep -E "^(error)|-->|Finished" | head -20; cp /private/tmp/claude-501/s/892217154466/scratchpad/t14/release/refill ./$1

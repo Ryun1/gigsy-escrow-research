@@ -1,0 +1,5 @@
+"""starting points as tokens for the search; prints prices only, never a program (two of them are secret plants)"""
+import sys; from pathlib import Path
+R=Path(__file__).resolve().parents[2]; sys.path[:0]=[str(R/"lab/r2"),str(R/"lab"),str(R/"candidates/y2")]; sys.setrecursionlimit(100000)
+import engine, gen, price
+import seeds

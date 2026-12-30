@@ -1,0 +1,15 @@
+phase 1 cut
+near misses 12 30s
+   6 -24 [#unIData [#headList dl12]] => 6
+   6 -32 [#unIData [#headList dl12]] => tag20
+   6 -24 [#unIData [#headList dl12]] => 0
+   6 -24 [#unIData [#headList dl12]] => 1
+   6 -24 [#unIData [#headList dl12]] => 2
+   6 -24 [#unIData [#headList dl12]] => 8
+   7 -16 [cr2 (case (case tag20 [#tailList txr4] [#lessThanEqualsInte => (case (case tag20 [#tailList txr4] [#lessThanEqualsInteger [
+   7 -136 [#lessThanEqualsInteger [#unIData (case [#unConstrData [cr2  => unit
+   7 -136 [#lessThanEqualsInteger [#unIData (case [#unConstrData [cr2  => false
+   7 -128 [#lessThanEqualsInteger [#unIData (case [#unConstrData [cr2  => 0
+   2 0 #lessThanEqualsInteger => #lessThanInteger
+   2 0 #lessThanEqualsInteger => #equalsInteger
+first mutants searched 3 of 12 second mutants 26973 85s

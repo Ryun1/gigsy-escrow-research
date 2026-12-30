@@ -1,0 +1,62 @@
+id: Q96
+track: research
+title: 'R2 W14 two proofs sharing one check: shared tags, and a last case that accepts 0'
+status: refuted
+created: '2026-12-29T13:58:16+00:00'
+updated: '2026-12-29T13:58:30+00:00'
+hypothesis: Letting one check's result be another's constant saves the 1 bit e1 needs, or 4 real bits
+  in c10
+prediction: an exact program under 11,038, or e1 at 1,471 bits
+confidence: 0.15
+impact: 0.02
+cost: 1.0
+mechanisms:
+- shared-proofs
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- asked for by session 556f4d, 29 Dec
+derived_from: Q94
+result:
+  verdict: refuted
+  memo: inbox/Q96-w14.md
+  at: '2026-12-29T13:58:30+00:00'
+  session: w14
+  summary: The 1,510-bit form of 11,038 is 1 bit shorter only through padding; its real size is the same.
+    The shared tag costs 18 bits and e1 already proves both tags for less. A new exact ending that accepts
+    0 comes out at 11,244, 24 bits over e1.
+  closure_kind: slope
+  reopen_condition: 'Band: hand variants on e1, c10 and the two 11,02x near misses. A layout where the
+    redeemer''s tag already waits between the map''s rest and the lower bound.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - shared-proofs
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T13:58:16+00:00'
+  kind: queued->in-progress
+  who: w14
+  detail: hand variants, already priced and screened
+  snapshot: {}
+- at: '2026-12-29T13:58:30+00:00'
+  kind: in-progress->refuted
+  who: w14
+  detail: ''
+  snapshot: {}

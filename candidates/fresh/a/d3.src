@@ -1,0 +1,24 @@
+; a search's hit is #nullList: the list that waits after it has to be empty
+(let (U (\ f d (case [#sndPair [#unConstrData d]] f))
+      F (\ q l (case [#unListData l] [(\ s [s s]) (\ s h t (case [q h] (case t [s s]) #nullList))])))
+[U [U (\ inputs txs cs
+ (case cs (\ red ps
+ (case ps [U (\ ref os
+ (case os [U [U (\ creator dl e _ _
+ (case [#dropList 6 txs] (\ range ss
+ (case (case ss [F [#equalsData creator]])
+ (case [U [U (\ bound ct _
+   (case [#unConstrData red] (\ r fs
+   (case fs
+    (\ w
+      [U (\ cred _ (case [#unConstrData cred] (\ t ks
+         (case [#equalsData [#headList ks] creator]
+           [F [U (\ x is (case [#equalsData ref x] false
+             (case is [U (\ _ vs _
+             [F [#equalsData [#constrData t [#mkCons w [#mkCons [#headList vs] [#mkCons [#constrData r e] ct]]]]]
+                [#headList [#tailList txs]] [#tailList [#unMapData [#headList [#tailList ss]]]]])])))]
+            inputs]))))
+        w])
+    (case r error
+      [U (\ start _ [#lessThanInteger [#unIData [#headList dl]] [#unIData start]]) bound])))))]
+   range] error unit)))))]])))])))]])

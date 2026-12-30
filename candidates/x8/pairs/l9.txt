@@ -1,0 +1,11 @@
+Xr2-rkk2.log|./refill20 cases/q7.txt r2.tok --sharp cases/r2.sharp --repair 1503 --pre 9 --slack 9 --cap 100000 --deep 6 --under 18 --kept 2 --lo 12 --hi 40 --skip 28 --secs 90 --total 450 --tag r2xrkk
+c10-kept2.log|./refill15 cases/q7.txt c10.tok --sharp cases/c.sharp --slack 3 --keep 40 --kept 1 --lo 12 --hi 48 --skip 152 --secs 60 --total 500 --tag k-c10
+Xr1-rkk2.log|./refill20 cases/q7.txt r1.tok --sharp cases/r1.sharp --repair 1503 --pre 10 --slack 9 --cap 100000 --deep 6 --under 18 --kept 2 --lo 12 --hi 40 --skip 30 --secs 90 --total 450 --tag r1xrkk
+HK-16.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 16 --secs 200 --tag k
+HK-17.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 17 --secs 200 --tag k
+HK-18.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 18 --secs 200 --tag k
+HK-25.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 25 --secs 200 --tag k
+HK-26.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 26 --secs 200 --tag k
+HK-27.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 27 --secs 200 --tag k
+HK-28.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 28 --secs 200 --tag k
+HW-44.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --lo 12 --hi 62 --only 44 --secs 300 --tag w

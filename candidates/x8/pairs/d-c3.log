@@ -1,0 +1,6 @@
+base price 11046.6 bits 1509 steps 281.8 wrong None in 430.076833ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 437.226ms
+the marked program without its marks is the base
+regions of [39, 44] bits, 83 in all; looking for 83 or less
+34538 producers, 65 different values, 23 not tried, producer search cut false table cut false
+round 0: 0 fillings pass the sharp cases, 0 new exact, 0 new sharp cases, original not among them; per region (searches, fillings, cut short) [(0, 0, 0), (0, 0, 0)]; cpu 120s, 306.882849916s

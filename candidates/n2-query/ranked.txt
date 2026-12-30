@@ -1,0 +1,35 @@
+168 plans; 0 fail a priced award
+unwind.mark.final.let.ada 13179 (224, 1773, 353, 3323)
+unwind.mark.final.inline.ada 13203 (225, 1781, 350, 3303)
+unwind.after.final.let.ada 13213 (224, 1773, 356, 3357)
+unwind.mark.final.let.lov 13213 (223, 1760, 364, 3401)
+unwind.after.final.inline.ada 13236 (225, 1781, 353, 3336)
+unwind.mark.final.inline.lov 13236 (224, 1768, 361, 3380)
+unwind.after.final.let.lov 13254 (223, 1760, 368, 3442)
+unwind.after.final.inline.lov 13277 (224, 1768, 365, 3421)
+unwind.mark.insig.let.ada 13485 (230, 1821, 359, 3365)
+unwind.after.insig.let.ada 13518 (230, 1821, 362, 3398)
+unwind.mark.insig.inline.ada 13552 (232, 1837, 356, 3344)
+unwind.mark.insig.let.lov 13562 (230, 1816, 370, 3442)
+--- best of each anti-join/self-award pair
+unwind.mark.final.let.ada            13179 224B 1773b steps 353 exec 3323 eq 6162 quick 0 EXACT
+unwind.mark.insig.let.ada            13485 230B 1821b steps 359 exec 3365 eq 6162 quick 0 EXACT
+unwind.mark.inout.let.ada            13855 234B 1853b steps 381 exec 3559 eq 6339 quick 0 EXACT
+quad.mark.final.let.lov              14334 220B 1739b steps 507 exec 4654 eq 7754 quick 0 EXACT
+double.mark.final.let.ada            14474 228B 1800b steps 453 exec 4442 eq 10196 quick 0 EXACT
+quadO.mark.final.let.lov             14484 222B 1755b steps 516 exec 4716 eq 7754 quick 0 EXACT
+quad.mark.insig.let.lov              14640 226B 1787b steps 513 exec 4696 eq 7754 quick 0 EXACT
+doubleO.mark.final.let.lov           14647 229B 1811b steps 472 exec 4571 eq 10196 quick 0 EXACT
+doubleref.mark.final.let.ada         14648 232B 1832b steps 471 exec 4440 eq 8402 quick 0 EXACT
+guardfirst.mark.final.let.ada        14809 233B 1840b steps 480 exec 4557 eq 8992 quick 0 EXACT
+double.mark.insig.let.lov            14813 233B 1843b steps 470 exec 4561 eq 10196 quick 0 EXACT
+quadO.mark.insig.let.lov             14834 229B 1811b steps 522 exec 4758 eq 7754 quick 0 EXACT
+quad.mark.inout.let.lov              14848 228B 1803b steps 526 exec 4816 eq 7931 quick 0 EXACT
+doubleO.mark.insig.let.ada           14964 237B 1872b steps 466 exec 4536 eq 10196 quick 0 EXACT
+doubleref.mark.insig.let.lov         14987 237B 1875b steps 488 exec 4559 eq 8402 quick 0 EXACT
+double.mark.inout.let.lov            15021 235B 1859b steps 483 exec 4681 eq 10373 quick 0 EXACT
+quadO.mark.inout.let.lov             15109 233B 1843b steps 532 exec 4857 eq 7931 quick 0 EXACT
+guardfirst.mark.insig.let.lov        15148 238B 1883b steps 497 exec 4676 eq 8992 quick 0 EXACT
+doubleref.mark.inout.let.lov         15195 239B 1891b steps 501 exec 4679 eq 8579 quick 0 EXACT
+doubleO.mark.inout.let.ada           15239 241B 1904b steps 476 exec 4635 eq 10373 quick 0 EXACT
+guardfirst.mark.inout.let.lov        15356 240B 1899b steps 510 exec 4796 eq 9169 quick 0 EXACT

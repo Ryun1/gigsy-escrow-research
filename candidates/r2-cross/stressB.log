@@ -1,0 +1,9 @@
+['answer', 'compiled']
+382464 purpose and redeemer cases, 344 allowed, 0 differences
+18145 datum cases, 623 allowed, 0 differences
+base reference (68951, 27976537) (28644, 11963021)
+100 signers reference (285551, 197300737) (138744, 141201021)
+100 inputs reference (634351, 335076537) (311944, 195410921)
+100 outputs reference (285551, 369158437) (138744, 313058721)
+100 outputs, 39 tokens reference (285551, 3055457962) (138744, 2999358246)
+refund, 50 redeemers reference (48465, 17279623) (20086, 4888406)

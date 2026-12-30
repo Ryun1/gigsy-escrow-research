@@ -1,0 +1,5 @@
+base price 11521.2 bits 1550 steps 317.8 wrong None in 3.931921292s
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 3.932671292s
+2 regions
+#1 region 72 bits, searched to 62 25.0s tests 26676581 tabs 142 sols 0 sharp 17 | [v1 [v1 (\ v21 v22 v23 v22)] v14] | keep 
+1 regions tried, 0 complete, 246.077131417s

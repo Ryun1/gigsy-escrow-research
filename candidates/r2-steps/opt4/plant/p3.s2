@@ -1,0 +1,4 @@
+11280.6 1563 11396.1 seed 0 pos 2 3e6c9e16ca2294a2 | [(\ open1 [open1 [open1 (\ ins2 txr3 cr4 (case cr4 (\ red5 more6 (case more6 [open1 (\ own => [(\ open1 [open1 [open1 (\ ins2 txr3 cr4 (case cr4 (\ red5 more6 (case more6 [open1 (\ own
+11280.6 1563 11396.1 seed 0 pos 61 cf6b62296a973968 | (\ extra1 rest2 [(case [#equalsData [search3 [#equalsData [#constrData tag4 [#mkCons w5 [# => (\ rest1 extra2 [(case [#equalsData [search3 [#equalsData [#constrData tag4 [#mkCons w5 [#
+11280.6 1563 11396.1 seed 0 pos 99 b6d4b2528e19a1c7 | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] tag3 (constr 1 res4))
+11280.6 1563 11396.1 seed 0 pos 105 417cde45b557ca40 | false => (constr 0)

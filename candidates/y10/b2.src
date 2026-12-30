@@ -1,0 +1,24 @@
+; B with one shared "bool must be false" ending, info bound by case
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d (case [#unConstrData d] (\ _ f (case f (\ _ #headList)))))
+ S (\ m x l [(\ s (case [#unListData l] [s s]))
+      (\ s h t (case [#equalsData x (case m h [P h])] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case i (\ inf _
+ (case (case [#unConstrData tx] #dropList) (\ ins t
+ (let (D [P [C inf]])
+ (case [#dropList 6 t] (\ val u
+ (case u (\ sigs v
+ (let (k [S false [P D] sigs])
+ (case [#unConstrData red] (\ tag f
+ (case (case f (\ w e
+   (case e error
+   (case [#tailList [#unMapData [#headList v]]] error
+   [#equalsData k [#headList (case [#unConstrData [P [P [S false
+        [#constrData tag [#mkCons w [#mkCons [C [C [S true [P inf] ins]]] [#unListData (data 82d87980d87a80)]]]]
+        [#headList [#tailList t]]]]]] #dropList)]])))
+   (case tag error [#lessThanEqualsInteger [#unIData [P [P [P val]]]] [#unIData [C D]]])) unit)
+ ))))))))))))))))))

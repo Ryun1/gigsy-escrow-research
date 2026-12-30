@@ -1,0 +1,64 @@
+id: Q115
+track: research
+title: 'R2 X17 region search on the e1 family: repair a4 and a1, shorten e1 and a2'
+status: refuted
+created: '2026-12-29T23:21:36+00:00'
+updated: '2026-12-29T23:43:58+00:00'
+hypothesis: One region of a4 (11,023, one hole) can be refilled so it's exact in 1,471 bits or less, or
+  one region of the exact e1/a2 can lose bits; the earlier region tool crashed on programs without the
+  constant, so this was never searched after its repair
+prediction: An exact program at 1,464 bits (about 10,979), or at 1,471 bits with 4 steps less (about 10,995)
+confidence: 0.07
+impact: 0.01
+cost: 1.0
+mechanisms:
+- ledger-facts
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/Q98-w16.md
+- inbox/Q50-x8.md
+result:
+  verdict: refuted
+  memo: inbox/Q115-x17.md
+  at: '2026-12-29T23:43:58+00:00'
+  session: b87ff1
+  summary: 'Region tool fixed for programs without the constant. e1 and a2 (11,091): nothing shorter in
+    all 185 whole regions, 266 of 270 with one kept part and all 174 with two. No repair of a4, a1 (1,471
+    bits) or five whole-map files (1,511 bits) in any finished region; coverage partial there. Two-place
+    changes not covered: three of four controls failed. Best stays 11,038.'
+  closure_kind: cell
+  reopen_condition: Unfinished or larger regions, two or more places changed together with a passing control,
+    or a wider grammar
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - ledger-facts
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T23:21:37+00:00'
+  kind: queued->in-progress
+  who: b87ff1
+  detail: Region searches on the e1 family with the fixed tool
+  snapshot: {}
+- at: '2026-12-29T23:43:58+00:00'
+  kind: in-progress->refuted
+  who: b87ff1
+  detail: ''
+  snapshot: {}

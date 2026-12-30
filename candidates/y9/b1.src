@@ -1,0 +1,18 @@
+; relaxed: H is a plain opener, the loop M carries itself
+[(\ H [H [H (\ ins t c2
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 (case i2 [H [H (\ creator d2 _ _ _
+ (case [#dropList 6 t] [H [H (\ ext ltl _ r (case r (\ sigs r2
+  [(\ L (case [#unConstrData red] (\ tg f (case f
+    (\ w rt [H (\ cred _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      [(\ _ unit) [L ins
+        [H (\ rf o (case [#equalsData rf ref] false
+          (case o [H (\ _ v _ (constr 1 [#headList [#tailList t]]
+             [#equalsData [#constrData at [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] ltl]]]]]))])))]]])))))
+      w])
+    (case tg error [H (\ start _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList d2]]] unit)) ext])))))
+   [(\ s [(case [#unListData sigs] s) s [#equalsData creator]]) (\ x xs s p (case [p x] [(case xs s) s p] (\ d [(case [#unListData d] s) s])))]]
+ )))]]))]]))])))
+ )]])
+ (\ k d (case [#unConstrData d] (\ t f (case f k))))]

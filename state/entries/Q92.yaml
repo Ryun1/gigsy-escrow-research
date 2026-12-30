@@ -1,0 +1,61 @@
+id: Q92
+track: research
+title: R2 W11 blind design with at most two searches
+status: refuted
+created: '2026-12-29T00:54:12+00:00'
+updated: '2026-12-29T01:50:52+00:00'
+hypothesis: A designer limited to two searches finds a way to settle signer, input and payment that three-search
+  designs miss
+prediction: an exact program with two list searches, under 11,300
+confidence: 0.1
+impact: 0.02
+cost: 2.0
+mechanisms:
+- two-searches
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q92-w11.md
+  at: '2026-12-29T01:50:52+00:00'
+  session: w11
+  summary: Best exact 11,192 against 11,038, the best blind Round 2 design so far. Two searches can't
+    be exact (a pair of transactions for each list); with a shared loop the signer search costs only about
+    30 bits. One equivalent substitution turns it into x9/q-r1-ite, 11,131.
+  closure_kind: slope
+  reopen_condition: 'Band: programs that loop over lists. A builtin that tests membership of a list without
+    a loop.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - two-searches
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:56:03+00:00'
+  kind: queued->in-progress
+  who: w11
+  detail: blind design
+  snapshot: {}
+- at: '2026-12-29T01:50:52+00:00'
+  kind: in-progress->refuted
+  who: w11
+  detail: ''
+  snapshot: {}

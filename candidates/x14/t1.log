@@ -1,0 +1,19 @@
+base price 11822.6 bits 1628 steps 299.8 wrong None in 1.346021792s
+15 of 16 sharp cases agree with the base
+b 14 states 6 sols 0 tests 17 tabs 1 trunc false out false ks [("[#equalsData v11]", 4)]
+b 22 states 6 sols 0 tests 75 tabs 2 trunc false out false ks [("[#equalsData v11]", 4)]
+b 30 states 6 sols 0 tests 430 tabs 3 trunc false out false ks [("[#equalsData v11]", 4)]
+b 38 states 6 sols 2 tests 3677 tabs 5 trunc false out false ks [("[#equalsData v11]", 4)]
+  -748.472867299999 37 Some(Ok(0)) (case v16 (\ v255 #headList))
+  -386.8123999999989 61 None (case v16 [v2 [#equalsData v11]])
+b 38 states 7 sols 1 tests 6924 tabs 7 trunc false out false ks [("[#equalsData v11]", 4)]
+  -386.8123999999989 61 None (case v16 [v2 [#equalsData v11]])
+JOB|headList.h.tr@s1|orig 93|to 34|least 34|2.3s|sharp 16
+SOL|headList.h.tr@s1|34|-386.8|-62.3|-9.00|(case v16 [v2 (constr 210)])
+b 18 states 4 sols 0 tests 6969 tabs 9 trunc false out false ks [("[#unConstrData (case [#unConstrData v20] (\\ v21 #h", 4), ("[#equalsData [#constrData v21 [#mkCons v20 [#mkCon", 4), ("(case v4 (\\ v23 #headList))", 4)]
+b 26 states 4 sols 0 tests 7186 tabs 13 trunc false out false ks [("[#unConstrData (case [#unConstrData v20] (\\ v21 #h", 4), ("[#equalsData [#constrData v21 [#mkCons v20 [#mkCon", 4), ("(case v4 (\\ v23 #headList))", 4)]
+b 34 states 4 sols 0 tests 8797 tabs 45 trunc false out false ks [("[#unConstrData (case [#unConstrData v20] (\\ v21 #h", 4), ("[#equalsData [#constrData v21 [#mkCons v20 [#mkCon", 4), ("(case v4 (\\ v23 #headList))", 4)]
+b 42 states 4 sols 1 tests 24943 tabs 420 trunc false out false ks [("[#unConstrData (case [#unConstrData v20] (\\ v21 #h", 4), ("[#equalsData [#constrData v21 [#mkCons v20 [#mkCon", 4), ("(case v4 (\\ v23 #headList))", 4)]
+  -256.04160000000047 542 None (case [#unConstrData (case [#unConstrData v20] (\ v100 #headList))] (\ v21 [v2 [#equalsData [#constrData v21 [#mkCons v20 [#mkCons [v1 (\ v100 #headList) [#headList [v0 [v1 (\ v101 v102 (case [#equalsData v101 v8] false (constr 1 v102)))] v3]]] [#unListData (data 82d87980d87a80)]]]]] (case v4 (\ v100 #headList))]))
+JOB|headList.h.tr@s2|orig 69|to 30|least 30|1.2s|sharp 16
+SOL|headList.h.tr@s2|30|-256.0|-41.5|-6.00|(case (constr 210) (\ v21 [v2 (constr 211 v21) (constr 212)]))

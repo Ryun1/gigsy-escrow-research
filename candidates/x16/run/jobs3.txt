@@ -1,0 +1,12 @@
+tailsnap-w tailsnap --repair 1511 --slack 11 --lo 12 --hi 56 --secs 5 --total 55
+tailc10-w tailc10 --repair 1511 --slack 14 --lo 12 --hi 56 --secs 5 --total 55
+dropsnap-w dropsnap --repair 1511 --slack 7 --lo 12 --hi 56 --secs 5 --total 55
+dropc10-w dropc10 --repair 1511 --slack 10 --lo 12 --hi 56 --secs 5 --total 55
+dropboth-w dropboth --repair 1511 --slack 25 --lo 12 --hi 44 --secs 5 --total 55
+tailsnap-k tailsnap --repair 1511 --slack 11 --kept 1 --lo 12 --hi 40 --secs 4 --total 55
+tailc10-k tailc10 --repair 1511 --slack 14 --kept 1 --lo 12 --hi 40 --secs 4 --total 55
+dropsnap-k dropsnap --repair 1511 --slack 7 --kept 1 --lo 12 --hi 40 --secs 4 --total 55
+dropc10-k dropc10 --repair 1511 --slack 10 --kept 1 --lo 12 --hi 40 --secs 4 --total 55
+dropboth-k dropboth --repair 1511 --slack 25 --kept 1 --lo 12 --hi 32 --secs 4 --total 55
+ctl-w tailsnap --repair 1535 --slack 28 --lo 12 --hi 40 --secs 5 --total 55
+ctl-k tailsnap --repair 1535 --slack 28 --kept 1 --lo 12 --hi 24 --secs 8 --total 55

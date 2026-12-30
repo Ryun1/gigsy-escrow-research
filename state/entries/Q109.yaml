@@ -1,0 +1,61 @@
+id: Q109
+track: research
+title: 'R2 W23 the identity side: a search hit that returns whatever waits'
+status: refuted
+created: '2026-12-29T20:34:03+00:00'
+updated: '2026-12-29T20:43:51+00:00'
+hypothesis: On d8u's side (a hit returns the waiting argument, and an empty list counts as true) the written-out
+  headLists can go to waiting arguments, and the freed emptiness checks then beat 11,038
+prediction: A count under 11,038 for a whole contract, then an exact program
+confidence: 0.1
+impact: 0.012
+cost: 3.0
+mechanisms:
+- search-hit
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/fresh/a/REPORT.md
+result:
+  verdict: refuted
+  memo: inbox/Q109-w23.md
+  at: '2026-12-29T20:43:51+00:00'
+  session: cli
+  summary: 'The identity hit loses to the headList hit: best exact 11,181 (w23/e, 146 under d8u), lowest
+    count 1,507 real bits against 1,486. It pays for three heads (26+19+5 bits) to save 23, because one
+    chooseList already does both leftover checks. verify.sh repeated by the coordinator.'
+  closure_kind: slope
+  reopen_condition: a layout where a search's waiting list needs no head, or an identity-side search from
+    candidates/w23/e.src gets under 11,038
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - search-hit
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T20:34:23+00:00'
+  kind: queued->in-progress
+  who: w23
+  detail: count identity-hit vs headList-hit mixes for the whole contract
+  snapshot: {}
+- at: '2026-12-29T20:43:51+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

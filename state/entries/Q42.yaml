@@ -1,0 +1,58 @@
+id: Q42
+track: research
+title: 'Round 2 from known tricks: cross Round 1 helpers with the Round 2 rules'
+status: refuted
+created: '2026-12-28T22:03:40+00:00'
+updated: '2026-12-28T23:04:15+00:00'
+hypothesis: Round 1's helper and walker tricks carry over to the Round 2 contract
+prediction: an EXACT program under 11,000 lovelace
+confidence: 0.6
+impact: 0.2
+cost: 2.0
+mechanisms:
+- cross
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q42-r2-cross.md
+  at: '2026-12-28T23:04:14+00:00'
+  session: orch
+  summary: Prediction (under 11,000) missed; best 11,153 (192 bytes), from known tricks crossed with blind
+    design a3. Judge SAFE on 50,789; differs from the reference only on refunds with an empty redeemers
+    map, which no chain can produce. Its 11,472 version took the crown.
+  closure_kind: cell
+  reopen_condition: 'Band: hand crossing of this one shape. Reopen with a different structure or a new
+    seed from the optimiser.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - cross
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:04:31+00:00'
+  kind: queued->in-progress
+  who: r2-cross
+  detail: cross known tricks
+  snapshot: {}
+- at: '2026-12-28T23:04:15+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

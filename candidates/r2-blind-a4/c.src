@@ -1,0 +1,24 @@
+; as b, with the forced headList shared
+(\ ctx (let (
+  H #headList
+  E (\ l (case [#unConstrData [H l]] (\ _ f f)))
+  G (\ p l (case [#unListData l] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) unit))])))
+ (case [#unConstrData ctx] (\ _ c
+ (case [#tailList c] (\ red r2
+ (case [E r2] (\ own o
+ (case [E c] (\ ins x
+ [G (\ i (case [#sndPair [#unConstrData i]] (\ ref q
+   (case [#equalsData ref own] false
+   (case [E [E o]] (\ cr dl
+   (case [#dropList 7 x] (\ sigs z
+   (case [G [#equalsData cr] sigs]
+   (case [#unConstrData red] (\ a f
+   (case a
+     (case f (\ w u
+     (case u error
+     (case [#unConstrData [H [E f]]] (\ tag k
+     (case [#equalsData [H k] cr]
+     (case [G [#equalsData [#constrData tag [#mkCons w [#mkCons [H [#tailList [E q]]] [#unListData (data 82d87980d87a80)]]]]] [H [#tailList x]]]
+        [#tailList [#unMapData [H z]]])))))))
+     (case [#lessThanEqualsInteger [#unIData [H [E [E [E [#dropList 6 x]]]]]] [#unIData [H dl]]] f)
+   )))))))))))) ins] ))))))))))

@@ -1,0 +1,57 @@
+id: Q64
+track: research
+title: 'Round 2: fewer bits in the 188-byte shape'
+status: refuted
+created: '2026-12-28T23:08:07+00:00'
+updated: '2026-12-29T00:55:20+00:00'
+hypothesis: The constant-free 188-byte program can lose 22 or more bits
+prediction: an EXACT program under 11,000 lovelace
+confidence: 0.4
+impact: 0.2
+cost: 2.0
+mechanisms:
+- cross
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q64-r2-bits.md
+  at: '2026-12-29T00:55:19+00:00'
+  session: orchestrator-r2
+  summary: No exact program under 11,038 by saving bits in the 187 to 191-byte shapes; it missed the under-11,000
+    prediction. Four near misses recorded, each lacking one proof that costs 15 to 18 bits
+  closure_kind: cell
+  reopen_condition: a proof that the award's tag is 0 in 2 bits or fewer, or a new source of [None] or
+    of a non-empty leftover value
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - cross
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T23:10:13+00:00'
+  kind: queued->in-progress
+  who: r2-bits
+  detail: fewer bits
+  snapshot: {}
+- at: '2026-12-29T00:55:20+00:00'
+  kind: in-progress->refuted
+  who: orchestrator-r2
+  detail: ''
+  snapshot: {}

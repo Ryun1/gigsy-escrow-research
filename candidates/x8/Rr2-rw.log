@@ -1,0 +1,24 @@
+base price 10936.1 bits 1494 steps 279.8 wrong None in 81.791µs
+the seed is wrong on 54 groups (54 let through); 41 sharp cases
+0 mutants, 0 exact, 0 cheaper; 41 sharp cases (6 allowed) in 235.487583ms
+before the constant: up to 1 more raw bits cost nothing, up to 9 cost 8, up to 17 cost 16
+17 regions
+#0 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 98 tabs 1 sols 0 back 0 sharp 41 | v6 | keep 
+#1 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 186 tabs 4 sols 0 back 0 sharp 41 | v1 | keep 
+#2 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 107 tabs 1 sols 0 back 0 sharp 41 | v8 | keep 
+#3 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 204 tabs 4 sols 0 back 0 sharp 41 | v1 | keep 
+#4 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 204 tabs 5 sols 0 back 0 sharp 41 | v1 | keep 
+#5 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 113 tabs 1 sols 0 back 0 sharp 41 | v3 | keep 
+#6 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 119 tabs 1 sols 0 back 0 sharp 41 | v15 | keep 
+#7 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 228 tabs 4 sols 0 back 0 sharp 41 | v0 | keep 
+#8 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 119 tabs 1 sols 0 back 0 sharp 41 | v10 | keep 
+#9 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 122 tabs 1 sols 0 back 0 sharp 41 | v5 | keep 
+#10 area 99 region 12 bits, searched to 21 COMPLETE 0.0s tests 119 tabs 1 sols 0 back 0 sharp 41 | v14 | keep 
+#11 area 99 region 15 bits, searched to 24 COMPLETE 0.0s tests 339 tabs 3 sols 0 back 0 sharp 41 | #dropList | keep 
+#12 area 99 region 18 bits, searched to 27 COMPLETE 0.0s tests 392 tabs 1 sols 0 back 0 sharp 41 | 6 | keep 
+#13 area 99 region 27 bits, searched to 36 COMPLETE 0.0s tests 8484 tabs 2 sols 0 back 0 sharp 41 | [#equalsData v10] | keep 
+#14 area 99 region 27 bits, searched to 36 COMPLETE 0.0s tests 6339 tabs 1 sols 0 back 0 sharp 41 | [#unConstrData v5] | keep 
+#15 area 99 region 37 bits, searched to 46 COMPLETE 0.0s tests 95402 tabs 8 sols 0 back 0 sharp 41 | [#dropList 6] | keep 
+#16 area 99 region 43 bits, searched to 52 COMPLETE 0.2s tests 588053 tabs 16 sols 0 back 0 sharp 41 | [v0 [#equalsData v10]] | keep 
+0 exact alternatives kept
+17 regions tried, 17 complete, 468.24ms

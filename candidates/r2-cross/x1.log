@@ -1,0 +1,12 @@
+candidates/r2-cross/x1.src 192 bytes
+candidates/r2-cross/x1.hex: award 11153 refund 9960 192B mem 30244 cpu 13309343 | SAFE on 50789 [83.9s]
+candidates/r2-cross/x1.hex: award 11153 192B 1519 bits (1 spare) steps 295 exec 2705 | EXACT on everything the chain can produce | full 8 diffs of 428544 (40124 allowed) [134s]
+   8 x refuses what the reference allows   [impossible 8]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      no outputs
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+NEW BEST 11153

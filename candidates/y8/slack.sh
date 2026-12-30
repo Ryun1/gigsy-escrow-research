@@ -1,0 +1,1 @@
+for p in "str 140" "srt 140" "tsr 140" "trs 140" "rst 140" "rts 140" "tl 140" "lt 140" "thu 132" "wr 120" "rw 120" "sthu 112" "tr 156"; do set -- $p; nb=4; [ $1 = tr ] && nb=1; nice -n 15 ./syn3 $1 $2 280 $nb 2>&1 | sort | uniq; done > slack.txt

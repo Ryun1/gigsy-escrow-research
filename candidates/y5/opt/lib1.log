@@ -1,0 +1,161 @@
+145866 groups
+== seed 0: price Some(11059.182406266667) bits 1519; helper-free: Some(14166.193406266666) bits 2150 nodes 278 quick true
+  depth 0: best 12742.2 worst kept 13508.6  exp 4726 done 1276 123ms
+  depth 1: best 11324.4 worst kept 11911.0  exp 42094 done 11879 1s
+  depth 2: best 11059.2 worst kept 11645.8  exp 49470 done 13602 1s
+  11059.2 (award 11153) bits 1519 exact true
+      8 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      4 uses, 36 bits: [g1 (\ a2 u3 a2)]
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11323.2 (award 11417) bits 1567 exact true
+      11 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      4 uses, 20 bits: (\ a1 u2 a1)
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11324.4 (award 11440) bits 1571 exact true
+      11 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  patterns opened 54259, completed 14944, programs priced 3763, 6s
+== seed 1: price Some(11126.193776266666) bits 1529; helper-free: Some(14396.975576266666) bits 2186 nodes 286 quick true
+  depth 0: best 12814.7 worst kept 13701.5  exp 6297 done 1429 6s
+  depth 1: best 11391.4 worst kept 11981.7  exp 58320 done 13227 8s
+  depth 2: best 11126.2 worst kept 11700.0  exp 66553 done 15331 8s
+  11126.2 (award 11253) bits 1529 exact true
+      8 uses, 79 bits: (\ p1 p2 (case (case [#unConstrData p2] (\ u3 fs4 fs4)) p1))
+      3 uses, 186 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) (\ x7 x7)))]))
+      4 uses, 36 bits: [g1 (\ a2 u3 a2)]
+      2 uses, 109 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) (\ x5 x5)))
+  11363.9 (award 11496) bits 1576 exact true
+      7 uses, 79 bits: (\ p1 x2 (case (case [#unConstrData x2] (\ u3 fs4 fs4)) p1))
+      3 uses, 186 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) (\ x7 x7)))]))
+      4 uses, 83 bits: (\ p1 (case (case [#unConstrData p1] (\ u2 fs3 fs3)) (\ a4 u5 a4)))
+      2 uses, 109 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) (\ x5 x5)))
+  11390.2 (award 11517) bits 1577 exact true
+      11 uses, 79 bits: (\ p1 p2 (case (case [#unConstrData p2] (\ u3 fs4 fs4)) p1))
+      3 uses, 186 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) (\ x7 x7)))]))
+      4 uses, 20 bits: (\ a1 u2 a1)
+      2 uses, 109 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) (\ x5 x5)))
+  patterns opened 71411, completed 16789, programs priced 3498, 12s
+== seed 2: price Some(11174.263908566667) bits 1536; helper-free: Some(14286.774908566667) bits 2168 nodes 280 quick true
+  depth 0: best 12862.8 worst kept 13605.3  exp 4254 done 1177 12s
+  depth 1: best 11439.5 worst kept 12057.5  exp 39612 done 11561 13s
+  depth 2: best 11174.3 worst kept 11752.7  exp 47197 done 13323 14s
+  depth 3: best 11653.3 worst kept 11653.3  exp 52062 done 14692 14s
+  11174.3 (award 11306) bits 1536 exact true
+      8 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ t3 f4 (case f4 p1))))
+      3 uses, 185 bits: (\ p1 p2 [(\ s3 (case [#unListData p2] [s3 s3])) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))])
+      4 uses, 36 bits: [g1 (\ h2 u3 h2)]
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11438.3 (award 11570) bits 1584 exact true
+      11 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ t3 f4 (case f4 p1))))
+      3 uses, 185 bits: (\ p1 p2 [(\ s3 (case [#unListData p2] [s3 s3])) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))])
+      4 uses, 20 bits: (\ h1 u2 h1)
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11439.5 (award 11549) bits 1588 exact true
+      11 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ t3 f4 (case f4 p1))))
+      3 uses, 185 bits: (\ p1 p2 [(\ s3 (case [#unListData p2] [s3 s3])) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))])
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  patterns opened 52472, completed 14804, programs priced 3776, 17s
+== seed 3: price Some(11350.046078566667) bits 1562; helper-free: Some(14609.827878566666) bits 2217 nodes 290 quick true
+  depth 0: best 13033.1 worst kept 13930.2  exp 4488 done 1205 18s
+  depth 1: best 11615.3 worst kept 12215.7  exp 40980 done 11464 19s
+  depth 2: best 11350.0 worst kept 11888.2  exp 49026 done 13443 19s
+  depth 3: best 11812.0 worst kept 11834.0  exp 54184 done 14935 19s
+  11350.0 (award 11471) bits 1562 exact true
+      8 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 186 bits: (\ p1 p2 [(\ p3 [(case [#unListData p2] p3) p3]) (\ h4 t5 s6 (case [p1 h4] [(case t5 s6) s6] (\ x7 x7)))])
+      4 uses, 36 bits: [g1 (\ a2 u3 a2)]
+      2 uses, 109 bits: (\ h1 t2 s3 (case [p4 h1] [(case t2 s3) s3] (\ x5 x5)))
+  11587.8 (award 11714) bits 1609 exact true
+      7 uses, 79 bits: (\ p1 x2 (case [#unConstrData x2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 186 bits: (\ p1 p2 [(\ p3 [(case [#unListData p2] p3) p3]) (\ h4 t5 s6 (case [p1 h4] [(case t5 s6) s6] (\ x7 x7)))])
+      4 uses, 83 bits: (\ p1 (case [#unConstrData p1] (\ u2 fs3 (case fs3 (\ a4 u5 a4)))))
+      2 uses, 109 bits: (\ h1 t2 s3 (case [p4 h1] [(case t2 s3) s3] (\ x5 x5)))
+  11614.0 (award 11735) bits 1610 exact true
+      11 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 186 bits: (\ p1 p2 [(\ p3 [(case [#unListData p2] p3) p3]) (\ h4 t5 s6 (case [p1 h4] [(case t5 s6) s6] (\ x7 x7)))])
+      4 uses, 20 bits: (\ a1 u2 a1)
+      2 uses, 109 bits: (\ h1 t2 s3 (case [p4 h1] [(case t2 s3) s3] (\ x5 x5)))
+  patterns opened 54939, completed 15152, programs priced 4152, 23s
+== seed 4: price Some(11971.511305866667) bits 1693; helper-free: Some(15364.459505866667) bits 2342 nodes 302 quick true
+  depth 0: best 13592.2 worst kept 14270.9  exp 4519 done 897 23s
+  depth 1: best 11971.5 worst kept 12369.3  exp 36027 done 7350 25s
+  depth 2: best 12217.8 worst kept 12217.8  exp 46103 done 9927 25s
+  11971.5 (award 12076) bits 1693 exact true
+      8 uses, 61 bits: (\ x1 u2 (case [#unConstrData x1] (\ u3 f4 f4)))
+      3 uses, 243 bits: (\ p1 p2 (case [#dropList p1 tf3] (\ a4 b5 [(\ s6 (case [#unListData a4] [s6 s6])) (\ s7 x8 t9 (case [p2 x8] (case t9 [s7 s7]) b5))])))
+      0 uses, 531 bits: [g1 ct2 (\ x3 (case [#unConstrData x3] (\ u4 f5 (case f5 (\ r6 o7 (case [#equalsData r6 own8] false [(\ u9 [#tailList [#unMapData reds10]]) [g1 2 [#equalsData [#constrData tag11 [#mkCons w12 [#mkCons [#headList [#tailList (case o7 g13)]] [#unListData (data 82d87980d87a80)]]]]]]]))))))]
+      0 uses, 312 bits: [g1 2 [#equalsData [#constrData tag2 [#mkCons w3 [#mkCons [#headList [#tailList (case o4 g5)]] [#unListData (data 82d87980d87a80)]]]]]]
+      2 uses, 105 bits: (\ s1 x2 t3 (case [p4 x2] (case t3 [s1 s1]) b5))
+  12004.5 (award 12120) bits 1699 exact true
+      8 uses, 61 bits: (\ x1 u2 (case [#unConstrData x1] (\ u3 f4 f4)))
+      3 uses, 243 bits: (\ p1 p2 (case [#dropList p2 tf3] (\ a4 b5 [(\ s6 (case [#unListData a4] [s6 s6])) (\ s7 x8 t9 (case [p1 x8] (case t9 [s7 s7]) b5))])))
+      0 uses, 529 bits: [g1 (\ x2 (case [#unConstrData x2] (\ u3 f4 (case f4 (\ r5 o6 (case [#equalsData r5 own7] false [(\ u8 [#tailList [#unMapData reds9]]) [g1 [#equalsData [#constrData tag10 [#mkCons w11 [#mkCons [#headList [#tailList (case o6 g12)]] [#unListData (data 82d87980d87a80)]]]]] 2]])))))) ct13]
+      0 uses, 314 bits: [g1 [#equalsData [#constrData tag2 [#mkCons w3 [#mkCons [#headList [#tailList (case o4 g5)]] [#unListData (data 82d87980d87a80)]]]]] 2]
+      2 uses, 105 bits: (\ s1 x2 t3 (case [p4 x2] (case t3 [s1 s1]) b5))
+  12108.4 (award 12224) bits 1699 exact true
+      8 uses, 83 bits: (\ p1 (case p1 (\ x2 u3 (case [#unConstrData x2] (\ u4 f5 f5)))))
+      3 uses, 243 bits: (\ p1 p2 (case [#dropList p2 tf3] (\ a4 b5 [(\ s6 (case [#unListData a4] [s6 s6])) (\ s7 x8 t9 (case [p1 x8] (case t9 [s7 s7]) b5))])))
+      0 uses, 529 bits: [g1 (\ x2 (case [#unConstrData x2] (\ u3 f4 (case f4 (\ r5 o6 (case [#equalsData r5 own7] false [(\ u8 [#tailList [#unMapData reds9]]) [g1 [#equalsData [#constrData tag10 [#mkCons w11 [#mkCons [#headList [#tailList [g12 o6]]] [#unListData (data 82d87980d87a80)]]]]] 2]])))))) ct13]
+      0 uses, 306 bits: [g1 [#equalsData [#constrData tag2 [#mkCons w3 [#mkCons [#headList [#tailList [g4 o5]]] [#unListData (data 82d87980d87a80)]]]]] 2]
+      2 uses, 105 bits: (\ s1 x2 t3 (case [p4 x2] (case t3 [s1 s1]) b5))
+  patterns opened 46783, completed 10129, programs priced 4752, 29s
+== seed 5: price Some(12080.073805166667) bits 1703; helper-free: Some(14779.633205166667) bits 2236 nodes 276 quick true
+  depth 0: best 13209.0 worst kept 14328.0  exp 7274 done 899 29s
+  depth 1: best 12156.0 worst kept 12724.4  exp 48157 done 7734 30s
+  depth 2: best 12511.1 worst kept 12650.4  exp 57208 done 9816 30s
+  12156.0 (award 12266) bits 1708 exact true
+      9 uses, 76 bits: (\ p1 (case [#unConstrData [#headList p1]] (\ u2 f3 f3)))
+      3 uses, 180 bits: (\ p1 p2 (case [#unListData p1] [(\ s3 [s3 s3]) (\ s4 h5 t6 (case [p2 h5] (case t6 [s4 s4]) unit))]))
+      2 uses, 103 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) unit))
+  12426.8 (award 12553) bits 1761 exact true
+      9 uses, 76 bits: (\ p1 (case [#unConstrData [#headList p1]] (\ u2 f3 f3)))
+      3 uses, 143 bits: (\ p1 [(\ s2 [s2 s2]) (\ s3 h4 t5 (case [p1 h4] (case t5 [s3 s3]) unit))])
+      1 uses, 50 bits: [#headList [#tailList x1]]
+      2 uses, 103 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) unit))
+  12460.4 (award 12592) bits 1752 exact true
+      9 uses, 76 bits: (\ p1 (case [#unConstrData [#headList p1]] (\ u2 f3 f3)))
+      3 uses, 186 bits: (\ p1 p2 p3 (case [#unListData p1] [(\ s4 [s4 s4]) (\ s5 h6 t7 (case [p3 h6] (case t7 [s5 s5]) p2))]))
+      2 uses, 105 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) p5))
+  patterns opened 59310, completed 10291, programs priced 4968, 35s
+== seed 6: price Some(12125.819149833333) bits 1708; helper-free: Some(14831.298749833333) bits 2249 nodes 293 quick true
+  depth 0: best 13362.7 worst kept 14401.1  exp 4102 done 1119 35s
+  depth 1: best 12612.3 worst kept 12965.3  exp 40493 done 11226 36s
+  depth 2: best 12347.0 worst kept 12612.3  exp 50410 done 13670 37s
+  depth 3: best 12125.8 worst kept 12453.4  exp 58450 done 15763 37s
+  12125.8 (award 12236) bits 1708 exact true
+      7 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ tag3 fields4 (case fields4 p1))))
+      2 uses, 69 bits: (\ step1 raw2 [(case [#unListData raw2] step1) step1])
+      2 uses, 142 bits: (\ p1 [g2 (\ h3 t4 self5 (case [#equalsData h3 p1] [(case t4 self5) self5] (\ skip6 unit)))])
+      4 uses, 36 bits: [g1 (\ a2 rest3 a2)]
+  12213.8 (award 12324) bits 1724 exact true
+      7 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ tag3 fields4 (case fields4 p1))))
+      3 uses, 69 bits: (\ step1 raw2 [(case [#unListData raw2] step1) step1])
+      2 uses, 126 bits: (\ p1 h2 t3 self4 (case [#equalsData h2 p1] [(case t3 self4) self4] (\ skip5 unit)))
+      4 uses, 36 bits: [g1 (\ a2 rest3 a2)]
+  12347.0 (award 12479) bits 1752 exact true
+      7 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ tag3 fields4 (case fields4 p1))))
+      2 uses, 199 bits: (\ p1 [(\ step2 raw3 [(case [#unListData raw3] step2) step2]) (\ h4 t5 self6 (case [#equalsData h4 p1] [(case t5 self6) self6] (\ skip7 unit)))])
+      4 uses, 36 bits: [g1 (\ a2 rest3 a2)]
+      2 uses, 410 bits: [g1 (\ ref2 resolved3 tail4 self5 (case [#equalsData ref2 own6] [(case tail4 self5) self5] (case resolved3 [g1 (\ address7 money8 endInput9 [g10 [#constrData tag11 [#mkCons winner12 [#mkCons [#headList money8] [#unListData (data 82d87980d87a80)]]]]])])))]
+      2 uses, 122 bits: (\ h1 t2 self3 (case [#equalsData h1 p4] [(case t2 self3) self3] (\ skip5 unit)))
+  patterns opened 64751, completed 17451, programs priced 4592, 41s
+== seed 7: price Some(12351.566670833334) bits 1743; helper-free: Some(15439.167670833333) bits 2339 nodes 292 quick true
+  depth 0: best 13868.6 worst kept 14555.4  exp 8359 done 1017 41s
+  depth 1: best 12416.5 worst kept 12995.0  exp 80213 done 10282 42s
+  depth 2: best 12723.3 worst kept 12895.6  exp 90552 done 12604 42s
+  12416.5 (award 12538) bits 1746 exact true
+      9 uses, 76 bits: (\ p1 (case [#unConstrData [#headList p1]] (\ u2 fs3 fs3)))
+      3 uses, 193 bits: (\ p1 [(\ g2 [g2 g2]) (\ g3 l4 (case [#unListData l4] (\ h5 t6 (case [p1 h5] [g3 g3 [#listData t6]] unit))))])
+      2 uses, 153 bits: (\ g1 l2 (case [#unListData l2] (\ h3 t4 (case [p5 h3] [g1 g1 [#listData t4]] unit))))
+  12723.3 (award 12822) bits 1798 exact true
+      9 uses, 76 bits: (\ p1 (case [#unConstrData [#headList p1]] (\ u2 fs3 fs3)))
+      3 uses, 157 bits: (\ p1 g2 l3 (case [#unListData l3] (\ h4 t5 (case [p1 h4] [g2 g2 [#listData t5]] unit))))
+      3 uses, 32 bits: (\ g1 [g1 g1])
+  12742.8 (award 12864) bits 1794 exact true
+      9 uses, 76 bits: (\ p1 (case [#unConstrData [#headList p1]] (\ u2 fs3 fs3)))
+      3 uses, 199 bits: (\ p1 p2 [(\ g3 [g3 g3]) (\ g4 l5 (case [#unListData l5] (\ h6 t7 (case [p1 h6] [g4 g4 [#listData t7]] p2))))])
+      2 uses, 155 bits: (\ g1 l2 (case [#unListData l2] (\ h3 t4 (case [p5 h3] [g1 g1 [#listData t4]] p6))))
+  patterns opened 92100, completed 12961, programs priced 4616, 46s

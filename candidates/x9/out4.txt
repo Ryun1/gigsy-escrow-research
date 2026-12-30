@@ -1,0 +1,28 @@
+atoms per job as in deep.py; plus the four combinators and constants
+== winkey
+  stopped inside 91 bits, 111880 terms
+== key
+   83 value: [#headList (case [#unConstrData [first2 w]] #dropList)]
+  stopped inside 87 bits, 164772 terms
+== field_key
+  stopped inside 87 bits, 92083 terms
+== late_range
+  stopped inside 87 bits, 76605 terms
+== start
+   75 value: [#unIData [first2 [first2 [first2 range]]]]
+  stopped inside 87 bits, 59369 terms
+== redkind
+  stopped inside 72 bits, 14987 terms
+== redrefund
+  stopped inside 76 bits, 22226 terms
+== onered_tail
+   69 caseable: [#tailList [#unMapData (case ftail error rd)]]
+   69 caseable: (case [#tailList [#unMapData rd]] error ftail)
+  stopped inside 73 bits, 58315 terms
+== late_tag
+   61 caseable: (case [[#lessThanEqualsInteger s] d] tag)
+   66 caseable: [[#lessThanInteger d] (case tag error s)]
+  stopped inside 69 bits, 72123 terms
+== from6
+   53 value: [[#dropList 6] txr]
+  stopped inside 68 bits, 7779 terms

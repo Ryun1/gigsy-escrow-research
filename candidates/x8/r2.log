@@ -1,0 +1,24 @@
+base price 11152.7 bits 1519 steps 294.8 wrong None in 2.872050875s
+0 mutants, 0 exact, 0 cheaper; 17 sharp cases (6 allowed) in 2.872355834s
+20 regions
+#0 region 46 bits, searched to 46 COMPLETE 0.1s tests 80839 tabs 491 sols 1 sharp 17 | [#unIData [#headList v12]] | keep 
+#1 region 46 bits, searched to 46 COMPLETE 0.0s tests 46105 tabs 213 sols 1 sharp 17 | (case v6 [v4 v4]) | keep 
+#2 region 53 bits, searched to 53 COMPLETE 12.9s tests 433223 tabs 3324 sols 1 sharp 17 | [#dropList 6 v4] | keep 
+#3 region 60 bits, searched to 0 30.0s tests 2943221 tabs 4516 sols 1 sharp 17 | [v1 [v1 [v1 v15]]] | keep 
+#4 region 61 bits, searched to 0 30.0s tests 2668094 tabs 1315 sols 0 sharp 17 | (case v16 [v2 [#equalsData v11]]) | keep 
+#5 region 71 bits, searched to 0 30.0s tests 6962577 tabs 55 sols 2 sharp 17 | (case [#unConstrData v1] (\ v2 v3 (case v3 v0))) | keep 
+#6 region 75 bits, searched to 0 30.1s tests 31518448 tabs 17 sols 0 sharp 17 | [#unIData [v1 [v1 [v1 v15]]]] | keep 
+#7 region 75 bits, searched to 0 30.0s tests 6976606 tabs 551 sols 2 sharp 17 | (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0)))) | keep 
+#8 region 76 bits, searched to 0 30.0s tests 42847742 tabs 449 sols 0 sharp 17 | [#unMapData (case v16 [v2 [#equalsData v11]])] | keep 
+#9 region 79 bits, searched to 0 30.0s tests 6968010 tabs 264 sols 2 sharp 17 | (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0)))) | keep 
+#10 region 87 bits, searched to 0 30.1s tests 82052221 tabs 861 sols 0 sharp 17 | (case [#equalsData v24 v8] false (constr 1 v25)) | keep 
+#11 region 88 bits, searched to 0 30.0s tests 92212980 tabs 787 sols 0 sharp 17 | (data 82d87980d87a80) | keep 
+#12 region 90 bits, searched to 0 30.0s tests 129827712 tabs 118 sols 0 sharp 17 | [#lessThanEqualsInteger [#unIData [v1 [v1 [v1 v15]]]]] | keep 
+#13 region 91 bits, searched to 0 30.0s tests 71498473 tabs 862 sols 0 sharp 17 | (\ v25 (case [#equalsData v24 v8] false (constr 1 v25))) | keep 
+#14 region 95 bits, searched to 0 30.1s tests 42483461 tabs 863 sols 0 sharp 17 | (\ v24 v25 (case [#equalsData v24 v8] false (constr 1 v25))) | keep 
+#15 region 96 bits, searched to 0 30.2s tests 16760088 tabs 52 sols 0 sharp 17 | (case [v2 v5] (case v6 [v4 v4]) #headList) | keep 
+#16 region 100 bits, searched to 0 30.1s tests 6790778 tabs 53 sols 0 sharp 17 | (\ v6 (case [v2 v5] (case v6 [v4 v4]) #headList)) | keep 
+#17 region 104 bits, searched to 0 30.7s tests 16891 tabs 971 sols 0 sharp 17 | [#unListData (data 82d87980d87a80)] | keep 
+#18 region 104 bits, searched to 0 30.0s tests 10391158 tabs 54 sols 0 sharp 17 | (\ v5 v6 (case [v2 v5] (case v6 [v4 v4]) #headList)) | keep 
+#19 region 108 bits, searched to 0 30.1s tests 10918872 tabs 55 sols 0 sharp 17 | (\ v4 v5 v6 (case [v2 v5] (case v6 [v4 v4]) #headList)) | keep 
+20 regions tried, 3 complete, 527.614474084s

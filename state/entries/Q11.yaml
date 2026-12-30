@@ -1,0 +1,57 @@
+id: Q11
+track: research
+title: Per-call behaviour packed into one value (constr or function instead of k, v, c)
+status: refuted
+created: '2026-12-28T17:50:16+00:00'
+updated: '2026-12-28T18:12:16+00:00'
+hypothesis: Passing one packed job to find removes flag tests and argument plumbing
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.15
+impact: 0.02
+cost: 4.0
+mechanisms:
+- packed-job
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q11-packed-job.md
+  at: '2026-12-28T18:12:16+00:00'
+  session: lead-b
+  summary: 'No packed job beats 12,856 (best 13,160, hash-only). By-product: cheaper exact credential
+    check, 13,157'
+  closure_kind: slope
+  reopen_condition: Holds for three separate searches over inputs, signers and outputs; merging two searches,
+    or a free exactly-one-field check elsewhere, would change the balance
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - packed-job
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:50:56+00:00'
+  kind: queued->in-progress
+  who: q11-packed
+  detail: packed job designs for find
+  snapshot: {}
+- at: '2026-12-28T18:12:16+00:00'
+  kind: in-progress->refuted
+  who: lead-b
+  detail: ''
+  snapshot: {}

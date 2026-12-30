@@ -1,0 +1,4 @@
+d1-w d1 --repair 1463 --slack 10 --lo 12 --hi 64 --secs 20 --total 560
+d1-k d1 --repair 1463 --slack 10 --kept 1 --lo 12 --hi 48 --secs 12 --total 560
+d1-kk d1 --repair 1463 --slack 10 --kept 2 --lo 12 --hi 40 --secs 8 --total 560
+d1-ctl d1 --repair 1495 --slack 40 --lo 50 --hi 64 --secs 40 --total 560

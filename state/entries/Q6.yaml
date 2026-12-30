@@ -1,0 +1,74 @@
+id: Q6
+track: research
+title: From-scratch redesign aimed at 10000
+status: refuted
+created: '2026-12-28T17:36:50+00:00'
+updated: '2026-12-28T18:18:48+00:00'
+hypothesis: A skeleton not descended from the 224-byte entry costs far less
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.1
+impact: 0.2
+cost: 4.0
+mechanisms:
+- redesign
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q6-from-scratch.md
+  at: '2026-12-28T18:18:48+00:00'
+  session: orch
+  summary: Seven new skeletons, best 13,270 hash-only / 13,541 exact; estimated floor about 11,100, so
+    10,000 is not realistic at PV11
+  closure_kind: cell
+  reopen_condition: Holds at protocol version 11 with the known expression for each job; reopen for PV12
+    (case on Data) or a new builtin trick for the one-lock or lovelace check
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - redesign
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:38:00+00:00'
+  kind: queued->in-progress
+  who: r2-scratch
+  detail: design work
+  snapshot: {}
+- at: '2026-12-28T18:18:13+00:00'
+  kind: in-progress->queued
+  who: r2-scratch
+  detail: 'Design work done: 7 redesigns priced, best 13,270 hash-only / 13,541 exact, none beats the
+    record''s loop; deletion test and floor estimate say 10,000 is out of reach. No ar measure runs used.'
+  snapshot: {}
+- at: '2026-12-28T18:18:13.103372+00:00'
+  kind: released
+  who: r2-scratch
+  detail: 'Design work done: 7 redesigns priced, best 13,270 hash-only / 13,541 exact, none beats the
+    record''s loop; deletion test and floor estimate say 10,000 is out of reach. No ar measure runs used.'
+  snapshot: {}
+- at: '2026-12-28T18:18:47+00:00'
+  kind: queued->in-progress
+  who: orch
+  detail: record the verdict from r2-scratch
+  snapshot: {}
+- at: '2026-12-28T18:18:48+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

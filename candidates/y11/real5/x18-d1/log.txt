@@ -1,0 +1,14 @@
+427470 groups, 12 priced awards, 4 refunds, 52 other allowed, 455 killers, loaded at 0.7 cpu s
+start 1454 bits, true 10939.4, smooth 10823.9
+start is INEXACT: 6948 wrong of 427470, 42 killers
+depth 1: opened 1 of 1, priced candidates 257, exact kept 0 [0, 0, 0, 0], unsafe waypoints kept 42 (of 42), cut 168; best true 1000000000.0, best smooth 1000000000.0; dearest kept +0.0; 1 cpu s
+depth 2: opened 42 of 42, priced candidates 3223, exact kept 0 [0, 0, 0, 0], unsafe waypoints kept 115 (of 115), cut 1152; best true 1000000000.0, best smooth 1000000000.0; dearest kept +0.0; 52 cpu s
+depth 3: opened 115 of 115, priced candidates 8253, exact kept 0 [0, 0, 0, 0], unsafe waypoints kept 126 (of 126), cut 1587; best true 1000000000.0, best smooth 1000000000.0; dearest kept +0.0; 173 cpu s
+depth 4: opened 126 of 126, priced candidates 9291, exact kept 0 [0, 0, 0, 0], unsafe waypoints kept 128 (of 128), cut 1834; best true 1000000000.0, best smooth 1000000000.0; dearest kept +0.0; 277 cpu s
+depth 5: opened 128 of 128, priced candidates 9492, exact kept 0 [0, 0, 0, 0], unsafe waypoints kept 128 (of 128), cut 2030; best true 1000000000.0, best smooth 1000000000.0; dearest kept +0.0; 358 cpu s
+depth 6: opened 128 of 128, priced candidates 9317, exact kept 0 [0, 0, 0, 0], unsafe waypoints kept 128 (of 128), cut 2110; best true 1000000000.0, best smooth 1000000000.0; dearest kept +0.0; 431 cpu s
+END (depth reached) made 4243100 repeats 1351686 not closed 156 priced 39833 tested 30952 exact 0; true 1000000000.0 -> 1000000000.0, best smooth 1000000000.0
+BEST-TRUE by
+
+BEST-SMOOTH by
+

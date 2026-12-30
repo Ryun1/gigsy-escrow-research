@@ -1,0 +1,57 @@
+id: Q45
+track: research
+title: 'R2 X3 path bytecode: field paths as digits of one integer'
+status: refuted
+created: '2026-12-28T22:40:19+00:00'
+updated: '2026-12-28T23:43:11+00:00'
+hypothesis: A tiny interpreter over a packed integer beats 51 variable uses
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.1
+impact: 0.05
+cost: 2.0
+mechanisms:
+- path-bytecode
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q45-x3.md
+  at: '2026-12-28T23:43:10+00:00'
+  session: cli
+  summary: Path interpreters cost 14,948 (nth field) and 18,946 (integer digits) against 11,153. A decoded
+    digit runs at about 280 lovelace against 130 for a direct step, and the interpreter adds about 350
+    bits; even free decoding costs 139 a digit. Helper-set searches put the base's own helpers first.
+  closure_kind: mechanism
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - path-bytecode
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:13+00:00'
+  kind: queued->in-progress
+  who: x3
+  detail: path bytecode and navigation dictionary experiment
+  snapshot: {}
+- at: '2026-12-28T23:43:11+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

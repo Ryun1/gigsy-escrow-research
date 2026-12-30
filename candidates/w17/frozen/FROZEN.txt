@@ -1,0 +1,11 @@
+frozen 2026-12-29 14:41:46 UTC
+SAME=4 frozen/search search PLANT.tok 5000 1200 160 6 200 (cpu seconds, width, unsafe waypoints, depth, uphill limit)
+565c9d4432d23f0185ef605a3f39eddda2bbcbe1085614b10916299b26b8120c  frozen/search
+130df56885c8fe70500a34d4c3c510bc18eb48a650b281fb48edb12535cf29e3  frozen/data.rs
+1a887327b7d6ed499059940082554954c65cdcc79ff3829a0d5b0474fb24934a  frozen/eval.rs
+cd96dfcc88fdbcb026cba8e94433607e5d46016c067de863ef23de9344165197  frozen/gen.rs
+0fd6f6b977075438c1dc2dd3b28d94f5bd03118ca1eeb9220f5aa06a7b2cc7c5  frozen/main.rs
+b8a503c49fab7520c1ba2b5a744aa573f2c1255743afe35f8f4ec5f002bdf9e0  frozen/moves.rs
+ff851e844263c87a8ce135a38d90d5f5f06669dc146b92403d338704bf5ef8fd  frozen/run.rs
+dcb93ee54b734a87904b1e5957c607781ee5e4283b6740abcf262e676ad61ae1  frozen/term.rs
+8d96f74a72b0fb79b1efcd68c2d50b06f9cb3aa692c4e20c4e1bc850b3c2e29e  frozen/kill.txt

@@ -1,0 +1,71 @@
+id: Q95
+track: research
+title: 'R2 Y11 joint-move search: whole restructuring moves, examined on known and secret plants'
+status: queued
+created: '2026-12-29T13:48:03+00:00'
+updated: '2026-12-30T00:43:10+00:00'
+hypothesis: A beam over whole restructuring moves (a value put to wait, a tail given another consumer,
+  a constant swapped for a leftover, a second job for a variable that lost its last use), allowed at least
+  170 uphill on smooth price for two moves in a row, finds exact programs that searches made of small
+  edits miss.
+prediction: It recovers p3 to 11,047 and p5 to 11,091 and at least one secret plant (candidates/w0/plant-blind.src,
+  plant-blind2.src) to 11,038 with one frozen set of moves and settings; from snap5, c10 or e1 it then
+  finds an exact program under 11,038.
+bar: 'Exam: p3 at most 11,047, p5 at most 11,091, same moves and settings, frozen before the secret plants
+  are run. An empty result from the real starts counts as evidence only if plant-blind also reaches 11,038.
+  Confirm: an exact program under 11,038 (fast check 0 wrong, trap2 all 0, then --full and the judge).
+  Refute (slope): exam passed and nothing under 11,038 from snap5, c10 and e1.'
+why_filed: 'Asked by session 556f4d, 29 Dec 13:46 UTC; takes over W12''s build. Bias: the author knows
+  p3''s and p5''s routes, not the secret plants''.'
+confidence: 0.15
+impact: 0.013
+cost: 3.0
+mechanisms:
+- restructuring-search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+derived_from: Q93
+history:
+- at: '2026-12-29T13:48:05+00:00'
+  kind: queued->in-progress
+  who: y11
+  detail: 'Y11: joint-move search, taking over W12''s build at 556f4d''s request'
+  snapshot: {}
+- at: '2026-12-29T21:45:38+00:00'
+  kind: in-progress->queued
+  who: y11
+  detail: 'Paused, not finished: day packed up at the hub''s request. Nothing exact under 11,038. Four
+    searches stopped part-way (levels 2 to 4 of 6). How to run frozen5, its known gaps and the queue still
+    to do are at the top of inbox/Q95-y11.md'
+  snapshot: {}
+- at: '2026-12-29T21:45:38.869719+00:00'
+  kind: released
+  who: y11
+  detail: 'Paused, not finished: day packed up at the hub''s request. Nothing exact under 11,038. Four
+    searches stopped part-way (levels 2 to 4 of 6). How to run frozen5, its known gaps and the queue still
+    to do are at the top of inbox/Q95-y11.md'
+  snapshot: {}
+- at: '2026-12-29T22:23:44+00:00'
+  kind: queued->in-progress
+  who: b87ff1
+  detail: 'Finish the frozen5 queue: whole-map files, then c10 and snap5 (inbox/Q95-y11.md)'
+  snapshot: {}
+- at: '2026-12-30T00:43:10+00:00'
+  kind: in-progress->queued
+  who: b87ff1
+  detail: 'frozen5 queue finished: six starts, nothing exact under 11,038 (table at the top of inbox/Q95-y11.md).
+    Not closed as refuted: the search failed two of four planted tests, and items 2 and 3 of its to-do
+    list were not run'
+  snapshot: {}
+- at: '2026-12-30T00:43:10.540357+00:00'
+  kind: released
+  who: b87ff1
+  detail: 'frozen5 queue finished: six starts, nothing exact under 11,038 (table at the top of inbox/Q95-y11.md).
+    Not closed as refuted: the search failed two of four planted tests, and items 2 and 3 of its to-do
+    list were not run'
+  snapshot: {}

@@ -1,0 +1,35 @@
+scope ['open', 'value', 'first', 'walk', 'search', 'ins', 'txr', 'rem', 'red', 'more', 'own', 'opt', '_', 'poster', 'dl', '_', '_', 'range', 'sg', 's', 'r', 'res', 'lock', '_', 'money', '_', 'tl', 'tag', 'fields']
+level 12: 23 new, 0 tried, 0s
+level 16: 1 new, 0 tried, 0s
+level 20: 2 new, 0 tried, 0s
+level 24: 1 new, 0 tried, 0s
+level 28: 119 new, 858 tried, 0s
+31 bits deadline Data: [#headList dl]
+31 bits time test: [#nullList txr]
+level 32: 11 new, 1444 tried, 0s
+level 36: 57 new, 1972 tried, 0s
+level 40: 32 new, 2183 tried, 0s
+level 41: 838 new, 5267 tried, 0s
+level 42: 2648 new, 15331 tried, 0s
+level 43: 2485 new, 25541 tried, 1s
+level 44: 701 new, 30225 tried, 1s
+level 45: 772 new, 35627 tried, 1s
+46 bits deadline int: [#unIData [#headList dl]]
+level 46: 1902 new, 44219 tried, 1s
+level 47: 1500 new, 49056 tried, 2s
+level 48: 536 new, 51299 tried, 2s
+level 49: 1246 new, 57447 tried, 2s
+level 50: 2901 new, 67341 tried, 3s
+level 51: 2901 new, 74945 tried, 3s
+level 52: 996 new, 78669 tried, 3s
+level 53: 633 new, 82308 tried, 4s
+level 54: 1857 new, 87401 tried, 4s
+level 55: 2368 new, 91518 tried, 4s
+level 56: 9202 new, 129552 tried, 6s
+level 57: 32550 new, 283803 tried, 14s
+level 58: 44397 new, 516068 tried, 25s
+level 59: 24822 new, 675422 tried, 34s
+60 bits start Data: [first [first [first range]]]
+level 60: 14307 new, 786234 tried, 41s
+level 61: 31862 new, 972100 tried, 51s
+level 62: 37899 new, 1171395 tried, 62s

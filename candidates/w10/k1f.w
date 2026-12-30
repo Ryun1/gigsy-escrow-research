@@ -1,0 +1,20 @@
+; K1f: ban 1 lifted only
+<let (K (\ k x (case [#unConstrData x] (\ t f (case f k))))
+      E (\ key raw (case [#unListData raw] [(\ q [q q]) (\ s h t (case [#equalsData key h] (case t [s s]) #headList))])))
+[K [K <\ ins r1 r
+<case r <\ red pr
+<case pr {K <\ own jl n0
+<case jl {K {K <\ creator dl n1 n2
+<case [#dropList 6 r1] {K {K <\ bound none upper u
+<case [#unMapData (case u [E creator])] <\ e y
+ <case [#unConstrData red] <\ tag rf
+ <case
+  (case rf
+  (\ winner extra
+   (case [#equalsData creator [K (\ cred st [#headList (case [#unConstrData cred] #dropList)]) winner]]
+      (case [#unListData ins] [(\ q [q q]) (\ s i t [K (\ ref o (case [#equalsData own ref] (case t [s s])
+         [(\ fee y) (case [#tailList r1] [E [#constrData tag [#mkCons winner [#mkCons [K (\ la #headList) [#headList o]] [#mkCons [#constrData tag extra] none]]]]])
+         ])) i] )])))
+  (case [#lessThanEqualsInteger [#unIData [K (\ time n time) bound]] [#unIData [#headList dl]]] tag))
+  error unit
+]]

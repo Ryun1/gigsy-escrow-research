@@ -1,0 +1,78 @@
+id: Q81
+track: research
+title: R2 W5 running out of budget as the reject signal
+status: refuted
+created: '2026-12-29T00:53:58+00:00'
+updated: '2026-12-29T13:49:56+00:00'
+hypothesis: A loop that never ends is a refusal, so failing branches, false constants and end tests can
+  be left out
+prediction: a loop or check smaller than today's that rejects by divergence
+confidence: 0.06
+impact: 0.02
+cost: 2.0
+mechanisms:
+- divergence
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q81-w5.md
+  at: '2026-12-29T13:49:56+00:00'
+  session: w5
+  summary: 'Refusing by looping is sound but saves nothing: refusals in 11,038 are nearly free already,
+    error is 4 bits and the shortest known endless term is 68. Best exact 11,390. No smaller loop to 156
+    bits (test first), with planted loops found again.'
+  closure_kind: slope
+  reopen_condition: 'Band: loops up to 156 bits, or 169 on y8''s assumption. A shorter loop that is only
+    correct because running out of budget refuses.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - divergence
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:56:10+00:00'
+  kind: queued->in-progress
+  who: w5
+  detail: 'budget exhaustion as refusal: pricing and proof'
+  snapshot: {}
+- at: '2026-12-29T13:45:19+00:00'
+  kind: in-progress->queued
+  who: w5
+  detail: machine paused about 02:15 to 13:41 UTC, so the 03:30 stop time and the claim hours passed;
+    reclaiming with a new stop time of 15:30 UTC
+  snapshot: {}
+- at: '2026-12-29T13:45:19.365282+00:00'
+  kind: released
+  who: w5
+  detail: machine paused about 02:15 to 13:41 UTC, so the 03:30 stop time and the claim hours passed;
+    reclaiming with a new stop time of 15:30 UTC
+  snapshot: {}
+- at: '2026-12-29T13:45:20+00:00'
+  kind: queued->in-progress
+  who: w5
+  detail: finish runs and memo after the machine's pause
+  snapshot: {}
+- at: '2026-12-29T13:49:56+00:00'
+  kind: in-progress->refuted
+  who: w5
+  detail: ''
+  snapshot: {}

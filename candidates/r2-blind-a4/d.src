@@ -1,0 +1,22 @@
+; as c, but the redeemer tag and stray fields are caught by the payment itself: Constr a [w, V, Constr tag u, None]
+(\ ctx (let (
+  H #headList
+  E (\ l (case [#unConstrData [H l]] (\ _ f f)))
+  G (\ p l (case [#unListData l] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) unit))])))
+ (case [#unConstrData ctx] (\ _ c
+ (case [#tailList c] (\ red r2
+ (case [E r2] (\ own o
+ (case [E c] (\ ins x
+ [G (\ i (case [#sndPair [#unConstrData i]] (\ ref q
+   (case [#equalsData ref own] false
+   (case [E [E o]] (\ cr dl
+   (case [#dropList 7 x] (\ sigs z
+   (case [G [#equalsData cr] sigs]
+   (case [#unConstrData red] (\ a f
+     (case f (\ w u
+     (case [#unConstrData [H [E f]]] (\ tag k
+     (case [#equalsData [H k] cr]
+     (case [G [#equalsData [#constrData a [#mkCons w [#mkCons [H [#tailList [E q]]] [#mkCons [#constrData tag u] [#unListData (data 81d87a80)]]]]]] [H [#tailList x]]]
+        [#tailList [#unMapData [H z]]])))))
+     (case [#lessThanEqualsInteger [#unIData [H [E [E [E [#dropList 6 x]]]]]] [#unIData [H dl]]] a)
+   )))))))))))) ins] ))))))))))

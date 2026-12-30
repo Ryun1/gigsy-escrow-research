@@ -1,0 +1,14 @@
+a4-k3 a4 --repair 1471 --slack 5 --kept 1 --lo 12 --hi 48 --secs 6 --total 55 --skip 136
+a4-k4 a4 --repair 1471 --slack 5 --kept 1 --lo 12 --hi 48 --secs 6 --total 55 --skip 158
+a1-k2 a1 --repair 1471 --slack 5 --kept 1 --lo 12 --hi 44 --secs 6 --total 55 --skip 131
+tailsnap-k2 tailsnap --repair 1511 --slack 11 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 79
+tailsnap-k3 tailsnap --repair 1511 --slack 11 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 105
+tailc10-w2 tailc10 --repair 1511 --slack 14 --lo 12 --hi 56 --secs 20 --total 55 --skip 85
+tailc10-k2 tailc10 --repair 1511 --slack 14 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 74
+tailc10-k3 tailc10 --repair 1511 --slack 14 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 103
+dropsnap-k2 dropsnap --repair 1511 --slack 7 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 112
+dropc10-k2 dropc10 --repair 1511 --slack 10 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 89
+dropc10-k3 dropc10 --repair 1511 --slack 10 --kept 1 --lo 12 --hi 40 --secs 4 --total 55 --skip 112
+dropboth-w2 dropboth --repair 1511 --slack 25 --lo 12 --hi 44 --secs 10 --total 55 --skip 72
+dropboth-k2 dropboth --repair 1511 --slack 25 --kept 1 --lo 12 --hi 32 --secs 5 --total 55 --skip 45
+dropboth-k3 dropboth --repair 1511 --slack 25 --kept 1 --lo 12 --hi 32 --secs 5 --total 55 --skip 70

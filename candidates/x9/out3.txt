@@ -1,0 +1,22 @@
+== range
+  stopped inside 69 bits, 83289 terms
+== from6
+  stopped inside 70 bits, 97658 terms
+== sigrest
+  stopped inside 67 bits, 81252 terms
+== signed
+   61 strict: (case g [search3 [#equalsData poster]])
+   65 strict: (\_ (case g [search3 [#equalsData poster]]))
+  stopped inside 68 bits, 90627 terms
+== pay
+  stopped inside 61 bits, 187777 terms
+== paytail
+   66 value: [[#mkCons [#headList money]] c]
+  stopped inside 69 bits, 100665 terms
+== end2
+   33 value2: (case x error unit)
+  stopped inside 61 bits, 184623 terms
+== field_key
+  stopped inside 64 bits, 47582 terms
+== key_sig
+  stopped inside 65 bits, 67398 terms

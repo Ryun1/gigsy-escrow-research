@@ -1,0 +1,10 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 639.00175ms
+15 of 16 sharp cases agree with the base
+JOB|headList.h.tr+ht@s3|orig 87|to 55 CUT|none|9.2s|sharp 15
+JOB|miss-unit+drop-k@s3|orig 87|to 55 CUT|none|8.9s|sharp 15
+JOB|empty-unit+drop-k@s3|orig 87|to 55 CUT|none|9.0s|sharp 15
+JOB|miss-unit+dblown@s3|orig 87|to 55 CUT|none|9.1s|sharp 15
+JOB|miss-unit+tag-ab@s3|orig 87|to 55 CUT|none|9.6s|sharp 15
+JOB|empty-unit+dblown@s3|orig 87|to 55 CUT|none|9.5s|sharp 15
+JOB|empty-unit+tag-ab@s3|orig 87|to 55 CUT|none|9.8s|sharp 15
+END 80.773826916s

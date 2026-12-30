@@ -1,0 +1,25 @@
+; E = fields of the head of a list; G p l = some element of l satisfies p, else fail
+(\ ctx (let (
+  E (\ l (case [#unConstrData [#headList l]] (\ _ f f)))
+  G (\ p l (case [#unListData l] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) unit))])))
+ (case [#unConstrData ctx] (\ _ c
+ (case c (\ _ r
+ (case r (\ red r2
+ (case [E r2] (\ own o
+ (case [E [E o]] (\ cr dl
+ (case [E c] (\ ins x
+ (case [#dropList 7 x] (\ sigs z
+ (case [G [#equalsData cr] sigs]
+ (case [#unConstrData red] (\ a f
+ (case a
+   (case f (\ w u
+   (case u error
+   (case [#unConstrData [#headList [E f]]] (\ tag k
+   (case [#equalsData [#headList k] cr]
+   [G (\ i (case [#sndPair [#unConstrData i]] (\ ref q
+        (case [#equalsData ref own] false
+          (case [G [#equalsData [#constrData tag [#mkCons w [#mkCons [#headList [#tailList [E q]]] [#unListData (data 82d87980d87a80)]]]]] [#headList [#tailList x]]]
+             [#tailList [#unMapData [#headList z]]])))))
+      ins]))))))
+   (case f error
+     (case [#lessThanEqualsInteger [#unIData [#headList [E [E [E [#dropList 6 x]]]]]] [#unIData [#headList dl]]] unit)) ))))))))))))))))))))

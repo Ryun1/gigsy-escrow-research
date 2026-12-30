@@ -1,0 +1,4 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 634.008625ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 634.137042ms
+8 regions
+#0 area 1 region 61 bits, searched to 62 COMPLETE 12.4s tests 6672761 tabs 37 sols 1 back 2 sharp 16 | (case v15 [v0 [#equalsData v10]]) | keep 

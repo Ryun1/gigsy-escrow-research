@@ -1,0 +1,58 @@
+id: Q8
+track: research
+title: Path sharing between refund and award (own output as the refund fallback)
+status: refuted
+created: '2026-12-28T17:45:04+00:00'
+updated: '2026-12-28T18:12:39+00:00'
+hypothesis: The refund's fallback value can be the lock's own output, which forces the one-lock check
+  there; that frees the funded let and the purpose fallback, and lets lets and lambdas merge
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.25
+impact: 0.02
+cost: 4.0
+mechanisms:
+- path-sharing
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+derived_from: Q1
+result:
+  verdict: refuted
+  memo: inbox/Q8-path-sharing.md
+  at: '2026-12-28T18:12:39+00:00'
+  session: lead-b
+  summary: 9,216 path-sharing and helper variants priced; the 217-byte entry is the optimum at 12,856
+  closure_kind: slope
+  reopen_condition: Holds for the 217 skeleton with one shared find; a skeleton where the lock's output
+    is already bound for another reason would need measuring
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - path-sharing
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:45:21+00:00'
+  kind: queued->in-progress
+  who: lead-b
+  detail: hand design plus measurement of path-sharing variants
+  snapshot: {}
+- at: '2026-12-28T18:12:39+00:00'
+  kind: in-progress->refuted
+  who: lead-b
+  detail: ''
+  snapshot: {}

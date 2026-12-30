@@ -1,0 +1,12 @@
+candidates/r2-blind-a4/a4-exact.src: award 12324 218B 1721 bits (7 spare) steps 285 exec 2732 | EXACT | full 0 diffs of 383544 (40027 allowed) [113s]
+candidates/r2-blind-a4/a4-inside.src: award 12192 215B 1700 bits (4 spare) steps 285 exec 2732 | EXACT on everything the chain can produce | full 24 diffs of 383544 (40027 allowed) [113s]
+   24 x refuses what the reference allows   [impossible 24]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0101..(32 bytes)/0 from <address: poster> 77 ADA
+      no outputs
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/r2-blind-a4/a4-exact.hex: award 12324 refund 11069 218B mem 29612 cpu 14189840 | SAFE on 50789 [62.6s]
+candidates/r2-blind-a4/a4-inside.hex: award 12192 refund 11464 215B mem 29612 cpu 14189840 | SAFE on 50789 [37.8s]
+Mon 28 Dec 2026 22:29:23 UTC

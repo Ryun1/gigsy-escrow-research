@@ -1,0 +1,9 @@
+base bits 1750 positions 239 pool 209
+mutants 11791 agree on the valid suite 7 71s
+0 13002 shared-suite diffs 0 | (\ u22 #headList) => (\ u27 #headList)
+0 13011 shared-suite diffs 0 | creator12 => red8
+0 13008 shared-suite diffs 4 | creator12 => range19
+0 13005 shared-suite diffs 0 | creator12 => own10
+0 13011 shared-suite diffs 0 | creator12 => ins5
+0 13002 shared-suite diffs 0 | false => unit
+0 13002 shared-suite diffs 0 | v29 => a34

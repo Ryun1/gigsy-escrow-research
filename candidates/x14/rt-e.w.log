@@ -1,0 +1,11 @@
+base price 11180.1 bits 1532 steps 284.8 wrong None in 654.407375ms
+7814 mutants, 43 exact, 0 cheaper; 18 sharp cases (6 allowed) in 6.38561075s
+before the constant: up to 1 more raw bits cost nothing, up to 9 cost 8, up to 17 cost 16
+5 regions
+#0 area 99 region 52 bits, searched to 52 COMPLETE 0.7s tests 531418 tabs 3 sols 2 back 2 sharp 18 | (case [#unConstrData v20] (\ v21 #headList)) | keep 
+#1 area 99 region 53 bits, searched to 53 COMPLETE 0.1s tests 476104 tabs 8 sols 1 back 2 sharp 18 | [#dropList 6 v3] | keep 
+#2 area 99 region 61 bits, searched to 0 7.1s tests 5371356 tabs 25 sols 1 back 2 sharp 18 | (case v15 [v1 [#equalsData v9]]) | keep 
+#3 area 99 region 67 bits, searched to 0 12.0s tests 18179445 tabs 82 sols 0 back 0 sharp 18 | [#unConstrData (case [#unConstrData v20] (\ v21 #headList))] | keep 
+#4 area 99 region 70 bits, searched to 0 12.0s tests 29729352 tabs 66 sols 1 back 2 sharp 18 | [v0 (\ v24 #headList) [#headList v22]] | keep 
+0 exact alternatives kept
+5 regions tried, 2 complete, 47.39218025s

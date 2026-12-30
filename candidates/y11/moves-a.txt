@@ -1,0 +1,4 @@
+427470 groups, 12 priced awards, 4 refunds, 52 other allowed, 454 killers, loaded at 0.5 cpu s
+
+thread '<unknown>' (111230532) has overflowed its stack
+fatal runtime error: stack overflow, aborting

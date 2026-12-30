@@ -1,0 +1,87 @@
+candidates/x1/base-11153.src: award 11153 192B 1519 bits (1 spare) steps 295 exec 2705 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/vA-shared-lb.src: award 11352 191B 1506 bits (6 spare) steps 328 exec 2948 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/vA2-shared-lb-const.src: award 11365 192B 1515 bits (5 spare) steps 324 exec 2917 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/vB-lazy-lb.src: award 11636 197B 1554 bits (6 spare) steps 331 exec 2968 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/vC-built.src: award 11589 199B 1570 bits (6 spare) steps 311 exec 2833 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/vD-const-elems.src: award 11615 201B 1587 bits (5 spare) steps 303 exec 2771 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/vE-tail-const.src: award 11490 198B 1567 bits (1 spare) steps 304 exec 2778 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/UNSAFE-vF-lock-tail.src: award 11659 200B 1576 bits (8 spare) steps 314 exec 2859 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [255s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x1/UNSAFE-vG-open-output.src: award 11931 204B 1610 bits (6 spare) steps 316 exec 2955 | NOT EXACT | quick 267 diffs of 19216 (1784 allowed) [255s]
+   265 x UNSAFE: allows what the reference refuses   [near misses 177, crossed credentials 45, credentials 27, dressed 14, wild 1, output parts in the redeemer 1]
+      run 1 spends lock #1919..(32 bytes)/1, datum Constr0[POSTER, deadline]
+         redeemer Constr0[<address: contract>]
+      input 0: #1919..(32 bytes)/1 from <address: contract> 100 ADA + 5 of token ab/tok
+      output 0: to <address: contract> 100 ADA + 5 of token ab/tok
+      signed by [POSTER], valid from deadline-3600000ms until forever
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)

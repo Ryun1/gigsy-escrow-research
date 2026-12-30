@@ -1,0 +1,78 @@
+id: Q82
+track: research
+title: R2 W5 force and delay as the calling convention
+status: refuted
+created: '2026-12-29T00:53:59+00:00'
+updated: '2026-12-29T13:49:57+00:00'
+hypothesis: force and delay cost 4 bits against 16 for passing a variable, and no search so far had them
+  in its grammar
+prediction: an exact program using them in the protocol, under 11,038
+confidence: 0.08
+impact: 0.02
+cost: 2.0
+mechanisms:
+- force-delay-protocol
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q82-w5.md
+  at: '2026-12-29T13:49:57+00:00'
+  session: w5
+  summary: 'Force and delay never beat today''s calling convention: each pair costs 8 bits and 2 steps,
+    and something is nearly always waiting as an argument. Best exact 11,147. 157 to 169 bit loops were
+    not searched; the last runs were cut short and aren''t counted.'
+  closure_kind: slope
+  reopen_condition: 'Band: 11,038''s layout, loops to 140 bits (148 with the quick bound). A design with
+    a repeated piece of code over 44 bits that takes no argument.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - force-delay-protocol
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T01:30:16+00:00'
+  kind: queued->in-progress
+  who: w5
+  detail: 'force and delay in the calling convention: sums, enumeration'
+  snapshot: {}
+- at: '2026-12-29T13:45:19+00:00'
+  kind: in-progress->queued
+  who: w5
+  detail: machine paused about 02:15 to 13:41 UTC, so the 03:30 stop time and the claim hours passed;
+    reclaiming with a new stop time of 15:30 UTC
+  snapshot: {}
+- at: '2026-12-29T13:45:19.975649+00:00'
+  kind: released
+  who: w5
+  detail: machine paused about 02:15 to 13:41 UTC, so the 03:30 stop time and the claim hours passed;
+    reclaiming with a new stop time of 15:30 UTC
+  snapshot: {}
+- at: '2026-12-29T13:45:21+00:00'
+  kind: queued->in-progress
+  who: w5
+  detail: finish runs and memo after the machine's pause
+  snapshot: {}
+- at: '2026-12-29T13:49:57+00:00'
+  kind: in-progress->refuted
+  who: w5
+  detail: ''
+  snapshot: {}

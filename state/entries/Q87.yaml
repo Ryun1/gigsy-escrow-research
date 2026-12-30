@@ -1,0 +1,60 @@
+id: Q87
+track: research
+title: R2 W8 two key facts from one comparison
+status: refuted
+created: '2026-12-29T00:54:06+00:00'
+updated: '2026-12-29T01:22:41+00:00'
+hypothesis: '''Poster signed'' and ''winner isn''t the poster'' can be settled by one pass or one comparison,
+  removing an 80-lovelace equalsData and its glue'
+prediction: an exact program with one key comparison per award, under 11,038
+confidence: 0.08
+impact: 0.02
+cost: 2.0
+mechanisms:
+- one-key-comparison
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q87-w8.md
+  at: '2026-12-29T01:22:41+00:00'
+  session: w8
+  summary: Best exact 11,089 against 11,038. All layouts make 2.00 key comparisons an award; at most 37
+    bits of glue can go.
+  closure_kind: slope
+  reopen_condition: 'Band: equalsData as the only key test. A builtin that settles a match and a mismatch
+    in one call.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - one-key-comparison
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:58:43+00:00'
+  kind: queued->in-progress
+  who: w8
+  detail: 'W8: two key facts from one comparison'
+  snapshot: {}
+- at: '2026-12-29T01:22:41+00:00'
+  kind: in-progress->refuted
+  who: w8
+  detail: ''
+  snapshot: {}

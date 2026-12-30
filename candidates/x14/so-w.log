@@ -1,0 +1,21 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 563.521291ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 563.884833ms
+before the constant: up to 1 more raw bits cost nothing, up to 9 cost 8, up to 17 cost 16
+15 regions
+#0 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 18 tabs 1 sols 1 back 2 sharp 16 | v2 | keep 
+#1 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 20 tabs 3 sols 1 back 2 sharp 16 | v3 | keep 
+#2 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 20 tabs 3 sols 1 back 2 sharp 16 | v3 | keep 
+#3 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 22 tabs 2 sols 1 back 2 sharp 16 | v1 | keep 
+#4 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 21 tabs 1 sols 1 back 2 sharp 16 | v4 | keep 
+#5 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 21 tabs 1 sols 1 back 2 sharp 16 | v5 | keep 
+#6 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 22 tabs 3 sols 1 back 2 sharp 16 | v3 | keep 
+#7 area 1 region 12 bits, searched to 12 COMPLETE 0.0s tests 21 tabs 1 sols 22 back 2 sharp 16 | v3 | keep 
+#8 area 1 region 15 bits, searched to 15 COMPLETE 0.0s tests 57 tabs 2 sols 1 back 2 sharp 16 | #headList | keep 
+#9 area 1 region 27 bits, searched to 27 COMPLETE 0.0s tests 275 tabs 1 sols 1 back 2 sharp 16 | [#unListData v2] | keep 
+#10 area 1 region 28 bits, searched to 28 COMPLETE 0.0s tests 651 tabs 4 sols 1 back 2 sharp 16 | [v3 v3] | keep 
+#11 area 1 region 28 bits, searched to 28 COMPLETE 0.0s tests 405 tabs 1 sols 1 back 2 sharp 16 | [v1 v4] | keep 
+#12 area 1 region 28 bits, searched to 28 COMPLETE 0.0s tests 648 tabs 3 sols 21 back 2 sharp 16 | [v3 v3] | keep 
+#13 area 1 region 32 bits, searched to 32 COMPLETE 0.0s tests 1922 tabs 5 sols 1 back 2 sharp 16 | (\ v3 [v3 v3]) | keep 
+#14 area 1 region 46 bits, searched to 46 COMPLETE 0.0s tests 53704 tabs 3 sols 21 back 2 sharp 16 | (case v5 [v3 v3]) | keep 
+0 exact alternatives kept
+15 regions tried, 15 complete, 603.260666ms

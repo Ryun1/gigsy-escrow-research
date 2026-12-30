@@ -1,0 +1,62 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 1.065680209s
+15 of 16 sharp cases agree with the base
+JOB|headList.uh.tr@s3X.bool|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.c-out|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.c-val|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.c0|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.c-2|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.swap|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.pass|orig 4|to 44|none|0.0s|sharp 15
+JOB|headList.uh.tr@s3X.orig|orig 4|to 44|none|0.0s|sharp 15
+JOB|branch@s3X.bool|orig 4|to 44|none|0.2s|sharp 15
+JOB|branch@s3X.c-out|orig 4|to 44|none|0.1s|sharp 15
+JOB|branch@s3X.c-val|orig 4|to 44|none|0.1s|sharp 15
+JOB|branch@s3X.c0|orig 4|to 44|none|0.1s|sharp 15
+JOB|branch@s3X.c-2|orig 4|to 44|none|0.2s|sharp 15
+JOB|branch@s3X.swap|orig 4|to 44|none|0.1s|sharp 15
+JOB|branch@s3X.pass|orig 4|to 44|none|0.2s|sharp 15
+JOB|branch@s3X.orig|orig 4|to 44|none|0.1s|sharp 15
+JOB|branch-self@s3X.bool|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.c-out|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.c-val|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.c0|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.c-2|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.swap|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.pass|orig 4|to 44|none|0.3s|sharp 15
+JOB|branch-self@s3X.orig|orig 4|to 44|none|0.3s|sharp 15
+JOB|list@s3X.bool|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.c-out|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.c-val|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.c0|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.c-2|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.swap|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.pass|orig 4|to 44|none|0.0s|sharp 15
+JOB|list@s3X.orig|orig 4|to 44|none|0.0s|sharp 15
+JOB|miss-unit@s3X.bool|orig 4|to 44|none|0.1s|sharp 15
+JOB|miss-unit@s3X.c-out|orig 4|to 44|none|0.0s|sharp 15
+JOB|miss-unit@s3X.c-val|orig 4|to 44|none|0.0s|sharp 15
+JOB|miss-unit@s3X.c0|orig 4|to 44|none|0.1s|sharp 15
+JOB|miss-unit@s3X.c-2|orig 4|to 44|none|0.0s|sharp 15
+JOB|miss-unit@s3X.swap|orig 4|to 44|none|0.2s|sharp 15
+JOB|miss-unit@s3X.pass|orig 4|to 44|none|0.0s|sharp 15
+JOB|miss-unit@s3X.orig|orig 4|to 8|least 4|0.6s|sharp 15
+SOL|miss-unit@s3X.orig|4|20.8|20.8|3.00|[(constr 210) (constr 211)]
+JOB|empty-unit@s3X.bool|orig 4|to 44|none|0.1s|sharp 15
+JOB|empty-unit@s3X.c-out|orig 4|to 44|none|0.0s|sharp 15
+JOB|empty-unit@s3X.c-val|orig 4|to 44|none|0.0s|sharp 15
+JOB|empty-unit@s3X.c0|orig 4|to 44|none|0.1s|sharp 15
+JOB|empty-unit@s3X.c-2|orig 4|to 44|none|0.0s|sharp 15
+JOB|empty-unit@s3X.swap|orig 4|to 44|none|0.2s|sharp 15
+JOB|empty-unit@s3X.pass|orig 4|to 44|none|0.0s|sharp 15
+JOB|empty-unit@s3X.orig|orig 4|to 8|least 4|0.6s|sharp 15
+SOL|empty-unit@s3X.orig|4|20.8|20.8|3.00|[(constr 210) (constr 211)]
+JOB|knot-test@s3X.bool|orig 4|to 44|none|0.1s|sharp 15
+JOB|knot-test@s3X.c-out|orig 4|to 44|none|0.0s|sharp 15
+JOB|knot-test@s3X.c-val|orig 4|to 44|none|0.0s|sharp 15
+JOB|knot-test@s3X.c0|orig 4|to 44|none|0.1s|sharp 15
+JOB|knot-test@s3X.c-2|orig 4|to 44|none|0.0s|sharp 15
+JOB|knot-test@s3X.swap|orig 4|to 44|none|0.2s|sharp 15
+JOB|knot-test@s3X.pass|orig 4|to 44|none|0.0s|sharp 15
+JOB|knot-test@s3X.orig|orig 4|to 8|least 4|0.6s|sharp 15
+SOL|knot-test@s3X.orig|4|69.8|69.8|9.50|[(constr 210) (constr 211)]
+END 12.136890708s

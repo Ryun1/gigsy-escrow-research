@@ -1,0 +1,26 @@
+== w15/UNSAFE-P1
+control (11022, 1469) positions 157 substitutes 50
+10761 swaps, 97 pass honest runs under 11038, 9 s
+base wrong (aimed, all): [(38, 19)]
+(18, 16) (11022, 1470) #equalsData own r ] << false >> -> tag
+(38, 19) (11022, 1470) #equalsData own r ] << false >> -> kt
+(23, 252) (11022, 1469) [ #mkCons [ #constrData << tag >> -> kt
+(38, 815) (11022, 1468) case t [ s << s >> -> #constrData
+(38, 815) (11022, 1468) case t [ s << s >> -> false
+(38, 815) (11022, 1468) case t [ s << s >> -> true
+(38, 815) (11022, 1469) case t [ s << s >> -> h
+(38, 815) (11022, 1469) case t [ s << s >> -> raw
+(38, 815) (11022, 1469) case t [ s << s >> -> t
+pairs from 19 singles: 125 tried, 125 honest, 105 s
+(10, 150) (11022, 1470) false @225 -> tag ; tag @241 -> kt
+(23, 252) (11022, 1470) false @225 -> kt ; tag @241 -> kt
+(19, 812) (11022, 1469) false @225 -> tag ; s @39 -> #constrData
+(19, 812) (11022, 1469) false @225 -> tag ; s @39 -> false
+(19, 812) (11022, 1469) false @225 -> tag ; s @39 -> true
+(19, 812) (11022, 1470) false @225 -> tag ; s @39 -> h
+(19, 812) (11022, 1470) false @225 -> tag ; s @39 -> raw
+(19, 812) (11022, 1470) false @225 -> tag ; s @39 -> t
+(19, 812) (11022, 1470) false @225 -> tag ; s @39 -> test
+(64, 771) (11022, 1469) false @225 -> tag ; tag @289 -> true
+(64, 771) (11022, 1470) false @225 -> tag ; tag @289 -> fields
+(64, 771) (11022, 1470) false @225 -> tag ; tag @289 -> z1

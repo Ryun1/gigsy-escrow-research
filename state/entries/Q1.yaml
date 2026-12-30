@@ -1,0 +1,87 @@
+id: Q1
+track: research
+title: Overloaded list flag in find (gigsy-221)
+status: confirmed
+created: '2026-12-28T13:54:13+00:00'
+updated: '2026-12-28T13:54:21+00:00'
+hypothesis: Replacing find's compare function with a list flag that also carries the leftover redeemer
+  fields removes the arity check and two identity arguments
+prediction: award <= 13162 with 0 fuzz differences
+bar: 'confirm: judge SAFE, award <= 13162, 0 differences; refute otherwise'
+confidence: 0.5
+impact: 242.0
+cost: 1.0
+mechanisms:
+- search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- https://github.com/Ennyw/Gigsy/issues/20#issuecomment-8152487884
+result:
+  verdict: confirmed
+  memo: inbox/Q1-gigsy-221.md
+  at: '2026-12-28T13:54:20+00:00'
+  session: gigsy-round1
+  summary: award 13053 at 221 bytes, 0 fuzz_differences
+  closure_kind: null
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - search
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: 74aa6bec6664d3b1d297e5f4fb52314dc5189329
+    core: 0.14.0
+history:
+- at: '2026-12-28T13:54:13+00:00'
+  kind: queued->in-progress
+  who: gigsy-round1
+  detail: Verify and submit gigsy-221
+  snapshot: {}
+- at: '2026-12-28T13:54:21+00:00'
+  kind: in-progress->confirmed
+  who: gigsy-round1
+  detail: ''
+  snapshot: {}
+- at: '2026-12-28T13:54:21+00:00'
+  kind: tamper-scan
+  who: gigsy-round1
+  detail: '[{"kind": "timing", "path": "candidates/auto/beam.py", "line": 19, "text": "        if time.time()
+    > end: break"}, {"kind": "timing", "path": "candidates/auto/beam.py", "line": 32, "text": "    secs,
+    width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0 = time.time()"}, {"kind":
+    "timing", "path": "candidates/auto/beam.py", "line": 39, "text": "        while time.time() - t0 <
+    secs:"}, {"kind": "timing", "path": "candidates/auto/beam.py", "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s
+    smooth {x[0]:.1f} award {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/auto/beam.py", "line": 52, "text": "            print(f\"round
+    {r}: {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\",
+    flush=True)"}, {"kind": "timing", "path": "candidates/auto/exh.py", "line": 56, "text": "        if
+    n % 2000 == 0 and time.time() > end: outs.append((\"TIMEOUT\", p)); break"}, {"kind": "monkeypatch",
+    "path": "candidates/auto/exh.py", "line": 78, "text": "    core.comp = c2"}, {"kind": "timing", "path":
+    "candidates/auto/exh.py", "line": 82, "text": "    secs = float(sys.argv[1]); t0 = time.time()"},
+    {"kind": "timing", "path": "candidates/auto/exh.py", "line": 93, "text": "            print(f\"{n}
+    terms at {len(jobs)} positions, {to} cut short, {time.time()-t0:.0f}s, {len(res)} equivalents\")"},
+    {"kind": "timing", "path": "candidates/auto/t0.py", "line": 3, "text": "t=time.time(); print(bitsof(r),
+    runtime(f), award(bitsof(r),runtime(f)), time.time()-t)"}, {"kind": "timing", "path": "candidates/auto/t0.py",
+    "line": 5, "text": "t=time.time(); S=suite(3000,1); print(''suite'',time.time()-t, sum(w for _,w in
+    S),''allowed'')"}, {"kind": "timing", "path": "candidates/auto/t0.py", "line": 6, "text": "t=time.time();
+    print(''diffs'',sum(allowed(f,a)!=w for a,w in S), time.time()-t)"}, {"kind": "monkeypatch", "path":
+    "candidates/award/t2.py", "line": 16, "text": "v.val=v_val"}, {"kind": "timing", "path": "candidates/skeleton/beam.py",
+    "line": 40, "text": "    t0=time.time(); base=lin(start); seen={}; front=[(base[0],start,())]; best=[(base[0],base,(),start)]"},
+    {"kind": "timing", "path": "candidates/skeleton/beam.py", "line": 44, "text": "            if time.time()-t0>tmax:
+    break"}, {"kind": "timing", "path": "candidates/skeleton/beam.py", "line": 62, "text": "        print(f\"depth
+    {d+1}: {len(nxt)} new, best {f[0][0]-base[0]:+.1f} {f[0][2]}\",f\"{time.time()-t0:.0f}s\",flush=True)"}]'
+  snapshot: {}

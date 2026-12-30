@@ -1,0 +1,27 @@
+; list world: L opens the head of a list; S returns the list from the found item on
+(\ ctx
+(let (L (\ l (case [#unConstrData [#headList l]] (\ _ fs fs)))
+      S (\ p l [(\ g [g g [#unListData l]]) (\ g xs (case xs (\ h t (case [p h] [g g t] xs))))]))
+(case [#unConstrData ctx] (\ _ x
+(case [#tailList x] (\ red i
+(case [L i] (\ ref jd
+(case [L [L jd]] (\ creator dl
+(case [L x] (\ ins a
+(case [#dropList 7 a] (\ sigs c
+[(\ _
+  (case (case [#unConstrData red] (\ t fs
+  (case fs
+    (\ w rest
+      (case [#tailList [#unMapData [#headList c]]] error
+      (case rest error
+      (case [#unConstrData [#headList [L fs]]] (\ ct ks
+      (case ct
+      [(\ _ [#equalsData [#headList ks] creator])
+       [S [#equalsData [#constrData t [#mkCons w [#mkCons
+            [#headList [#tailList [L [#tailList [L [S (\ i (case [#unConstrData i] (\ _ f [#equalsData ref [#headList f]]))) ins]]]]]]
+            [#unListData (data 9fd87980d87a80ff)]]]]]
+          [#headList [#tailList a]]]]))))))
+    (case t error
+      [#lessThanEqualsInteger [#unIData [#headList [L [L [L [#dropList 6 a]]]]]] [#unIData [#headList dl]]])))) unit)
+ ) [S [#equalsData creator] sigs]]
+))))))))))))))

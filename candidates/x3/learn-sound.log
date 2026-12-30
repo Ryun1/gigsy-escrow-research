@@ -1,0 +1,15 @@
+== candidates/x0/base-11307.src: original 11174 (1536 bits, run 2726); expanded 13037 (1920 bits, run 2477)
+  depth 1: best here 12474, overall 12474 (1810 bits, run 2519)  4s
+  depth 2: best here 11438, overall 11438 (1584 bits, run 2726)  88s
+  depth 3: best here 11174, overall 11174 (1536 bits, run 2726)  139s
+  best: (1536, 2726.2639085666665)
+  f6724=(\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0)))) | f7873=[f6724 (\ v0 v1 v0)] | loop0=(\ v0 v1 [(\ v2 (case [#unListData v1] [v2 v2])) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))])
+== candidates/x0/base-11153.src: original 11059 (1519 bits, run 2705); expanded 12922 (1903 bits, run 2455)
+  depth 1: best here 12358, overall 12358 (1793 bits, run 2497)  5s
+  depth 2: best here 11323, overall 11323 (1567 bits, run 2705)  97s
+  depth 3: best here 11059, overall 11059 (1519 bits, run 2705)  139s
+  best: (1519, 2704.682406266667)
+  f19924=(\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0)))) | f20993=[f19924 (\ v0 v1 v0)] | loop0=(\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))
+reference: award 25818  443 bytes  72139 mem  30007930 cpu  672.0 steps  refund 23535
+learned-base-11307.src: award 11307  195 bytes (1536 bits, 8 spare)  30476 mem  13423006 cpu  296.8 steps  refund 10068
+learned-base-11153.src: award 11153  192 bytes (1519 bits, 1 spare)  30244 mem  13309343 cpu  294.8 steps  refund 9960

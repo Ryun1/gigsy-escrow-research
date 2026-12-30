@@ -1,0 +1,12 @@
+41472 built 41472 priced 0 fail
+13135 1767 352.7 base=sel chk=cons guard=unit knot=w args=kvc f1=tail dat=let ada=2 held=funded
+13135 1767 352.7 base=sel chk=cons guard=unit knot=w args=kvc f1=tail dat=let ada=2 swap=1 held=funded
+13159 1774 351.7 base=sel chk=list guard=false knot=w args=kvc f1=tail dat=let ada=1 held=funded
+13159 1774 351.7 base=sel chk=list guard=false knot=w args=kvc f1=tail dat=let ada=1 swap=1 held=funded
+13223 1783 352.7 base=op chk=cons guard=unit knot=w args=kr f1=tail dat=let ada=2 held=funded
+13223 1783 352.7 base=op chk=cons guard=unit knot=w args=kr f1=tail dat=let ada=2 swap=1 held=funded
+13242 1798 344.5 base=opopen chk=list guard=unit knot=w args=kr hd=1 f1=tail dat=let ada=1 held=funded
+13242 1798 344.5 base=opopen chk=list guard=unit knot=flip args=kr hd=1 f1=tail dat=let ada=1 held=funded
+13361 1799 358.7 base=opx chk=cons guard=unit knot=w args=kr f1=tail dat=let ada=2 held=funded
+13361 1799 358.7 base=opx chk=cons guard=unit knot=w args=kr f1=tail dat=let ada=5 held=funded
+smallest [(13169, 1757, 363.8), (13169, 1757, 363.8), (13169, 1757, 363.8)]

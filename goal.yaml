@@ -1,0 +1,19 @@
+# Lovelace the contract adds to an award's fee, as the challenge's own judge prices it.
+goal:
+  id: take-the-crown
+  description: >
+    Make Gigsy's Round 1 escrow cost at most 99% of the record on Ennyw/Gigsy#20,
+    giving the same answer as the real contract everywhere: the judge's cases and
+    our own differential fuzzer. Round 1 ends 2026-12-28T20:00Z.
+  direction: minimise
+  metrics:
+    award: {field: award, direction: minimise}
+    bytes: {field: bytes, direction: minimise}
+    judge_ok: {field: judge_ok, direction: maximise}
+    fuzz_differences: {field: fuzz_differences, direction: minimise}
+  objective: "award"
+  target: {source: bin/probe-target, moving: true, refresh_seconds: 600}
+  stop_when: "objective <= target"
+  # Cheap and different from the real contract is not a score.
+  constraints: ["judge_ok == 1", "fuzz_differences == 0"]
+  yield_floor: {confirmed_per_iteration: 0.1, over_iterations: 10}

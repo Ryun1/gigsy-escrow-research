@@ -1,0 +1,75 @@
+id: Q36
+track: research
+title: 'Round 2 kit: retarget pricing, fuzzing and safety tests to any reference contract'
+status: confirmed
+created: '2026-12-28T20:11:28+00:00'
+updated: '2026-12-28T21:49:33+00:00'
+hypothesis: One harness can compare a candidate with any new reference contract, so golfing starts within
+  minutes of the release
+prediction: reproduces the Round 1 verdicts and prices, and runs on escrow2.ak with only a config change
+confidence: 0.8
+impact: 0.1
+cost: 1.0
+mechanisms:
+- tooling
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: confirmed
+  memo: inbox/Q36-round2-kit.md
+  at: '2026-12-28T21:49:25+00:00'
+  session: orch
+  summary: lab/r2 checks and prices a candidate against any reference contract from one config file. Reproduces
+    Round 1 verdicts and prices, runs on escrow2, 0 disagreements with the judge's evaluator (spot-checked
+    by the orchestrator). Found that a refund position above about 5.1 million takes the compact escrow2
+    past the cpu limit.
+  closure_kind: null
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - tooling
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+gea7b140
+history:
+- at: '2026-12-28T20:12:14+00:00'
+  kind: queued->in-progress
+  who: r2-kit
+  detail: Round 2 kit
+  snapshot: {}
+- at: '2026-12-28T21:49:33+00:00'
+  kind: in-progress->confirmed
+  who: orch
+  detail: ''
+  snapshot: {}
+- at: '2026-12-28T21:49:33+00:00'
+  kind: tamper-scan
+  who: orch
+  detail: '[{"kind": "monkeypatch", "path": "candidates/r2fix-a/check.py", "line": 21, "text": "uplc.run_builtin
+    = run_builtin; uplc.ARITY.setdefault(\"mapData\", 1)"}, {"kind": "monkeypatch", "path": "candidates/r2fix-a/dump2.py",
+    "line": 15, "text": "sys.argv = [\"check.py\", var]; ns = {\"__name__\": \"x\", \"__file__\": str(R0
+    / \"candidates/r2fix-a/check.py\")}"}, {"kind": "timing", "path": "lab/r2/selftest.py", "line": 34,
+    "text": "        t = time.time(); cfg = gen.load_config(name); ref = gen.reference(cfg); ps = load(good);
+    S, ans, bad = check.compare(cfg, ref, [p for _, p in ps], True); print(f\"{name}: known-good files,
+    full test of {sum(s.full for s in S)} transactions, {time.time() - t:.0f}s\")"}, {"kind": "timing",
+    "path": "lab/r2/selftest.py", "line": 43, "text": "    ps = load([*BAD, *sorted(str(p.relative_to(C_))
+    for p in C_.rglob(\"UNSAFE*.src\"))]); t = time.time(); full = \"--full\" in sys.argv; ref = gen.reference(cfg);
+    print(f\"round1: {len(ps)} known-bad files\"); left = ps; k = {}"}, {"kind": "timing", "path": "lab/r2/selftest.py",
+    "line": 51, "text": "        print(f\"  {''full'' if deep else ''quick''} test: {len(left) - len(miss)}
+    of {len(left)} caught, {time.time() - t:.0f}s\"); left = miss"}]'
+  snapshot: {}

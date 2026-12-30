@@ -1,0 +1,55 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 676.995666ms
+15 of 16 sharp cases agree with the base
+JOB|headList.h.tr@s1b|orig 20|to 2|least 0|0.5s|sharp 15
+SOL|headList.h.tr@s1b|0|-89.2|20.8|3.00|(constr 210)
+JOB|c0-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|c0-t.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|c0.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|c1-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|c1-t.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|c1.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|chooseList.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|constrData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|dropList.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|eq-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|equalsData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|false.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|h-list.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|id.h.tr@s1b|orig 20|to 26|least 19|1.1s|sharp 15
+SOL|id.h.tr@s1b|19|36.0|41.5|6.00|[#headList (constr 210)]
+SOL|id.h.tr@s1b|26|73.6|40.6|7.00|(case (constr 210) (\ v17 v255 v17))
+JOB|ifThenElse.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-chooseList.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-headList.h.tr@s1b|orig 20|to 26|least 22|0.6s|sharp 15
+SOL|K-headList.h.tr@s1b|22|59.5|48.5|7.00|(case v16 (\ v255 (constr 210)))
+JOB|K-id.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-raw.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-s.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-t.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-tailList.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-test.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-unConstrData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|K-unit.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|KK-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|listData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|mkCons.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|nullList.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|open-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|open-test.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|open.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|raw.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|s.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|second.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|t.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|tailList.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|test-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|test.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|true.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|unConstrData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|unit.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|unlist-h.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|unListData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+JOB|unMapData.h.tr@s1b|orig 20|to 26|none|0.0s|sharp 15
+END 3.4260405s

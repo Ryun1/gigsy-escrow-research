@@ -1,0 +1,7 @@
+b=open('candidates/x0/base-11253.src').read()
+# e: droplist check moved around tag20, inside the payment (one closing bit crosses the constant)
+K="(case [#equalsData (case [#unConstrData [first2 w22]] (\\ kt23 (case kt23 #headList))) poster12] "
+assert b.count(K)==1
+s=b.replace(K,""); s=s.replace("ins4])) (case [#lessThan","ins4]) (case [#lessThan"); 
+s=s.replace("[#constrData tag20","[#constrData (case [#equalsData [#headList (case [#unConstrData [first2 w22]] #dropList)] poster12] tag20)")
+open('candidates/x0/lit/e-inner-check.src','w').write(s)

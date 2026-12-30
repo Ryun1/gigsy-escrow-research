@@ -1,0 +1,21 @@
+202866 groups
+== seed 0 10944.5, helper-free 272 nodes, compressed 10944.5
+  level 0: 148 rewrites, 110 programs compressed so far, 7 new within 120, best 10944.5, kept [0, 0, 0, 39, 74, 103, 106] 2s
+  level 1: 1022 rewrites, 724 programs compressed so far, 11 new within 120, best 10944.5, kept [0, 39, 39, 39, 74, 103, 103, 106, 106, 113] 12s
+  level 2: 1484 rewrites, 1766 programs compressed so far, 12 new within 120, best 10944.5, kept [39, 39, 39, 39, 103, 106, 113, 113] 23s
+  level 3: 1192 rewrites, 2608 programs compressed so far, 12 new within 120, best 10944.5, kept [39, 39, 39, 39, 113, 113] 34s
+  level 4: 866 rewrites, 3219 programs compressed so far, 10 new within 120, best 10944.5, kept [39, 39, 39, 113, 113] 58s
+  level 5: 706 rewrites, 3720 programs compressed so far, 4 new within 120, best 10944.5, kept [39, 113] 91s
+  level 6: 276 rewrites, 3917 programs compressed so far, 0 new within 120, best 10944.5, kept [] 104s
+  histogram of (price - seed)/25: [(0, 218), (1, 700), (2, 104), (3, 2), (4, 682), (5, 54), (6, 50), (7, 38), (8, 52), (9, 72)]
+  patterns opened 19051985 completed 4243350
+== seed 1 10942.1, helper-free 271 nodes, compressed 10942.1
+  level 0: 150 rewrites, 111 programs compressed so far, 7 new within 120, best 10942.1, kept [0, 0, 0, 39, 74, 103, 106] 7s
+  level 1: 1039 rewrites, 832 programs compressed so far, 11 new within 120, best 10942.1, kept [0, 39, 39, 39, 74, 103, 103, 106, 106, 113] 44s
+  level 2: 1504 rewrites, 1884 programs compressed so far, 12 new within 120, best 10942.1, kept [39, 39, 39, 39, 103, 106, 113, 113] 79s
+  level 3: 1208 rewrites, 2734 programs compressed so far, 12 new within 120, best 10942.1, kept [39, 39, 39, 39, 113, 113] 122s
+  level 4: 878 rewrites, 3351 programs compressed so far, 10 new within 120, best 10942.1, kept [39, 39, 39, 113, 113] 160s
+  level 5: 716 rewrites, 3857 programs compressed so far, 4 new within 120, best 10942.1, kept [39, 113] 190s
+  level 6: 280 rewrites, 4056 programs compressed so far, 0 new within 120, best 10942.1, kept [] 200s
+  histogram of (price - seed)/25: [(0, 266), (1, 716), (2, 106), (3, 2), (4, 698), (5, 58), (6, 52), (7, 39), (8, 56), (9, 80)]
+  patterns opened 19591347 completed 4384593

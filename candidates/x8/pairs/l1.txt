@@ -1,0 +1,2 @@
+K3-168.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/w.sharp --areas pairs/areas.tok --slack 1 --keep 40 --kept 1 --lo 12 --hi 48 --only 168 --secs 540 --tag k
+K3-159.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/w.sharp --areas pairs/areas.tok --slack 1 --keep 40 --kept 1 --lo 12 --hi 48 --only 159 --secs 540 --tag k

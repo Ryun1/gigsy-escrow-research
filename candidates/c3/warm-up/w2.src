@@ -1,0 +1,3 @@
+; exact: every list opened with case; the datum is always a number, so comparing it whole is enough
+(\ c (case [#unConstrData c] (\ t f (case f (\ tx g (case g (\ red h (case h (\ info n0 (case [#unConstrData info] (\ p i (case p error (case i (\ ref j (case j (\ opt n1
+ (case [#unConstrData opt] (\ s d (case [#equalsData red [#headList d]] error unit)))))))))))))))))))

@@ -1,0 +1,10 @@
+contexts 33486, base wrong in 0 of 28683 groups
+JOB 1:0:10:152 own 52 best 52 found 2 fills 3355099 0.6s ok
+JOB 4:0:5:13 own 50 best 50 found 2 fills 505139 0.3s ok
+JOB 14:0:22 own 50 best 50 found 1 fills 147130 0.1s ok
+JOB 21:0:25:30 own 50 best 50 found 4 fills 833081 0.6s ok
+JOB 30:0:34:41:151 own 49 best 49 found 9 fills 9317650 3.3s ok
+JOB 40:0:45:53:149 own 50 best 50 found 1 fills 4051905 1.7s ok
+JOB 52:0:60:61:125 own 52 best 999 found 0 fills 5701716 12.0s TIMEOUT
+JOB 61:0:62:68:124 own 47 best 999 found 0 fills 34033720 12.0s TIMEOUT
+JOB 68:0:72:78 own 50 best 999 found 0 fills 7159865 12.0s TIMEOUT

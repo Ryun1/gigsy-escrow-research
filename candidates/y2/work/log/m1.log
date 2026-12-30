@@ -1,0 +1,15 @@
+415470 groups, 39312 allowed, labelled in 4.7ms
+donor 0 smooth 11059 new subterms 157
+donor 1 smooth 11059 new subterms 80
+donor 2 smooth 11057 new subterms 75
+donor 3 smooth 11174 new subterms 101
+donor 4 smooth 11126 new subterms 126
+donor 5 smooth 11350 new subterms 104
+donor 6 smooth 11972 new subterms 141
+donor 7 smooth 12080 new subterms 140
+donor 8 smooth 12126 new subterms 126
+donor 9 smooth 12352 new subterms 106
+3 recipients, 10 donors, 1156 subterms, 207s
+gen 0 r0 11059.2: 1116 exact splices, best 11056.8, tried 124280 [416s]
+   pairs 0 exact 0, triples 0 exact 0, best so far 11056.8 [416s]
+generation 0: 457 new exact programs, cheapest ["11057 r0<2@3", "11059 r0<0@3", "11059 r0<1@3", "11059 r0<3@103", "11059 r0<0@113", "11059 r0<0@113"]

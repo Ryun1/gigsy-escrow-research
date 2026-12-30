@@ -1,0 +1,17 @@
+base     12816 (+0) 220B 1742 bits exec 3136 | to 12,727: -89 |  diffs 0
+C        12390 (-426) 212B 1673 bits exec 3062 | to 12,727: 337 | tokens diffs 184
+K        12595 (-221) 218B 1726 bits exec 3003 | to 12,727: 132 | staking diffs 52
+X        12670 (-146) 217B 1718 bits exec 3122 | to 12,727: 57 | extra diffs 23
+O        12344 (-472) 211B 1670 bits exec 3060 | to 12,727: 383 | staking,two-locks diffs 93
+E        12565 (-251) 214B 1694 bits exec 3149 | to 12,727: 162 | script-win diffs 0
+D        12024 (-792) 202B 1598 bits exec 3136 | to 12,727: 703 |  diffs 71
+CK       12125 (-691) 209B 1653 bits exec 2929 | to 12,727: 602 | tokens,staking diffs 227
+CX       12244 (-572) 209B 1650 bits exec 3048 | to 12,727: 483 | tokens,extra diffs 204
+CO       11918 (-898) 203B 1604 bits exec 2986 | to 12,727: 809 | tokens,staking,two-locks diffs 254
+KX       12449 (-367) 215B 1702 bits exec 2989 | to 12,727: 278 | staking,extra diffs 75
+XO       12242 (-574) 209B 1654 bits exec 3046 | to 12,727: 485 | staking,two-locks,extra diffs 116
+CKX      11979 (-837) 206B 1630 bits exec 2915 | to 12,727: 748 | tokens,staking,extra diffs 247
+CXO      11772 (-1044) 200B 1581 bits exec 2972 | to 12,727: 955 | tokens,staking,two-locks,extra diffs 274
+C+cut    13131 (+315) 226B 1786 bits exec 3187 | to 12,727: -404 |  diffs 0
+CK+cut   12866 (+50) 223B 1766 bits exec 3054 | to 12,727: -139 | staking diffs 52
+CKX+cut  12721 (-95) 220B 1743 bits exec 3041 | to 12,727: 6 | staking,extra diffs 75

@@ -1,0 +1,10 @@
+base price 11521.2 bits 1550 steps 317.8 wrong None in 631.148708ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 631.381083ms
+5 regions
+#0 area 99 region 67 bits, searched to 0 0.0s tests 4398 tabs 9 sols 0 back 0 sharp 16 | [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] | keep 
+#1 area 99 region 71 bits, searched to 0 0.0s tests 1673 tabs 2 sols 0 back 0 sharp 16 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep 
+#2 area 99 region 72 bits, searched to 0 0.0s tests 34 tabs 9 sols 0 back 0 sharp 16 | [v1 [v1 (\ v21 v22 v23 v22)] v14] | keep 
+#3 area 99 region 75 bits, searched to 0 0.0s tests 4026 tabs 3 sols 0 back 0 sharp 16 | (\ v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep 
+#4 area 99 region 76 bits, searched to 0 0.0s tests 29 tabs 7 sols 0 back 0 sharp 16 | [#unMapData (case v15 [v0 [#equalsData v10]])] | keep 
+0 exact alternatives kept
+5 regions tried, 0 complete, 776.856167ms

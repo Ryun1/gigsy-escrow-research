@@ -1,0 +1,60 @@
+id: Q90
+track: research
+title: R2 W9 one pattern and one matcher
+status: refuted
+created: '2026-12-29T00:54:10+00:00'
+updated: '2026-12-29T01:34:20+00:00'
+hypothesis: The contract written as a constant pattern with holes and a small generic matcher moves work
+  from code to compact data
+prediction: matcher plus pattern under 1,500 bits
+confidence: 0.03
+impact: 0.02
+cost: 2.0
+mechanisms:
+- template-matcher
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q90-w9.md
+  at: '2026-12-29T01:34:20+00:00'
+  session: w9
+  summary: Best exact 16,568 against 11,038. The smallest matcher adds 453 steps, about 3,130 lovelace,
+    before comparing anything.
+  closure_kind: slope
+  reopen_condition: 'Band: a matcher walking the whole context. One dense part only, at under about 10
+    steps an item.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - template-matcher
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T01:08:10+00:00'
+  kind: queued->in-progress
+  who: w9
+  detail: pattern and matcher, bound first
+  snapshot: {}
+- at: '2026-12-29T01:34:20+00:00'
+  kind: in-progress->refuted
+  who: w9
+  detail: ''
+  snapshot: {}

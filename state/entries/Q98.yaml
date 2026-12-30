@@ -1,0 +1,62 @@
+id: Q98
+track: research
+title: 'R2 W16 the tag proof in 9 bits: prove kt = 0 elsewhere, or share the refund''s case'
+status: refuted
+created: '2026-12-29T14:28:45+00:00'
+updated: '2026-12-29T14:44:46+00:00'
+hypothesis: UNSAFE-10937-notag can free the payment's constructor for the tag, or get the proof from the
+  branch choice
+prediction: an exact program at about 10,995, or a reason why neither works
+confidence: 0.12
+impact: 0.01
+cost: 1.0
+mechanisms:
+- tag-proof
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- asked for by session 556f4d, 29 Dec 14:25 UTC
+derived_from: Q96
+result:
+  verdict: refuted
+  memo: inbox/Q98-w16.md
+  at: '2026-12-29T14:44:46+00:00'
+  session: w16
+  summary: 'Proving kt = 0 elsewhere costs at least 15 bits against a budget of 11, and sharing the refund''s
+    case at least 18. Best exact 11,091. New near miss UNSAFE-a4-ktslot, 11,023: its only known hole is
+    a script winner paid with a datum hash; it has 5 bits to spare.'
+  closure_kind: slope
+  reopen_condition: 'Band: one-place changes to UNSAFE-10937-notag, and the branch shapes counted in the
+    memo. A repair of UNSAFE-a4-ktslot in 5 bits and 2 steps, or another shape for the whole program.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - tag-proof
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T14:29:15+00:00'
+  kind: queued->in-progress
+  who: w16
+  detail: 'W16: kt=0 proof elsewhere, or shared refund case'
+  snapshot: {}
+- at: '2026-12-29T14:44:46+00:00'
+  kind: in-progress->refuted
+  who: w16
+  detail: ''
+  snapshot: {}

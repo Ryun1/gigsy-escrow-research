@@ -1,0 +1,62 @@
+id: Q100
+track: research
+title: R2 W18 endings where the last case accepts only 0 or false
+status: refuted
+created: '2026-12-29T15:11:10+00:00'
+updated: '2026-12-29T15:20:27+00:00'
+hypothesis: Rewriting an exact program near c10 or e1 so that its last case is (case Z unit) saves bits,
+  because comparisons can be returned as they are
+prediction: an exact program under 11,038, or a counted reason for each base why not
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- accept-zero
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- asked for by session 556f4d, 29 Dec 15:10 UTC
+derived_from: Q96
+result:
+  verdict: refuted
+  memo: inbox/Q100-w18.md
+  at: '2026-12-29T15:20:27+00:00'
+  session: w18
+  summary: An ending that accepts only 0 or false costs 8 to 25 bits more than today's on every base tried;
+    best exact 11,168. The last case saves 5 bits and the refund loses 5, and an award then needs a 23-bit
+    case for each list that one builtin proves together today.
+  closure_kind: slope
+  reopen_condition: 'Band: nine bases counted by hand, with the redeemers map''s tail proved empty at
+    the award''s own end. A step that already wants an empty list of pairs or an empty map.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - accept-zero
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T15:11:42+00:00'
+  kind: queued->in-progress
+  who: w18
+  detail: 'accept-0 ending (case Z unit): hand-built forms for each base'
+  snapshot: {}
+- at: '2026-12-29T15:20:27+00:00'
+  kind: in-progress->refuted
+  who: w18
+  detail: ''
+  snapshot: {}

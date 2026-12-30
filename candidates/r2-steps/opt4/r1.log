@@ -1,0 +1,10 @@
+416670 groups, 39570 allowed, labelled in 36.6ms
+0s seed 0 pos 1/61 bits 1511 award 11038.0 smooth 10944.5 tried 0 priced 0 killed 0
+3s seed 0 pos 81/61 bits 1511 award 11038.0 smooth 10944.5 tried 472287 priced 1118 killed 5
+47s seed 0 pos 161/61 bits 1511 award 11038.0 smooth 10944.5 tried 1343613 priced 102838 killed 11
+47s seed 1 pos 1/61 bits 1507 award 11046.6 smooth 10931.1 tried 1414019 priced 104313 killed 12
+
+thread '<unnamed>' (109843878) panicked at /rustc/ac68faa20c58cbccd01ee7208bf3b6e93a7d7f96/library/std/src/io/stdio.rs:1165:9:
+failed printing to stdout: No space left on device (os error 28)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+end

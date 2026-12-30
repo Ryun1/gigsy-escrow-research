@@ -1,0 +1,61 @@
+id: Q102
+track: research
+title: 'R2 W19 helper pair: open a record and search a list inside it'
+status: refuted
+created: '2026-12-29T19:18:29+00:00'
+updated: '2026-12-29T19:29:11+00:00'
+hypothesis: One helper that opens a record and searches a list in it, plus at most one other, covers the
+  work of search and open in fewer bits and steps than 11,038 spends
+prediction: A paper count at or under 11,150, then an exact program that becomes a search start
+confidence: 0.08
+impact: 0.012
+cost: 3.0
+mechanisms:
+- helper-pair
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 47753's request, 29 Dec
+result:
+  verdict: refuted
+  memo: inbox/Q102-w19.md
+  at: '2026-12-29T19:29:11+00:00'
+  session: cli
+  summary: 'A merged open-and-search helper gains nothing: no search in 11,038 starts on a list just opened.
+    Best exact 11,082 (c7) and 11,103 (n1, 2 real bits and 3 steps dearer, different layout). Prices and
+    single fast runs repeated by the coordinator. Both are now starts for the frozen4 search.'
+  closure_kind: slope
+  reopen_condition: a layout search from candidates/w19/n1.src or c7.src gets under 11,038, or a layout
+    where two or more searches start on a list just opened
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - helper-pair
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:19:07+00:00'
+  kind: queued->in-progress
+  who: w19
+  detail: 'one helper that opens a record and searches a list inside it: paper counts first'
+  snapshot: {}
+- at: '2026-12-29T19:29:11+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

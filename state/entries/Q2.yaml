@@ -1,0 +1,91 @@
+id: Q2
+track: research
+title: Cheaper only-one-lock check
+status: refuted
+created: '2026-12-28T17:36:50+00:00'
+updated: '2026-12-28T18:18:36+00:00'
+hypothesis: The only-one-lock check (about 213 bits) can be enforced with much less code using the whole-transaction
+  view
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.25
+impact: 0.06
+cost: 4.0
+mechanisms:
+- one-lock
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q2-one-lock.md
+  at: '2026-12-28T18:18:36+00:00'
+  session: orch
+  summary: One-lock check costs 1,255; best rewrites 12,858 (hash-only) and 13,159 (exact), none a gain
+  closure_kind: cell
+  reopen_condition: Holds for one shared find with the unwinding check; reopen for a comparison harmless
+    to signers and outputs together with an exactly-one-field check well under 55 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - one-lock
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:38:02+00:00'
+  kind: queued->in-progress
+  who: r2-onelock
+  detail: design work
+  snapshot: {}
+- at: '2026-12-28T18:08:18+00:00'
+  kind: in-progress->queued
+  who: r2-onelock
+  detail: Design work done, no variant beat 12,856. Check really costs 180 bits + 30.3 steps (1,255 lovelace),
+    not 213; ten designs priced in candidates/r2-onelock. Not closed.
+  snapshot: {}
+- at: '2026-12-28T18:08:18.388032+00:00'
+  kind: released
+  who: r2-onelock
+  detail: Design work done, no variant beat 12,856. Check really costs 180 bits + 30.3 steps (1,255 lovelace),
+    not 213; ten designs priced in candidates/r2-onelock. Not closed.
+  snapshot: {}
+- at: '2026-12-28T18:09:22+00:00'
+  kind: queued->in-progress
+  who: r2-onelock
+  detail: exact-credential pricing of the one-lock variants
+  snapshot: {}
+- at: '2026-12-28T18:18:02+00:00'
+  kind: in-progress->queued
+  who: r2-onelock
+  detail: 'Exact-credential prices done: best one-lock variant 13,159 (1771 bits) vs 13,157 on the same
+    base; no gain alone. Not closed.'
+  snapshot: {}
+- at: '2026-12-28T18:18:02.788431+00:00'
+  kind: released
+  who: r2-onelock
+  detail: 'Exact-credential prices done: best one-lock variant 13,159 (1771 bits) vs 13,157 on the same
+    base; no gain alone. Not closed.'
+  snapshot: {}
+- at: '2026-12-28T18:18:36+00:00'
+  kind: queued->in-progress
+  who: orch
+  detail: record the verdict from r2-onelock
+  snapshot: {}
+- at: '2026-12-28T18:18:36+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

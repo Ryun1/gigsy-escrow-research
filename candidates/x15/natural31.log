@@ -1,0 +1,52 @@
+43568 terms up to 31 bits
+== both checks
+extra rest                                         0 exact 
+extra rest NIL                                     0 exact 
+extra rest NIL NIL                                 0 exact 
+extra rest NIL NIL NIL                             0 exact 
+extra rest range                                   2 exact ; least: (19, '(force (force (builtin chooseList)))') case X error unit
+extra rest range NIL                               0 exact 
+extra rest range NIL NIL                           0 exact 
+extra rest range NIL NIL NIL                       0 exact 
+extra PAIR rest                                    0 exact 
+extra PAIR rest NIL                                0 exact 
+extra PAIR rest NIL NIL                            0 exact 
+extra PAIR rest NIL NIL NIL                        0 exact 
+extra PAIR rest range                              0 exact 
+extra PAIR rest range NIL                          0 exact 
+extra PAIR rest range NIL NIL                      0 exact 
+extra PAIR rest range NIL NIL NIL                  0 exact 
+== only rest must be empty (extra checked elsewhere, not on the spine)
+rest                                               11 exact ; least: (15, '(force (builtin nullList))') case X error unit
+rest NIL                                           5 exact ; least: (20, '(lam v5 (lam v6 v5))') case X error unit
+rest NIL NIL                                       1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v5)))') case X error unit
+rest NIL NIL NIL                                   1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v5))))') case X error unit
+rest range                                         5 exact ; least: (20, '(lam v5 (lam v6 v5))') case X error unit
+rest range NIL                                     1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v5)))') case X error unit
+rest range NIL NIL                                 1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v5))))') case X error unit
+rest range NIL NIL NIL                             1 exact ; least: (31, '[(force (builtin chooseData)) range]') case X error unit
+PAIR rest                                          8 exact ; least: (19, '(lam v5 (force (builtin nullList)))') case X error unit
+PAIR rest NIL                                      1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v6)))') case X error unit
+PAIR rest NIL NIL                                  1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v6))))') case X error unit
+PAIR rest NIL NIL NIL                              0 exact 
+PAIR rest range                                    1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v6)))') case X error unit
+PAIR rest range NIL                                1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v6))))') case X error unit
+PAIR rest range NIL NIL                            0 exact 
+PAIR rest range NIL NIL NIL                        0 exact 
+== only extra must be empty (rest checked elsewhere, still delivered)
+extra rest                                         5 exact ; least: (20, '(lam v5 (lam v6 v5))') case X error unit
+extra rest NIL                                     1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v5)))') case X error unit
+extra rest NIL NIL                                 1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v5))))') case X error unit
+extra rest NIL NIL NIL                             1 exact ; least: (31, '[(force (builtin chooseData)) range]') case X error unit
+extra rest range                                   1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v5)))') case X error unit
+extra rest range NIL                               1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v5))))') case X error unit
+extra rest range NIL NIL                           1 exact ; least: (31, '[(force (builtin chooseData)) range]') case X error unit
+extra rest range NIL NIL NIL                       0 exact 
+extra PAIR rest                                    1 exact ; least: (24, '(lam v5 (lam v6 (lam v7 v5)))') case X error unit
+extra PAIR rest NIL                                1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v5))))') case X error unit
+extra PAIR rest NIL NIL                            1 exact ; least: (31, '[(force (builtin chooseData)) range]') case X error unit
+extra PAIR rest NIL NIL NIL                        0 exact 
+extra PAIR rest range                              1 exact ; least: (28, '(lam v5 (lam v6 (lam v7 (lam v8 v5))))') case X error unit
+extra PAIR rest range NIL                          1 exact ; least: (31, '[(force (builtin chooseData)) range]') case X error unit
+extra PAIR rest range NIL NIL                      0 exact 
+extra PAIR rest range NIL NIL NIL                  0 exact 

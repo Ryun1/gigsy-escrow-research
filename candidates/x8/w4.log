@@ -1,0 +1,57 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 866.186166ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 866.841166ms
+52 regions
+#0 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 33 tabs 1 sols 1 back 2 sharp 16 | v15 | keep 
+#1 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 34 tabs 3 sols 1 back 2 sharp 16 | v0 | keep 
+#2 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 33 tabs 1 sols 1 back 2 sharp 16 | v10 | keep 
+#3 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 34 tabs 1 sols 1 back 2 sharp 16 | v5 | keep 
+#4 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 36 tabs 1 sols 1 back 2 sharp 16 | v17 | keep 
+#5 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 36 tabs 1 sols 1 back 2 sharp 16 | v18 | keep 
+#6 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 37 tabs 1 sols 1 back 2 sharp 16 | v19 | keep 
+#7 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 39 tabs 3 sols 1 back 2 sharp 16 | v0 | keep 
+#8 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 1 sols 1 back 2 sharp 16 | v20 | keep 
+#9 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 1 sols 1 back 2 sharp 16 | v19 | keep 
+#10 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 39 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#11 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 39 tabs 3 sols 1 back 2 sharp 16 | v0 | keep 
+#12 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 39 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#13 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 40 tabs 1 sols 1 back 2 sharp 16 | v21 | keep 
+#14 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 40 tabs 1 sols 1 back 2 sharp 16 | v7 | keep 
+#15 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 39 tabs 1 sols 1 back 2 sharp 16 | v22 | keep 
+#16 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 1 sols 1 back 2 sharp 16 | v2 | keep 
+#17 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 1 sols 1 back 2 sharp 16 | v3 | keep 
+#18 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 37 tabs 1 sols 1 back 2 sharp 16 | v10 | keep 
+#19 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#20 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#21 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 38 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#22 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 40 tabs 1 sols 1 back 2 sharp 16 | v20 | keep 
+#23 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 40 tabs 1 sols 1 back 2 sharp 16 | v11 | keep 
+#24 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 40 tabs 1 sols 1 back 2 sharp 16 | v18 | keep 
+#25 area 1 region 12 bits, searched to 13 COMPLETE 0.0s tests 33 tabs 1 sols 1 back 2 sharp 16 | v14 | keep 
+#26 area 1 region 15 bits, searched to 16 COMPLETE 0.0s tests 109 tabs 2 sols 1 back 2 sharp 16 | #headList | keep 
+#27 area 1 region 15 bits, searched to 16 COMPLETE 0.0s tests 112 tabs 3 sols 1 back 2 sharp 16 | #mkCons | keep 
+#28 area 1 region 15 bits, searched to 16 COMPLETE 0.0s tests 113 tabs 3 sols 1 back 2 sharp 16 | #mkCons | keep 
+#29 area 1 region 15 bits, searched to 16 COMPLETE 0.0s tests 115 tabs 2 sols 1 back 2 sharp 16 | #headList | keep 
+#30 area 1 region 15 bits, searched to 16 COMPLETE 0.0s tests 115 tabs 2 sols 1 back 2 sharp 16 | #headList | keep 
+#31 area 1 region 15 bits, searched to 16 COMPLETE 0.0s tests 117 tabs 2 sols 1 back 2 sharp 16 | #headList | keep 
+#32 area 1 region 19 bits, searched to 20 COMPLETE 0.0s tests 235 tabs 3 sols 2 back 2 sharp 16 | (\ v20 #headList) | keep 
+#33 area 1 region 19 bits, searched to 20 COMPLETE 0.0s tests 244 tabs 3 sols 2 back 2 sharp 16 | (\ v21 #headList) | keep 
+#34 area 1 region 19 bits, searched to 20 COMPLETE 0.0s tests 244 tabs 3 sols 2 back 2 sharp 16 | (\ v21 #headList) | keep 
+#35 area 1 region 19 bits, searched to 20 COMPLETE 0.0s tests 236 tabs 4 sols 1 back 2 sharp 16 | #chooseList | keep 
+#36 area 1 region 26 bits, searched to 27 COMPLETE 0.0s tests 482 tabs 1 sols 1 back 2 sharp 16 | (constr 1 v22) | keep 
+#37 area 1 region 27 bits, searched to 28 COMPLETE 0.0s tests 714 tabs 2 sols 1 back 2 sharp 16 | [#equalsData v10] | keep 
+#38 area 1 region 27 bits, searched to 28 COMPLETE 0.0s tests 556 tabs 1 sols 1 back 2 sharp 16 | [#unConstrData v5] | keep 
+#39 area 1 region 27 bits, searched to 28 COMPLETE 0.0s tests 603 tabs 1 sols 1 back 2 sharp 16 | [#unConstrData v19] | keep 
+#40 area 1 region 27 bits, searched to 28 COMPLETE 0.0s tests 815 tabs 2 sols 1 back 2 sharp 16 | [#constrData v20] | keep 
+#41 area 1 region 27 bits, searched to 28 COMPLETE 0.0s tests 853 tabs 2 sols 1 back 2 sharp 16 | [#equalsData v21] | keep 
+#42 area 1 region 27 bits, searched to 28 COMPLETE 0.0s tests 652 tabs 1 sols 1 back 2 sharp 16 | [#unIData v20] | keep 
+#43 area 1 region 31 bits, searched to 32 COMPLETE 0.0s tests 3664 tabs 2 sols 1 back 2 sharp 16 | [#mkCons v19] | keep 
+#44 area 1 region 31 bits, searched to 32 COMPLETE 0.0s tests 3250 tabs 1 sols 1 back 2 sharp 16 | [#headList v11] | keep 
+#45 area 1 region 35 bits, searched to 36 COMPLETE 0.0s tests 10785 tabs 2 sols 1 back 2 sharp 16 | [v1 (\ v21 #headList)] | keep 
+#46 area 1 region 37 bits, searched to 38 COMPLETE 0.0s tests 10508 tabs 1 sols 1 back 2 sharp 16 | (case v3 (\ v21 #headList)) | keep 
+#47 area 1 region 42 bits, searched to 43 COMPLETE 0.0s tests 60043 tabs 6 sols 1 back 2 sharp 16 | [#lessThanEqualsInteger [#unIData v20]] | keep 
+#48 area 1 region 43 bits, searched to 44 COMPLETE 0.0s tests 63589 tabs 11 sols 1 back 2 sharp 16 | [v0 [#equalsData v10]] | keep 
+#49 area 1 region 43 bits, searched to 44 COMPLETE 0.5s tests 57574 tabs 3 sols 2 back 2 sharp 16 | [#equalsData v21 v7] | keep 
+#50 area 1 region 46 bits, searched to 47 COMPLETE 0.0s tests 141819 tabs 3 sols 1 back 2 sharp 16 | [#unIData [#headList v11]] | keep 
+#51 area 1 region 52 bits, searched to 53 COMPLETE 0.4s tests 630231 tabs 11 sols 2 back 2 sharp 16 | (case [#unConstrData v19] (\ v20 #headList)) | keep 
+1 exact alternatives kept
+52 regions tried, 52 complete, 5.33868325s

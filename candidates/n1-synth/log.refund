@@ -1,0 +1,11 @@
+tables exhaustive to 100 bits a side, 879527 terms, 1s
+357 data-valued classes
+  76 reject-if-equal : purpose   ==   (case sigs (case [T datum] fidk))
+  76 reject-if-equal : (case sigs fidk)   ==   (case [T datum] purpose)
+  76 reject-if-equal : (case sigs fidk)   ==   (case [T datum] datum)
+  89 reject-if-equal : purpose   ==   (case [T datum] (case sigs fidk) purpose)
+  89 reject-if-equal : datum   ==   (case [T datum] (case sigs fidk) datum)
+  91 reject-if-equal : (case sigs fidk)   ==   [#listData (case [T datum] fields)]
+  91 reject-if-equal : (case sigs fidk)   ==   [#listData (case [T datum] sigs)]
+  92 reject-if-equal : (case sigs fidk)   ==   [f0 (case [T datum] purpose)]
+eqjoin done 1s

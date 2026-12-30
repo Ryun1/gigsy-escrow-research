@@ -1,0 +1,4 @@
+candidates/r2fix-e/final-E-12331.src: award 12331 208B 1646 bits (2 spare) steps 360 exec 3179 | EXACT | full 0 diffs of 383544 (66699 allowed) [126s]
+candidates/r2fix-f/final-F-12568.src: award 12568 214B 1688 bits (8 spare) steps 355 exec 3152 | EXACT | full 0 diffs of 383544 (54401 allowed) [98s]
+candidates/r2fix-e/final-EA-11952.src: award 11952 202B 1592 bits (8 spare) steps 347 exec 3064 | EXACT | full 0 diffs of 383544 (50649 allowed) [148s]
+candidates/r2fix-f/final-FA-12146.src: award 12146 207B 1634 bits (6 spare) steps 342 exec 3038 | EXACT | full 0 diffs of 383544 (41258 allowed) [227s]

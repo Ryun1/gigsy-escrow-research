@@ -1,0 +1,4 @@
+start ada-head-exact.src: 1764 bits rt 3382.5 smooth 13084.5 award 13194.5
+start v12-exact-lov-first.src: 1758 bits rt 3397.9 smooth 13066.9 award 13165.9
+round 1: 62s tested 1682 pool 53 best smooth 13066.9 award 13165.9
+round 2: 240s tested 16618 pool 457 best smooth 13066.9 award 13165.9

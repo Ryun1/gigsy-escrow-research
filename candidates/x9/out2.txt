@@ -1,0 +1,23 @@
+== onered_onefield
+  stopped inside 66 bits, 63598 terms
+== onered_tail
+  stopped inside 66 bits, 175795 terms
+== onered_tag
+   64 caseable: [#tailList [#unMapData (case tag rd)]]
+  stopped inside 64 bits, 272784 terms
+== start
+  stopped inside 69 bits, 93395 terms
+== startD
+   60 value: [first2 [first2 [first2 range]]]
+  stopped inside 69 bits, 95587 terms
+== late
+  stopped inside 69 bits, 101735 terms
+== late_tag
+  stopped inside 61 bits, 178203 terms
+== late_range
+  stopped inside 67 bits, 86082 terms
+== ownin
+   59 caseable: [[#equalsData own] [first2 i]]
+  stopped inside 66 bits, 74281 terms
+== ownres
+  stopped inside 66 bits, 80188 terms

@@ -1,0 +1,10 @@
+491707 groups, 68619 allowed, labelled in 6.8s
+seed 1782 bits rt Some(3298.700537783334) differences 0
+seed 1774 bits rt Some(3291.7769377833333) differences 0
+seed 1766 bits rt Some(3277.9297377833336) differences 0
+seed 1736 bits rt Some(3355.243271116667) differences 0
+4 safe seeds
+NEW found/13036-1736-nb3.src smooth 12903.2 bits 1736 rt 3355.2 award 13035.24
+37s props 257000 evals 120990 acc 1892 sr 0 fulls 3 filt 4340 killers 261 elites 5 best smooth 12903.2 award 13035.2
+67s props 567000 evals 240885 acc 4272 sr 0 fulls 5 filt 7309 killers 261 elites 5 best smooth 12903.2 award 13035.2
+97s props 681000 evals 280570 acc 5135 sr 0 fulls 5 filt 7968 killers 261 elites 5 best smooth 12903.2 award 13035.2

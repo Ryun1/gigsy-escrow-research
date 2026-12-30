@@ -1,0 +1,18 @@
+(\ ctx
+ (let (open (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+ (let (find (\ self f t l (case l (\ h tl (case [#equalsData t [f h]] [self self f t tl] h)))) id (\ x x) first [open (\ h _ h)] second [open (\ _ t [#headList t])])
+ [open (\ tx r1 (case r1 (\ red r2
+  (let (info [#headList r2])
+  (let (datum [first [second info]])
+  (let (creator [first datum])
+  (case [#unConstrData tx] (\ _ ins
+   (case [#dropList 7 ins] (\ range t8
+   (case t8 (\ sigs t9
+   [(\ _ (case [#unConstrData red] (\ tag fs (case tag
+     (case fs (\ winner t (case t error
+      (case [#tailList [#unMapData [#headList t9]]] error
+      (case [#unConstrData [first winner]] (\ ot ofs (case ot (case [#equalsData creator [#headList ofs]]
+        [(\ _ unit) [find find id [#constrData 0 [#mkCons winner [#mkCons [second [second [find find first [first info] [#unListData [#headList ins]]]]] [#unListData (data 9fd87980d87a80ff)]]]] [#unListData [#headList [#dropList 2 ins]]]]]
+        error))))))))
+     (case fs error (case [#lessThanEqualsInteger [#unIData [first [first [first range]]]] [#unIData [second datum]]] unit error))))))
+     [find find id creator [#unListData sigs]]])))))))))))) ctx])))

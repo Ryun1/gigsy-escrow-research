@@ -1,0 +1,61 @@
+-120   .   unit.h.rt        def -5  s1>=+21 s2=? s3>=-134
+-120   .   unit.h.tr        def -5  s1>=+21 s2=? s3>=-134
+-119   .   constrData.h.tr  def -4  s1>=+21 s2=? s3>=-134
+-119   .   equalsData.h.tr  def -4  s1>=+21 s2=? s3>=-134
+-119   .   false.h.tr       def -4  s1>=+21 s2=? s3>=-134
+-119   .   listData.h.tr    def -4  s1>=+21 s2=? s3>=-134
+-119   .   true.h.tr        def -4  s1>=+21 s2=? s3>=-134
+-119   .   unConstrData.h.tr def -4  s1>=+21 s2=? s3>=-134
+-119   .   unListData.h.tr  def -4  s1>=+21 s2=? s3>=-134
+-119   .   unMapData.h.tr   def -4  s1>=+21 s2=? s3>=-134
+-118   .   h.h.rt           def -3  s1>=+21 s2=? s3>=-134
+-118   .   h.h.tr           def -3  s1>=+21 s2=? s3>=-134
+-118   .   raw.h.tr         def -3  s1>=+21 s2=? s3>=-134
+-118   .   s.h.tr           def -3  s1>=+21 s2=? s3>=-134
+-118   .   t.h.rt           def -3  s1>=+21 s2=? s3>=-134
+-118   .   t.h.tr           def -3  s1>=+21 s2=? s3>=-134
+-118   .   test.h.tr        def -3  s1>=+21 s2=? s3>=-134
+-116   .   K-unit.h.tr      def -1  s1>=+21 s2=? s3>=-134
+-115   .   K-unConstrData.h.tr def +0  s1>=+21 s2=? s3>=-134
+-115   .   dropList.h.tr    def +0  s1>=+21 s2=? s3>=-134
+-115   .   ifThenElse.h.tr  def +0  s1>=+21 s2=? s3>=-134
+-115   .   mkCons.h.tr      def +0  s1>=+21 s2=? s3>=-134
+-115   .   nullList.h.tr    def +0  s1>=+21 s2=? s3>=-134
+-115   .   tailList.h.rt    def +0  s1>=+21 s2=? s3>=-134
+-115   .   tailList.h.tr    def +0  s1>=+21 s2=? s3>=-134
+-114   .   K-h.h.rt         def +1  s1>=+21 s2=? s3>=-134
+-114   .   K-h.h.tr         def +1  s1>=+21 s2=? s3>=-134
+-114   .   K-raw.h.tr       def +1  s1>=+21 s2=? s3>=-134
+-114   .   K-s.h.tr         def +1  s1>=+21 s2=? s3>=-134
+-114   .   K-t.h.tr         def +1  s1>=+21 s2=? s3>=-134
+-114   .   K-test.h.tr      def +1  s1>=+21 s2=? s3>=-134
+-111   .   K-headList.h.tr  def +4  s1>=+21 s2=? s3>=-134
+-111   .   K-tailList.h.tr  def +4  s1>=+21 s2=? s3>=-134
+-111   .   chooseList.h.tr  def +4  s1>=+21 s2=? s3>=-134
+-110   .   K-id.h.tr        def +5  s1>=+21 s2=? s3>=-134
+-110   .   KK-h.h.tr        def +5  s1>=+21 s2=? s3>=-134
+-110   .   second.h.tr      def +5  s1>=+21 s2=? s3>=-134
+-107   .   K-chooseList.h.tr def +8  s1>=+21 s2=? s3>=-134
+-103   .   eq-h.h.tr        def +12  s1>=+21 s2=? s3>=-134
+-103   .   h-list.h.tr      def +12  s1>=+21 s2=? s3>=-134
+-103   .   open-h.h.tr      def +12  s1>=+21 s2=? s3>=-134
+-102   .   test-h.h.tr      def +13  s1>=+21 s2=? s3>=-134
+ -62   .   id.h.tr          def +1  s1=+19 s2=? s3=-80
+ -60   .   id.h.rt          def +1  s1>=+21 s2=? s3=-80
+  +5   .   cps.h            def -14  s1>=+21 s2=? s3=?
+ +16   .   open.h.tr        def -3  s1>=+21 s2=? s3=?
+ +17   .   c0.h.tr          def -2  s1>=+21 s2=? s3=?
+ +17   .   c1.h.tr          def -2  s1>=+21 s2=? s3=?
+ +18   .   given-k-test-raw.h def +1  s1=+19 s2=? s3=?
+ +18   .   given-test-k-raw.h def +1  s1=+19 s2=? s3=?
+ +18   .   given-test-raw-k.h def +1  s1=+19 s2=? s3=?
+ +18   .   headList.h.rt    def +0  s1=+20 s2=? s3=+0
+ +18   .   headList.th.tr   def +16  s1=+4 s2=? s3=?
+ +22   .   miss-last        def +24  s1=+0 s2=? s3=?
+ +30   .   c0-h.h.tr        def +11  s1>=+21 s2=? s3=?
+ +30   .   c0-t.h.tr        def +11  s1>=+21 s2=? s3=?
+ +30   .   c1-h.h.rt        def +11  s1>=+21 s2=? s3=?
+ +30   .   c1-h.h.tr        def +11  s1>=+21 s2=? s3=?
+ +30   .   c1-t.h.tr        def +11  s1>=+21 s2=? s3=?
+ +30   .   unit.ht.rt       def +11  s1>=+21 s2=? s3=?
+107

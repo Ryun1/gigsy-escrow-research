@@ -1,0 +1,60 @@
+id: Q93
+track: research
+title: 'R2 W12 restructuring search: joint moves, checked on planted programs first'
+status: queued
+created: '2026-12-29T02:07:50+00:00'
+updated: '2026-12-29T13:48:19+00:00'
+hypothesis: Earlier optimisers miss programs that need two linked changes; a search whose single step
+  is a whole restructuring move finds an exact program under 11,038
+prediction: recovers c10 from plant p3 and e1 from plant p5, then an exact program under 11,000 from at
+  least one of seven starting points
+confidence: 0.2
+impact: 0.02
+cost: 3.0
+mechanisms:
+- joint-moves
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- asked for by session 556f4d, 29 Dec 02:05 UTC
+derived_from: Q54
+history:
+- at: '2026-12-29T02:08:26+00:00'
+  kind: queued->in-progress
+  who: w12
+  detail: 'W12: build and run a whole-restructuring-move search'
+  snapshot: {}
+- at: '2026-12-29T13:44:21+00:00'
+  kind: in-progress->queued
+  who: w12
+  detail: Machine paused about 02:15 to 13:41 UTC, so the claim's hours ran out with the tool half written.
+    Released so W12 can claim it afresh with a new stop time.
+  snapshot: {}
+- at: '2026-12-29T13:44:21.195782+00:00'
+  kind: released
+  who: w12
+  detail: Machine paused about 02:15 to 13:41 UTC, so the claim's hours ran out with the tool half written.
+    Released so W12 can claim it afresh with a new stop time.
+  snapshot: {}
+- at: '2026-12-29T13:44:50+00:00'
+  kind: queued->in-progress
+  who: w12
+  detail: 'W12: resume the restructuring search; new stop time 17:30 UTC set by the coordinator'
+  snapshot: {}
+- at: '2026-12-29T13:48:19+00:00'
+  kind: in-progress->queued
+  who: w12
+  detail: 'Build handed to session 370e7f. The tool compiles but has never processed a program: no exam
+    and no search was run, so there is no verdict. State and doubts are in inbox/Q93-w12.md.'
+  snapshot: {}
+- at: '2026-12-29T13:48:19.402173+00:00'
+  kind: released
+  who: w12
+  detail: 'Build handed to session 370e7f. The tool compiles but has never processed a program: no exam
+    and no search was run, so there is no verdict. State and doubts are in inbox/Q93-w12.md.'
+  snapshot: {}

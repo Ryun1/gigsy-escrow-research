@@ -1,0 +1,60 @@
+id: Q119
+track: research
+title: 'R2 X18: designer p''s shared descent joined with our endings'
+status: refuted
+created: '2026-12-30T13:27:49+00:00'
+updated: '2026-12-30T14:07:25+00:00'
+hypothesis: One descent shared by award and refund, ending in our chooseList with the redeemer's fields
+  waiting unnamed, gets below 11,038
+prediction: An exact program under 11,012
+confidence: 0.1
+impact: 0.01
+cost: 3.0
+mechanisms:
+- shared-descent
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q119-x18.md
+  at: '2026-12-30T14:07:25+00:00'
+  session: b87ff1
+  summary: New exact layout at 11,112 (1,490 bits, 305.8 steps, verify), above 11,038 and the 11,012 target.
+    Near miss at 10,940 lets script winners through; a repair needs 11 real bits or fewer and the known
+    one takes 36. Region searches complete to 60 bits whole on c1; six joint-move searches, no gain, but
+    that tool missed two known steps here.
+  closure_kind: cell
+  reopen_condition: A selection that opens the redeemer once, a credential proof of 11 real bits or fewer,
+    or a repair tool that passes its control on UNSAFE-d1
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - shared-descent
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T13:27:49+00:00'
+  kind: queued->in-progress
+  who: b87ff1
+  detail: Combine designer p's shared descent with our tricks
+  snapshot: {}
+- at: '2026-12-30T14:07:25+00:00'
+  kind: in-progress->refuted
+  who: b87ff1
+  detail: ''
+  snapshot: {}

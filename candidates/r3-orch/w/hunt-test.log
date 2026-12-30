@@ -1,0 +1,4 @@
+11038 candidates/r2-bits/snap5.src 
+ candidates/r2-bits/snap5.src: award 11038 191B 1511 bits (1 spare) steps 282 exec 2634 | EXACT on everything the chain can produce | quick 2 diffs of 20416 (2039 allowed) [4s]
+   2 x refuses what the reference allows   [impossible 2]
+

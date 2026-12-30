@@ -1,0 +1,6 @@
+427470 groups, 41846 allowed, labelled in 13.8ms
+8ms s0 jobs 0 depth 0 pri 0 tried 0 near 0 queue 2 killers 458
+9ms s1 jobs 1 depth 0 pri 0 tried 0 near 0 queue 1 killers 458
+33s s2 jobs 2 depth 0 pri 0 tried 95069 near 3085 queue 3096 killers 458
+115s s1.88 jobs 10 depth 1 pri 1 tried 444675 near 5221 queue 5229 killers 458
+194s s0.144 jobs 20 depth 1 pri 1 tried 844415 near 5221 queue 5219 killers 458

@@ -1,0 +1,61 @@
+id: Q116
+track: research
+title: 'R2 fresh designer p: no record opener'
+status: refuted
+created: '2026-12-30T11:56:41+00:00'
+updated: '2026-12-30T13:27:49+00:00'
+hypothesis: A designer who hasn't seen our programs and may not use a helper that opens a record and passes
+  on its first field and rest finds a cheaper way to walk the context
+prediction: An exact program under 11,400 with a part we don't have, that lowers 11,038 when combined
+  with our tricks
+confidence: 0.06
+impact: 0.012
+cost: 4.0
+mechanisms:
+- forced-diversity
+- fresh-design
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q116-118-fresh2.md
+  at: '2026-12-30T13:27:49+00:00'
+  session: b87ff1
+  summary: Best exact 11,230 with the ban lifted (verify); 11,859 and strictly 12,979 under it. Above
+    11,038 and above the 11,400 target only under the ban. Its shared descent was combined with our endings
+    in Q119.
+  closure_kind: cell
+  reopen_condition: A different ban, or a designer who starts from Q119's layout
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - forced-diversity
+  - fresh-design
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T11:56:59+00:00'
+  kind: queued->in-progress
+  who: fresh2-p
+  detail: Fresh designer p, run by b87ff1
+  snapshot: {}
+- at: '2026-12-30T13:27:49+00:00'
+  kind: in-progress->refuted
+  who: b87ff1
+  detail: ''
+  snapshot: {}

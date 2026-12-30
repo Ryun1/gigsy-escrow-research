@@ -1,0 +1,23 @@
+; D: direct style, no continuations. H is a branch: (case xs H) = the fields of the first item of xs, tail dropped.
+; So a path is a nest of cases, nothing is left over, and only lists are ever named.
+(\ ctx (let (
+      H (\ d _ (case [#unConstrData d] (\ _ f f)))
+      L (\ p d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) #headList))])
+      cf [H ctx ctx])
+ (case (case cf H) (\ ins t1
+ (case [#tailList cf] (\ rdm r2
+ (case (case r2 H) (\ own r3
+ (case (case (case r3 H) H) (\ c dl
+  [(\ U (case [(case [#unConstrData rdm] (\ tag fs (case tag
+      (case fs (\ w lo
+        (case [#unConstrData [#headList (case fs H)]] (\ ct hs
+           (case [#equalsData c
+              [L (\ i (case [H i i] (\ r o (case [#equalsData own r] false
+                   [(\ _ lo) (case [#tailList t1] [L [#equalsData [#constrData ct [#mkCons w
+                      [#mkCons [#headList [#tailList (case o H)]] [#unListData (data 82d87980d87a80)]]]]]])]))))
+                 ins hs]]
+             #tailList)))))
+      (case [#lessThanEqualsInteger [#unIData [#headList (case (case (case U H) H) H)]] [#unIData [#headList dl]]] (\ _ fs)))))
+      [#unMapData (case [#tailList U] [L [#equalsData c]])]]
+     error unit)) [#dropList 6 t1]]
+ ))))))))))

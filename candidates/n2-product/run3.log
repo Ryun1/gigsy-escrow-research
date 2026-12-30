@@ -1,0 +1,96 @@
+order 1 terms 34 evals 39 0 s
+order 2 terms 54 evals 727 4 s
+order 3 terms 32 evals 8031 41 s
+order 4 terms 10 evals 9253 53 s
+verified 2500 random products, mismatches 0 worst 5.4569682106375694e-12
+combinations covered 66911616
+best per byte count (bits with best padding, run time)
+221 1750 3452.3 award 13176.3 lov=fn ctx=f0ctx miss=unit
+222 1759 3386.4 award 13154.4 chk=ld fin=fused lov=fn miss=unit fall=range
+223 1767 3322.9 award 13134.9 miss=unit
+224 1772 3306.8 award 13162.8 chk=ld fin=fused fall=range
+225 1780 3281.5 award 13181.5 hd=1 chk=ld fin=fused ctx=f0ctx fall=range
+226 1791 3234.9 award 13178.9 f1=case hd=1 chk=ld fin=fused miss=unit fall=range
+227 1798 3215.6 award 13203.6 hd=1 chk=ld fin=fused dl=inline fall=range
+228 1805 3211.8 award 13243.8 f1=case hd=1 chk=ld fin=fused dl=inline fall=range
+229 1815 3204.1 award 13280.1 hd=1 chk=ld fin=fused tl=1 dl=inline fall=range
+230 1822 3172.7 award 13292.7 hd=1 chk=ld ctx=openq miss=unit fall=range
+231 1831 3167.5 award 13331.5 f1=case hd=1 chk=ld ctx=openq fall=range
+232 1839 3168.1 award 13376.1 hd=1 chk=ld tl=1 ctx=openq miss=unit fall=range
+233 1847 3150.1 award 13402.1 hd=1 chk=ld fin=fused ko=1 dl=inline miss=unit fall=range
+234 1854 3147.3 award 13443.3 f1=case hd=1 chk=ld fin=fused ko=1 dl=inline miss=unit fall=range
+235 1856 3145.0 award 13485.0 f1=case hd=1 chk=ld fin=fused ko=1 dl=inline fall=range
+236 1866 3144.3 award 13528.3 hd=1 chk=ld fin=fused tl=1 ko=1 dl=inline fall=range
+Pareto front
+1750 3452.3 13176.3 lov=fn ctx=f0ctx miss=unit
+1752 3450.0 13218.0 lov=fn ctx=f0ctx
+1753 3438.5 13206.5 chk=ld fin=fused lov=fn ctx=f0ctx miss=unit fall=range
+1755 3436.2 13204.2 chk=ld fin=fused lov=fn ctx=f0ctx fall=range
+1756 3400.2 13168.2 lov=fn miss=unit
+1758 3397.9 13165.9 lov=fn
+1759 3386.4 13154.4 chk=ld fin=fused lov=fn miss=unit fall=range
+1761 3375.0 13187.0 ctx=f0ctx miss=unit
+1763 3372.7 13184.7 ctx=f0ctx
+1764 3361.2 13173.2 chk=ld fin=fused ctx=f0ctx miss=unit fall=range
+1766 3358.9 13170.9 chk=ld fin=fused ctx=f0ctx fall=range
+1767 3322.9 13134.9 miss=unit
+1769 3320.6 13176.6 
+1770 3309.1 13165.1 chk=ld fin=fused miss=unit fall=range
+1772 3306.8 13162.8 chk=ld fin=fused fall=range
+1776 3293.8 13193.8 hd=1 chk=ld fin=fused lov=vc miss=unit fall=range
+1778 3283.8 13183.8 hd=1 chk=ld fin=fused ctx=f0ctx miss=unit fall=range
+1780 3281.5 13181.5 hd=1 chk=ld fin=fused ctx=f0ctx fall=range
+1784 3238.7 13182.7 hd=1 chk=ld fin=fused miss=unit fall=range
+1786 3236.4 13180.4 hd=1 chk=ld fin=fused fall=range
+1791 3234.9 13178.9 f1=case hd=1 chk=ld fin=fused miss=unit fall=range
+1793 3232.6 13220.6 f1=case hd=1 chk=ld fin=fused fall=range
+1796 3217.9 13205.9 hd=1 chk=ld fin=fused dl=inline miss=unit fall=range
+1798 3215.6 13203.6 hd=1 chk=ld fin=fused dl=inline fall=range
+1803 3214.1 13246.1 f1=case hd=1 chk=ld fin=fused dl=inline miss=unit fall=range
+1805 3211.8 13243.8 f1=case hd=1 chk=ld fin=fused dl=inline fall=range
+1813 3206.4 13282.4 hd=1 chk=ld fin=fused tl=1 dl=inline miss=unit fall=range
+1815 3204.1 13280.1 hd=1 chk=ld fin=fused tl=1 dl=inline fall=range
+1822 3172.7 13292.7 hd=1 chk=ld ctx=openq miss=unit fall=range
+1824 3170.4 13334.4 hd=1 chk=ld ctx=openq fall=range
+1829 3169.8 13333.8 f1=case hd=1 chk=ld ctx=openq miss=unit fall=range
+1831 3167.5 13331.5 f1=case hd=1 chk=ld ctx=openq fall=range
+1841 3165.8 13417.8 hd=1 chk=ld tl=1 ctx=openq fall=range
+1844 3165.7 13417.7 f1=case hd=1 chk=ld fin=fused ko=1 fall=range
+1847 3150.1 13402.1 hd=1 chk=ld fin=fused ko=1 dl=inline miss=unit fall=range
+1849 3147.8 13443.8 hd=1 chk=ld fin=fused ko=1 dl=inline fall=range
+1854 3147.3 13443.3 f1=case hd=1 chk=ld fin=fused ko=1 dl=inline miss=unit fall=range
+1856 3145.0 13485.0 f1=case hd=1 chk=ld fin=fused ko=1 dl=inline fall=range
+1866 3144.3 13528.3 hd=1 chk=ld fin=fused tl=1 ko=1 dl=inline fall=range
+1873 3105.0 13533.0 hd=1 chk=ld ctx=openq ko=1 miss=unit fall=range
+1875 3102.6 13530.6 hd=1 chk=ld ctx=openq ko=1 fall=range
+1882 3100.6 13572.6 f1=case hd=1 chk=ld ctx=openq ko=1 fall=range
+1904 3084.2 13688.2 hd=1 chk=ld ctx=openq ko=1 dl=inline miss=unit fall=range
+1906 3081.9 13685.9 hd=1 chk=ld ctx=openq ko=1 dl=inline fall=range
+1913 3079.8 13727.8 f1=case hd=1 chk=ld ctx=openq ko=1 dl=inline fall=range
+top
+13134.9 1767 3322.9 miss=unit fix=dup swap=1
+13134.9 1767 3322.9 miss=unit fall=range
+13134.9 1767 3322.9 miss=unit fix=dup
+13134.9 1767 3322.9 miss=unit swap=1
+13134.9 1767 3322.9 miss=unit
+13134.9 1767 3322.9 miss=unit fall=range swap=1
+13134.9 1767 3322.9 miss=unit fix=dup fall=range swap=1
+13134.9 1767 3322.9 miss=unit fix=dup fall=range
+13154.4 1759 3386.4 chk=ld fin=fused lov=fn miss=unit fix=dup fall=range
+13154.4 1759 3386.4 chk=ld fin=fused lov=fn miss=unit fall=range
+13162.8 1773 3306.8 chk=ld fix=dup fall=range
+13162.8 1773 3306.8 chk=ld
+13162.8 1773 3306.8 chk=ld fix=dup
+13162.8 1773 3306.8 chk=ld fall=range
+13162.8 1772 3306.8 chk=ld fin=fused fall=range
+13162.8 1773 3306.8 chk=ld fix=dup swap=1
+13162.8 1772 3306.8 chk=ld fin=fused fix=dup fall=range
+13162.8 1773 3306.8 chk=ld swap=1
+13162.8 1773 3306.8 chk=ld fix=dup fall=range swap=1
+13162.8 1773 3306.8 chk=ld fall=range swap=1
+13165.1 1772 3309.1 chk=ld miss=false fall=range
+13165.1 1772 3309.1 chk=ld miss=false fall=range swap=1
+13165.1 1772 3309.1 chk=ld miss=false
+13165.1 1772 3309.1 chk=ld miss=false swap=1
+13165.1 1770 3309.1 chk=ld fin=fused miss=unit fix=dup fall=range
+.venv/bin/python candidates/n2-product/run.py --tables  34.08s user 0.19s system 41% cpu 1:22.08 total

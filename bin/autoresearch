@@ -1,0 +1,3 @@
+#!/Users/xxxx/auto-research/gigsy-escrow-research/.venv/bin/python
+from autoresearch.cli import main
+raise SystemExit(main())

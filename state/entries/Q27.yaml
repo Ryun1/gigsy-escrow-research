@@ -1,0 +1,57 @@
+id: Q27
+track: research
+title: 'Product line: every known trick crossed automatically'
+status: refuted
+created: '2026-12-28T18:27:21+00:00'
+updated: '2026-12-28T19:43:21+00:00'
+hypothesis: Tricks that lose alone may win together at a byte edge; a generator over all recorded options
+  with every let order finds combinations no session has built
+prediction: an exact candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.25
+impact: 0.03
+cost: 3.0
+mechanisms:
+- product-line
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q27-n2-product.md
+  at: '2026-12-28T19:43:21+00:00'
+  session: cli
+  summary: Over 70 million combinations of recorded tricks. The older bases were already optimal; sharing
+    one raw-list loop starter took 12,816 to 12,769. Best exact 12,755, clean in --full and redteam.
+  closure_kind: cell
+  reopen_condition: an option not in the memo's list, or a new base structure
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - product-line
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T18:28:45+00:00'
+  kind: queued->in-progress
+  who: n2-product
+  detail: software product line generator over all known tricks, exact only
+  snapshot: {}
+- at: '2026-12-28T19:43:21+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

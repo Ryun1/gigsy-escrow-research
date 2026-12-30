@@ -1,0 +1,12 @@
+frozen5 2026-12-29 21:27:52 UTC. Since frozen4b: endings (a last step shared by every way out moves outside, or in), derive (a second helper made from the first), inner tail / inner end (ends inside a value about to be checked), miss (a loop's miss gives something), flip and unflip with one changed end (and unflip's fix for ends that pass the rest on). NOHIT switch kept, off by default. A level costs about 1.8 times frozen4's. For finds only.
+SAME=4 frozen5/search search START.tok 5000 1200 160 6 200
+2f48e1814590a693df6149591a8ed3385ca5257605c90e0d963305d1d963f07c  frozen5/search
+130df56885c8fe70500a34d4c3c510bc18eb48a650b281fb48edb12535cf29e3  frozen5/data.rs
+1a887327b7d6ed499059940082554954c65cdcc79ff3829a0d5b0474fb24934a  frozen5/eval.rs
+b2b0dde4a107a6baceeb04824032f26587a505425d23e731fc886c423dac4657  frozen5/gen.rs
+fdd179d45338baf1bb523d4da4cb1082de1ae1543e39e93979cb79256bc40995  frozen5/join.rs
+d59f2b499fdba0d84fa8544a14b4e1074cf576ebcb64671d67289175aa755ce3  frozen5/main.rs
+b8a503c49fab7520c1ba2b5a744aa573f2c1255743afe35f8f4ec5f002bdf9e0  frozen5/moves.rs
+69b4b3197ed4de758857ca6fb7027675f2780ee537a9c99da775e7a731eb55aa  frozen5/run.rs
+dcb93ee54b734a87904b1e5957c607781ee5e4283b6740abcf262e676ad61ae1  frozen5/term.rs
+8d96f74a72b0fb79b1efcd68c2d50b06f9cb3aa692c4e20c4e1bc850b3c2e29e  frozen5/kill.txt

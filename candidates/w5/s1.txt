@@ -1,0 +1,5 @@
+thu - 0/1 budget 133 : 1 solutions, best 133, 24397783 nodes, 33.6s complete
+133 (\ v0 [(\ v1 [v1 v1]) (\ v1 (\ v2 (\ v3 (case [v0 v2] (case v3 [v1 v1]) RES))))])
+thu fd 0/1 budget 141 : 0 solutions, best 9999, 88473641 nodes, 80.1s TIMED OUT
+tr fd 0/1 budget 132 : 0 solutions, best 9999, 26688699 nodes, 22.6s complete
+tr d 0/1 budget 148 : 0 solutions, best 9999, 32655566 nodes, 29.4s complete

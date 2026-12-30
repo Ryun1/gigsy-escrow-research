@@ -1,0 +1,7 @@
+start g3.src: 1775 bits rt 3326.6 smooth 13089.1 award 13182.6
+start s-d.src: 1773 bits rt 3329.0 smooth 13080.5 award 13185.0
+start s-f0op.src: 1754 bits rt 3478.8 smooth 13125.8 award 13246.8
+start s-op1.src: 1781 bits rt 3348.8 smooth 13144.3 award 13248.8
+round 1: 48s tested 2851 pool 68 best smooth 13080.5 award 13182.6
+round 2: 264s tested 6951 pool 349 best smooth 13080.5 award 13182.6
+round 3: 281s tested 525 pool 374 best smooth 13080.5 award 13182.6

@@ -1,0 +1,11 @@
+base price 11022.1 bits 1466 steps 309.8 wrong None in 115.75µs
+the seed is wrong on 6 groups (6 let through); 90 sharp cases
+0 mutants, 0 exact, 0 cheaper; 90 sharp cases (6 allowed) in 1.319823209s
+181 regions
+#158 area 99 region 48 bits, searched to 53 COMPLETE 0.6s tests 602261 tabs 22 sols 0 back 0 sharp 90 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep [#unConstrData v2]
+#159 area 99 region 48 bits, searched to 0 6.0s tests 313047 tabs 84 sols 0 back 0 sharp 90 | [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))] | keep (\ v4 (case [v0 v3] (case v4 [v2 v2]) #headList))
+#160 area 99 region 49 bits, searched to 0 6.0s tests 249386 tabs 1358 sols 0 back 0 sharp 90 | (\ v20 v21 (case [#equalsData (case [#unConstrData (case [#unConstrData v20] (\ v22 #headList))] (\ v22 [v0 [#equalsData [#constrData v18 [#mkCons v20.. | keep [#equalsData (case [#unConstrData (case [#unConstrData v20] (\ v22 #headList))] (\ v22 [v0 [#equalsData [#constrData v18 [#mkCons v20 [#mkCons [v1 (\ ..
+#161 area 99 region 49 bits, searched to 0 6.0s tests 197662 tabs 1399 sols 0 back 0 sharp 90 | (\ v22 [v0 [#equalsData [#constrData v18 [#mkCons v20 [#mkCons [v1 (\ v23 #headList) [v0 [v1 (\ v23 v24 (case [#equalsData v23 v7] false (constr 1 v24.. | keep [v0 [#equalsData [#constrData v18 [#mkCons v20 [#mkCons [v1 (\ v23 #headList) [v0 [v1 (\ v23 v24 (case [#equalsData v23 v7] false (constr 1 v24)))] v2..
+stopped before region 162
+0 exact alternatives kept
+4 regions tried, 1 complete, 67.347168167s

@@ -1,0 +1,58 @@
+id: Q9
+track: research
+title: Repair the opener basin (find opens purpose, datum and redeemer itself)
+status: refuted
+created: '2026-12-28T17:50:16+00:00'
+updated: '2026-12-28T18:14:34+00:00'
+hypothesis: The 12,903 opener design can treat junk datums like the real contract for far less than the
+  estimated 36 bits, using the refund-select trick
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.15
+impact: 0.02
+cost: 4.0
+mechanisms:
+- opener
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q9-opener-repair.md
+  at: '2026-12-28T18:14:34+00:00'
+  session: lead-b
+  summary: Best repaired opener is 13,472 exact and 13,201 hash-only; the locker controls the datum's
+    tag and leftover fields, and a safe mode costs about 64 bits
+  closure_kind: slope
+  reopen_condition: Holds while the signer search is opened from the datum; a mode source the locker cannot
+    set, at under about 10 bits, would reopen it
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - opener
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:50:56+00:00'
+  kind: queued->in-progress
+  who: q9-opener
+  detail: repair opener basin
+  snapshot: {}
+- at: '2026-12-28T18:14:34+00:00'
+  kind: in-progress->refuted
+  who: lead-b
+  detail: ''
+  snapshot: {}

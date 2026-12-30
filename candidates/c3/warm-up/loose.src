@@ -1,0 +1,2 @@
+; UNSAFE on purpose, a control: no check of what it's being used for
+(\ c (case [#unConstrData c] (\ t f (let (g [#tailList f]) (case [#equalsData [#headList g] [#headList [#sndPair [#unConstrData [#headList [#tailList [#sndPair [#unConstrData [#headList [#tailList g]]]]]]]]]] error unit)))))

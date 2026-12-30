@@ -1,0 +1,19 @@
+202866 groups
+== seed 0 11014.0, helper-free 270 nodes, compressed 11014.0
+  level 0: 154 rewrites, 111 programs compressed so far, 12 new within 120, best 11014.0, kept [0, 0, 0, 0, 39, 98, 103, 107, 107, 107, 107] 13s
+  level 1: out of time after 864 of 1722 rewrites
+  level 1: 864 rewrites, 811 programs compressed so far, 32 new within 120, best 11014.0, kept [0, 0, 0, 0, 0, 39, 39, 39, 98, 98, 103, 103] 61s
+  histogram of (price - seed)/25: [(0, 180), (1, 37), (3, 33), (4, 162), (5, 12), (6, 2), (7, 7), (8, 1), (9, 74), (10, 5)]
+  patterns opened 5307710 completed 1281437
+== seed 1 11006.1, helper-free 269 nodes, compressed 11006.1
+  level 0: 154 rewrites, 111 programs compressed so far, 11 new within 120, best 11006.1, kept [0, 0, 0, 39, 98, 103, 107, 107, 107, 107] 13s
+  level 1: out of time after 696 of 1610 rewrites
+  level 1: 696 rewrites, 708 programs compressed so far, 18 new within 120, best 11006.1, kept [0, 0, 0, 39, 39, 98, 103, 103, 107, 107, 107, 107] 61s
+  histogram of (price - seed)/25: [(0, 153), (1, 31), (3, 32), (4, 149), (5, 13), (6, 2), (7, 6), (9, 67), (10, 1), (11, 12)]
+  patterns opened 4961770 completed 1162620
+== seed 2 11029.7, helper-free 272 nodes, compressed 11029.7
+  level 0: 159 rewrites, 115 programs compressed so far, 11 new within 120, best 11029.7, kept [0, 0, 0, 0, 0, 39, 74, 103, 106] 10s
+  level 1: out of time after 1125 of 1448 rewrites
+  level 1: 1125 rewrites, 939 programs compressed so far, 36 new within 120, best 11029.7, kept [0, 0, 0, 0, 0, 39, 39, 39, 39, 39, 74, 74] 60s
+  histogram of (price - seed)/25: [(-1, 5), (0, 271), (1, 46), (2, 43), (3, 1), (4, 84), (5, 46), (6, 16), (7, 8), (8, 23)]
+  patterns opened 4681150 completed 1108659

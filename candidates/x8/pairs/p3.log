@@ -1,0 +1,9 @@
+base price 11396.1 bits 1565 steps 287.8 wrong None in 1.191899792s
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 1.192401375s
+the marked program without its marks is the base
+regions of [21, 85, 20] bits, 126 in all; looking for 126 or less
+  region 1: 13821 fillings, 10760 different for the later regions
+  region 2: 0 fillings, 0 different for the later regions
+  region 2: 0 fillings, 0 different for the later regions
+round 0: 0 fillings pass the sharp cases, 0 new exact, 0 new sharp cases, original not among them; per region (searches, fillings, cut short) [(1, 13821, 0), (669, 30, 0), (4, 0, 0)]; cpu 251s, 856.114083542s
+  stopped early: 10091 branches not tried

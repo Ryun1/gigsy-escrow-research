@@ -1,0 +1,13 @@
+# The 10,937 puzzle (W15 and W16, 29 Dec, from 14:30 UTC; stop 16:00 UTC)
+
+`candidates/r3-orch/UNSAFE-10937-notag.src`: 10,937, 1,494 bits (1,491 real, 3 padding), 279.8 steps. Its only known fault: an award whose redeemer tag isn't 0 gets out. In that file `fields18` is the redeemer's TAG and `tag19` its FIELDS; `kt22` is the tag of the winner's credential.
+**Wanted:** an exact program under 11,038. 190 bytes means at most 1,503 bits, so you may add 9 bits, or up to 11 real bits if the padding drops to 1. `candidates/w0/padof.py FILE..` shows real bits and padding. At 190 bytes: about 10,981 plus 6.9 a step.
+
+Size facts: variable 12; lambda, application, force, delay, error 4; builtin 11 (headList, tailList, dropList, mkCons, ifThenElse, nullList 15; chooseList 19); case 5, +1 a branch; constr 13, +1 a field; true/false 11; unit 10; small integer 18.
+Known repairs: `(case kt tag)` as the payment's constructor, +18 bits (`candidates/r2-steps/both-tags-1510.src`, 11,038). `case tag` choosing the branch, +18 (`candidates/x0/base-11038.src`). The key checked by a second dropList, tag as the constructor, +15 bits (`candidates/y0/mix/h/c10.src`, 11,047). The tag as the input test's `false`, +1 bit, is INEXACT: it's never evaluated when our own input comes first.
+
+Facts an exact program must check on an award: redeemer tag 0, one field only; winner's credential a key (its tag is 0 or 1 on chain) and not the poster; poster signed; one redeemer in the map; the exact payment (address, value, no datum, no script). On a refund: tag 1, no fields, start after the deadline, poster signed. Never add checks the reference doesn't have.
+
+Read only: this file; `candidates/w0/BRIEF.md` for rules and tools (its stop time and four slots don't apply: one slot now, and use `run.sh price` and single `run.sh fast` runs, no long searches); `candidates/w13/leftovers.md` (guaranteed values); the programs named above; the reference `third_party/Gigsy-round2/bounty/round-2/validators/escrow.ak`. Don't read other files in inbox/ or other agents' folders: a second agent works on the other half, and the two are to be compared.
+Rules: exact programs only; name inexact files `UNSAFE-*`; test everything that prices under 11,038 with `run.sh fast`, then `run.sh check`, then `candidates/y1/trap2.py`, `candidates/x1/trap_refscript.py`, `candidates/x10/witness.py`; write only in your own folder and memo; don't touch `candidates/r3-orch`; no posting, committing or pushing; don't read `.env`; no subagents; don't stop processes you didn't start; `rm` works only under /tmp.
+For an idea that fails, give its cost in bits and steps, or the transaction that breaks it. Say "closed" only for what an argument really covers, and state its assumptions.

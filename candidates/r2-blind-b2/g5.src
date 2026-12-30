@@ -1,0 +1,12 @@
+(\ ctx (let (N (\ l (case [#unConstrData [#headList l]] (\ _ f f)))
+G (\ f x [(\ s [s s]) (\ s l (case [f l] (\ h t (case [#equalsData x h] [s s [#tailList l]] t))))])
+H [G (\ l l)]) (case [#unConstrData ctx] (\ _ c
+(case [#tailList c] (\ red p
+(case [N p] (\ own s
+(case [N [N s]] (\ creator dl
+(case [N c] (\ ins r
+(case [#dropList 7 r] (\ sigs v
+[(\ _ (case [#unConstrData red] (\ tag rf (case (case tag (case rf (\ winner nil
+  (case [#unConstrData [#headList [N rf]]] (\ ct cf
+  (case [#equalsData [#headList cf] creator]
+  [(\ _ nil) [H [#constrData ct [#mkCons winner [#mkCons [#headList [#tailList [N [G N own [#unListData ins]]]]] [#unListData (data 82d87980d87a80)]]]] [#unListData [#headList [#tailList (case [#tailList [#unMapData [#headList v]]] error r)]]]]]))))) (case [#lessThanEqualsInteger [#unIData [#headList [N [N [N [#dropList 6 r]]]]]] [#unIData [#headList dl]]] rf)) error unit)))) [H creator [#unListData sigs]]]))))))))))))))

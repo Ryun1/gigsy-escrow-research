@@ -1,0 +1,3 @@
+var x C0(B11 I5) | C1(C0(B22) L(I1) I3) | C2(I7 M(B B33) B44)
+var f0 #f0
+goal I5 | L(I1) | M(B B33)

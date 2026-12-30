@@ -1,0 +1,1 @@
+candidates/r2fix-a/final-A-12203.src: award 12203 208B 1642 bits (6 spare) steps 343 exec 3051 | EXACT | full 0 diffs of 383544 (51541 allowed) [208s]

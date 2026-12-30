@@ -1,0 +1,28 @@
+total weight 17.60
+[354ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[854ms] BEST loss 1.000 award 12855.5 bits 1719 n 1: ok-A-scriptwinner-samehash
+WROTE found/UNSAFE-12856-ok-A-scriptwinner-samehash-1719.src
+[3s] BEST loss 0.648 award 12957.9 bits 1742 n 2: no---refund-extrafield zz-fakewinner
+WROTE found/UNSAFE-12843-ok-A-scriptwinner-samehash-1720.src
+[17s] archive after seeds 241
+library 3229
+parents 1
+[21s] lib 0 tried 0 priced 0 best 0.648
+[22s] lib 200 tried 23143 priced 192 best 0.648
+[23s] lib 400 tried 43864 priced 366 best 0.648
+[24s] lib 600 tried 53867 priced 405 best 0.648
+[24s] lib 800 tried 63762 priced 481 best 0.648
+[25s] lib 1000 tried 77469 priced 536 best 0.648
+[26s] lib 1200 tried 93553 priced 704 best 0.648
+[27s] lib 1400 tried 115042 priced 851 best 0.648
+[28s] lib 1600 tried 130186 priced 962 best 0.648
+[28s] lib 1800 tried 142132 priced 1005 best 0.648
+[29s] lib 2000 tried 151408 priced 1021 best 0.648
+[30s] lib 2200 tried 158755 priced 1025 best 0.648
+[30s] lib 2400 tried 166407 priced 1030 best 0.648
+[31s] lib 2600 tried 172626 priced 1045 best 0.648
+[31s] lib 2800 tried 174649 priced 1047 best 0.648
+[31s] lib 3000 tried 175597 priced 1061 best 0.648
+[31s] lib 3200 tried 176739 priced 1072 best 0.648
+tried 176813 priced 1079
+exit 0

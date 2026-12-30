@@ -1,0 +1,4 @@
+exact-list-unit.src: 144 cases, 0 differences
+exact-list-unit.src: 567 fake winners, 0 differences
+exact-list-unit.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+exact-list-unit.src: 20000 transactions, 1904 allowed, 5179 multi-lock, 0 differences

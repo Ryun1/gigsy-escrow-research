@@ -1,0 +1,58 @@
+order 1 terms 16 evals 19 0 s
+order 2 terms 19 evals 177 3 s
+order 3 terms 7 evals 943 14 s
+order 4 terms 2 evals 1115 16 s
+verified 2500 random products, mismatches 0 worst 4.092726157978177e-12
+combinations covered 39936
+best per byte count (bits with best padding, run time)
+220 1736 3355.2 award 13035.2 lov=fn
+221 1750 3277.9 award 13001.9 
+222 1755 3269.9 award 13037.9 hd=1
+223 1763 3266.8 award 13078.8 hd=1 skip=head
+224 1771 3276.8 award 13132.8 hd=1 miss=unit
+225 1779 3273.8 award 13173.8 hd=1 skip=head miss=unit
+226 1788 3275.9 award 13219.9 hd=1 ord=c-out
+227 1794 3266.8 award 13254.8 hd=1 ord=c-out skip=head
+228 1804 3282.8 award 13314.8 hd=1 ord=c-out miss=unit
+229 1810 3273.8 award 13349.8 hd=1 ord=c-out skip=head miss=unit
+230 1817 3287.6 award 13407.6 hd=1 fst=1 ord=c-out start=fst skip=head
+231 1826 3294.5 award 13458.5 hd=1 fst=1 ord=c-out skip=head miss=unit
+232 1833 3294.5 award 13502.5 hd=1 fst=1 ord=c-out start=fst skip=head miss=unit
+233 1843 3322.2 award 13574.2 hd=1 fst=1 ord=c-out start=fst skip=head dl=open miss=unit
+234 1850 3330.5 award 13626.5 hd=1 ord=c-out start=fst skip=head exact=cons mark=red
+235 1858 3335.1 award 13675.1 ord=c-out skip=head exact=cons mark=red miss=unit
+236 1866 3337.4 award 13721.4 hd=1 ord=c-out start=fst skip=head exact=cons mark=red miss=unit
+Pareto front
+1736 3355.2 13035.2 lov=fn
+1744 3347.2 13071.2 hd=1 lov=fn
+1745 3340.0 13064.0 lov=vc
+1747 3325.0 13049.0 hd=1 lov=vc
+1750 3277.9 13001.9 
+1755 3269.9 13037.9 hd=1
+1763 3266.8 13078.8 hd=1 skip=head
+top
+13001.9 1750 3277.9 start=fst fix=dup
+13001.9 1750 3277.9 
+13001.9 1750 3277.9 fix=dup
+13001.9 1750 3277.9 start=cont
+13001.9 1750 3277.9 start=cont fix=dup
+13001.9 1750 3277.9 start=fst
+13004.2 1750 3280.2 hold=let start=cont
+13004.2 1750 3280.2 hold=let fix=dup
+13004.2 1750 3280.2 hold=let start=fst
+13004.2 1750 3280.2 hold=let
+13004.2 1750 3280.2 hold=let start=cont fix=dup
+13004.2 1750 3280.2 hold=let start=fst fix=dup
+13011.1 1750 3287.1 start=cont mark=red
+13011.1 1750 3287.1 start=fst mark=red fix=dup
+13011.1 1750 3287.1 mark=red
+13011.1 1750 3287.1 start=fst mark=red
+13011.1 1750 3287.1 mark=red fix=dup
+13011.1 1750 3287.1 start=cont mark=red fix=dup
+13013.4 1750 3289.4 hold=let mark=red
+13013.4 1750 3289.4 hold=let start=fst mark=red
+13013.4 1750 3289.4 hold=let start=cont mark=red
+13013.4 1750 3289.4 hold=let start=fst mark=red fix=dup
+13013.4 1750 3289.4 hold=let start=cont mark=red fix=dup
+13013.4 1750 3289.4 hold=let mark=red fix=dup
+13015.8 1751 3291.8 start=cont fin=fusedu

@@ -1,0 +1,62 @@
+id: Q103
+track: research
+title: 'R2 W20 helper pair: one descent with a list of steps or a continuation'
+status: refuted
+created: '2026-12-29T19:18:30+00:00'
+updated: '2026-12-29T19:37:15+00:00'
+hypothesis: A helper that walks the transaction once and serves signers, inputs and outputs from one descent
+  costs less than search plus open plus dropList
+prediction: A paper count at or under 11,150, then an exact program that becomes a search start
+confidence: 0.08
+impact: 0.012
+cost: 3.0
+mechanisms:
+- helper-pair
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 47753's request, 29 Dec
+result:
+  verdict: refuted
+  memo: inbox/Q103-w20.md
+  at: '2026-12-29T19:37:15+00:00'
+  session: cli
+  summary: 'One descent through the transaction loses: best exact 11,190 (h2-refund-early-s1). The cheaper
+    nested shape (11,068) runs out of budget at 100 refunds in one transaction, the reference handles
+    340; w19/n1 (11,103) has the same fault. Prices, single fast runs and batch limits repeated by the
+    coordinator.'
+  closure_kind: slope
+  reopen_condition: a design that ties one descent to signers, inputs and outputs while a refund never
+    walks the inputs, counted under 11,150
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - helper-pair
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:19:06+00:00'
+  kind: queued->in-progress
+  who: w20
+  detail: transaction walker family, paper first
+  snapshot: {}
+- at: '2026-12-29T19:37:15+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

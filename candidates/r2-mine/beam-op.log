@@ -1,0 +1,8 @@
+start op-err.src: 1719 bits rt 3307.5 smooth 12762.0 award 12855.5
+round 1: 13s tested 792 pool 30 best smooth 12762.0 award 12855.5
+round 2: 81s tested 9672 pool 347 best smooth 12762.0 award 12855.5
+round 3: 155s tested 9508 pool 588 best smooth 12762.0 award 12855.5
+round 4: 227s tested 9333 pool 812 best smooth 12762.0 award 12855.5
+round 5: 305s tested 9300 pool 1043 best smooth 12762.0 award 12855.5
+round 6: 378s tested 9150 pool 1298 best smooth 12762.0 award 12855.5
+round 7: 481s tested 5887 pool 1463 best smooth 12762.0 award 12855.5

@@ -1,0 +1,60 @@
+id: Q77
+track: research
+title: 'R2 W3 fixed-offset reader: read fields from serialised bytes'
+status: refuted
+created: '2026-12-29T00:53:53+00:00'
+updated: '2026-12-29T01:22:39+00:00'
+hypothesis: Hash lengths are fixed, so one serialiseData plus byte offsets replaces chains of openings
+  and checks several tags in one comparison
+prediction: redeemer or purpose read for fewer bits than by opening
+confidence: 0.05
+impact: 0.02
+cost: 2.0
+mechanisms:
+- byte-offsets
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q77-w3.md
+  at: '2026-12-29T01:22:39+00:00'
+  session: w3
+  summary: Best exact 12,480 against 11,038. serialiseData on the redeemer costs 647 of the 772 it could
+    save; one slice needs 86 bits, about 23 are left.
+  closure_kind: slope
+  reopen_condition: 'Band: programs sharing parts with 11,038. A design that serialises something it needs
+    anyway, or a cheaper serialiseData.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - byte-offsets
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:56:19+00:00'
+  kind: queued->in-progress
+  who: w3
+  detail: 'w3: fixed-offset reader, paper sums then build if within 11,600'
+  snapshot: {}
+- at: '2026-12-29T01:22:39+00:00'
+  kind: in-progress->refuted
+  who: w3
+  detail: ''
+  snapshot: {}

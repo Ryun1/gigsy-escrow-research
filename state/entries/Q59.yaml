@@ -1,0 +1,59 @@
+id: Q59
+track: research
+title: 'R2 Y7 output-driven: rebuild the redeemer from the payment'
+status: refuted
+created: '2026-12-28T22:43:18+00:00'
+updated: '2026-12-28T23:49:52+00:00'
+hypothesis: Starting at the outputs and comparing a rebuilt redeemer covers its tag, shape and winner
+  in one equality
+prediction: an EXACT program under 11,140, or a measured reason it can't
+confidence: 0.25
+impact: 0.02
+cost: 6.0
+mechanisms:
+- inverse
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q59-y7.md
+  at: '2026-12-28T23:49:52+00:00'
+  session: cli
+  summary: Six inverted programs (rebuild and compare instead of open and check); cheapest 11,960 against
+    the 11,153 baseline. Rebuilding the redeemers entry spends 281 bits to save about 60, and each extra
+    equalsData costs about 65 to run. Quick check only, no full or judge run.
+  closure_kind: slope
+  reopen_condition: Measured on the 11,153 shape, where opening is shared by a helper; reopen for a design
+    without a shared opener
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - inverse
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:45:00+00:00'
+  kind: queued->in-progress
+  who: y7
+  detail: 'Theme: run the contract backwards; rebuild redeemer/purpose/map from outputs'
+  snapshot: {}
+- at: '2026-12-28T23:49:52+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

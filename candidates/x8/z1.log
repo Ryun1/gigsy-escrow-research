@@ -1,0 +1,6 @@
+base price 11021.3 bits 1469 steps 310.8 wrong None in 277.041µs
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 540.208µs
+wrong on a case: want false
+the seed is wrong on 337 groups of 5 kinds; 22 sharp cases
+region: (\ v19 (case (case [#unConstrData v5] (\ v20 v21 (case v21 (\ v22 v23 (case [#equalsData v10 (case [#unConstrData (case [#unConstrData v22] (\ v24 #headList))] (\ v24 [v1 [#equalsData [#constrData v24 [#mkCons v22 [#mkCons [v0 (\ v25 #headList) [v1 [v0 (\ v25 v26 (case [#equalsData v25 v7] false (constr 1 v26)))] v2]] [#mkCons [#constrData v20 v23] v15]]]]] (case v3 (\ v25 #headList))]))] v19)) (case [#lessThanEqualsInteger [#unIData (case [#unConstrData v14] (\ v22 #headList))] [#unIData [#headList v11]]] v20)))) error unit))
+1027 skeletons, limit 1483 bits

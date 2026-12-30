@@ -1,0 +1,116 @@
+{
+ "winner": [
+  "H9"
+ ],
+ "defs": {
+  "H0": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) error))))])))",
+  "H1": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) unit))))])))",
+  "H2": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) false))))])))",
+  "H3": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) true))))])))",
+  "H4": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) h))))])))",
+  "H5": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) raw))))])))",
+  "H6": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) s))))])))",
+  "H7": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) t))))])))",
+  "H8": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) test))))])))",
+  "H9": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #headList))))])))",
+  "H10": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #tailList))))])))",
+  "H11": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #dropList))))])))",
+  "H12": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #mkCons))))])))",
+  "H13": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #unConstrData))))])))",
+  "H14": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #unListData))))])))",
+  "H15": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #unMapData))))])))",
+  "H16": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #unIData))))])))",
+  "H17": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #equalsData))))])))",
+  "H18": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #lessThanEqualsInteger))))])))",
+  "H19": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #lessThanInteger))))])))",
+  "H20": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #constrData))))])))",
+  "H21": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #listData))))])))",
+  "H22": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #iData))))])))",
+  "H23": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #chooseList))))])))",
+  "H24": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) #ifThenElse))))])))",
+  "H25": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ error)))))])))",
+  "H26": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ unit)))))])))",
+  "H27": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ false)))))])))",
+  "H28": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ true)))))])))",
+  "H29": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ h)))))])))",
+  "H30": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ raw)))))])))",
+  "H31": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ s)))))])))",
+  "H32": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ t)))))])))",
+  "H33": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ test)))))])))",
+  "H34": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #headList)))))])))",
+  "H35": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #tailList)))))])))",
+  "H36": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #dropList)))))])))",
+  "H37": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #mkCons)))))])))",
+  "H38": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #unConstrData)))))])))",
+  "H39": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #unListData)))))])))",
+  "H40": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #unMapData)))))])))",
+  "H41": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #unIData)))))])))",
+  "H42": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #equalsData)))))])))",
+  "H43": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #lessThanEqualsInteger)))))])))",
+  "H44": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #lessThanInteger)))))])))",
+  "H45": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #constrData)))))])))",
+  "H46": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #listData)))))])))",
+  "H47": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #iData)))))])))",
+  "H48": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #chooseList)))))])))",
+  "H49": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ _ #ifThenElse)))))])))",
+  "H50": "(\\ test (\\ raw (case [#unListData raw] [(\\ p [p p]) (\\ s (\\ h (\\ t (case [test h] (case t [s s]) (\\ z z)))))])))"
+ },
+ "info": [
+  {
+   "region": "(case g (\\ sg (\\ sr [#headList [[[search [#equalsData poster]] sg] sr]])))",
+   "bits": 120,
+   "kept": [
+    "[#equalsData poster]"
+   ],
+   "around": 93
+  },
+  {
+   "region": "(case [#unConstrData (case [#unConstrData w] (\\ _ #headList))] (\\ kt (\\ kf [#headList [[[search [#equalsData [[#constrData kt] [[#mkCons w] [[#mkCons [[open (\\ _ #headList)] [#headList [[search [open (\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))]] ins]]]] [#unListData (data 82d87980d87a80)]]]]]] (case txr (\\ _ #headList))] kf]])))",
+   "bits": 582,
+   "kept": [
+    "[#unConstrData (case [#unConstrData w] (\\ _ #headList))]",
+    "[#equalsData [[#constrData kt] [[#mkCons w] [[#mkCons [[open (\\ _ #headList)] [#headList [[search [open (\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))]] ins]]]] [#unListData (data 82d87980d87a80)]]]]]",
+    "(case txr (\\ _ #headList))"
+   ],
+   "around": 74
+  },
+  {
+   "region": "[[open (\\ _ #headList)] [#headList [[search [open (\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))]] ins]]]",
+   "bits": 201,
+   "kept": [
+    "[open (\\ _ #headList)]",
+    "[open (\\ r (\\ res (case [[#equalsData r] own] false (constr 1 res))))]"
+   ],
+   "around": 55
+  }
+ ],
+ "sols": {
+  "H9@c1": [
+   [
+    "30",
+    "-235.3",
+    "-20.8",
+    "-3.00",
+    "(case (constr 210) (\\ v21 [v2 (constr 211 v21) (constr 212)]))"
+   ]
+  ],
+  "H9@c0": [
+   [
+    "34",
+    "-366.0",
+    "-41.5",
+    "-6.00",
+    "(case v16 [v2 (constr 210)])"
+   ]
+  ],
+  "H9@c2": [
+   [
+    "36",
+    "-104.5",
+    "0.0",
+    "0.00",
+    "[(constr 210) [v2 (constr 211) v3]]"
+   ]
+  ]
+ }
+}

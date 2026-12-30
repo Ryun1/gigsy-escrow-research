@@ -1,0 +1,2 @@
+C1.log|./refill15 cases/q7.txt c10.tok --sharp cases/c.sharp --slack 3 --keep 40 --lo 12 --hi 60 --secs 60 --total 500 --tag w-c10
+C2.log|./refill15 cases/q7.txt c10.tok --sharp cases/c.sharp --slack 3 --keep 40 --kept 1 --lo 12 --hi 48 --secs 60 --total 520 --tag k-c10

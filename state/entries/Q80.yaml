@@ -1,0 +1,60 @@
+id: Q80
+track: research
+title: 'R2 W4 left-spine descent: one recursive opener that runs to the leaf'
+status: refuted
+created: '2026-12-29T00:53:57+00:00'
+updated: '2026-12-29T01:34:18+00:00'
+hypothesis: Start time, winner key and poster are all leftmost leaves, so one recursive helper that goes
+  down first fields replaces most openings
+prediction: an exact program with fewer than five uses of an opener, under 11,300
+confidence: 0.08
+impact: 0.02
+cost: 2.0
+mechanisms:
+- spine-descent
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q80-w4.md
+  at: '2026-12-29T01:34:18+00:00'
+  session: w4
+  summary: Best exact 11,145 against 11,038 (a helper that goes down two levels). A free descent would
+    save 64 bits; a recursive one adds at least 87.
+  closure_kind: slope
+  reopen_condition: 'Band: designs with up to three two-level chains of openings. A design with five or
+    more.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - spine-descent
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T01:03:01+00:00'
+  kind: queued->in-progress
+  who: w4
+  detail: 'left-spine descent: seven encodings built and priced against 11,038'
+  snapshot: {}
+- at: '2026-12-29T01:34:18+00:00'
+  kind: in-progress->refuted
+  who: w4
+  detail: ''
+  snapshot: {}

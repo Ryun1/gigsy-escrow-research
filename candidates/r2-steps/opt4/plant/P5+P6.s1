@@ -1,0 +1,7 @@
+11230.6 1558 11329.6 seed 0 pos 1 2d1c173d089b7402 | (\ search1 [(\ open2 [open2 [open2 (\ ins3 txr4 cr5 (case cr5 (\ red6 more7 (case more7 [o => (\ search1 [(\ open2 [open2 [open2 (\ ins3 txr4 cr5 (case cr5 (\ red6 more7 (case more7 [o
+11230.6 1558 11329.6 seed 0 pos 57 31d652c647eb11a | (\ tag1 fields2 (case tag1 (case fields2 (\ w3 (case [#equalsData (case [#unConstrData (ca => (\ fields1 tag2 (case tag2 (case fields1 (\ w3 (case [#equalsData (case [#unConstrData (ca
+11230.6 1558 11329.6 seed 0 pos 106 2794205160021d5e | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] tag3 (constr 1 res4))
+11230.6 1558 11329.6 seed 0 pos 106 4871f22a0c4f7202 | (case [#equalsData r1 own2] false (constr 1 res3)) => (case [#equalsData r1 own2] kt3 (constr 1 res4))
+11192.1 1551 11285.6 seed 0 pos 143 dec8de0b0a85de33 | (case dl1 (\ a2 u3 [#unIData a2])) => [#unIData [#headList dl1]]
+10983.0 1518 11082.0 seed 0 pos 185 ae9c6d02598dd47e | (\ a1 b2 [s3 s3 a1 b2]) => [s1 s1]
+11106.8 1538 11227.8 seed 0 pos 186 1495b6f643f2f3fc | (\ b1 [s2 s2 a3 b1]) => [s1 s1 a2]

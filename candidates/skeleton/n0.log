@@ -1,0 +1,8 @@
+depth 1: 24 new, best +0.0 ('abstract [find_4 (\\x_23 x_23)]',) 1s
+depth 2: 159 new, best -16.5 ('inline ada_3', "abstract [[lookupCoin b''] b'']") 14s
+depth 3: 356 new, best -16.5 ('inline ada_3', "abstract [[lookupCoin b''] b'']", 'abstract [find_4 (\\x_23 x_23)]') 32s
+depth 4: 482 new, best -16.5 ('inline ada_3', "abstract [[lookupCoin b''] b'']", 'abstract [find_4 (\\x_23 x_23)]', 'float-arg') 44s
+-16.5 bits 1768 rt 3453 award 13309 :: inline ada_3 | abstract [[lookupCoin b''] b'']
+-16.5 bits 1768 rt 3453 award 13309 :: inline ada_3 | abstract [[lookupCoin b''] b''] | abstract [find_4 (\x_23 x_23)]
+-16.5 bits 1768 rt 3453 award 13309 :: inline ada_3 | abstract [[lookupCoin b''] b''] | swap-params find_4
+-16.5 bits 1768 rt 3453 award 13309 :: inline ada_3 | abstract [[lookupCoin b''] b''] | float-arg

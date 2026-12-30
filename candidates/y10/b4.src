@@ -1,0 +1,23 @@
+; B with award and refund merged: both end at a Constr (the winner's credential, or the start bound), whose tag and first field finish both
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d (case [#unConstrData d] (\ _ f (case f (\ _ #headList)))))
+ S (\ m l x [(\ s (case [#unListData l] [s s]))
+      (\ s h t (case [#equalsData x (case m h [P h])] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case i (\ inf _
+ (case (case [#unConstrData tx] #dropList) (\ ins t
+ (let (D [P [C inf]])
+ (case [#dropList 6 t] (\ val u
+ (case u (\ sigs v
+ (case [#unConstrData red] (\ tag f
+ (case [#unConstrData [P [P (case f (\ w e
+   (case e error
+   [S false [#headList [#tailList t]]
+        [#constrData tag [#mkCons w [#mkCons [C [C [S true ins [P inf]]]] [#unListData (case [#tailList [#unMapData [#headList v]]] error (data 82d87980d87a80))]]]]])) val)]]] (\ g x
+ (case x (\ y _
+ (case [#equalsData y [S false sigs [P D]]] 
+   (case (case tag g [#lessThanEqualsInteger [#unIData y] [#unIData [C D]]]) unit))
+ )))))))))))))))))))))

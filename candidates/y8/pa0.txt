@@ -1,0 +1,3 @@
+c3 prefix 492.00, bound at the start 462.00
+helpers A : best 492.00 bits-equivalent, 30235 states, 1 endings within slack
+  492.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \range ; \tx_8 => [BODY range] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8

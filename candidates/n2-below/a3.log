@@ -1,0 +1,12 @@
+total weight 17.60
+[154ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[30s] archive after seeds 143
+[56s] chains 17 props 179689 evals 10177 fulls 480 panel 227 archive 159 (125 in budget) best 1.043 fewest classes 2 (pr 11852)
+[81s] chains 33 props 380176 evals 18204 fulls 535 panel 227 archive 160 (125 in budget) best 1.043 fewest classes 2 (pr 12437)
+[108s] chains 50 props 597147 evals 32499 fulls 638 panel 228 archive 171 (136 in budget) best 1.043 fewest classes 2 (pr 2255)
+[133s] chains 69 props 828311 evals 39826 fulls 668 panel 228 archive 172 (137 in budget) best 1.043 fewest classes 2 (pr 12485)
+[158s] chains 86 props 1052503 evals 54787 fulls 759 panel 229 archive 182 (147 in budget) best 1.043 fewest classes 2 (pr 12146)
+[188s] chains 103 props 1288458 evals 65498 fulls 810 panel 229 archive 185 (148 in budget) best 1.043 fewest classes 2 (pr 13175)
+[214s] chains 116 props 1462492 evals 74953 fulls 912 panel 235 archive 192 (155 in budget) best 1.043 fewest classes 2 (pr 11301)
+[240s] chains 129 props 1640120 evals 82727 fulls 989 panel 236 archive 197 (160 in budget) best 1.043 fewest classes 2 (pr 11847)
+[266s] chains 141 props 1758131 evals 89701 fulls 1009 panel 237 archive 200 (162 in budget) best 1.043 fewest classes 2 (pr 13091)

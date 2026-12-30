@@ -1,0 +1,15 @@
+total weight 17.60
+WROTE found/UNVERIFIED-12769--1722.src
+[638ms] BEST loss 1.064 award 11917.0 bits 1626 n 4: no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+[731ms] BEST loss 1.043 award 12342.6 bits 1656 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[1s] BEST loss 0.680 award 12548.0 bits 1706 n 3: no-A-twolocks-staked no-AR-twolocks-staked no-R-twolocks-staked
+[21s] archive after seeds 60
+library 957
+parents 1
+[28s] lib 0 tried 0 priced 0 best 0.680
+[34s] lib 200 tried 25769 priced 553 best 0.680
+[37s] lib 400 tried 38294 priced 817 best 0.680
+[40s] lib 600 tried 52639 priced 1116 best 0.680
+[42s] lib 800 tried 57760 priced 1158 best 0.680
+tried 57921 priced 1170
+exit 0

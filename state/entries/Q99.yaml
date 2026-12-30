@@ -1,0 +1,40 @@
+id: Q99
+track: research
+title: R2 W17 frozen joint-move search from starts 370e7f's queue leaves out
+status: queued
+created: '2026-12-29T15:11:10+00:00'
+updated: '2026-12-29T21:46:00+00:00'
+hypothesis: The frozen joint-move search finds an exact program under 11,038 from a start it hasn't been
+  given yet
+prediction: an exact program under 11,038 from w15's twin, a10-inlinekey, z2-accept0-tight or a10
+confidence: 0.12
+impact: 0.01
+cost: 4.0
+mechanisms:
+- joint-moves
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- asked for by session 556f4d, 29 Dec 15:10 UTC
+derived_from: Q95
+history:
+- at: '2026-12-29T15:11:10+00:00'
+  kind: queued->in-progress
+  who: w17
+  detail: frozen search on four starts
+  snapshot: {}
+- at: '2026-12-29T21:46:00+00:00'
+  kind: in-progress->queued
+  who: cli
+  detail: stopped at packing up; results and the rest of the queue in inbox/Q99-w17.md
+  snapshot: {}
+- at: '2026-12-29T21:46:00.932765+00:00'
+  kind: released
+  who: cli
+  detail: stopped at packing up; results and the rest of the queue in inbox/Q99-w17.md
+  snapshot: {}

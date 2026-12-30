@@ -1,0 +1,8 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 761.162166ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 761.621291ms
+branch: #headList
+14 environments
+600 returns up to 30 bits
+600 definitions
+  (the original comes back, definition 0)
+600 definitions tried, 1 led to programs passing the sharp cases, cpu 14s, 36.312325291s

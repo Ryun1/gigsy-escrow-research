@@ -1,0 +1,75 @@
+id: Q5
+track: research
+title: Cheaper payout and value comparison
+status: refuted
+created: '2026-12-28T17:36:50+00:00'
+updated: '2026-12-28T18:06:10+00:00'
+hypothesis: lovelace and address checks can share work or use PV11 value builtins better
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.2
+impact: 0.04
+cost: 4.0
+mechanisms:
+- value
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q5-payout-value.md
+  at: '2026-12-28T18:06:10+00:00'
+  session: orch
+  summary: 'Payout and value rewrites: none under 12,856; exact valueContains variant is 12,918'
+  closure_kind: cell
+  reopen_condition: Holds for find-by-key designs at PV11; reopen for an exact way to cut the lock's value
+    to ADA that costs about 57 bits or less instead of 97
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - value
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:37:59+00:00'
+  kind: queued->in-progress
+  who: r2-value
+  detail: design work
+  snapshot: {}
+- at: '2026-12-28T18:05:18+00:00'
+  kind: in-progress->queued
+  who: r2-value
+  detail: 'Design work done: about 80 rewrites of the value, payout, self-award and refund checks priced;
+    none beats 12,856. Best exact alternatives 12,874 (216 bytes), 12,908 (215 bytes), 12,918 (valueContains
+    on an ADA-only lock value). Files in candidates/r2-value.'
+  snapshot: {}
+- at: '2026-12-28T18:05:18.942025+00:00'
+  kind: released
+  who: r2-value
+  detail: 'Design work done: about 80 rewrites of the value, payout, self-award and refund checks priced;
+    none beats 12,856. Best exact alternatives 12,874 (216 bytes), 12,908 (215 bytes), 12,918 (valueContains
+    on an ADA-only lock value). Files in candidates/r2-value.'
+  snapshot: {}
+- at: '2026-12-28T18:06:08+00:00'
+  kind: queued->in-progress
+  who: orch
+  detail: record the verdict from r2-value
+  snapshot: {}
+- at: '2026-12-28T18:06:10+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

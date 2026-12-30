@@ -1,0 +1,59 @@
+id: Q29
+track: research
+title: 'Self-extracting contract: packed program plus tiny decoder'
+status: refuted
+created: '2026-12-28T18:27:22+00:00'
+updated: '2026-12-28T19:34:00+00:00'
+hypothesis: At about 10.7 bits a node the encoding is far above the program's entropy; a small decoder
+  over a packed integer, for the whole program or just for access paths, could pay for itself
+prediction: an exact candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.05
+impact: 0.05
+cost: 3.0
+mechanisms:
+- self-extracting
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q29-n2-packer.md
+  at: '2026-12-28T19:33:59+00:00'
+  session: cli
+  summary: 'Full packing cannot pay: a free decoder saves at most 25 lovelace a node and reading a symbol
+    costs at least 27.6. Refund-only packing found no cheaper spelling. Found a test gap (Map as deadline),
+    now in mapdatum.py.'
+  closure_kind: cell
+  reopen_condition: a decoder that reads one symbol in under 25 lovelace, or a refund deadline under 31
+    bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - self-extracting
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T18:28:43+00:00'
+  kind: queued->in-progress
+  who: n2-packer
+  detail: Measure entropy, price decoders, try refund-only packing
+  snapshot: {}
+- at: '2026-12-28T19:34:00+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

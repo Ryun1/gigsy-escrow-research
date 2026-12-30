@@ -1,0 +1,29 @@
+; nested search: the payment is looked for inside the test that finds the lock's own input
+(\ ctx
+(let (H #headList
+      F (\ d (case [#unConstrData d] (\ _ fs fs)))
+      L (\ l [F [H l]])
+      S (\ p [(\ g [g g]) (\ g l (case [#unListData l] (\ h t (case [p h] [g g [#listData t]] true))))]))
+(case [F ctx] (\ tx r
+(case r (\ red i
+(case [L i] (\ ref jd
+(case [L [L jd]] (\ creator dl
+(case [F tx] (\ ins a
+(case [#dropList 6 a] (\ range b
+(case b (\ sigs c
+(case (case [S [#equalsData creator] sigs] error
+  (case [#unConstrData red] (\ t fs
+  (case fs
+    (\ w rest
+      (case rest error
+      (case [#unConstrData [H [F w]]] (\ ct ks
+      (case ct
+      (case [S (\ i (case [F i] (\ r o (case [#equalsData ref r] false
+         [S [#equalsData [#constrData t [#mkCons w [#mkCons [H [#tailList [L o]]]
+            [#unListData (data 82d87980d87a80)]]]]]
+          (case [#tailList [#unMapData [H c]]] error [H [#tailList a]])])))) ins] error
+        [#equalsData creator [H ks]]))))))
+    (case t error
+      [#lessThanEqualsInteger [#unIData [H [L [L [F range]]]]] [#unIData [H dl]]])))))
+  unit)
+))))))))))))))))

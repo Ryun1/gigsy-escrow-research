@@ -1,0 +1,205 @@
+  divideInteger                    source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: DivideInteger Apply(Apply(Builtin(DivideInteger), Const(Integer(1))), Const
+  divideInteger                    source ok   judge ok   mem      1401 cpu       340441 
+  divideInteger                    source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: DivideInteger Apply(Apply(Builtin(DivideInteger), Const(Integer(0))), Const
+  quotientInteger                  source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: QuotientInteger Apply(Apply(Builtin(QuotientInteger), Const(Integer(1))), C
+  quotientInteger                  source ok   judge ok   mem      1401 cpu       340441 
+  quotientInteger                  source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: QuotientInteger Apply(Apply(Builtin(QuotientInteger), Const(Integer(0))), C
+  remainderInteger                 source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: RemainderInteger Apply(Apply(Builtin(RemainderInteger), Const(Integer(1))),
+  remainderInteger                 source ok   judge ok   mem      1401 cpu       340441 
+  remainderInteger                 source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: RemainderInteger Apply(Apply(Builtin(RemainderInteger), Const(Integer(0))),
+  modInteger                       source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: ModInteger Apply(Apply(Builtin(ModInteger), Const(Integer(1))), Const(Integ
+  modInteger                       source ok   judge ok   mem      1401 cpu       340441 
+  modInteger                       source FAIL judge FAIL mem      1201 cpu       308441 Builtin error: ModInteger Apply(Apply(Builtin(ModInteger), Const(Integer(0))), Const(Integ
+  addInteger 2^9000                source ok   judge ok   mem      2006 cpu       473596 
+  subtractInteger 2^9000           source ok   judge ok   mem      2006 cpu       473596 
+  multiplyInteger 2^9000           source ok   judge ok   mem      2146 cpu     10722261 
+  equalsInteger 2^9000             source ok   judge ok   mem      1865 cpu       444041 
+  lessThanInteger 2^9000           source ok   judge ok   mem      1865 cpu       434618 
+  lessThanEqualsInteger 2^9000     source ok   judge ok   mem      1865 cpu       434705 
+  consByteString 255               source ok   judge ok   mem      1402 cpu       280288 
+  consByteString 256               source FAIL judge FAIL mem      1202 cpu       248288 Builtin error: ConsByteString Apply(Apply(Builtin(ConsByteString), Const(Integer(256))), C
+  consByteString -1                source FAIL judge FAIL mem      1202 cpu       248288 Builtin error: ConsByteString Apply(Apply(Builtin(ConsByteString), Const(Integer(-1))), Co
+  slice -5 99                      source ok   judge ok   mem      2006 cpu       504921 
+  slice 9 -1                       source ok   judge ok   mem      2006 cpu       504921 
+  slice 2^63                       source FAIL judge FAIL mem      2038 cpu       525665 Builtin error: SliceByteString Apply(Apply(Apply(Builtin(SliceByteString), Const(Integer(9
+  slice 2^63-1                     source ok   judge ok   mem      2238 cpu       557665 
+  indexBS last                     source ok   judge ok   mem      1806 cpu       465622 
+  indexBS len                      source FAIL judge FAIL mem      1606 cpu       433622 Builtin error: IndexByteString Apply(Apply(Builtin(IndexByteString), Const(ByteString("010
+  indexBS -1                       source FAIL judge FAIL mem      1606 cpu       433622 Builtin error: IndexByteString Apply(Apply(Builtin(IndexByteString), Const(ByteString("010
+  indexBS 2^64                     source FAIL judge FAIL mem      1838 cpu       486366 Builtin error: IndexByteString Apply(Apply(Builtin(IndexByteString), Const(ByteString("010
+  sha2_256 5000 bytes              source ok   judge ok   mem      2230 cpu     14907821 
+  sha3_256 5000 bytes              source ok   judge ok   mem      2230 cpu     42330744 
+  blake2b_256 5000 bytes           source ok   judge ok   mem      2230 cpu      5943474 
+  keccak_256 5000 bytes            source ok   judge ok   mem      2230 cpu     43137862 
+  blake2b_224 5000 bytes           source ok   judge ok   mem      2230 cpu      5921035 
+  ripemd_160 5000 bytes            source ok   judge ok   mem      2229 cpu     17808888 
+  decodeUtf8 0x7f                  source ok   judge ok   mem      1608 cpu       512411 
+  decodeUtf8 0x80                  source FAIL judge FAIL mem      1408 cpu       480411 Builtin error: DecodeUtf8 Apply(Builtin(DecodeUtf8), Const(ByteString("80"))), caused by j
+  decodeUtf8 0xc0 80               source FAIL judge FAIL mem      1810 cpu       616599 Builtin error: DecodeUtf8 Apply(Builtin(DecodeUtf8), Const(ByteString("c080"))), caused by
+  encodeUtf8/append/eq             source ok   judge ok   mem      2833 cpu       802932 
+  ed25519 32/64                    source ok   judge ok   mem      2424 cpu     54128840 
+  ed25519 key 31                   source FAIL judge FAIL mem      2224 cpu     54096840 Builtin error: VerifyEd25519Signature Apply(Apply(Apply(Builtin(VerifyEd25519Signature), C
+  ed25519 sig 63                   source FAIL judge FAIL mem      2224 cpu     54096840 Builtin error: VerifyEd25519Signature Apply(Apply(Apply(Builtin(VerifyEd25519Signature), C
+  schnorr good key                 source ok   judge ok   mem      2855 cpu     44254770 
+  schnorr key 31                   source FAIL judge FAIL mem      2224 cpu     44298987 Builtin error: VerifySchnorrSecp256k1Signature Apply(Apply(Apply(Builtin(VerifySchnorrSecp
+  schnorr sig 63                   source FAIL judge FAIL mem      2655 cpu     44222770 Builtin error: VerifySchnorrSecp256k1Signature Apply(Apply(Apply(Builtin(VerifySchnorrSecp
+  schnorr key off curve (ff*32)    source FAIL judge FAIL mem      2224 cpu     44298987 Builtin error: VerifySchnorrSecp256k1Signature Apply(Apply(Apply(Builtin(VerifySchnorrSecp
+  ecdsa good                       source ok   judge ok   mem      3665 cpu     44089274 
+  ecdsa msg 31                     source FAIL judge FAIL mem      3465 cpu     44057274 Builtin error: VerifyEcdsaSecp256k1Signature Apply(Apply(Apply(Builtin(VerifyEcdsaSecp256k
+  ecdsa key prefix 5               source FAIL judge FAIL mem      3465 cpu     44057274 Builtin error: VerifyEcdsaSecp256k1Signature Apply(Apply(Apply(Builtin(VerifyEcdsaSecp256k
+  ecdsa sig ff*64                  source FAIL judge FAIL mem      3465 cpu     44057274 Builtin error: VerifyEcdsaSecp256k1Signature Apply(Apply(Apply(Builtin(VerifyEcdsaSecp256k
+  headList []                      source FAIL judge FAIL mem      1364 cpu       301183 Builtin error: HeadList Apply(Force(Builtin(HeadList)), Const(List(Data,List()))), caused 
+  headList [1]                     source ok   judge ok   mem      1564 cpu       333183 
+  tailList []                      source FAIL judge FAIL mem      1364 cpu       299696 Builtin error: TailList Apply(Force(Builtin(TailList)), Const(List(Data,List()))), caused 
+  tailList [1]                     source ok   judge ok   mem      1564 cpu       331696 
+  nullList []                      source ok   judge ok   mem      1564 cpu       324466 
+  mkCons int on data list          source FAIL judge FAIL mem      1564 cpu       322395 Builtin error: MkCons Apply(Apply(Force(Builtin(MkCons)), Const(Integer(1))), Const(List(D
+  mkCons data                      source ok   judge ok   mem      1764 cpu       354395 
+  mkCons data on pair list         source FAIL judge FAIL mem      1564 cpu       321085 Builtin error: MkCons Apply(Apply(Force(Builtin(MkCons)), Const(Data({}))), Const(List(App
+  unConstrData on C                source ok   judge ok   mem      1232 cpu       200688 
+  unConstrData on M                source FAIL judge FAIL mem      1032 cpu       168688 Builtin error: UnConstrData Apply(Builtin(UnConstrData), Const(Data({}))), caused by scalu
+  unConstrData on L                source FAIL judge FAIL mem      1032 cpu       168688 Builtin error: UnConstrData Apply(Builtin(UnConstrData), Const(Data([]))), caused by scalu
+  unConstrData on I                source FAIL judge FAIL mem      1032 cpu       168688 Builtin error: UnConstrData Apply(Builtin(UnConstrData), Const(Data(0))), caused by scalus
+  unConstrData on B                source FAIL judge FAIL mem      1032 cpu       168688 Builtin error: UnConstrData Apply(Builtin(UnConstrData), Const(Data(""))), caused by scalu
+  unMapData on C                   source FAIL judge FAIL mem      1032 cpu       168723 Builtin error: UnMapData Apply(Builtin(UnMapData), Const(Data(<0, []>))), caused by scalus
+  unMapData on M                   source ok   judge ok   mem      1232 cpu       200723 
+  unMapData on L                   source FAIL judge FAIL mem      1032 cpu       168723 Builtin error: UnMapData Apply(Builtin(UnMapData), Const(Data([]))), caused by scalus.uplc
+  unMapData on I                   source FAIL judge FAIL mem      1032 cpu       168723 Builtin error: UnMapData Apply(Builtin(UnMapData), Const(Data(0))), caused by scalus.uplc.
+  unMapData on B                   source FAIL judge FAIL mem      1032 cpu       168723 Builtin error: UnMapData Apply(Builtin(UnMapData), Const(Data(""))), caused by scalus.uplc
+  unListData on C                  source FAIL judge FAIL mem      1032 cpu       170033 Builtin error: UnListData Apply(Builtin(UnListData), Const(Data(<0, []>))), caused by scal
+  unListData on M                  source FAIL judge FAIL mem      1032 cpu       170033 Builtin error: UnListData Apply(Builtin(UnListData), Const(Data({}))), caused by scalus.up
+  unListData on L                  source ok   judge ok   mem      1232 cpu       202033 
+  unListData on I                  source FAIL judge FAIL mem      1032 cpu       170033 Builtin error: UnListData Apply(Builtin(UnListData), Const(Data(0))), caused by scalus.upl
+  unListData on B                  source FAIL judge FAIL mem      1032 cpu       170033 Builtin error: UnListData Apply(Builtin(UnListData), Const(Data(""))), caused by scalus.up
+  unIData on C                     source FAIL judge FAIL mem      1032 cpu       164844 Builtin error: UnIData Apply(Builtin(UnIData), Const(Data(<0, []>))), caused by scalus.upl
+  unIData on M                     source FAIL judge FAIL mem      1032 cpu       164844 Builtin error: UnIData Apply(Builtin(UnIData), Const(Data({}))), caused by scalus.uplc.eva
+  unIData on L                     source FAIL judge FAIL mem      1032 cpu       164844 Builtin error: UnIData Apply(Builtin(UnIData), Const(Data([]))), caused by scalus.uplc.eva
+  unIData on I                     source ok   judge ok   mem      1232 cpu       196844 
+  unIData on B                     source FAIL judge FAIL mem      1032 cpu       164844 Builtin error: UnIData Apply(Builtin(UnIData), Const(Data(""))), caused by scalus.uplc.eva
+  unBData on C                     source FAIL judge FAIL mem      1032 cpu       164242 Builtin error: UnBData Apply(Builtin(UnBData), Const(Data(<0, []>))), caused by scalus.upl
+  unBData on M                     source FAIL judge FAIL mem      1032 cpu       164242 Builtin error: UnBData Apply(Builtin(UnBData), Const(Data({}))), caused by scalus.uplc.eva
+  unBData on L                     source FAIL judge FAIL mem      1032 cpu       164242 Builtin error: UnBData Apply(Builtin(UnBData), Const(Data([]))), caused by scalus.uplc.eva
+  unBData on I                     source FAIL judge FAIL mem      1032 cpu       164242 Builtin error: UnBData Apply(Builtin(UnBData), Const(Data(0))), caused by scalus.uplc.eval
+  unBData on B                     source ok   judge ok   mem      1232 cpu       196242 
+  constrData -1                    source FAIL judge FAIL mem      1464 cpu       256184 Builtin error: ConstrData Apply(Apply(Builtin(ConstrData), Const(Integer(-1))), Const(List
+  constrData 2^64-1                source ok   judge ok   mem      1664 cpu       288184 
+! constrData 2^64                  source FAIL judge ok   mem      1664 cpu       288184 
+  mapData                          source ok   judge ok   mem      1464 cpu       300969 
+! listData on pair list            source FAIL judge ok   mem      1464 cpu       266575 
+  listData on (array)              source FAIL judge FAIL mem      1571 cpu       284885 Builtin error: ListData Apply(Builtin(ListData), Const(Array(Data,Vector()))), caused by s
+  equalsData mixed                 source ok   judge ok   mem      1633 cpu      1289942 
+  serialiseData                    source ok   judge ok   mem      1208 cpu      1984854 
+  iData/bData                      source ok   judge ok   mem      1896 cpu       310128 
+  mkNil                            source ok   judge ok   mem      2196 cpu       411399 
+  mkNilData int                    source FAIL judge FAIL mem      1032 cpu       151343 Builtin error: MkNilData Apply(Builtin(MkNilData), Const(Integer(0))), caused by scalus.up
+  chooseData                       source ok   judge ok   mem      2332 cpu       446475 
+  chooseUnit on 0                  source FAIL judge FAIL mem      1304 cpu       253562 Builtin error: ChooseUnit Apply(Apply(Force(Builtin(ChooseUnit)), Const(Integer(0))), Cons
+  ifThenElse on 0                  source FAIL judge FAIL mem      1501 cpu       300149 Builtin error: IfThenElse Apply(Apply(Apply(Force(Builtin(IfThenElse)), Const(Integer(0)))
+  chooseList on data               source FAIL judge FAIL mem      1632 cpu       373094 Builtin error: ChooseList Apply(Apply(Apply(Force(Force(Builtin(ChooseList))), Const(Data(
+  trace on bytes                   source FAIL judge FAIL mem      1332 cpu       251598 Builtin error: Trace Apply(Apply(Force(Builtin(Trace)), Const(ByteString(""))), Const(Inte
+  fstPair on list                  source FAIL judge FAIL mem      1464 cpu       375928 Builtin error: FstPair Apply(Force(Force(Builtin(FstPair))), Const(List(Data,List()))), ca
+  i2b w0 0                         source ok   judge ok   mem      1601 cpu      1562707 
+  i2b w0 -1                        source FAIL judge FAIL mem      1401 cpu      1530707 Builtin error: IntegerToByteString Apply(Apply(Apply(Builtin(IntegerToByteString), Const(B
+  i2b w1 255                       source ok   judge ok   mem      1601 cpu      1562707 
+  i2b w1 256                       source FAIL judge FAIL mem      1401 cpu      1530707 Builtin error: IntegerToByteString Apply(Apply(Apply(Builtin(IntegerToByteString), Const(B
+  i2b w-1                          source FAIL judge FAIL mem      1401 cpu      1530707 Builtin error: IntegerToByteString Apply(Apply(Apply(Builtin(IntegerToByteString), Const(B
+  i2b w8192                        source ok   judge ok   mem      2624 cpu      1562707 
+  i2b w8193                        source FAIL judge FAIL mem      2425 cpu      1530707 Builtin error: IntegerToByteString Apply(Apply(Apply(Builtin(IntegerToByteString), Const(B
+  i2b w0 2^65536-1                 source ok   judge ok   mem      2856 cpu     97052144 
+  i2b w0 2^65536                   source FAIL judge FAIL mem      2657 cpu     97177947 Builtin error: IntegerToByteString Apply(Apply(Apply(Builtin(IntegerToByteString), Const(B
+  b2i 9000 bytes                   source ok   judge ok   mem      5977 cpu    368888779 
+  and/or/xor unequal               source ok   judge ok   mem      4009 cpu      1470037 
+  complement                       source ok   judge ok   mem      1201 cpu       284658 
+  readBit 7                        source ok   judge ok   mem      1803 cpu       547789 
+  readBit 8                        source FAIL judge FAIL mem      1603 cpu       515789 Builtin error: ReadBit Apply(Apply(Builtin(ReadBit), Const(ByteString("01"))), Const(Integ
+  readBit -1                       source FAIL judge FAIL mem      1603 cpu       515789 Builtin error: ReadBit Apply(Apply(Builtin(ReadBit), Const(ByteString("01"))), Const(Integ
+  readBit $ 0                      source FAIL judge FAIL mem      1201 cpu       271436 Builtin error: ReadBit Apply(Apply(Builtin(ReadBit), Const(ByteString(""))), Const(Integer
+  replicate 8192                   source ok   judge ok   mem      2425 cpu       551110 
+  replicate 8193                   source FAIL judge FAIL mem      2226 cpu       519269 Builtin error: ReplicateByte Apply(Apply(Builtin(ReplicateByte), Const(Integer(8193))), Co
+  replicate -1                     source FAIL judge FAIL mem      1202 cpu       356453 Builtin error: ReplicateByte Apply(Apply(Builtin(ReplicateByte), Const(Integer(-1))), Cons
+  replicate byte 256               source FAIL judge FAIL mem      1201 cpu       356294 Builtin error: ReplicateByte Apply(Apply(Builtin(ReplicateByte), Const(Integer(0))), Const
+  replicate byte -1                source FAIL judge FAIL mem      1201 cpu       356294 Builtin error: ReplicateByte Apply(Apply(Builtin(ReplicateByte), Const(Integer(0))), Const
+  writeBits data list              source FAIL judge FAIL mem      2035 cpu       810379 Builtin error: WriteBits Apply(Apply(Apply(Builtin(WriteBits), Const(ByteString("01"))), C
+! shiftByteString 2^70             source ok   judge FAIL mem      1835 cpu       640658 Builtin error: ShiftByteString Apply(Apply(Builtin(ShiftByteString), Const(ByteString("010
+! shiftByteString -2^70            source ok   judge FAIL mem      1835 cpu       640658 Builtin error: ShiftByteString Apply(Apply(Builtin(ShiftByteString), Const(ByteString("010
+! rotateByteString 2^70            source ok   judge FAIL mem      1835 cpu       641388 Builtin error: RotateByteString Apply(Apply(Builtin(RotateByteString), Const(ByteString("0
+! rotateByteString -2^70           source ok   judge FAIL mem      1835 cpu       641388 Builtin error: RotateByteString Apply(Apply(Builtin(RotateByteString), Const(ByteString("0
+  countSetBits/ffs                 source ok   judge ok   mem      1804 cpu       590808 
+  expMod m=0                       source FAIL judge FAIL mem      1401 cpu      1100094 Builtin error: ExpModInteger Apply(Apply(Apply(Builtin(ExpModInteger), Const(Integer(1))),
+  expMod m=-1                      source FAIL judge FAIL mem      1401 cpu      1100094 Builtin error: ExpModInteger Apply(Apply(Apply(Builtin(ExpModInteger), Const(Integer(1))),
+  expMod m=1                       source ok   judge ok   mem      1601 cpu      1132094 
+  expMod inverse exists            source ok   judge ok   mem      1601 cpu      1132094 
+  expMod gcd 2, e=-1               source FAIL judge FAIL mem      1401 cpu      1100094 Builtin error: ExpModInteger Apply(Apply(Apply(Builtin(ExpModInteger), Const(Integer(2))),
+  expMod gcd 2, e=1                source ok   judge ok   mem      1601 cpu      1132094 
+  expMod b=0 e=0 m=5               source ok   judge ok   mem      1601 cpu      1132094 
+  expMod b=0 e=-1 m=5              source FAIL judge FAIL mem      1401 cpu      1100094 Builtin error: ExpModInteger Apply(Apply(Apply(Builtin(ExpModInteger), Const(Integer(0))),
+  expMod m=2^8191-1                source ok   judge ok   mem      1960 cpu    901268509 
+! expMod m=2^8191                  source FAIL judge ok   mem      1960 cpu    901268509 
+! expMod b=2^8191                  source FAIL judge ok   mem      1833 cpu      1630835 
+! expMod e=-2^8191-1               source FAIL judge ok   mem      1833 cpu     37359645 
+  dropList -5                      source ok   judge ok   mem      1736 cpu       408529 
+  dropList 9 of 4                  source ok   judge ok   mem      1736 cpu       416357 
+! dropList 10^12 (budget)          source FAIL judge ok   mem      1736 cpu 1957000000398744 
+! dropList 2^70 (budget)           source FAIL judge ok   mem      1736 cpu 9223372036854776000 
+! dropList -10^12 (budget)         source FAIL judge ok   mem      1736 cpu 1957000000398744 
+  indexArray last                  source ok   judge ok   mem      2075 cpu       662395 
+  indexArray len                   source FAIL judge FAIL mem      1875 cpu       630395 Builtin error: IndexArray Apply(Apply(Force(Builtin(IndexArray)), Const(Array(Data,Vector(
+  indexArray -1                    source FAIL judge FAIL mem      1875 cpu       630395 Builtin error: IndexArray Apply(Apply(Force(Builtin(IndexArray)), Const(Array(Data,Vector(
+  indexArray 2^64                  source FAIL judge FAIL mem      1875 cpu       630395 Builtin error: IndexArray Apply(Apply(Force(Builtin(IndexArray)), Const(Array(Data,Vector(
+  lengthOfArray []                 source ok   judge ok   mem      1849 cpu       530916 
+  unValueData empty                source ok   judge ok   mem      1212 cpu       273034 
+  unValueData ada 5                source ok   judge ok   mem      1256 cpu       656790 
+  unValueData negative             source ok   judge ok   mem      1256 cpu       656790 
+  unValueData zero                 source FAIL judge FAIL mem      1056 cpu       624790 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 0}}))), caused
+  unValueData empty inner          source FAIL judge FAIL mem      1034 cpu       432908 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {}}))), caused by s
+  unValueData policies unsorted    source FAIL judge FAIL mem      1100 cpu      1008578 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"02": {"": 1}, "01": {"
+  unValueData policies equal       source FAIL judge FAIL mem      1100 cpu      1008578 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"01": {"": 1}, "01": {"
+  unValueData policies sorted      source ok   judge ok   mem      1300 cpu      1040578 
+  unValueData tokens unsorted      source FAIL judge FAIL mem      1078 cpu       816680 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"01": {"02": 1, "01": 1
+  unValueData tokens equal         source FAIL judge FAIL mem      1078 cpu       816680 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"01": {"01": 1, "01": 1
+  unValueData key 32               source ok   judge ok   mem      1256 cpu       656790 
+  unValueData key 33               source FAIL judge FAIL mem      1056 cpu       624790 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"0101010101010101010101
+  unValueData token 33             source FAIL judge FAIL mem      1056 cpu       624790 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"01": {"010101010101010
+  unValueData 2^127-1              source ok   judge ok   mem      1256 cpu       656790 
+  unValueData 2^127                source FAIL judge FAIL mem      1056 cpu       624790 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 17014118346046
+  unValueData -2^127               source ok   judge ok   mem      1256 cpu       656790 
+  unValueData list                 source FAIL judge FAIL mem      1012 cpu       241034 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data([]))), caused by scalus.
+  unValueData int key              source FAIL judge FAIL mem      1034 cpu       432908 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({0: {}}))), caused by sc
+  unValueData bytes amount         source FAIL judge FAIL mem      1056 cpu       624790 Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": ""}}))), cause
+  insertCoin key 33                source FAIL judge FAIL mem      2263 cpu       970947 Builtin error: InsertCoin Apply(Apply(Apply(Apply(Builtin(InsertCoin), Const(ByteString("0
+  insertCoin key 33 qty 0          source ok   judge ok   mem      2463 cpu      1002947 
+  insertCoin 2^127                 source FAIL judge FAIL mem      1857 cpu       725958 Builtin error: InsertCoin Apply(Apply(Apply(Apply(Builtin(InsertCoin), Const(ByteString(""
+  insertCoin -2^127                source ok   judge ok   mem      2057 cpu       757958 
+  lookupCoin key 33                source ok   judge ok   mem      2219 cpu       833974 
+  unionValue over                  source FAIL judge FAIL mem      1778 cpu      1557752 Builtin error: UnionValue Apply(Apply(Builtin(UnionValue), Const(BuiltinValue(BuiltinValue
+  unionValue ok                    source ok   judge ok   mem      1978 cpu      1589752 
+  contains                         source ok   judge ok   mem      1913 cpu      1882137 
+  contains neg left                source FAIL judge FAIL mem      2146 cpu      2192714 Builtin error: ValueContains Apply(Apply(Builtin(ValueContains), Const(BuiltinValue(Builti
+  contains neg right               source FAIL judge FAIL mem      2146 cpu      2192714 Builtin error: ValueContains Apply(Apply(Builtin(ValueContains), Const(BuiltinValue(Builti
+  scale over                       source FAIL judge FAIL mem      1489 cpu       967367 Builtin error: ScaleValue Apply(Apply(Builtin(ScaleValue), Const(Integer(4))), Const(Built
+! scale 2^127 of empty             source FAIL judge ok   mem      1624 cpu       338034 
+  scale 2^127 of ada               source FAIL judge FAIL mem      1489 cpu       967367 Builtin error: ScaleValue Apply(Apply(Builtin(ScaleValue), Const(Integer(17014118346046923
+  scale 0                          source ok   judge ok   mem      1689 cpu       999367 
+  valueData                        source ok   judge ok   mem      1480 cpu       727949 
+  g1hash dst 255                   source ok   judge ok   mem      1851 cpu     52999193 
+  g1hash dst 256                   source FAIL judge FAIL mem      1651 cpu     52967193 Builtin error: Bls12_381_G1_hashToGroup Apply(Apply(Builtin(Bls12_381_G1_hashToGroup), Con
+  g1uncompress infinity            source ok   judge ok   mem      2032 cpu     53506448 
+  g1uncompress 47                  source FAIL judge FAIL mem      1425 cpu     53337370 Builtin error: Bls12_381_G1_uncompress Apply(Builtin(Bls12_381_G1_uncompress), Const(ByteS
+  g1uncompress no flag             source FAIL judge FAIL mem      1425 cpu     53337370 Builtin error: Bls12_381_G1_uncompress Apply(Builtin(Bls12_381_G1_uncompress), Const(ByteS
+  g1uncompress x too big           source FAIL judge FAIL mem      1425 cpu     53337370 Builtin error: Bls12_381_G1_uncompress Apply(Builtin(Bls12_381_G1_uncompress), Const(ByteS
+  g1compress round trip            source ok   judge ok   mem      2896 cpu    162474786 
+  g1mul 2^4095-1                   source ok   judge ok   mem      2068 cpu    129867213 
+  g1mul 2^4095                     source FAIL judge FAIL mem      1868 cpu    129835213 Builtin error: Bls12_381_G1_scalarMul Apply(Apply(Builtin(Bls12_381_G1_scalarMul), Const(I
+  g1eq                             source ok   judge ok   mem      2237 cpu    105861730 
+  g2hash dst 255                   source ok   judge ok   mem      1869 cpu    167379532 
+  g2hash dst 256                   source FAIL judge FAIL mem      1669 cpu    167347532 Builtin error: Bls12_381_G2_hashToGroup Apply(Apply(Builtin(Bls12_381_G2_hashToGroup), Con
+  g2uncompress infinity            source ok   judge ok   mem      2062 cpu     75258820 
+  g2uncompress 95                  source FAIL judge FAIL mem      1449 cpu     75088674 Builtin error: Bls12_381_G2_uncompress Apply(Builtin(Bls12_381_G2_uncompress), Const(ByteS
+  g2uncompress no flag             source FAIL judge FAIL mem      1449 cpu     75088674 Builtin error: Bls12_381_G2_uncompress Apply(Builtin(Bls12_381_G2_uncompress), Const(ByteS
+  g2uncompress x too big           source FAIL judge FAIL mem      1449 cpu     75088674 Builtin error: Bls12_381_G2_uncompress Apply(Builtin(Bls12_381_G2_uncompress), Const(ByteS
+  g2compress round trip            source ok   judge ok   mem      2992 cpu    414483173 
+  g2mul 2^4095-1                   source ok   judge ok   mem      2104 cpu    327167444 
+  g2mul 2^4095                     source FAIL judge FAIL mem      1904 cpu    327135444 Builtin error: Bls12_381_G2_scalarMul Apply(Apply(Builtin(Bls12_381_G2_scalarMul), Const(I
+  g2eq                             source ok   judge ok   mem      2273 cpu    335081422 
+  pairing                          source ok   judge ok   mem      5851 cpu   1757282554 
+204 cases, 13 differences

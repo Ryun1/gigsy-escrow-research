@@ -1,0 +1,15 @@
+base price 83341910.5 bits 1506 steps 248.8 wrong None in 118.458µs
+the seed is wrong on 1770 groups (0 let through); 90 sharp cases
+0 mutants, 0 exact, 0 cheaper; 90 sharp cases (7 allowed) in 1.096048042s
+before the constant: up to 6 more raw bits cost nothing, up to 14 cost 8, up to 22 cost 16
+132 regions
+#105 area 99 region 38 bits, searched to 49 COMPLETE 0.1s tests 333515 tabs 6 sols 5 back 2 sharp 90 | (case v15 [v0 [#equalsData v10]]) | keep [#equalsData v10]
+#106 area 99 region 39 bits, searched to 50 COMPLETE 0.2s tests 371225 tabs 6 sols 0 back 0 sharp 90 | [#dropList 6 v3] | keep 6
+#107 area 99 region 39 bits, searched to 50 COMPLETE 0.3s tests 546232 tabs 13 sols 0 back 0 sharp 90 | [#mkCons v18 [#mkCons [v1 (\ v20 #headList) [v0 [v1 (\ v20 v21 (case [#equalsData v20 v7] false (constr 1 v21)))] v2]] [#unListData (data 82d87980d87a.. | keep [#mkCons [v1 (\ v20 #headList) [v0 [v1 (\ v20 v21 (case [#equalsData v20 v7] false (constr 1 v21)))] v2]] [#unListData (data 82d87980d87a80)]]
+#108 area 99 region 40 bits, searched to 0 4.0s tests 221682 tabs 40 sols 0 back 0 sharp 90 | (\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(cas.. | keep (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unConstrDa..
+#109 area 99 region 40 bits, searched to 0 4.0s tests 208980 tabs 94 sols 0 back 0 sharp 90 | [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#un.. | keep (\ v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unConstrData ..
+#110 area 99 region 40 bits, searched to 0 4.0s tests 285427 tabs 209 sols 0 back 0 sharp 90 | [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unConstrData v5] (\ v16 v17 (case v16 (case v17 (\ v18 (case [#equalsData .. | keep (\ v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unConstrData v5] (\ v16 v17 (case v16 (case v17 (\ v18 (case [#equalsData (case [#unCo..
+#111 area 99 region 40 bits, searched to 0 4.0s tests 259848 tabs 901 sols 0 back 0 sharp 90 | [v0 [v1 (\ v20 v21 (case [#equalsData v20 v7] false (constr 1 v21)))]] | keep (\ v21 (case [#equalsData v20 v7] false (constr 1 v21)))
+stopped before region 112
+0 exact alternatives kept
+7 regions tried, 3 complete, 62.005014083s

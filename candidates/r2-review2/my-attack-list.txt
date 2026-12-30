@@ -1,0 +1,11 @@
+Written before reading inbox/Q35-round2-review.md or candidates/r2-review/attacks.mjs.
+A. Build integrity: does escrow2.ak compile to fixed-readable.hex; does fixed.src encode to fixed.hex; key-only vs fixed.
+B. Poster early exit, one tx: pay self (base/enterprise/pointer), pay own script, pay own second key (unavoidable), pay own STAKE key hash as payment key (unavoidable),
+   short by 1, second output, tokens kept, position lies, negative position, huge position, past end w/o start, start == deadline, end time only.
+C. Poster early exit, several tx: script winner that hands back; franken address (winner key, poster stake); winner output carrying poster's datum / ref script.
+D. Payout counted twice: two locks; lock + old-contract lock; lock + mint; lock + withdraw-zero; lock + cert; lock + native-script input (native has no redeemer); two payouts; lock via reference script; two versions (readable+compact).
+E. Third party: no signer, wrong first signer, poster signer second, poster witness but not required, own lock beside.
+F. Other purposes run by the escrow hash itself: mint, withdraw, certify, propose, vote.
+G. Stuck: no datum, datum hash, wrong constructor, extra fields, creator not 28 bytes, deadline not int / huge / negative; required signers sorted so poster not first; min-UTxO when winner output is bigger than lock; many tokens (exec limits, size); >N inputs.
+H. App: old redeemers; lucid 0.4.27 build with default evaluator; redeemer index after coin selection; script-address winners; Byron winners; validity bounds; app with tokens in the wallet; wallet with only ref-script utxos.
+I. Differential: readable vs compact on malformed datum, redeemer, address, purpose, validity.

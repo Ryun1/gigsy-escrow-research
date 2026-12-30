@@ -1,0 +1,60 @@
+id: Q43
+track: research
+title: 'R2 X1 ledger gadgets: return-oriented programming on the transaction'
+status: refuted
+created: '2026-12-28T22:40:16+00:00'
+updated: '2026-12-28T23:19:23+00:00'
+hypothesis: Constants and code the program carries can be read from fragments every valid transaction
+  must contain
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.3
+impact: 0.05
+cost: 2.0
+mechanisms:
+- ledger-gadgets
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q43-x1.md
+  at: '2026-12-28T23:19:23+00:00'
+  session: cli
+  summary: 'Nine programs reading constants from the transaction: best exact on the quick test 11,352
+    (1506 bits, 327.8 steps) against the 11,153 base. Saves 13 bits, adds 243 lovelace of run time. No
+    term under 97 bits makes [NoDatum, None].'
+  closure_kind: cell
+  reopen_condition: Measured on the 11,153 base, where awards don't otherwise open the validity range.
+    Within a design whose awards already open the lower bound the closure [None] does pay (r3-orch/snap4.src,
+    11,124, found separately by Y6)
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - ledger-gadgets
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:17+00:00'
+  kind: queued->in-progress
+  who: x1
+  detail: 'x1: ledger gadget census and programs built on it'
+  snapshot: {}
+- at: '2026-12-28T23:19:23+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

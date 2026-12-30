@@ -1,0 +1,17 @@
+; one helper H; inputs are walked by H's own chain (the continuation it hands back), signers and outputs by one "has" M that returns itself
+[(\ H [H [H (\ ins t _ c2 _
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 (case i2 [H [H (\ creator d2 _ _ _ _ _ _
+ (case [#dropList 6 t] [H [H (\ ext ltl _ _ _ r (case r (\ sigs r2
+  [(\ M (case [#unConstrData red] (\ tg f (case f
+    (\ w rt [H (\ cred _ _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      (case [#unListData ins] [H (\ rf o s xs (case [#equalsData rf ref] (case xs [H s])
+          (case o [H (\ _ v _ _ [(\ _ unit) [(case [#unListData [#headList [#tailList t]]] M) M
+             [#constrData at [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] ltl]]]]]])])))]))))))
+      w])
+    (case tg error [H (\ start _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList d2]]] unit)) ext])))))
+   [H (\ x xs s i (case [#equalsData x i] [(case xs s) s i] s)) [#constrData 0 [#unListData sigs]] creator]]
+ )))]]))]]))])))
+ )]])
+ (\ k d (case [#unConstrData d] (\ t f [(case f k) k])))]

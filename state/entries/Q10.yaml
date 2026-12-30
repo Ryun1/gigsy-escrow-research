@@ -1,0 +1,58 @@
+id: Q10
+track: research
+title: Search that finds nothing is the answer (unit from an empty list)
+status: refuted
+created: '2026-12-28T17:50:16+00:00'
+updated: '2026-12-28T18:12:28+00:00'
+hypothesis: Checking later inputs last, with nil giving unit, beats the unwinding check once every 217-era
+  trick is applied
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.15
+impact: 0.02
+cost: 4.0
+mechanisms:
+- nil-is-answer
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q10-nil-is-the-answer.md
+  at: '2026-12-28T18:12:28+00:00'
+  session: lead-b
+  summary: 'Nil-is-the-answer designs cost 13,620 or more hash-only, against 12,856. By-product: exact
+    217 variant at 13,157 with 1,773 bits'
+  closure_kind: slope
+  reopen_condition: Holds for designs with a separate final search over later inputs; a final search with
+    no set-up cost, or one shared with another search, would need measuring
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - nil-is-answer
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:50:58+00:00'
+  kind: queued->in-progress
+  who: q10-nil
+  detail: build and measure nil-is-the-answer and cmp-hybrid programs
+  snapshot: {}
+- at: '2026-12-28T18:12:28+00:00'
+  kind: in-progress->refuted
+  who: lead-b
+  detail: ''
+  snapshot: {}

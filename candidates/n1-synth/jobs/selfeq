@@ -1,0 +1,6 @@
+var r C0(C0(B33) C1) | C0(C0(B22) C1) | C0(C1(B44) C1) | C0(C0(B33) C1)
+var datum C0(B22 I1000) | C0(B22 I1000) | C0(B44 I7) | C0(B66 I7)
+var f0 #f0
+var f1 #f1
+split
+goal false | true | true | false

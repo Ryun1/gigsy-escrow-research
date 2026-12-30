@@ -1,0 +1,17 @@
+[(\ open [(\ first [(\ value [(\ search
+ [open [open (\ ins txrest ctxrest (case ctxrest (\ red more (case more
+  [open (\ own option _ (case option [open [open (\ poster deadline _ _
+   (case [#dropList 6 txrest] (\ range signers
+    [(\ _ (case signers [search [#equalsData poster]]))
+     [(\ w (case [#unListData ins] [w w])) (\ self [open (\ ref resolved (case resolved [open [open (\ lock _ money _ tail
+       (case [#equalsData ref own]
+         [(\ found (case [#equalsData found lock] found)) (case tail [self self])]
+         (case (case [#unConstrData red] (\ tag fields (case tag
+            (case fields (\ winner extra (case [#equalsData [#constrData tag [#mkCons poster extra]] [first winner]]
+              (case (case [#tailList txrest] [search [open (\ address paid (case [#equalsData address winner] false [#lessThanEqualsInteger (case money value) (case paid value)]))]]) extra))))
+            (case [#lessThanEqualsInteger [#unIData [first [first [first range]]]] [#unIData [#headList deadline]]] fields))))
+          error lock)))]]))])]])))]]))]))))]])
+ (\ test raw _ [(\ w (case [#unListData raw] [w w])) (\ self head tail (case [test head] (case tail [self self]) unit))])])
+ (\ v _ [#lookupCoin $ $ [#unValueData v]])])
+ [open (\ a _ a)]])
+ (\ k x (case [#unConstrData x] (\ _ fields (case fields k))))]

@@ -1,0 +1,64 @@
+id: Q114
+track: research
+title: 'R2 X16 whole-map form: the redeemer''s opening, the payment and the key check searched for the
+  missing proof'
+status: refuted
+created: '2026-12-29T22:13:17+00:00'
+updated: '2026-12-29T22:23:33+00:00'
+hypothesis: In the whole-map form, a different opening of the redeemer, or a payment or key check that
+  uses the leftover fields, proves them empty within budget
+prediction: A term within +6 bits on c10, +11 on snap5, or +29 for tag and leftover together
+confidence: 0.06
+impact: 0.01
+cost: 1.0
+mechanisms:
+- ledger-facts
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/Q113-w27.md
+- inbox/x15-triple.md
+result:
+  verdict: refuted
+  memo: inbox/Q114-x16.md
+  at: '2026-12-29T22:23:33+00:00'
+  session: b87ff1
+  summary: 'No proof of the empty leftover fields within budget. Redeemer''s opening, by machine with
+    all controls passed: none at +6 on c10, +11 on snap5 or +29 for tag and leftover together, plain terms
+    to 40 bits. Payment and key check, by count and argument only: +27 at least. Best exact entry stays
+    11,038.'
+  closure_kind: cell
+  reopen_condition: An award that reads the winner other than as a variable, longer terms outside this
+    grammar, a machine search of the payment or key check, or changed helpers
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - ledger-facts
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T22:13:17+00:00'
+  kind: queued->in-progress
+  who: b87ff1
+  detail: Finish region 1 (region1.py crashed) and settle regions 2 and 3 of the whole-map lead
+  snapshot: {}
+- at: '2026-12-29T22:23:33+00:00'
+  kind: in-progress->refuted
+  who: b87ff1
+  detail: ''
+  snapshot: {}

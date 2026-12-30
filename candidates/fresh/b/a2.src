@@ -1,0 +1,30 @@
+; everything destructured by case; constants for [NoDatum, None]
+(\ ctx
+(let (U (\ d (case [#unConstrData d] (\ t fs fs)))
+      F (\ d [#headList [U d]])
+      find (\ p d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) h))]))
+(case [U ctx] (\ tx r
+(case r (\ red r2
+(case [U [#headList r2]] (\ own z
+(case [U [F [#headList z]]] (\ creator dl
+(case [U tx] (\ ins l
+(case [#tailList l] (\ outs l
+(case [#dropList 4 l] (\ range l
+(case l (\ sigs l
+[(\ q
+ (case [#unConstrData red] (\ tag fs
+ (case fs
+  (\ w rest
+   (case rest error
+   (case [#unMapData [#headList l]] (\ e t
+   (case [#unConstrData [F w]] (\ ct k
+   (case [#equalsData [#headList k] creator]
+   [(\ q (case ct (case t error unit)))
+     [find [#equalsData
+       [#constrData tag [#mkCons w [#mkCons
+          [#headList [#tailList [U [#headList [#tailList [U [find (\ i [#equalsData own [F i]]) ins]]]]]]]
+          [#unListData (data 82d87980d87a80)]]]]] outs]]))))))
+   )
+  (case tag error (case [#lessThanEqualsInteger [#unIData [F [F [F range]]]] [#unIData [#headList dl]]] unit))))))
+ [find [#equalsData creator] sigs]]
+))))))))))))))))))

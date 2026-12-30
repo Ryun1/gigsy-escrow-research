@@ -1,0 +1,22 @@
+; tail style: own loop over the inputs, everything after a match is the last thing done; no value comes back
+(let (U (\ f d (case [#sndPair [#unConstrData d]] f))
+      F (\ x l k (case [#unListData l] [(\ s [s s]) (\ s h t (case [#equalsData x h] (case t [s s]) k))])))
+[U [U (\ inputs txs cs
+ (case cs (\ red ps
+ (case ps [U (\ ref os
+ (case os [U [U (\ creator dl _ _ _
+ (case [#dropList 6 txs] (\ range ss
+ (case (case ss [F creator]) (\ R _
+   (case [#unConstrData red] (\ r fs
+   (case fs
+      [U (\ cred _ rest
+         (case [#equalsData creator [#headList (case [#unConstrData cred] #dropList)]]
+           (case [#unListData inputs] [(\ s [s s]) (\ s i t
+             [U (\ x is (case [#equalsData ref x] (case t [s s])
+             (case is [U (\ _ vs _
+             (case (case [#unMapData R] (\ _
+             [F [#constrData r [#mkCons [#headList fs] [#mkCons [#headList vs] [#unListData (data 82d87980d87a80)]]]]
+                [#headList [#tailList txs]]]))
+               error (case rest error unit)))]))) i])])))]
+    (case r error
+      [U [U [U (\ start _ _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList dl]]] unit))]] range])))))))))]])))])))]])

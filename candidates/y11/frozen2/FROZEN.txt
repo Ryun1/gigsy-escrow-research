@@ -1,0 +1,11 @@
+frozen2 2026-12-29 17:01:25 UTC: frozen/ with one change, run.rs line 56 (trim at 600,000 to 400,000, was 60,000 to 40,000; prints TRIMMED). Change by 77ea5f, reviewed and built by y11 from opt/Cargo.toml
+SAME=4 frozen2/search search PLANT.tok 5000 1200 160 6 200
+60ce06ee157b19ac4249bcd027bd2d59112256edca2d686c17768462932c8837  frozen2/search
+130df56885c8fe70500a34d4c3c510bc18eb48a650b281fb48edb12535cf29e3  frozen2/data.rs
+1a887327b7d6ed499059940082554954c65cdcc79ff3829a0d5b0474fb24934a  frozen2/eval.rs
+cd96dfcc88fdbcb026cba8e94433607e5d46016c067de863ef23de9344165197  frozen2/gen.rs
+0fd6f6b977075438c1dc2dd3b28d94f5bd03118ca1eeb9220f5aa06a7b2cc7c5  frozen2/main.rs
+b8a503c49fab7520c1ba2b5a744aa573f2c1255743afe35f8f4ec5f002bdf9e0  frozen2/moves.rs
+81f295ea33b2922f6c05bd6e64dc535fec62d6cfc297bdb1954813d83f8bd8f2  frozen2/run.rs
+dcb93ee54b734a87904b1e5957c607781ee5e4283b6740abcf262e676ad61ae1  frozen2/term.rs
+8d96f74a72b0fb79b1efcd68c2d50b06f9cb3aa692c4e20c4e1bc850b3c2e29e  frozen2/kill.txt

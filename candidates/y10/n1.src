@@ -1,0 +1,19 @@
+; N: one accessor, N n d = field n of d. Almost nothing is destructured or named.
+(\ c (let (
+ N (\ n d (case [#unConstrData d] (\ _ f [#headList [#dropList n f]])))
+ S (\ m l x [(\ s (case [#unListData l] [s s]))
+      (\ s h t (case [#equalsData x (case m h [N 0 h])] (case t [s s]) h))])
+ tx [N 0 c]
+ inf [N 2 c]
+ D [N 0 [N 1 inf]]
+ )
+ (case [#unConstrData [N 1 c]] (\ tag f
+ (case [#unConstrData [N 0 [N 0 (case f (\ w e
+   (case e error
+   [S false [N 2 tx]
+        [#constrData tag [#mkCons w [#mkCons [N 1 [N 1 [S true [N 0 tx] [N 0 inf]]]] (case [#tailList [#unMapData [N 9 tx]]] error [#unListData (data 82d87980d87a80)])]]]
+        ])) [N 7 tx])]]] (\ g x
+ (case x (\ y _
+ (case [#equalsData y [S false [N 8 tx] [N 0 D]]] 
+   (case (case tag g [#lessThanEqualsInteger [#unIData y] [#unIData [N 1 D]]]) unit))
+ ))))))))

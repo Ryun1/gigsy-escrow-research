@@ -1,0 +1,58 @@
+id: Q52
+track: research
+title: 'R2 X10 ledger invariants: weakest precondition per branch'
+status: refuted
+created: '2026-12-28T22:40:31+00:00'
+updated: '2026-12-28T23:26:33+00:00'
+hypothesis: Some checks are implied by ledger rules once others hold, and can go with a proof
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.3
+impact: 0.05
+cost: 2.0
+mechanisms:
+- ledger-invariants
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q52-x10.md
+  at: '2026-12-28T23:26:33+00:00'
+  session: cli
+  summary: 'No check in base-11253 is redundant: each one tested separately has a hand-made transaction
+    that only it stops. Best variant 11,406 against 11,253. Ledger facts confirmed at source: lower bound
+    always closed, inputs and reference inputs disjoint for V3.'
+  closure_kind: cell
+  reopen_condition: Holds for the published Round 2 contract under Conway ledger rules at protocol version
+    11; reopen if the contract changes or Preprod moves to another era
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - ledger-invariants
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:13+00:00'
+  kind: queued->in-progress
+  who: x10
+  detail: 'x10: weakest precondition per branch from ledger invariants'
+  snapshot: {}
+- at: '2026-12-28T23:26:33+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

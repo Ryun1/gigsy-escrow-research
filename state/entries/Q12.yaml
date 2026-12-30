@@ -1,0 +1,58 @@
+id: Q12
+track: research
+title: One traversal for two jobs (signers, inputs, outputs merged)
+status: refuted
+created: '2026-12-28T17:50:16+00:00'
+updated: '2026-12-28T18:07:16+00:00'
+hypothesis: Two of the three searches can share one call or one list
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.15
+impact: 0.02
+cost: 4.0
+mechanisms:
+- merged-search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q12-n1-automaton.md
+  at: '2026-12-28T18:07:16+00:00'
+  session: cli
+  summary: Best merged search 13,170. A call's own overhead is only about 30 bits plus 150 lovelace; key,
+    target and flag as loop state cost about 108 bits, and moving to the next list on empty gives OR where
+    the contract needs AND.
+  closure_kind: cell
+  reopen_condition: a merged walk whose per-list job (key, target, flag) costs under about 60 bits of
+    loop state
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - merged-search
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:44+00:00'
+  kind: queued->in-progress
+  who: n1-automaton
+  detail: merge two of the three searches into one call
+  snapshot: {}
+- at: '2026-12-28T18:07:16+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

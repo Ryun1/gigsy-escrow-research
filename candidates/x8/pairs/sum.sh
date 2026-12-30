@@ -1,0 +1,2 @@
+#!/bin/sh
+for f in "$@"; do echo "== $f: $(grep 'regions$' $f) | done $(grep -c '^#' $f), finished $(grep -c COMPLETE $f), of those: original itself $(grep COMPLETE $f | grep -c 'back 2'), an equal exact one $(grep COMPLETE $f | grep -c 'back 1'), LOST $(grep COMPLETE $f | grep -c 'back 0'); unfinished $(grep '^#' $f | grep -vc COMPLETE)"; grep COMPLETE $f | grep 'back 0' | cut -c1-${W:-260} | head -${N:-8}; grep FOUND $f | cut -c1-200 | head -5; tail -1 $f | cut -c1-120; done

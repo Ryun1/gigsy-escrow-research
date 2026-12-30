@@ -1,0 +1,58 @@
+id: Q63
+track: research
+title: 'Round 2: fewer steps in the 188-byte shape'
+status: refuted
+created: '2026-12-28T23:08:02+00:00'
+updated: '2026-12-29T14:26:26+00:00'
+hypothesis: The constant-free 188-byte program can lose 18 or more steps without gaining bytes
+prediction: an EXACT program under 11,000 lovelace
+confidence: 0.4
+impact: 0.2
+cost: 2.0
+mechanisms:
+- cross
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q63-r2-steps.md
+  at: '2026-12-29T14:26:26+00:00'
+  session: r2-steps
+  summary: 'Two-change search from 30 exact starts: nothing exact under 11,038. Planted tests: 9 of 9
+    single and 4 of 4 pairs recovered, both joint-move plants (p3, p5) missed, so it covers small separate
+    changes only. Best tie: both-tags-1510.src. Best target: 10,937 without the award-tag proof.'
+  closure_kind: slope
+  reopen_condition: a change in several places at once, a term three applications deep, or a new let near
+    snap5, c10 or snap6-built
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - cross
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T23:10:11+00:00'
+  kind: queued->in-progress
+  who: r2-steps
+  detail: fewer steps
+  snapshot: {}
+- at: '2026-12-29T14:26:26+00:00'
+  kind: in-progress->refuted
+  who: r2-steps
+  detail: ''
+  snapshot: {}

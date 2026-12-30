@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/r2-internals/diff3.py", line 2, in <module>
+    import random, fuzz
+ModuleNotFoundError: No module named 'fuzz'
+python3 $D/diff3.py  0.07s user 0.02s system 83% cpu 0.112 total

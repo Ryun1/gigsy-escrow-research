@@ -1,0 +1,12 @@
+exact-list.src: 144 cases, 0 differences
+exact-list.src: 567 fake winners, 0 differences
+exact-list.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+exact-list.src: 20000 transactions, 1925 allowed, 5162 multi-lock, 0 differences
+exact-list.src: 147200 redeemer cases, 144 allowed, 0 differences
+exact-list.src: grid of 97740 transactions, 705 allowed, 0 differences
+s7-vacuous-exact-best.src: 144 cases, 0 differences
+s7-vacuous-exact-best.src: 567 fake winners, 0 differences
+s7-vacuous-exact-best.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+s7-vacuous-exact-best.src: 20000 transactions, 1925 allowed, 5162 multi-lock, 0 differences
+s7-vacuous-exact-best.src: 147200 redeemer cases, 144 allowed, 0 differences
+s7-vacuous-exact-best.src: grid of 97740 transactions, 705 allowed, 0 differences

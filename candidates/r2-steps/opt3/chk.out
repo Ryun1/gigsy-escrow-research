@@ -1,0 +1,6 @@
+416670 groups, 39570 allowed, labelled in 2.9ms
+1315 bits, rt Some(2656.3583059666666), award 10004.36, differences {"targeted": 9, "ledger": 1, "swap": 2, "deco": 2, "extra": 6}, 2.6ms
+
+thread '<unnamed>' (108762006) panicked at src/term.rs:110:141:
+builtin serialiseData
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

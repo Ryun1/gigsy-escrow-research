@@ -1,0 +1,60 @@
+id: Q89
+track: research
+title: R2 W9 the contract is its own loop
+status: refuted
+created: '2026-12-29T00:54:08+00:00'
+updated: '2026-12-29T01:34:20+00:00'
+hypothesis: If the whole contract calls itself on a smaller or rearranged context, no separate search
+  helper is needed
+prediction: an exact program without a search helper, under 11,300
+confidence: 0.05
+impact: 0.02
+cost: 2.0
+mechanisms:
+- whole-program-recursion
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q89-w9.md
+  at: '2026-12-29T01:34:20+00:00'
+  session: w9
+  summary: Best exact 11,993 with no helper, 11,565 with one loop in place, against 11,038. The helper
+    frees 297 bits; three loops in place need about 351 (counted).
+  closure_kind: slope
+  reopen_condition: 'Band: three searches. A design with two searches, where in-place loops come near
+    break-even.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - whole-program-recursion
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:56:11+00:00'
+  kind: queued->in-progress
+  who: w9
+  detail: whole contract as its own loop
+  snapshot: {}
+- at: '2026-12-29T01:34:20+00:00'
+  kind: in-progress->refuted
+  who: w9
+  detail: ''
+  snapshot: {}

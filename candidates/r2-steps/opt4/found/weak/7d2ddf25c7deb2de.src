@@ -1,0 +1,1 @@
+[(\ search1 [(\ open2 [open2 [open2 (\ ins3 txr4 cr5 (case cr5 (\ search6 search7 unit)))]]) (\ k8 x9 (case [#unConstrData x9] (\ u10 fs11 (case fs11 k8))))]) (\ test12 raw13 (case [#unListData raw13] [(\ p14 [p14 p14]) (\ s15 h16 t17 (case [test12 h16] (case t17 [s15 s15]) #headList))]))]

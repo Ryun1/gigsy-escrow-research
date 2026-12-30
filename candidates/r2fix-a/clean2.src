@@ -1,0 +1,21 @@
+; clean-room 2: the input and output searches share one keyed loop; signers get their own
+(\ ctx (let (P (\ d [#sndPair [#unConstrData d]]) H (\ d [#headList [P d]]) Y (\ s [s s]))
+(case [P ctx] (\ tx a (case a (\ red b (case b (\ info _
+(case [P info] (\ ref c (case c (\ mb _
+(case [#unConstrData [H mb]] (\ td f (case td (case f (\ cr e (case e (\ dl z
+(case z error
+(case [P tx] (\ ins g (case g (\ _ g (case g (\ outs g
+(case [#dropList 4 g] (\ range g (case g (\ sigs g (case g (\ reds _
+(case [#unMapData reds] (\ _ m
+(let (q [#lessThanInteger [#unIData dl]])
+(case [Y (\ s l (case l (\ h t (case [#equalsData h cr] [s s t] m)))) [#unListData sigs]] error
+(let (W (\ key u l [Y (\ s l (case l (\ h t (case [P h] (\ k r (case (case [#equalsData k key] false [u r]) [s s t] m)))))) [#unListData l]])
+      C (\ v [#lookupCoin $ $ [#unValueData [#headList v]]]))
+(case (case [#unConstrData red] (\ t f (case t
+   (case f (\ w n (case n error
+     (case (case [#unConstrData [H w]] (\ tw wf (case tw [#equalsData [#headList wf] cr] unit)))
+       [W ref (\ r (case [P [#headList r]] (\ _ v 
+              [W w [(\ lock r [#lessThanEqualsInteger lock [C r]]) [C v]] outs]))) ins]))))
+   (case f error [q [#unIData [H [H [H range]]]]]))))
+ error unit
+))))))))))))))))))))))))))))))))))))))

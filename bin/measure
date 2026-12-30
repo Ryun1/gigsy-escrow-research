@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+"""bin/measure --src candidates/X.src [--fuzz N]: the official judge plus our fuzzer, as one ar-run-1 row.
+The score is the judge's. A row the judge refuses, or with any fuzz difference, is `invalid`."""
+import argparse, hashlib, json, os, platform, re, subprocess, sys, tempfile, time, uuid
+from pathlib import Path
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "lab"))
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", required=True); ap.add_argument("--fuzz", type=int, default=20000)
+    ap.add_argument("--session", default=os.environ.get("AR_SESSION", "unknown")); ap.add_argument("--entry", default=os.environ.get("AR_ENTRY"))
+    a = ap.parse_args(); t0 = time.time()
+    import cost, uplc
+    src = Path(a.src).resolve(); hexa = src.read_text().strip() if src.suffix == ".hex" else uplc.encode(cost.load(src))
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "entry.hex"; f.write_text(hexa + "\n")
+        j = subprocess.Popen(["npm", "run", "-s", "cheaper", "--", str(f)], cwd=ROOT / "third_party/Gigsy", stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+        fz = [subprocess.Popen([sys.executable, str(ROOT / "lab/fuzz.py"), str(src), str(a.fuzz // 4), str(int(t0) + i)], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True) for i in range(4)]
+        jo = j.communicate()[0]; fo = [p.communicate()[0] for p in fz]
+    m = re.search(r"COST: (\d+) .*?\n\s+(\d+) bytes, (\d+) mem, (\d+) cpu\. A refund costs (\d+)", jo, re.S)
+    ok = "SAFE:" in jo and bool(m); diffs = [re.search(r"(\d+) differences", o) for o in fo]
+    if not all(diffs): sys.exit("fuzzer did not finish:\n" + "\n".join(o[-500:] for o in fo))
+    d = sum(int(x.group(1)) for x in diffs); v = [int(x) for x in m.groups()] if m else [0] * 5
+    json.dump({"schema": "ar-run-1", "id": uuid.uuid4().hex[:12], "session": a.session, "entry": a.entry,
+        "status": "ok" if ok and d == 0 else "invalid", "started": t0, "finished": time.time(),
+        "metrics": dict(zip(["award", "bytes", "mem", "cpu", "refund"], v), judge_ok=int(ok), fuzz_differences=d),
+        "config": {"src": os.path.relpath(src, ROOT), "sha256": hashlib.sha256(bytes.fromhex(hexa)).hexdigest()[:16], "fuzz": a.fuzz},
+        "provenance": {"host": platform.node(), "python": platform.python_version(), "measure_sha": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()[:12],
+                       "judge": subprocess.run(["git", "-C", str(ROOT / "third_party/Gigsy"), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()[:12]},
+        "outputs": [], "cost": {"seconds": time.time() - t0}, "notes": " ".join(l for l in jo.splitlines() if l.startswith(("SAFE", "NO SCORE", "NOT JUDGED")))}, sys.stdout, sort_keys=True)
+    print()
+main()

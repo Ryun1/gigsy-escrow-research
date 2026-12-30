@@ -1,0 +1,11 @@
+base price 11132.6 bits 1481 steps 311.8 wrong None in 1.356772791s
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 1.357118375s
+the marked program without its marks is the base
+regions of [25, 29, 22, 43] bits, 119 in all; looking for 135 or less
+loose first step: 2 fillings of region 4 up to 43 bits, cut short false
+   43 [#constrData v18 v9]
+   43 [#constrData v18 v21]
+start 0: 92 bits left for the others, 1.400284458s
+  region 1: 31103 fillings, 26314 different for the later regions
+  region 2: 0 fillings, 0 different for the later regions
+  region 2: 0 fillings, 0 different for the later regions

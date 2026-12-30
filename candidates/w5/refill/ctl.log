@@ -1,0 +1,34 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 611.828709ms
+7284 mutants, 42 exact, 0 cheaper; 16 sharp cases (6 allowed) in 10.678833s
+15 regions
+  with force: 0 []
+#0 region 26 bits, searched to 38 COMPLETE 0.0s tests 41091 tabs 1 sols 1 sharp 16 | (constr 1 v22) | keep 
+  with force: 0 []
+#1 region 27 bits, searched to 39 COMPLETE 0.0s tests 67130 tabs 2 sols 1 sharp 16 | [#equalsData v10] | keep 
+  with force: 0 []
+#2 region 27 bits, searched to 39 COMPLETE 0.0s tests 52249 tabs 1 sols 2 sharp 16 | [#unConstrData v5] | keep 
+  with force: 0 []
+#3 region 27 bits, searched to 39 COMPLETE 0.0s tests 57485 tabs 1 sols 1 sharp 16 | [#unConstrData v19] | keep 
+  with force: 0 []
+#4 region 27 bits, searched to 39 COMPLETE 0.1s tests 79931 tabs 2 sols 1 sharp 16 | [#constrData v20] | keep 
+  with force: 0 []
+#5 region 27 bits, searched to 39 COMPLETE 0.0s tests 84360 tabs 2 sols 1 sharp 16 | [#equalsData v21] | keep 
+  with force: 0 []
+#6 region 27 bits, searched to 39 COMPLETE 0.0s tests 63240 tabs 1 sols 1 sharp 16 | [#unIData v20] | keep 
+  with force: 0 []
+#7 region 27 bits, searched to 39 COMPLETE 0.0s tests 31305 tabs 1 sols 1 sharp 16 | [#unConstrData v2] | keep 
+  with force: 0 []
+#8 region 27 bits, searched to 39 COMPLETE 0.0s tests 29113 tabs 1 sols 1 sharp 16 | [#unListData v1] | keep 
+  with force: 0 []
+#9 region 28 bits, searched to 40 COMPLETE 0.0s tests 55129 tabs 4 sols 1 sharp 16 | [v2 v2] | keep 
+  with force: 0 []
+#10 region 28 bits, searched to 40 COMPLETE 0.0s tests 40389 tabs 1 sols 1 sharp 16 | [v0 v3] | keep 
+  with force: 0 []
+#11 region 28 bits, searched to 40 COMPLETE 0.0s tests 59330 tabs 3 sols 2 sharp 16 | [v2 v2] | keep 
+  with force: 0 []
+#12 region 30 bits, searched to 42 COMPLETE 0.0s tests 80392 tabs 1 sols 1 sharp 16 | (case v4 v1) | keep 
+  with force: 0 []
+#13 region 31 bits, searched to 43 COMPLETE 0.2s tests 251968 tabs 2 sols 1 sharp 16 | [#mkCons v19] | keep 
+  with force: 0 []
+#14 region 31 bits, searched to 43 COMPLETE 0.0s tests 201494 tabs 1 sols 2 sharp 16 | [#headList v11] | keep 
+15 regions tried, 15 complete, 11.753473292s

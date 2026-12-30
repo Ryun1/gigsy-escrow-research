@@ -1,0 +1,40 @@
+total weight 17.60
+[934ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[45s] archive after seeds 245
+library 3296
+parents 6
+[46s] lib 0 tried 0 priced 0 best 1.043
+better: parent 2 1.194 -> 1.043 award 12633.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 3 1.263 -> 1.194 award 12642.0 | no---bad-datum no-A-winner-malformed ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 2 1.194 -> 1.064 award 11851.2 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 2 1.194 -> 1.064 award 11631.2 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 2 1.194 -> 1.064 award 11743.4 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 2 1.194 -> 1.064 award 12642.2 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 2 1.194 -> 1.043 award 12633.0 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 2 1.194 -> 1.043 award 12642.7 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 2 1.194 -> 1.043 award 12636.8 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 2 1.194 -> 1.043 award 12634.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 5 1.308 -> 1.088 award 12692.6 | no---bad-datum no-R-early no-R-early-eq
+[82s] lib 200 tried 204594 priced 11994 best 1.043
+better: parent 2 1.194 -> 1.064 award 12295.0 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 3 1.263 -> 1.064 award 12207.0 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 2 1.194 -> 1.043 award 12541.9 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[97s] lib 400 tried 323124 priced 17648 best 1.043
+better: parent 3 1.263 -> 1.043 award 12630.7 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 2 1.194 -> 1.043 award 12642.2 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[113s] lib 600 tried 460490 priced 23950 best 1.043
+better: parent 5 1.308 -> 1.088 award 12692.6 | no---bad-datum no-R-early no-R-early-eq
+better: parent 5 1.308 -> 1.088 award 12690.0 | no---bad-datum no-R-early no-R-early-eq
+better: parent 2 1.194 -> 1.043 award 12633.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 3 1.263 -> 1.043 award 12633.3 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 2 1.194 -> 1.043 award 12646.9 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 3 1.263 -> 1.043 award 12724.5 | no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+better: parent 4 1.295 -> 1.064 award 11423.3 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 4 1.295 -> 1.064 award 11414.1 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+[131s] lib 800 tried 586700 priced 31779 best 1.043
+better: parent 2 1.194 -> 1.064 award 12476.1 | no---bad-datum no-A-split no-A-underpaid no-A-underpaid-tok
+better: parent 5 1.308 -> 1.088 award 12692.6 | no---bad-datum no-R-early no-R-early-eq
+better: parent 5 1.308 -> 1.088 award 12692.6 | no---bad-datum no-R-early no-R-early-eq
+stopped at library entry 983
+tried 719744 priced 39236
+exit 0

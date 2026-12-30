@@ -1,0 +1,667 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 1.798649833s
+15 of 16 sharp cases agree with the base
+JOB|O.ht@o1|orig 32|to 36|least 32|0.6s|sharp 15
+SOL|O.ht@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.ht@o3|orig 34|to 38|least 34|0.6s|sharp 15
+SOL|O.ht@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.ht@o4|orig 50|to 54|least 50|1.4s|sharp 15
+SOL|O.ht@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.ht@o6|orig 71|to 43|none|0.0s|sharp 15
+JOB|O.ht@o7|orig 12|to 20|none|0.0s|sharp 15
+JOB|O.ht@o8|orig 48|to 52|least 48|0.9s|sharp 16
+SOL|O.ht@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.ht@red|orig 41|to 45|least 41|1.0s|sharp 16
+SOL|O.ht@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.ht@wc|orig 52|to 56|least 52|1.2s|sharp 17
+SOL|O.ht@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.ht@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.ht-nest@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.ht-nest@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.ht-nest@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.ht-nest@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.ht-nest@o4|orig 50|to 54|least 50|1.3s|sharp 17
+SOL|O.ht-nest@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.ht-nest@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.ht-nest@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.ht-nest@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.ht-nest@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.ht-nest@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.ht-nest@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.ht-nest@wc|orig 52|to 56|least 52|1.2s|sharp 17
+SOL|O.ht-nest@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.ht-nest@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.t-ht@o1|orig 32|to 36|least 32|1.1s|sharp 17
+SOL|O.t-ht@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+SOL|O.t-ht@o1|36|63.5|41.5|6.00|[v1 [v2 (\ v255 (constr 210))]]
+JOB|O.t-ht@o3|orig 34|to 38|least 34|1.2s|sharp 17
+SOL|O.t-ht@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+SOL|O.t-ht@o3|38|63.5|41.5|6.00|(case v7 [v2 (\ v255 (constr 210))])
+JOB|O.t-ht@o4|orig 50|to 54|least 50|1.8s|sharp 17
+SOL|O.t-ht@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+SOL|O.t-ht@o4|54|63.5|41.5|6.00|(case v9 [v1 [v2 (\ v255 (constr 210))]])
+JOB|O.t-ht@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.t-ht@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.t-ht@o8|orig 48|to 52|least 48|1.4s|sharp 17
+SOL|O.t-ht@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+SOL|O.t-ht@o8|52|42.8|20.8|3.00|[v1 [v1 [v2 (\ v255 (constr 210))]]]
+JOB|O.t-ht@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.t-ht@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.t-ht@wc|orig 52|to 56|least 52|1.8s|sharp 17
+SOL|O.t-ht@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.t-ht@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.t-ht@wc|56|124.9|102.9|16.00|[v2 (\ v255 v21 v255 v21) v20]
+JOB|O.ht-t@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.ht-t@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.ht-t@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.ht-t@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.ht-t@o4|orig 50|to 54|least 50|1.3s|sharp 17
+SOL|O.ht-t@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.ht-t@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.ht-t@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.ht-t@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.ht-t@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.ht-t@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.ht-t@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.ht-t@wc|orig 52|to 56|least 52|1.8s|sharp 17
+SOL|O.ht-t@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.ht-t@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.ht-t@wc|56|124.9|102.9|16.00|[v2 (\ v21 v255 v255 v21) v20]
+JOB|O.t-f@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.t-f@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.t-f@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.t-f@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.t-f@o4|orig 50|to 54|least 50|1.3s|sharp 17
+SOL|O.t-f@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.t-f@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.t-f@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.t-f@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.t-f@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.t-f@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.t-f@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.t-f@wc|orig 52|to 56|least 51|1.7s|sharp 17
+SOL|O.t-f@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.t-f@wc|51|56.8|62.3|9.00|[v2 (\ v255 #headList) v20]
+SOL|O.t-f@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.f-t@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.f-t@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.f-t@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.f-t@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.f-t@o4|orig 50|to 54|least 50|1.2s|sharp 17
+SOL|O.f-t@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.f-t@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.f-t@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.f-t@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.f-t@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.f-t@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.f-t@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.f-t@wc|orig 52|to 56|least 52|1.1s|sharp 17
+SOL|O.f-t@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.f-t@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.f@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.f@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.f@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.f@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.f@o4|orig 50|to 54|least 50|1.3s|sharp 17
+SOL|O.f@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.f@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.f@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.f@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.f@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.f@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.f@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.f@wc|orig 52|to 48|least 47|0.6s|sharp 17
+SOL|O.f@wc|47|55.6|83.1|12.00|[v2 #headList v20]
+JOB|O.fval@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.fval@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.fval@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.fval@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.fval@o4|orig 50|to 54|least 50|1.2s|sharp 17
+SOL|O.fval@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.fval@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.fval@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.fval@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.fval@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.fval@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.fval@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.fval@wc|orig 52|to 48|least 47|0.6s|sharp 17
+SOL|O.fval@wc|47|34.8|62.3|9.00|[#headList [v2 v20]]
+JOB|O.drop@o1|orig 32|to 36|least 32|0.6s|sharp 17
+SOL|O.drop@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.drop@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.drop@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.drop@o4|orig 50|to 54|least 50|1.2s|sharp 17
+SOL|O.drop@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.drop@o6|orig 71|to 43|none|0.0s|sharp 17
+JOB|O.drop@o7|orig 12|to 20|none|0.0s|sharp 17
+JOB|O.drop@o8|orig 48|to 52|least 48|0.8s|sharp 17
+SOL|O.drop@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.drop@red|orig 41|to 45|least 41|1.0s|sharp 17
+SOL|O.drop@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.drop@wc|orig 52|to 48|least 47|0.6s|sharp 17
+SOL|O.drop@wc|47|36.5|64.0|8.00|[#headList [v2 v20]]
+JOB|O.drop-k@o1|orig 32|to 36|least 32|1.8s|sharp 17
+SOL|O.drop-k@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+SOL|O.drop-k@o1|32|22.5|22.5|2.00|[v1 [v2 (constr 210)]]
+SOL|O.drop-k@o1|32|24.2|24.2|1.00|[v2 [v2 (constr 210)]]
+JOB|O.drop-k@o3|orig 34|to 38|least 34|0.6s|sharp 17
+SOL|O.drop-k@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.drop-k@o4|orig 50|to 54|least 50|3.8s|sharp 18
+SOL|O.drop-k@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+SOL|O.drop-k@o4|50|22.5|22.5|2.00|(case v9 [v2 [v1 (constr 210)]])
+JOB|O.drop-k@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.drop-k@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.drop-k@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.drop-k@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.drop-k@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.drop-k@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.drop-k@wc|orig 52|to 56|least 52|1.8s|sharp 18
+SOL|O.drop-k@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.drop-k@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.drop-k@wc|52|83.9|83.9|12.00|[v2 (\ v21 v255 v21) v20]
+JOB|O.h@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.h@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.h@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.h@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.h@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.h@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.h@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.h@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.h@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.h@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.h@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.h@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.h@wc|orig 52|to 48|least 48|0.6s|sharp 18
+SOL|O.h@wc|48|81.9|103.9|15.00|[v2 (\ v21 v21) v20]
+JOB|O.th@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.th@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.th@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.th@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.th@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.th@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.th@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.th@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.th@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.th@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.th@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.th@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.th@wc|orig 52|to 56|least 52|1.8s|sharp 18
+SOL|O.th@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.th@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.th@wc|52|124.6|124.6|18.00|[v2 (\ v255 v21 v21) v20]
+JOB|O.hval@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.hval@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.hval@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.hval@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.hval@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.hval@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.hval@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.hval@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.hval@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.hval@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.hval@red|orig 41|to 45|least 41|1.0s|sharp 18
+SOL|O.hval@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.hval@wc|orig 52|to 32|least 28|0.6s|sharp 18
+SOL|O.hval@wc|28|-90.5|41.5|6.00|[v2 v20]
+JOB|O.tl@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tl@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tl@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tl@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tl@o4|orig 50|to 54|least 50|1.3s|sharp 18
+SOL|O.tl@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tl@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tl@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tl@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.tl@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tl@red|orig 41|to 45|least 41|1.0s|sharp 18
+SOL|O.tl@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tl@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.tl@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tl@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.tl-h@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tl-h@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tl-h@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tl-h@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tl-h@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.tl-h@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tl-h@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tl-h@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tl-h@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.tl-h@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tl-h@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tl-h@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tl-h@wc|orig 52|to 56|least 52|1.8s|sharp 18
+SOL|O.tl-h@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tl-h@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.tl-h@wc|52|123.7|123.7|19.00|[v2 (\ v255 v21 v21) v20]
+JOB|O.kl-ht@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.kl-ht@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.kl-ht@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.kl-ht@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.kl-ht@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.kl-ht@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.kl-ht@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.kl-ht@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.kl-ht@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.kl-ht@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.kl-ht@red|orig 41|to 45|least 41|1.0s|sharp 18
+SOL|O.kl-ht@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.kl-ht@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.kl-ht@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.kl-ht@wc|52|82.2|82.2|13.00|[v2 v20 (\ v21 v255 v21)]
+JOB|O.kl-tht@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.kl-tht@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.kl-tht@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.kl-tht@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.kl-tht@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.kl-tht@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.kl-tht@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.kl-tht@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.kl-tht@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.kl-tht@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.kl-tht@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.kl-tht@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.kl-tht@wc|orig 52|to 56|least 52|1.8s|sharp 18
+SOL|O.kl-tht@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.kl-tht@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.kl-tht@wc|56|124.9|102.9|16.00|[v2 v20 (\ v255 v21 v255 v21)]
+JOB|O.kl-tf@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.kl-tf@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.kl-tf@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.kl-tf@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.kl-tf@o4|orig 50|to 54|least 50|1.3s|sharp 18
+SOL|O.kl-tf@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.kl-tf@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.kl-tf@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.kl-tf@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.kl-tf@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.kl-tf@red|orig 41|to 45|least 40|1.6s|sharp 18
+SOL|O.kl-tf@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+SOL|O.kl-tf@red|40|56.8|62.3|9.00|[v2 v6 (\ v18 v19 (constr 210 v19 v18))]
+JOB|O.kl-tf@wc|orig 52|to 56|least 51|1.7s|sharp 18
+SOL|O.kl-tf@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.kl-tf@wc|51|56.8|62.3|9.00|[v2 v20 (\ v255 #headList)]
+SOL|O.kl-tf@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.kl-f@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.kl-f@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.kl-f@o3|orig 34|to 38|least 34|0.5s|sharp 18
+SOL|O.kl-f@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.kl-f@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.kl-f@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.kl-f@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.kl-f@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.kl-f@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.kl-f@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.kl-f@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.kl-f@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.kl-f@wc|orig 52|to 48|least 47|0.6s|sharp 18
+SOL|O.kl-f@wc|47|55.6|83.1|12.00|[v2 v20 #headList]
+JOB|O.t0-ht@o1|orig 32|to 36|least 32|1.7s|sharp 18
+SOL|O.t0-ht@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+SOL|O.t0-ht@o1|32|34.6|34.6|5.00|[v1 [v2 (constr 210)]]
+SOL|O.t0-ht@o1|32|48.5|48.5|7.00|[v2 [v2 (constr 210)]]
+JOB|O.t0-ht@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.t0-ht@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.t0-ht@o4|orig 50|to 54|least 50|1.9s|sharp 18
+SOL|O.t0-ht@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+SOL|O.t0-ht@o4|50|34.6|34.6|5.00|(case v9 [v2 [v1 (constr 210)]])
+JOB|O.t0-ht@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.t0-ht@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.t0-ht@o8|orig 48|to 52|least 48|0.9s|sharp 18
+SOL|O.t0-ht@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.t0-ht@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.t0-ht@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.t0-ht@wc|orig 52|to 56|least 52|1.8s|sharp 18
+SOL|O.t0-ht@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.t0-ht@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+SOL|O.t0-ht@wc|52|96.0|96.0|15.00|[v2 (\ v21 v255 v21) v20]
+JOB|O.t0-f@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.t0-f@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.t0-f@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.t0-f@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.t0-f@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.t0-f@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.t0-f@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.t0-f@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.t0-f@o8|orig 48|to 52|least 48|0.9s|sharp 18
+SOL|O.t0-f@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.t0-f@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.t0-f@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.t0-f@wc|orig 52|to 48|least 47|0.6s|sharp 18
+SOL|O.t0-f@wc|47|69.4|96.9|14.00|[v2 #headList v20]
+JOB|O.t0-fval@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.t0-fval@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.t0-fval@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.t0-fval@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.t0-fval@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.t0-fval@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.t0-fval@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.t0-fval@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.t0-fval@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.t0-fval@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.t0-fval@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.t0-fval@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.t0-fval@wc|orig 52|to 48|least 47|0.6s|sharp 18
+SOL|O.t0-fval@wc|47|48.7|76.2|11.00|[#headList [v2 v20]]
+JOB|O.tag-ab@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tag-ab@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tag-ab@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tag-ab@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tag-ab@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.tag-ab@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tag-ab@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tag-ab@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tag-ab@o8|orig 48|to 52|least 48|0.9s|sharp 18
+SOL|O.tag-ab@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tag-ab@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tag-ab@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tag-ab@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.tag-ab@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tag-ab@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.tag-ab-f@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tag-ab-f@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tag-ab-f@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tag-ab-f@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tag-ab-f@o4|orig 50|to 54|least 50|1.5s|sharp 18
+SOL|O.tag-ab-f@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tag-ab-f@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tag-ab-f@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tag-ab-f@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.tag-ab-f@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tag-ab-f@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tag-ab-f@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tag-ab-f@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.tag-ab-f@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tag-ab-f@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.tag-a-ht@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tag-a-ht@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tag-a-ht@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tag-a-ht@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tag-a-ht@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.tag-a-ht@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tag-a-ht@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tag-a-ht@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tag-a-ht@o8|orig 48|to 52|least 48|0.9s|sharp 18
+SOL|O.tag-a-ht@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tag-a-ht@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tag-a-ht@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tag-a-ht@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.tag-a-ht@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tag-a-ht@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.tag-ab0@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tag-ab0@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tag-ab0@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tag-ab0@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tag-ab0@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.tag-ab0@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tag-ab0@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tag-ab0@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tag-ab0@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.tag-ab0@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tag-ab0@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tag-ab0@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tag-ab0@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.tag-ab0@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tag-ab0@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.tag-fs2@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tag-fs2@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tag-fs2@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tag-fs2@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tag-fs2@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.tag-fs2@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tag-fs2@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tag-fs2@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tag-fs2@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.tag-fs2@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.tag-fs2@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tag-fs2@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tag-fs2@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.tag-fs2@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tag-fs2@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.ab-t@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.ab-t@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.ab-t@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.ab-t@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.ab-t@o4|orig 50|to 54|least 50|1.5s|sharp 18
+SOL|O.ab-t@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.ab-t@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.ab-t@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.ab-t@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.ab-t@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.ab-t@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.ab-t@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.ab-t@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.ab-t@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.ab-t@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.dbl@o1|orig 32|to 20|least 16|0.6s|sharp 18
+SOL|O.dbl@o1|16|-46.5|41.5|6.00|[v2 (constr 210)]
+JOB|O.dbl@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.dbl@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.dbl@o4|orig 50|to 38|least 34|0.6s|sharp 18
+SOL|O.dbl@o4|34|-46.5|41.5|6.00|(case v9 [v2 (constr 210)])
+JOB|O.dbl@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.dbl@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.dbl@o8|orig 48|to 36|least 32|0.6s|sharp 18
+SOL|O.dbl@o8|32|-67.2|20.8|3.00|[v1 [v2 (constr 210)]]
+JOB|O.dbl@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.dbl@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.dbl@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.dbl@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.dbl@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.dbl-x@o1|orig 32|to 20|least 16|0.6s|sharp 18
+SOL|O.dbl-x@o1|16|-25.7|62.3|9.00|[v2 (constr 210)]
+JOB|O.dbl-x@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.dbl-x@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.dbl-x@o4|orig 50|to 38|least 34|0.6s|sharp 18
+SOL|O.dbl-x@o4|34|-25.7|62.3|9.00|(case v9 [v2 (constr 210)])
+JOB|O.dbl-x@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.dbl-x@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.dbl-x@o8|orig 48|to 36|least 32|0.6s|sharp 18
+SOL|O.dbl-x@o8|32|-67.2|20.8|3.00|[v1 [v2 (constr 210)]]
+JOB|O.dbl-x@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.dbl-x@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.dbl-x@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.dbl-x@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.dbl-x@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.tri@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.tri@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.tri@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.tri@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.tri@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.tri@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.tri@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.tri@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.tri@o8|orig 48|to 28|least 16|0.6s|sharp 18
+SOL|O.tri@o8|16|-155.2|20.8|3.00|[v2 (constr 210)]
+JOB|O.tri@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.tri@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.tri@wc|orig 52|to 56|least 52|1.1s|sharp 18
+SOL|O.tri@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.tri@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.dblown@o1|orig 32|to 20|least 16|0.6s|sharp 18
+SOL|O.dblown@o1|16|-67.2|20.8|3.00|[v2 (constr 210)]
+JOB|O.dblown@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.dblown@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.dblown@o4|orig 50|to 38|least 34|0.6s|sharp 18
+SOL|O.dblown@o4|34|-67.2|20.8|3.00|(case v9 [v2 (constr 210)])
+JOB|O.dblown@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.dblown@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.dblown@o8|orig 48|to 36|least 32|0.6s|sharp 18
+SOL|O.dblown@o8|32|-67.2|20.8|3.00|[v1 [v2 (constr 210)]]
+JOB|O.dblown@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.dblown@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.dblown@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.dblown@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.dblown@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.snd@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.snd@o1|32|41.5|41.5|6.00|[v1 [v1 (constr 210)]]
+JOB|O.snd@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.snd@o3|34|41.5|41.5|6.00|(case v7 [v1 (constr 210)])
+JOB|O.snd@o4|orig 50|to 54|least 50|1.3s|sharp 18
+SOL|O.snd@o4|50|41.5|41.5|6.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.snd@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.snd@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.snd@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.snd@o8|48|41.5|41.5|6.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.snd@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.snd@red|41|41.5|41.5|6.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.snd@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.snd@wc|52|41.5|41.5|6.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.snd@wc|52|102.9|102.9|16.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.fst@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.fst@o1|32|41.5|41.5|6.00|[v1 [v1 (constr 210)]]
+JOB|O.fst@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.fst@o3|34|41.5|41.5|6.00|(case v7 [v1 (constr 210)])
+JOB|O.fst@o4|orig 50|to 54|least 50|1.3s|sharp 18
+SOL|O.fst@o4|50|41.5|41.5|6.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.fst@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.fst@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.fst@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.fst@o8|48|41.5|41.5|6.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.fst@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.fst@red|41|41.5|41.5|6.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.fst@wc|orig 52|to 32|least 28|0.6s|sharp 18
+SOL|O.fst@wc|28|-49.8|82.2|13.00|[v2 v20]
+JOB|O.sec@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.sec@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.sec@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.sec@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.sec@o4|orig 50|to 54|least 50|1.3s|sharp 18
+SOL|O.sec@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.sec@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.sec@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.sec@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.sec@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.sec@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.sec@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.sec@wc|orig 52|to 48|least 45|0.6s|sharp 18
+SOL|O.sec@wc|45|-17.7|20.8|3.00|(case [#unConstrData v20] v2)
+JOB|O.sndl@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.sndl@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.sndl@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.sndl@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.sndl@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.sndl@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.sndl@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.sndl@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.sndl@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.sndl@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.sndl@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.sndl@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.sndl@wc|orig 52|to 48|least 43|0.6s|sharp 18
+SOL|O.sndl@wc|43|-8.0|41.5|6.00|[v2 [#unConstrData v20]]
+JOB|O.flip@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.flip@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.flip@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.flip@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.flip@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.flip@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.flip@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.flip@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.flip@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.flip@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.flip@red|orig 41|to 45|least 41|1.0s|sharp 18
+SOL|O.flip@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.flip@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.flip@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.flip@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.c-open@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.c-open@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.c-open@o3|orig 34|to 38|least 32|1.2s|sharp 18
+SOL|O.c-open@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+SOL|O.c-open@o3|32|51.3|62.3|9.00|[v2 (constr 210) v7]
+JOB|O.c-open@o4|orig 50|to 54|least 48|2.0s|sharp 18
+SOL|O.c-open@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+SOL|O.c-open@o4|48|51.3|62.3|9.00|[v2 [v1 (constr 210)] v9]
+JOB|O.c-open@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.c-open@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.c-open@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.c-open@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.c-open@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.c-open@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.c-open@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.c-open@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.c-open@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.c-dbl@o1|orig 32|to 36|least 30|1.7s|sharp 18
+SOL|O.c-dbl@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+SOL|O.c-dbl@o1|30|65.2|76.2|11.00|[v2 (constr 210) unit]
+SOL|O.c-dbl@o1|33|81.7|76.2|11.00|[v2 (constr 210) (constr 0)]
+JOB|O.c-dbl@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.c-dbl@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.c-dbl@o4|orig 50|to 38|least 32|0.6s|sharp 18
+SOL|O.c-dbl@o4|32|-36.7|62.3|9.00|[v2 (constr 210) v9]
+JOB|O.c-dbl@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.c-dbl@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.c-dbl@o8|orig 48|to 52|least 46|1.4s|sharp 18
+SOL|O.c-dbl@o8|46|9.8|20.8|3.00|[v1 [v2 (constr 210) unit]]
+SOL|O.c-dbl@o8|49|26.3|20.8|3.00|[v2 [v1 (constr 210)] (constr 0)]
+JOB|O.c-dbl@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.c-dbl@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.c-dbl@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.c-dbl@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.c-dbl@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.open-self@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.open-self@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.open-self@o3|orig 34|to 38|least 32|1.2s|sharp 18
+SOL|O.open-self@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+SOL|O.open-self@o3|32|51.3|62.3|9.00|[v2 (constr 210) v7]
+JOB|O.open-self@o4|orig 50|to 54|least 48|2.0s|sharp 18
+SOL|O.open-self@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+SOL|O.open-self@o4|48|51.3|62.3|9.00|[v2 [v1 (constr 210)] v9]
+JOB|O.open-self@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.open-self@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.open-self@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.open-self@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.open-self@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.open-self@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.open-self@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.open-self@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.open-self@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.skip1@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.skip1@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+JOB|O.skip1@o3|orig 34|to 38|least 34|0.6s|sharp 18
+SOL|O.skip1@o3|34|20.8|20.8|3.00|(case v7 [v1 (constr 210)])
+JOB|O.skip1@o4|orig 50|to 54|least 50|1.4s|sharp 18
+SOL|O.skip1@o4|50|20.8|20.8|3.00|(case v9 [v1 [v1 (constr 210)]])
+JOB|O.skip1@o6|orig 71|to 43|none|0.0s|sharp 18
+JOB|O.skip1@o7|orig 12|to 20|none|0.0s|sharp 18
+JOB|O.skip1@o8|orig 48|to 52|least 48|0.8s|sharp 18
+SOL|O.skip1@o8|48|20.8|20.8|3.00|[v1 [v1 [v1 (constr 210)]]]
+JOB|O.skip1@red|orig 41|to 45|least 41|1.1s|sharp 18
+SOL|O.skip1@red|41|20.8|20.8|3.00|(case [#unConstrData v6] (\ v18 v19 (constr 210 v19 v18)))
+JOB|O.skip1@wc|orig 52|to 56|least 52|1.2s|sharp 18
+SOL|O.skip1@wc|52|20.8|20.8|3.00|(case [#unConstrData v20] (\ v255 #headList))
+SOL|O.skip1@wc|52|82.2|82.2|13.00|[v1 (\ v21 v255 v21) v20]
+JOB|O.only@o1|orig 32|to 36|least 32|0.6s|sharp 18
+SOL|O.only@o1|32|20.8|20.8|3.00|[v1 [v1 (constr 210)]]
+LATE|O.only@o3
+LATE|O.only@o4
+LATE|O.only@o6
+LATE|O.only@o7
+LATE|O.only@o8
+LATE|O.only@red
+LATE|O.only@wc
+LATE|O.drop1@o1
+LATE|O.drop1@o3
+LATE|O.drop1@o4
+LATE|O.drop1@o6
+LATE|O.drop1@o7
+LATE|O.drop1@o8
+LATE|O.drop1@red
+LATE|O.drop1@wc
+LATE|O.case-raw@o1
+LATE|O.case-raw@o3
+LATE|O.case-raw@o4
+LATE|O.case-raw@o6
+LATE|O.case-raw@o7
+LATE|O.case-raw@o8
+LATE|O.case-raw@red
+LATE|O.case-raw@wc
+LATE|O.unw@o1
+LATE|O.unw@o3
+LATE|O.unw@o4
+LATE|O.unw@o6
+LATE|O.unw@o7
+LATE|O.unw@o8
+LATE|O.unw@red
+LATE|O.unw@wc
+END 541.153480083s

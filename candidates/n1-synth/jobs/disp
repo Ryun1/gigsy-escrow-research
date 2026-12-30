@@ -1,0 +1,8 @@
+var tag i0 | i0 | i0 | i1 | i1 | i1
+var tf l(L(I1) L(I2) L(I7 I0) I3 M M) | l(L(I1) L(I2) L(I7 I1) I3 M M) | l(L(I1) L(I2) L(I7 I2) I3 M M) | l(L(I1) L(I2) L(I7 I3) I3 M M) | l(L(I1) L(I2) L(I7 I4) I3 M M) | l(L(I1) L(I2) L(I7 I5) I3 M M)
+var fields l(C0(C0(B60) C1)) | l(C0(C0(B61) C1)) | l(C0(C0(B62) C1)) | l | l | l
+var T #tab(C0(B22 I1000) false) | #tab(C0(B22 I1001) F) | #tab(C0(B22 I1002) true) | #tab(C0(B22 I1003) false) | #tab(C0(B22 I1004) true) | #tab(C0(B22 I1005) F)
+var S #srch(C0(C0(B60) C1) L(I7 I0) C0(C0(B60) C1)) | #srch(C0(C0(B61) C1) L(I7 I1) C0(C0(B61) C1)) | #srch(C0(C0(B62) C1) L(I7 I2) F) | #srch(C0(C0(B63) C1) L(I7 I3) C0(C0(B63) C1)) | #srch(C0(C0(B64) C1) L(I7 I4) C0(C0(B64) C1)) | #srch(C0(C0(B65) C1) L(I7 I5) C0(C0(B65) C1))
+var purpose C1(C0(Baa I0) C0(C0(B22 I1000))) | C1(C0(Baa I1) C0(C0(B22 I1001))) | C1(C0(Baa I2) C0(C0(B22 I1002))) | C1(C0(Baa I3) C0(C0(B22 I1003))) | C1(C0(Baa I4) C0(C0(B22 I1004))) | C1(C0(Baa I5) C0(C0(B22 I1005)))
+var datum C0(B22 I1000) | C0(B22 I1001) | C0(B22 I1002) | C0(B22 I1003) | C0(B22 I1004) | C0(B22 I1005)
+goal C0(C0(B60) C1) | C0(C0(B61) C1) | F | C1(C0(Baa I3) C0(C0(B22 I1003))) | F | F

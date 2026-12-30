@@ -1,0 +1,35 @@
+candidates/y7/UNSAFE-inv-e-read-entry.hex: award 11979 206B 1629 bits (3 spare) steps 322 exec 2915 | EXACT on everything the chain can produce | quick 3 diffs of 19216 (1784 allowed) [182s]
+   1 x UNSAFE: allows what the reference refuses   [impossible 1]
+      run 1 spends lock #3d3d..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr0[<address: builder>]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: builder> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y7/UNSAFE-inv-f-tail-of-output.hex: award 11960 205B 1619 bits (5 spare) steps 319 exec 2940 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [182s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/y7/UNSAFE-null-11169.src: award 11169 192B 1514 bits (6 spare) steps 295 exec 2721 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [182s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)

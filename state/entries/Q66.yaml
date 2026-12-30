@@ -1,0 +1,57 @@
+id: Q66
+track: research
+title: Round 2 blind design b2
+status: refuted
+created: '2026-12-28T23:08:18+00:00'
+updated: '2026-12-29T00:15:31+00:00'
+hypothesis: Another blind designer finds a different structure
+prediction: an EXACT program under 11,150 lovelace
+confidence: 0.4
+impact: 0.2
+cost: 2.0
+mechanisms:
+- clean-room
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q66-r2-blind-b2.md
+  at: '2026-12-29T00:15:31+00:00'
+  session: orchestrator-r2
+  summary: Second blind Round 2 design reached 12,417 (216 bytes), exact on the full kit and judge-safe;
+    it missed the 11,150 prediction and is dearer than our 11,038
+  closure_kind: cell
+  reopen_condition: a blind designer working with the tricks found after 2026-12-28 23:00 UTC (free empty
+    list, chooseList ending)
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - clean-room
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T23:10:16+00:00'
+  kind: queued->in-progress
+  who: r2-blind-b2
+  detail: clean-room design
+  snapshot: {}
+- at: '2026-12-29T00:15:31+00:00'
+  kind: in-progress->refuted
+  who: orchestrator-r2
+  detail: ''
+  snapshot: {}

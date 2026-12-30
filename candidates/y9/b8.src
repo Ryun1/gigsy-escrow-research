@@ -1,0 +1,17 @@
+; relaxed: opener H and "any" g. Award and refund open two levels down the same way: redeemer > winner > credential, or validity > lower bound > time
+[(\ H [(\ g [H [H (\ ins t c2
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 (case i2 [H [H (\ creator d2 _ _ _
+ (case [#dropList 6 t] (\ val r (case r (\ sigs r2
+  (case
+   (case [#unConstrData red] (\ tg f
+     [H [H (\ z _ rt (case [#unConstrData z] (\ zt k (case k (\ h _ (case zt
+      (case [#equalsData creator h]
+      (case rt error (case [#tailList [#unMapData [#headList r2]]] error
+      [g [H (\ rf o (case [#equalsData rf ref] false
+          (case o [H (\ _ v _ [g 
+             [#equalsData [#constrData tg [#mkCons [#headList f] [#mkCons [#headList v] [#unListData (data 82d87980d87a80)]]]]] [#headList [#tailList t]]])])))] ins])))
+      (case f error [#lessThanInteger [#unIData [#headList d2]] [#unIData h]])))))))] (case tg red val)]))
+   error [(\ _ unit) [g [#equalsData creator] sigs]])
+ )))))]]))])))
+ )]]) (\ p d (case [#unListData d] [(\ s [s s]) (\ s x xs (case [p x] (case xs [s s]) true))]))])
+ (\ k d (case [#unConstrData d] (\ t f (case f k))))]

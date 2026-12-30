@@ -1,0 +1,21 @@
+202866 groups
+== seed 0 10944.5
+  +87 (+12 bits) 3 uses, 19 bits: (\ u1 #headList)
+  +106 (+8 bits) 3 uses, 48 bits: (\ p1 [open2 [open2 p1]])
+  +238 (+32 bits) 2 uses, 41 bits: (\ p1 (case p1 (\ u2 #headList)))
+  +260 (+36 bits) 2 uses, 38 bits: (\ p1 cr2 (case cr2 p1))
+  +304 (+44 bits) 2 uses, 68 bits: (\ p1 search2 [open3 [open3 [p1 search2]]])
+  +390 (+52 bits) 2 uses, 61 bits: (\ p1 p2 [p1 (case p2 (\ u3 #headList))])
+  +391 (+56 bits) 2 uses, 96 bits: (\ p1 [open2 [open2 (\ poster3 dl4 u5 u6 [p1 dl4 poster3])]])
+  +409 (+48 bits) 3 uses, 88 bits: (\ p1 [open2 [open2 (\ ins3 txr4 [p1 txr4 ins3])]])
+  +561 (+68 bits) 3 uses, 108 bits: (\ p1 [open2 [open2 (\ ins3 txr4 cr5 [p1 cr5 txr4 ins3])]])
+== seed 1 10942.1
+  +48 (+5 bits) 3 uses, 19 bits: (\ u1 #headList)
+  +106 (+8 bits) 3 uses, 48 bits: (\ p1 [open2 [open2 p1]])
+  +233 (+31 bits) 2 uses, 41 bits: (\ p1 (case p1 (\ u2 #headList)))
+  +260 (+36 bits) 2 uses, 38 bits: (\ p1 cr2 (case cr2 p1))
+  +304 (+44 bits) 2 uses, 68 bits: (\ p1 search2 [open3 [open3 [p1 search2]]])
+  +384 (+51 bits) 2 uses, 61 bits: (\ p1 p2 [p1 (case p2 (\ u3 #headList))])
+  +391 (+56 bits) 2 uses, 96 bits: (\ p1 [open2 [open2 (\ poster3 dl4 u5 u6 [p1 dl4 poster3])]])
+  +409 (+48 bits) 3 uses, 88 bits: (\ p1 [open2 [open2 (\ ins3 txr4 [p1 txr4 ins3])]])
+  +561 (+68 bits) 3 uses, 108 bits: (\ p1 [open2 [open2 (\ ins3 txr4 cr5 [p1 cr5 txr4 ins3])]])

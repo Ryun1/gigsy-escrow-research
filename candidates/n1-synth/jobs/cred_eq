@@ -1,0 +1,10 @@
+var cred C0(B22) | C1(B22) | C0(B33) | C1(B5c) | C0(B22) | C1(B44)
+var key B22 | B22 | B22 | B22 | B44 | B44
+var nil l
+var zero i0
+var datum C0(B22 I1000) | C0(B22 I1001) | C0(B22 I1002) | C0(B22 I1003) | C0(B44 I1004) | C0(B44 I1005)
+var dl l(B22 I1000) | l(B22 I1001) | l(B22 I1002) | l(B22 I1003) | l(B44 I1004) | l(B44 I1005)
+var f0 #f0
+var f1 #f1
+split
+goal true | false | false | false | false | false

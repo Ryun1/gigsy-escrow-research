@@ -1,0 +1,18 @@
+; one helper H: opens a Constr, gives its continuation (first field, other fields, the continuation itself)
+[(\ H [H [H (\ ins t _ c2 _
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 (case i2 [H [H (\ creator d2 _ _ _ _ _ _
+ (case [#dropList 6 t] [H [H (\ ext ltl _ _ _ r (case r (\ sigs r2
+  [(\ L (case [#unConstrData red] (\ tg f (case f
+    (\ w rt [H (\ cred _ _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      [(\ _ unit) [L [#unListData ins]
+        [H (\ rf o _ (case [#equalsData rf ref] false
+          (case o [H (\ _ v _ _ (constr 1 [#unListData [#headList [#tailList t]]]
+             [#equalsData [#constrData at [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] ltl]]]]]))])))]]])))))
+      w])
+    (case tg error [H (\ start _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList d2]]] unit)) ext])))))
+   [H (\ x xs s p (case [p x] [(case xs s) s p] (\ l [(case l s) s]))) [#constrData 0 [#unListData sigs]] [#equalsData creator]]]
+ )))]]))]]))])))
+ )]])
+ (\ k d (case [#unConstrData d] (\ t f [(case f k) k])))]

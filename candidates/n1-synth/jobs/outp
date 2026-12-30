@@ -1,0 +1,7 @@
+var o C0(C0(C0(B33) C1) M(B M(B I5) ) C0 C1) | C0(C0(C0(B33) C1) M(B M(B I9) B33 M(B44 I1)) C0 C1) | C0(C0(C0(B33) C1) M(B M(B I3) ) C0 C1) | C0(C0(C0(B22) C1) M(B M(B I4) ) C0 C1) | C0(C0(C0(B33) C1) M(B M(B I5) ) C2(I1) C1)
+var f0 #f0
+var f1 #f1
+var ada #lookupCoin(b b)
+var funded #lessThanEqualsInteger(i5)
+var datum C0(B22 I1000)
+goal C0(C0(B33) C1) | C0(C0(B33) C1) | C0(B22 I1000) | C0(B22 I1000) | C0(C0(B33) C1)

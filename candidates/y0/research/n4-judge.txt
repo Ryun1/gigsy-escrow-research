@@ -1,0 +1,1 @@
+candidates/y0/research/n4.hex: award 11124 refund 9983 193B mem 28980 cpu 13301204 | SAFE on 50789 [226.1s]

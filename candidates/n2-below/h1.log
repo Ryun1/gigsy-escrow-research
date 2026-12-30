@@ -1,0 +1,17 @@
+total weight 17.60
+[2s] BEST loss 1.043 award 12389.0 bits 1673 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[26s] archive after seeds 110
+[69s] archive after deletions 137
+library 1647
+parents 1
+[76s] lib 0 tried 0 priced 0 best 1.043
+[80s] lib 200 tried 28337 priced 690 best 1.043
+[81s] lib 400 tried 35744 priced 956 best 1.043
+[82s] lib 600 tried 40266 priced 1058 best 1.043
+[85s] lib 800 tried 63360 priced 1658 best 1.043
+[88s] lib 1000 tried 81777 priced 1980 best 1.043
+[89s] lib 1200 tried 89946 priced 2111 best 1.043
+[90s] lib 1400 tried 96963 priced 2387 best 1.043
+[91s] lib 1600 tried 98680 priced 2592 best 1.043
+tried 98828 priced 2605
+exit 0

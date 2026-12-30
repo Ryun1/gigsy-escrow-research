@@ -1,0 +1,24 @@
+HK-29.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 29 --secs 200 --tag k
+HK-30.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 30 --secs 200 --tag k
+HK-31.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 31 --secs 200 --tag k
+HK-32.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 32 --secs 200 --tag k
+HK-33.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 33 --secs 200 --tag k
+HK-34.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 34 --secs 200 --tag k
+HK-35.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 35 --secs 200 --tag k
+HK-36.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 36 --secs 200 --tag k
+HK-37.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 37 --secs 200 --tag k
+HK-38.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 38 --secs 200 --tag k
+HK-39.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 39 --secs 200 --tag k
+HK-40.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 40 --secs 200 --tag k
+HK-6.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 6 --secs 200 --tag k
+HK-7.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 7 --secs 200 --tag k
+HK-8.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 8 --secs 200 --tag k
+HK-12.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 12 --secs 200 --tag k
+HK-16.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 16 --secs 200 --tag k
+HK-17.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 17 --secs 200 --tag k
+HK-18.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 18 --secs 200 --tag k
+HK-25.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 25 --secs 200 --tag k
+HK-26.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 26 --secs 200 --tag k
+HK-27.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 27 --secs 200 --tag k
+HK-28.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --kept 1 --lo 12 --hi 48 --only 28 --secs 200 --tag k
+HW-44.log|./refill15 cases/q7.txt base-11038.tok --sharp cases/hot.sharp --areas pairs/hot.tok --area 1,2,3,4,5 --slack 9 --keep 40 --fast --cap 100000 --lo 12 --hi 62 --only 44 --secs 300 --tag w

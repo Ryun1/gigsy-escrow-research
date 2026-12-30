@@ -1,0 +1,28 @@
+#!/bin/sh
+# Recreate everything this domain needs that is not committed. Idempotent.
+#   third_party/Gigsy        the challenge clone (its judge is never edited)
+#   third_party/aiken-1.1.24 the pinned compiler; the global aiken is left alone
+#   .venv                    the toolkit
+set -eu
+ROOT=$(cd "$(dirname "$0")/.." && pwd); cd "$ROOT"; mkdir -p third_party
+[ -d third_party/Gigsy/.git ] || git clone -q https://github.com/Ennyw/Gigsy third_party/Gigsy
+[ -d third_party/Gigsy/node_modules ] || (cd third_party/Gigsy && npm ci --no-audit --no-fund)
+[ -d third_party/Gigsy/my-escrow ] || (cd third_party/Gigsy && cp -r bounty/bounty my-escrow)
+if [ ! -x third_party/aiken-1.1.24/aiken ]; then
+  case "$(uname -sm)" in
+    "Darwin arm64") T=aarch64-apple-darwin;;
+    "Linux x86_64") T=x86_64-unknown-linux-musl;;
+    "Linux aarch64") T=aarch64-unknown-linux-musl;;
+    *) echo "no pinned aiken for $(uname -sm)" >&2; exit 1;;
+  esac
+  A=third_party/aiken-1.1.24; mkdir -p $A
+  U=https://github.com/aiken-lang/aiken/releases/download/v1.1.24/aiken-$T.tar.gz
+  curl -fsSL -o $A/aiken-$T.tar.gz $U; curl -fsSL -o $A/sum $U.sha256
+  (cd $A && shasum -a 256 -c sum && tar xzf aiken-$T.tar.gz --strip-components 1)
+fi
+if [ ! -x .venv/bin/ar ]; then
+  uv venv -q --python 3.12 .venv
+  if [ -d ../auto-research-toolkit ]; then uv pip install -q --python .venv/bin/python -e ../auto-research-toolkit
+  else uv pip install -q --python .venv/bin/python "autoresearch @ git+https://github.com/Ryun1/auto-research-toolkit@$(cat toolkit.pin)"; fi
+fi
+echo "setup ok"

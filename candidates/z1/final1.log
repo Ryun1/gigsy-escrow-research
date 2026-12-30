@@ -1,0 +1,9 @@
+== check
+Tue 29 Dec 2026 00:54:19 UTC
+candidates/z1/m_k1_1.src: award 11284 194B 1534 bits (2 spare) steps 300 exec 2748 | EXACT | quick 0 diffs of 20416 (2039 allowed) [23s]
+quick test only: run again with --full before relying on it
+== judge
+Tue 29 Dec 2026 01:14:08 UTC
+candidates/z1/m_k1_1.hex: award 11284 refund 10023 194B mem 30748 cpu 13503080 | SAFE on 50789 [95.0s]
+== full
+Tue 29 Dec 2026 01:16:41 UTC

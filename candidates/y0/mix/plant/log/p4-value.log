@@ -1,0 +1,12 @@
+427470 groups, 41846 allowed, labelled in 2.2ms
+3ms s0 jobs 0 depth 0 pri 0 tried 0 near 0 queue 0 killers 458
+42s s0.42 jobs 10 depth 1 pri 115 tried 454610 near 1868 queue 1862 killers 458
+57s s0.42 jobs 20 depth 1 pri 115 tried 841186 near 1868 queue 1852 killers 458
+72s s0.42 jobs 30 depth 1 pri 115 tried 1210598 near 1872 queue 1846 killers 458
+90s s0.42 jobs 40 depth 1 pri 115 tried 1554198 near 1882 queue 1846 killers 458
+102s s0.42 jobs 50 depth 1 pri 115 tried 1901063 near 1892 queue 1846 killers 458
+114s s0.42 jobs 60 depth 1 pri 115 tried 2247928 near 1902 queue 1846 killers 458
+124s s0.42 jobs 70 depth 1 pri 118 tried 2594793 near 1912 queue 1846 killers 458
+137s s0.42.11 jobs 80 depth 2 pri 70 tried 3043867 near 1920 queue 1844 killers 458
+157s s0.42.11 jobs 90 depth 2 pri 70 tried 3472730 near 1930 queue 1844 killers 458
+end: jobs 98 tried 3780609 near 1936 queue 1843

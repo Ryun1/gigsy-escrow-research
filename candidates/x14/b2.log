@@ -1,0 +1,34 @@
+base price 11822.6 bits 1628 steps 299.8 wrong None in 825.016417ms
+15 of 16 sharp cases agree with the base
+JOB|headList.h.tr@s2|orig 69|to 30|least 30|0.6s|sharp 15
+SOL|headList.h.tr@s2|30|-235.3|-20.8|-3.00|(case (constr 210) (\ v21 [v2 (constr 211 v21) (constr 212)]))
+JOB|headList.h.tr@s3b|orig 36|to 36|least 36|0.6s|sharp 15
+SOL|headList.h.tr@s3b|36|0.0|0.0|0.00|[(constr 210) [v2 (constr 211) v3]]
+JOB|headList.h.tr@s3B.bool|orig 36|to 44|none|0.1s|sharp 15
+JOB|headList.h.tr@s3C.c-val|orig 71|to -169 CUT|none|15.0s|sharp 15
+JOB|headList.h.tr@s3C.orig|orig 71|to -111 CUT|none|4.6s|sharp 15
+JOB|headList.h.tr@s3C.c-out|orig 71|to -130 CUT|none|15.0s|sharp 15
+JOB|headList.th.tr@s2|orig 69|to 38|least 34|5.1s|sharp 16
+SOL|headList.th.tr@s2|34|-46.6|145.9|16.33|(case (constr 210) (\ v21 [v2 (\ v255 (constr 211 v21)) (constr 212)]))
+JOB|headList.th.tr@s3b|orig 36|to 44|least 40|0.7s|sharp 16
+SOL|headList.th.tr@s3b|40|63.5|41.5|6.00|[(constr 210) [v2 (\ v255 (constr 211)) v3]]
+JOB|headList.th.tr@s3B.bool|orig 36|to 44|none|0.2s|sharp 16
+JOB|headList.th.tr@s3C.c-val|orig 71|to -169 CUT|none|15.0s|sharp 16
+JOB|headList.th.tr@s3C.orig|orig 71|to -111 CUT|none|4.9s|sharp 16
+JOB|headList.th.tr@s3C.c-out|orig 71|to -130 CUT|none|15.0s|sharp 16
+JOB|miss-last@s2|orig 69|to 30|least 30|0.6s|sharp 16
+SOL|miss-last@s2|30|-190.3|24.2|3.50|(case (constr 210) (\ v21 [v2 (constr 211 v21) (constr 212)]))
+JOB|miss-last@s3b|orig 36|to 44|none|0.2s|sharp 16
+JOB|miss-last@s3B.bool|orig 36|to 44|none|0.2s|sharp 16
+JOB|miss-last@s3C.c-val|orig 71|to -169 CUT|none|15.0s|sharp 16
+JOB|miss-last@s3C.orig|orig 71|to -111 CUT|none|5.1s|sharp 16
+JOB|miss-last@s3C.c-out|orig 71|to -130 CUT|none|15.0s|sharp 16
+JOB|headList.h.rt@s2|orig 69|to 30|least 30|0.7s|sharp 16
+SOL|headList.h.rt@s2|30|-235.3|-20.8|-3.00|(case (constr 210) (\ v21 [v2 (constr 212) (constr 211 v21)]))
+JOB|headList.h.rt@s3b|orig 36|to 36|least 36|0.6s|sharp 16
+SOL|headList.h.rt@s3b|36|0.0|0.0|0.00|[(constr 210) [v2 v3 (constr 211)]]
+JOB|headList.h.rt@s3B.bool|orig 36|to 44|none|0.1s|sharp 16
+JOB|headList.h.rt@s3C.c-val|orig 71|to -169 CUT|none|15.0s|sharp 16
+JOB|headList.h.rt@s3C.orig|orig 71|to -111 CUT|none|4.8s|sharp 16
+JOB|headList.h.rt@s3C.c-out|orig 71|to -130 CUT|none|15.0s|sharp 16
+END 240.970027916s

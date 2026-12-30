@@ -1,0 +1,12 @@
+427470 groups, 12 priced awards, 4 refunds, 52 other allowed, 455 killers, loaded at 0.9 cpu s
+start 1481 bits, true 11132.6, smooth 11006.1
+  target 0 made by flip
+depth 1: opened 1 of 1, priced candidates 154, exact kept 35 [5, 5, 9, 16], unsafe waypoints kept 18 (of 18), cut 93; best true 11132.6, best smooth 11006.1; dearest kept +183.3; 1 cpu s
+  target 1 made by flip wait+eat
+  EXACT true 11124.0 bits 1484 smooth 11014.0 by hoistx feed
+  EXACT true 11118.8 bits 1486 smooth 11019.8 by local name
+depth 2: opened 53 of 53, priced candidates 5138, exact kept 273 [12, 32, 65, 164], unsafe waypoints kept 82 (of 2116), cut 1833; best true 11118.8, best smooth 11006.1; dearest kept +199.6; 61 cpu s
+  target 2 made by flip wait+eat swap reuse
+depth 3: opened 355 of 355, priced candidates 29741, exact kept 600 [12, 118, 230, 240], unsafe waypoints kept 109 (of 3569), cut 14981; best true 11118.8, best smooth 11006.1; dearest kept +155.6; 395 cpu s
+  EXACT true 11090.6 bits 1472 smooth 10958.6 by flip wait+eat swap reuse hoistx reuse
+depth 4: opened 709 of 709, priced candidates 55165, exact kept 719 [21, 218, 240, 240], unsafe waypoints kept 107 (of 2268), cut 37574; best true 11090.6, best smooth 10958.6; dearest kept +136.7; 1065 cpu s

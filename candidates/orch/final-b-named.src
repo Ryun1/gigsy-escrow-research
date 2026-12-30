@@ -1,0 +1,19 @@
+[(\ open [(\ value [(\ each
+ [open [(\ first [open (\ ins txrest ctxrest (case ctxrest (\ red more (case more
+ [open (\ ref option _ (case option [open [open (\ poster deadline _ _
+ (case [#dropList 6 txrest] (\ range signers
+  [each (\ next signer (case [#equalsData poster signer] [each next]
+    [(\ _ _ unit) [each (\ next [open (\ r out (case out [open [open (\ lock _ money _ rest
+       (case [#equalsData r ref]
+         [(\ found (case [#equalsData found lock] found)) [each next rest]]
+         (case (case [#unConstrData red] (\ tag fields (case tag
+             (case fields (\ winner extra (case [#equalsData [#constrData tag [#mkCons poster extra]] [first winner]]
+               [each (\ next [open (\ address paid (case (case [#equalsData address winner] false [#lessThanEqualsInteger [value money] [value paid]])
+                   [each next] (\ _ extra)))]) [#unListData (case txrest (\ _ #headList))]])))
+             (case [#lessThanEqualsInteger [#unIData [first [first [first range]]]] [#unIData [#headList deadline]]] fields))))
+           error lock)))]]))]) [#unListData ins]]]))
+   [#unListData [#headList signers]]])))]]))]))))])
+  [open (\ a _ a)]]])
+ (\ next list (case list [next next]))])
+ (\ fields [#lookupCoin $ $ [#unValueData [#headList fields]]])])
+ (\ k x (case [#unConstrData x] (\ _ fields (case fields k))))]

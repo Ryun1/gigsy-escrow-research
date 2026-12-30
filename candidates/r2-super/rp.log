@@ -1,0 +1,7 @@
+491707 groups, 68619 allowed, labelled in 33.1s
+seed 1698 bits rt Some(3148.9278847166665) differences 1
+0 safe seeds
+
+thread '<unnamed>' (97841093) panicked at src/search.rs:45:388:
+index out of bounds: the len is 0 but the index is 0
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

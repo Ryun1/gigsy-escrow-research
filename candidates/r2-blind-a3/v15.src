@@ -1,0 +1,18 @@
+(let (
+ D (\ k d (case [#unConstrData d] (\ t f (case f k))))
+ F (\ p d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) #headList))])
+) [D [D (\ inputs x r
+(case r (\ red r
+(case r [D (\ own s _
+(case s [D [D (\ creator d _ _
+(case [#dropList 6 x] (\ range s
+[(\ r
+(case (case [#unConstrData red] (\ tag f (case tag
+  [#equalsData creator (case f [D (\ c _ e (case e error
+   (case [#tailList [#unMapData r]] error
+      (case [#unConstrData c] (\ t 
+      [F [#equalsData [#constrData t [#mkCons [#headList f] [#mkCons
+         [D (\ _ #headList) [F [D (\ r o (case [#equalsData own r] false (constr 1 o)))] inputs]]
+         [#unListData (data 82D87980D87A80)]]]]] (case x (\ _ #headList))])))))])]
+  (case f error [D [D [D (\ st _ _ _ [#lessThanEqualsInteger [#unIData st] [#unIData [#headList d]]])]] range]))))
+ unit)) (case s [F [#equalsData creator]])])))]]))]))))]])

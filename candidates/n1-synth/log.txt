@@ -1,0 +1,4 @@
+== jobs/step m=9 vars=8 mode=bits
+== jobs/joint m=9 vars=2 mode=bits
+== jobs/joint_split m=9 vars=2 mode=bits
+STOP inside level 139: exhaustive to 138  tried 512422728 terms 60000003 87s

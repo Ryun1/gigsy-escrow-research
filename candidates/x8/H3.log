@@ -1,0 +1,17 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 837.6955ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 838.486709ms
+41 regions
+#18 area 2 region 52 bits, searched to 0 40.0s tests 1377555 tabs 1390 sols 2 back 2 sharp 16 | (\ v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep [#unConstrData v2]
+#19 area 3 region 20 bits, searched to 29 COMPLETE 0.0s tests 1891 tabs 2 sols 1 back 2 sharp 16 | [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] | keep (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))
+#20 area 3 region 20 bits, searched to 29 COMPLETE 0.0s tests 1101 tabs 1 sols 1 back 2 sharp 16 | [#equalsData v21 v7] | keep [#equalsData v21]
+#21 area 3 region 24 bits, searched to 33 COMPLETE 0.0s tests 4883 tabs 31 sols 1 back 2 sharp 16 | [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] | keep (\ v22 (case [#equalsData v21 v7] false (constr 1 v22)))
+#22 area 3 region 28 bits, searched to 37 COMPLETE 0.0s tests 13793 tabs 47 sols 1 back 2 sharp 16 | [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] | keep (case [#equalsData v21 v7] false (constr 1 v22))
+#23 area 3 region 36 bits, searched to 45 COMPLETE 0.1s tests 295206 tabs 13 sols 1 back 2 sharp 16 | [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))]] | keep (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))
+#24 area 3 region 40 bits, searched to 49 COMPLETE 6.3s tests 360243 tabs 3149 sols 1 back 2 sharp 16 | [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))]] | keep (\ v22 (case [#equalsData v21 v7] false (constr 1 v22)))
+#25 area 3 region 44 bits, searched to 0 40.0s tests 1048199 tabs 6718 sols 1 back 2 sharp 16 | [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))]] | keep (case [#equalsData v21 v7] false (constr 1 v22))
+#26 area 3 region 48 bits, searched to 0 9.6s tests 6114008 tabs 364 sols 21 back 2 sharp 16 | (case [#equalsData v21 v7] false (constr 1 v22)) | keep [#equalsData v21 v7]
+#27 area 3 region 52 bits, searched to 0 26.6s tests 31452365 tabs 101 sols 1 back 2 sharp 16 | [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2] | keep (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))
+#28 area 3 region 52 bits, searched to 0 36.1s tests 25660820 tabs 1206 sols 60 back 2 sharp 16 | (\ v22 (case [#equalsData v21 v7] false (constr 1 v22))) | keep [#equalsData v21 v7]
+stopped before region 29
+2 exact alternatives kept
+11 regions tried, 6 complete, 532.964079334s

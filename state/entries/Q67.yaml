@@ -1,0 +1,59 @@
+id: Q67
+track: research
+title: 'R2 Z1 from principles: the refund falls out of the award'
+status: refuted
+created: '2026-12-28T23:47:23+00:00'
+updated: '2026-12-29T01:22:32+00:00'
+hypothesis: A designer given proved principles but no programs finds a shape where refunds need few bits
+  of their own
+prediction: an EXACT program at 10,900 or less, or a measured reason it can't
+confidence: 0.25
+impact: 0.02
+cost: 6.0
+mechanisms:
+- shared-descent
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q67-z1.md
+  at: '2026-12-29T01:22:32+00:00'
+  session: cli
+  summary: 'Refund-centred design from principles: best m_k1_1 11,284 (1,534 bits, 299.8 steps), quick
+    check exact on 20,416, judge SAFE on 50,789, full test not finished. One descent shared by award and
+    refund: 11,828. Its padding move, tried on the c family in 100 variants, only equals 11,038.'
+  closure_kind: slope
+  reopen_condition: Measured with the payment search inside the lock's input test or a shared three-step
+    descent; reopen for a layout where refunds need no opening chain of their own
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - shared-descent
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T23:48:02+00:00'
+  kind: queued->in-progress
+  who: z1
+  detail: design from principles
+  snapshot: {}
+- at: '2026-12-29T01:22:32+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

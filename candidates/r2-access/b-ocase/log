@@ -1,0 +1,6 @@
+start ocase.src: 1775 bits rt 3234.7 smooth 12997.2 award 13090.7
+     37s smooth 12975.2 award 13090.7 bits 1771 rt 3234.7 ocase local
+     37s smooth 12958.7 award 13090.7 bits 1768 rt 3234.7 ocase local
+     37s smooth 12996.2 award 13089.7 bits 1775 rt 3233.7 ocase local
+round 1: 37s tested 757 pool 40 best smooth 12958.7 award 13089.7
+     56s smooth 12994.0 award 13087.5 bits 1775 rt 3231.5 ocase local local

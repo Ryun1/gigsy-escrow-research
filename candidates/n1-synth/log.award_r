@@ -1,0 +1,4 @@
+tables exhaustive to 101 bits a side, 19459927 terms, 201s
+318 data-valued classes
+  160 reject-if-equal : [#constrData zero [#mkCons (case sigs fidk) nil]]   ==   [f0 (case outs (case fields S))]
+eqjoin done 202s

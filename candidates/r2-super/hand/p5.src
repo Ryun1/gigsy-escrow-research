@@ -1,0 +1,10 @@
+(let (lov (\ v _ [#lookupCoin $ $ [#unValueData v]])) (let (u (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))) walk (\ f raw (case [#unListData raw] [f f])) search (\ g [walk (\ s h t (case [g h] (case t [s s]) (\ _ unit)))]) fst [u (\ a _ a)])
+ [u [u (\ ins txr rem (case rem (\ red more (case more [u (\ own opt _ (case opt [u [u (\ creator dl _ _ (case [#dropList 6 txr] (\ range sg
+  [(\ _ (case sg [search [#equalsData creator]]))
+    [walk (\ s [u (\ ref r (case r [u [u (\ cred _ or _ t (case [#equalsData ref own]
+        [(\ z (case [z cred] z)) (case t [s s])]
+        (case (case [#unConstrData red] (\ tag fields (case tag
+            (case fields (\ w rest (case [#equalsData [#constrData tag [#mkCons creator rest]] [fst w]]
+               (case (case [#tailList txr] [search [u (\ a r (case [#equalsData a w] false [#lessThanEqualsInteger (case or lov) (case r lov)]))]]) rest))))
+            (case [#lessThanEqualsInteger [#unIData [fst [fst [fst range]]]] [#unIData [#headList dl]]] fields))))
+          error [#equalsData cred])))]]))]) ins]])))]]))]))))]]))

@@ -1,0 +1,5 @@
+base price 11090.6 bits 1472 steps 312.8 wrong None in 2.042824208s
+0 mutants, 0 exact, 0 cheaper; 18 sharp cases (6 allowed) in 2.043237875s
+88 regions
+0 exact alternatives kept
+0 regions tried, 0 complete, 3.477562375s

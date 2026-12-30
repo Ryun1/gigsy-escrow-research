@@ -1,0 +1,7 @@
+491707 groups, 68619 allowed, labelled in 10.4s
+0/223 base 12903.2
++9.2 seed 0 bits 1736 award 13044.4 | (case [funded1 [lov2 r3]] creator4 q5) => (case [funded1 [lov2 r3]] ins4 q5)
+
+thread '<unnamed>' (96064026) panicked at src/search.rs:99:398:
+called `Result::unwrap()` on an `Err` value: Os { code: 2, kind: NotFound, message: "No such file or directory" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

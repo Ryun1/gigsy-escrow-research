@@ -1,0 +1,9 @@
+best-13135.src: award 13135  223 bytes (1767 bits, 1 spare)  36684 mem  16729668 cpu  352.7 steps
+best-13135.src: 144 cases, 0 differences
+best-13135.src: 11040 datum-as-winner cases, 0 allowed, 0 differences
+best-13135.src: 567 fake winners, 0 differences
+best-13135.src: 147200 redeemer cases, 144 allowed, 0 differences
+best-13135.src: grid of 97740 transactions, 705 allowed, 0 differences
+best-13135.src: 4000 ledger-shaped transactions, 370 allowed, 2099 other contracts' inputs, 0 differences
+best-13135.src: 20000 transactions, 1936 allowed, 5138 multi-lock, 0 differences
+Mon 28 Dec 2026 18:24:29 UTC

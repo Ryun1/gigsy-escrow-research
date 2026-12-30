@@ -1,0 +1,20 @@
+(let (O (\ k x (case [#unConstrData x] (\ _ f (case f k))))
+      L (\ test raw (case [#unListData raw] [(\ q [q q]) (\ s h t (case [test h] (case t [s s]) #headList))])))
+[O [O (\ inputs t1 r1
+ (case r1 (\ red r2
+ (case r2 [O (\ own r3 _
+ (case r3 [O [O (\ creator dl _ _
+ (case [#dropList 6 t1] (\ range t2
+ (case [#unMapData (case t2 [L [#equalsData creator]])] (\ _ rest
+ (case [#unConstrData red] (\ tag rf
+ (case (case rf
+   [O (\ cred _ extra
+     (case [#equalsData creator
+        [L [O (\ ref r (case [#equalsData ref own] false (case r [O (\ _ vt _
+             [(\ _ rest) (case [#tailList t1] [L [#equalsData [#constrData tag [#mkCons [#headList rf] [#mkCons [#headList vt]
+               [#unListData (data 82d87980d87a80)]]]]]])])])))]
+           inputs
+           (case [#unConstrData cred] #dropList)]]
+       extra))]
+   [O [O [O (\ start _ _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList dl]]] tag))]] range])
+  error unit))))))))]]))]))))]])

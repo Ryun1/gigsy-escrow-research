@@ -1,0 +1,2 @@
+var ins l(L(I1) L(I2) L(I3) I4 M L(I5) M(I6 I6) L(I7) L(B22 B7) M(I9 I9) M(I10 I1) B1f M L C1 C1) | l(C1 C1 L M B1f M(I10 I1) M(I9 I9) L(B22 B7) L(I7) M(I6 I6) L(I5) M I4 L(I3) L(I2) L(I1))
+goal l(L(I7) L(B22 B7) M(I9 I9) M(I10 I1) B1f M L C1 C1) | l(L(B22 B7) L(I7) M(I6 I6) L(I5) M I4 L(I3) L(I2) L(I1))

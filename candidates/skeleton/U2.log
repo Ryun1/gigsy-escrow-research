@@ -1,0 +1,8 @@
+depth 1: 24 new, best +0.0 ('abstract [find_5 (\\x_22 x_22)]',) 1s
+depth 2: 163 new, best +0.0 ('abstract [find_5 (\\x_22 x_22)]', 'inline g_97') 15s
+depth 3: 367 new, best +0.0 ('abstract [find_5 (\\x_22 x_22)]', 'float-arg', 'swap-eq') 32s
+depth 4: 489 new, best +0.0 ('abstract [find_5 (\\x_22 x_22)]', 'float-arg', 'swap-eq', 'swap-eq') 44s
++0.0 bits 1765 rt 3577 award 13390 :: 
++0.0 bits 1765 rt 3577 award 13390 :: abstract [find_5 (\x_22 x_22)]
++0.0 bits 1765 rt 3577 award 13390 :: swap-params find_5
++0.0 bits 1765 rt 3577 award 13390 :: float-arg

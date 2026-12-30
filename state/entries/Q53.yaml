@@ -1,0 +1,61 @@
+id: Q53
+track: research
+title: 'R2 Y1 routing: every check assigned to a place that already fails'
+status: refuted
+created: '2026-12-28T22:43:13+00:00'
+updated: '2026-12-29T00:09:25+00:00'
+hypothesis: Choosing which leftover value lands in which sink, as an assignment problem, beats choosing
+  by hand
+prediction: an EXACT program under 11,140, or a measured reason it can't
+confidence: 0.35
+impact: 0.02
+cost: 6.0
+mechanisms:
+- obligation-routing
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q53-y1.md
+  at: '2026-12-29T00:09:25+00:00'
+  session: cli
+  summary: 'Below-11,140 was met only through its by-product: its chooseList finding led to c11 (11,038,
+    built in y0/mix). The router itself finds nothing cheaper: over all orders of waiting arguments in
+    its model the best of each family is a program we already had (c10, s1, e1). Best own exact file c12-0,
+    11,082 (fast check only; full and judge not run). Hostile values were hand-picked, so this is not
+    a proof.'
+  closure_kind: slope
+  reopen_condition: Measured with the search loop and opener unchanged, endings up to 45 bits and at most
+    two explicit waiting arguments; reopen if either helper changes or a new sink for a check is found
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - obligation-routing
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:45:02+00:00'
+  kind: queued->in-progress
+  who: y1
+  detail: 'y1: routing as an assignment problem'
+  snapshot: {}
+- at: '2026-12-29T00:09:25+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

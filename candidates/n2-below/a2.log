@@ -1,0 +1,18 @@
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+label mismatch no---bad-datum want true
+total weight 16.60
+[68ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+WROTE found/ZERO-13133--1767.src
+WROTE found/UNSAFE-12694-no-A-self-1703.src
+[16s] archive after seeds 142
+[42s] chains 10 props 126935 evals 9619 fulls 434 panel 217 archive 149 (115 in budget) best 1.043 fewest classes 1 (pr 11595)
+[68s] chains 21 props 238135 evals 16138 fulls 490 panel 217 archive 153 (119 in budget) best 1.043 fewest classes 1 (pr 12696)
+[94s] chains 31 props 342873 evals 23068 fulls 525 panel 217 archive 155 (121 in budget) best 1.043 fewest classes 1 (pr 11941)
+[120s] chains 45 props 480738 evals 31640 fulls 570 panel 218 archive 164 (130 in budget) best 1.043 fewest classes 1 (pr 2045)
+[146s] chains 57 props 612877 evals 39417 fulls 644 panel 221 archive 174 (142 in budget) best 1.043 fewest classes 1 (pr 12702)

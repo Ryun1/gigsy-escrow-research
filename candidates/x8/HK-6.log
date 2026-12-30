@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 189.637792ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 189.905167ms
+41 regions
+#6 area 1 region 45 bits, searched to 54 COMPLETE 52.7s tests 1442428 tabs 1391 sols 2 back 2 sharp 16 | (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))])) | keep [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]
+0 exact alternatives kept
+1 regions tried, 1 complete, 71.322829875s

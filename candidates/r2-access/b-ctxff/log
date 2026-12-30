@@ -1,0 +1,4 @@
+start ctxff.src: 1694 bits rt 3505.4 smooth 12822.4 award 12921.4
+round 1: 19s tested 667 pool 33 best smooth 12822.4 award 12921.4
+     77s smooth 12800.4 award 12921.4 bits 1690 rt 3505.4 ctxff local local
+round 2: 200s tested 7760 pool 418 best smooth 12800.4 award 12921.4

@@ -1,0 +1,58 @@
+id: Q54
+track: research
+title: R2 Y2 crossover between independent designs, then annealing
+status: refuted
+created: '2026-12-28T22:43:14+00:00'
+updated: '2026-12-29T01:29:00+00:00'
+hypothesis: Subterms from separately designed exact programs combine into something no single line reaches
+prediction: an EXACT program under 11,140, or a measured reason it can't
+confidence: 0.45
+impact: 0.02
+cost: 6.0
+mechanisms:
+- recombination
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q54-y2.md
+  at: '2026-12-29T01:29:00+00:00'
+  session: cli
+  summary: 'Optimiser and crossover: 42.5M and 35.9M beam tries and about 1.5M single splices from c10,
+    c11 and e1 found nothing cheaper than 11,038. Best new exact file fields-then-tag-11038 only ties
+    (own cases and fast check 0 wrong; full and judge not run).'
+  closure_kind: slope
+  reopen_condition: Measured around c10, c11 and e1 with edits up to three deep and splices up to three;
+    the beams prune, so reopen for a new structure as a seed or a donor
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - recombination
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-28T22:45:02+00:00'
+  kind: queued->in-progress
+  who: y2
+  detail: crossover between independent designs, then annealing
+  snapshot: {}
+- at: '2026-12-29T01:29:00+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

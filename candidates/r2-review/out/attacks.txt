@@ -1,0 +1,94 @@
+control: a plain award
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+1 recycle: award into the same contract with a past deadline, then refund, all before the real deadline
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+1b recycle through an always-true script
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+1c recycle through a native script signed by the poster
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+1d pay the poster's own stake key used as a payment key (same wallet)
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+1e pay Script(poster key hash): how both Round 1 breaks were done
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+2 pay the builder's key with the poster's stake key
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+3 pay an always-true V2 script with no datum
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+3b payout with a 6,000 byte reference script
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+4 position -1 with the lock first
+     compact ALLOWED | readable ALLOWED | round1 refused | fixed ALLOWED
+5 late, position 999, builder paid 2 ADA of 100
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+5b early, position 999, builder paid in full
+     compact refused | readable refused | round1 refused | fixed refused
+7 award beside V3 spend
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V3 spend
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V2 spend
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V2 spend
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V1 spend (hashed datum)
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V1 spend (hashed datum)
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V3 mint
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V3 mint
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V2 mint
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V2 mint
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V1 mint
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V1 mint
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V3 zero withdrawal
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V3 zero withdrawal
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V2 zero withdrawal
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V2 zero withdrawal
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V3 certificate
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V3 certificate
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V3 proposal guardrail
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V3 proposal guardrail
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+7 award beside V3 vote
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+7   control, late refund beside V3 vote
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed refused
+6 one payout, two bounties: a different contract later reads the payout as a reference input
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+7 award beside a native-script mint
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+8 the builder is also a required signer (sorts first)
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+8b late refund with another required signer that sorts first
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+9 hashed datum, award
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+9b no datum, late refund
+     compact refused | readable refused | round1 refused | fixed refused
+10 lock at the smallest ADA the chain allows, award in full
+     compact ALLOWED (locked 1073190) | readable ALLOWED (locked 1073190) | round1 ALLOWED (locked 1073190) | fixed ALLOWED (locked 1073190)
+10b same, but the winner output needs an inline datum of 100 bytes
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+10c lock with 60 different tokens
+     compact ALLOWED | readable ALLOWED | round1 ALLOWED | fixed ALLOWED
+11 lock at output 10, coin at output 2 of one transaction
+     compact ALLOWED (lock at 10) | readable ALLOWED (lock at 10) | round1 ALLOWED (lock at 10) | fixed ALLOWED (lock at 10)
+12 wallet change placed before the payout
+     compact refused | readable refused | round1 ALLOWED | fixed refused
+14 two late refunds in one transaction, judged by the challenge bot
+     compact ALLOWED (bot: One transaction emptied more than one lock.) | readable ALLOWED (bot: One transaction emptied more than one lock.) | round1 refused | fixed refused
+13 two bounties, two payouts
+     compact refused | readable refused | round1 refused | fixed refused

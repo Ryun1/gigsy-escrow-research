@@ -1,0 +1,60 @@
+id: Q83
+track: research
+title: R2 W6 multi-field constr as the control word
+status: refuted
+created: '2026-12-29T00:54:00+00:00'
+updated: '2026-12-29T01:34:18+00:00'
+hypothesis: A test that returns a constr with several fields picks the loop's next move and hands over
+  its arguments at once; no search so far covered constr with two or more fields
+prediction: two of the three searches or their glue fused, under 11,200
+confidence: 0.08
+impact: 0.02
+cost: 2.0
+mechanisms:
+- constr-control
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q83-w6.md
+  at: '2026-12-29T01:34:18+00:00'
+  session: w6
+  summary: Best exact 11,849 against 11,038. case on a boolean takes at most two branches, so a switch
+    can't sit beside a bare equality test; a switch saves 5 bits and costs 70 or more to set up.
+  closure_kind: slope
+  reopen_condition: 'Band: three searches in all. A protocol whose tests don''t return booleans, or about
+    ten searches in a row.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - constr-control
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:59:49+00:00'
+  kind: queued->in-progress
+  who: w6
+  detail: multi-field constr as the loop's control word
+  snapshot: {}
+- at: '2026-12-29T01:34:18+00:00'
+  kind: in-progress->refuted
+  who: w6
+  detail: ''
+  snapshot: {}

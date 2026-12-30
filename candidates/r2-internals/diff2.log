@@ -1,0 +1,4 @@
+DIFF key33 judge (False, 1900, 1136578) lab (True, 2002, 1444698) Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 5}, "010101010101010101010101010101010101010101010101010101010101010101": {"": 5}}))), caused by scalus.uplc.eval.BuiltinException: Currency symbol exceeds max length of 32 bytes
+DIFF huge judge (False, 1856, 752790) lab (True, 1958, 1051466) Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 170141183460469231731687303715884105728}}))), caused by scalus.uplc.eval.BuiltinException: Quantity 170141183460469231731687303715884105728 out of 128-bit signed integer range
+38 probes, 2 differences
+python3 $D/diff2.py  0.66s user 0.22s system 43% cpu 2.029 total

@@ -1,0 +1,8 @@
+depth 1: 25 new, best +0.0 ('abstract [find_4 (\\x_23 x_23)]',) 1s
+depth 2: 175 new, best +0.0 ('abstract [find_4 (\\x_23 x_23)]', 'inline g_113') 16s
+depth 3: 425 new, best -20.8 ('inline c_5', 'inline i_278', 'abstract [f0_1 [f1_3 purpose_10]]') 33s
+depth 4: 598 new, best -20.8 ('inline c_5', 'inline i_278', 'abstract [f0_1 [f1_3 purpose_10]]', 'abstract [find_4 (\\x_23 x_23)]') 45s
+-20.8 bits 1768 rt 3459 award 13315 :: inline c_5 | inline i_278 | abstract [f0_1 [f1_3 purpose_10]]
+-20.8 bits 1768 rt 3459 award 13315 :: inline c_5 | inline i_278 | abstract [f0_1 [f1_3 purpose_10]] | abstract [find_4 (\x_23 x_23)]
+-20.8 bits 1768 rt 3459 award 13315 :: inline c_5 | inline i_278 | abstract [f0_1 [f1_3 purpose_10]] | swap-params find_4
+-20.8 bits 1768 rt 3459 award 13315 :: inline c_5 | inline i_278 | abstract [f0_1 [f1_3 purpose_10]] | float-arg

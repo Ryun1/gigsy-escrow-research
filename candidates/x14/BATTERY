@@ -1,0 +1,160 @@
+19:30:28 j.t1 starts at 86%
+19:32:38 j.t1 done, 130 s, 87%
+19:33:11 j.t2 starts at 87%
+19:33:15 j.t2 done, 4 s, 88%
+19:33:52 j.t2 starts at 88%
+19:33:55 j.t2 done, 3 s, 88%
+19:34:33 j.t1 starts at 88%
+19:37:45 j.t1 done, 192 s, 90%
+19:38:10 j.t1 starts at 91%
+19:39:43 j.t1 done, 93 s, 92%
+19:40:03 j.t1 starts at 92%
+19:42:17 j.t1 done, 134 s, 93%
+19:42:17 j.t3 starts at 93%
+19:42:42 j.t3 done, 26 s, 93%
+19:43:52 j.c1 starts at 94%
+19:46:40 j.c1 done, 169 s, 95%
+19:49:08 j.o1 starts at 96%
+19:58:12 j.o1 done, 544 s, 98%
+19:58:12 j.s1c starts at 98%
+19:58:27 j.s1c done, 15 s, 98%
+19:58:27 j.s1m starts at 98%
+19:59:02 j.s1m done, 35 s, 99%
+19:59:31 j.o2 starts at 100%
+20:00:47 j.o2 done, 77 s, 100%
+20:00:47 j.b1 starts at 100%
+20:00:55 j.b1 done, 8 s, 100%
+20:01:02 j.b2 starts at 100%
+20:05:04 j.b2 done, 242 s, 100%
+20:05:21 j.h1 starts at 100%
+20:08:18 j.h1 done, 177 s, 100%
+20:08:18 j.h2 starts at 100%
+20:11:28 j.h2 done, 190 s, 100%
+20:11:30 j.p1 starts at 100%
+20:12:04 j.p1 done, 34 s, 100%
+20:12:04 j.n1 starts at 100%
+20:14:05 j.n1 done, 120 s, 100%
+20:14:05 j.x1 starts at 100%
+20:14:48 j.x1 done, 43 s, 100%
+20:14:48 j.w1 starts at 100%
+20:15:00 j.w1 done, 13 s, 100%
+20:15:00 so-w.log starts at 100%
+20:15:01 so-w.log done, 1 s, 100%
+20:15:01 os-w.log starts at 100%
+20:15:02 os-w.log done, 1 s, 100%
+20:15:02 so-k.log starts at 100%
+20:15:14 so-k.log done, 12 s, 100%
+20:15:14 j.x3-aa starts at 100%
+20:15:31 j.x3-aa done, 17 s, 100%
+20:15:31 j.x3-ab starts at 100%
+20:15:47 j.x3-ab done, 15 s, 100%
+20:15:47 j.n2 starts at 100%
+20:16:35 j.n2 done, 48 s, 100%
+20:16:37 j.y1 starts at 100%
+20:18:19 j.y1 done, 102 s, 100%
+20:18:30 j.s2-aa starts at 100%
+20:20:05 j.s2-aa done, 95 s, 100%
+20:20:05 j.s2-ab starts at 100%
+20:20:16 j.s2-ab done, 11 s, 100%
+20:20:16 j.s2 starts at 100%
+20:22:02 j.s2 done, 105 s, 100%
+20:22:10 j.s2 starts at 100%
+20:22:52 j.s2 done, 42 s, 100%
+20:23:52 j.s1b starts at 100%
+20:23:56 j.s1b done, 4 s, 100%
+20:24:06 j.s1c starts at 100%
+20:24:42 j.s1c done, 36 s, 100%
+20:24:42 j.s3x starts at 100%
+20:25:55 j.s3x done, 73 s, 100%
+20:25:59 j.new starts at 100%
+20:29:41 j.new done, 222 s, 100%
+20:29:41 j.new3 starts at 100%
+20:29:54 j.new3 done, 14 s, 100%
+20:29:54 j.s3x starts at 100%
+20:31:33 j.s3x done, 99 s, 100%
+20:31:33 j.c10 starts at 100%
+20:34:45 j.c10 done, 191 s, 100%
+20:34:45 j.r1 starts at 100%
+20:35:26 j.r1 done, 40 s, 100%
+20:35:26 j.r3 starts at 100%
+20:35:28 j.r3 done, 2 s, 100%
+20:37:50 cA.0 starts at 100%
+20:37:52 cA.0 done, 1 s, 100%
+20:37:52 cA.1 starts at 100%
+20:37:53 cA.1 done, 1 s, 100%
+20:37:54 cA.2 starts at 100%
+20:37:55 cA.2 done, 2 s, 100%
+20:37:55 cA.3 starts at 100%
+20:37:58 cA.3 done, 2 s, 100%
+20:37:58 cA.4 starts at 100%
+20:38:12 cA.4 done, 14 s, 100%
+20:38:13 cA.5 starts at 100%
+20:43:34 cA.5 done, 321 s, 96%
+20:45:36 cK.0 starts at 95%
+20:45:38 cK.0 done, 2 s, 95%
+20:45:39 cK.1 starts at 95%
+20:45:41 cK.1 done, 3 s, 95%
+20:45:42 cK.2 starts at 95%
+20:46:19 cK.2 done, 37 s, 94%
+20:47:02 j.e starts at 94%
+20:48:04 j.e done, 62 s, 93%
+20:48:04 j.wide starts at 93%
+20:54:47 j.wide done, 403 s, 89%
+20:54:55 j.outs starts at 89%
+20:59:37 j.outs done, 282 s, 86%
+20:59:39 j.c10b starts at 86%
+21:02:55 j.c10b done, 196 s, 84%
+21:02:55 rs-open-unit.w.log starts at 84%
+21:03:09 rs-open-unit.w.log done, 14 s, 83%
+21:03:09 rs-open-unit.k.log starts at 83%
+21:03:22 rs-open-unit.k.log done, 13 s, 83%
+21:03:22 rs-p-empty-unit.w.log starts at 83%
+21:03:32 rs-p-empty-unit.w.log done, 10 s, 83%
+21:03:33 rs-p-empty-unit.k.log starts at 83%
+21:03:43 rs-p-empty-unit.k.log done, 11 s, 83%
+21:03:44 rs-side-double.w.log starts at 83%
+21:03:52 rs-side-double.w.log done, 8 s, 83%
+21:03:52 rs-side-double.k.log starts at 83%
+21:04:07 rs-side-double.k.log done, 15 s, 83%
+21:04:07 rs-side-sec.w.log starts at 83%
+21:04:15 rs-side-sec.w.log done, 8 s, 83%
+21:04:15 rs-side-sec.k.log starts at 83%
+21:04:27 rs-side-sec.k.log done, 12 s, 83%
+21:04:27 j.miss starts at 83%
+21:07:51 j.miss done, 203 s, 80%
+21:07:53 j.pairs starts at 80%
+21:09:06 j.pairs done, 73 s, 80%
+21:09:07 rt-open-unit.w.log starts at 80%
+21:09:37 rt-open-unit.w.log done, 30 s, 79%
+21:09:37 rt-open-unit.k.log starts at 79%
+21:12:39 rt-open-unit.k.log done, 182 s, 77%
+21:12:39 rt-open-unit.2.log starts at 77%
+21:14:42 rt-open-unit.2.log done, 123 s, 76%
+21:14:42 rt-p-empty-unit.w.log starts at 76%
+21:15:18 rt-p-empty-unit.w.log done, 37 s, 76%
+21:15:18 rt-p-empty-unit.k.log starts at 76%
+21:18:24 rt-p-empty-unit.k.log done, 186 s, 74%
+21:18:25 rt-p-empty-unit.2.log starts at 74%
+21:20:10 rt-p-empty-unit.2.log done, 105 s, 73%
+21:20:10 rt-side-double.w.log starts at 73%
+21:20:32 rt-side-double.w.log done, 22 s, 72%
+21:20:32 rt-side-double.k.log starts at 72%
+21:23:33 rt-side-double.k.log done, 181 s, 70%
+21:23:33 rt-side-double.2.log starts at 70%
+21:26:04 rt-side-double.2.log done, 151 s, 68%
+21:26:04 rt-side-sec.w.log starts at 68%
+21:26:28 rt-side-sec.w.log done, 24 s, 68%
+21:26:29 rt-side-sec.k.log starts at 68%
+21:29:31 rt-side-sec.k.log done, 182 s, 66%
+21:29:31 rt-side-sec.2.log starts at 66%
+21:31:17 rt-side-sec.2.log done, 106 s, 65%
+21:31:17 rt-e.w.log starts at 65%
+21:32:05 rt-e.w.log done, 48 s, 65%
+21:32:05 rt-e.k.log starts at 65%
+21:35:06 rt-e.k.log done, 181 s, 62%
+21:35:06 rt-e.2.log starts at 62%
+21:37:37 rt-e.2.log done, 151 s, 61%
+21:37:38 j.p2 starts at 61%
+21:39:00 j.p2 done, 82 s, 60%
+21:40:03 rs-e.w.log starts at 59%
+21:40:06 rs-e.w.log done, 3 s, 59%

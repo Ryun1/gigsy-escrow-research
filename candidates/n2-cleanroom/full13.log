@@ -1,0 +1,22 @@
+candidates/n2-cleanroom/b13.sq.src: award 13223 (+367 vs record) 228B 1801 bits (+82) steps 354 exec 3191 | EXACT | quick 0 diffs of 3463 [5s]
+   b13.sq.src: grid of 97740 transactions, 705 allowed, 0 differences
+   b13.sq.src: 147200 redeemer cases, 144 allowed, 0 differences
+   b13.sq.src: 567 fake winners, 0 differences
+   DIFF #365 seed 3: real False, candidate True, 1 runs
+  red [(1, [])]
+DIFF #4399 seed 3: real False, candidate True, 1 runs
+  red [(1, [])]
+b13.sq.src: 5000 transactions, 503 allowed, 1294 multi-lock, 2 differences
+   (1, []))]))])]
+DIFF #1792 seed 4: real False, candidate True, 1 runs
+  red [(0, [('C', (0, [('C', (1, [('B', b'\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\')])), ('C', (0, [('C', (0, [('C', (0, [('B', b'3333333333333333333333333333')]))]))]))]))])]
+DIFF #1968 seed 4: real False, candidate True, 1 runs
+  red [[]]
+b13.sq.src: 5000 transactions, 456 allowed, 1308 multi-lock, 4 differences
+   DIFF #513 seed 5: real False, candidate True, 1 runs, 1 redeemers
+DIFF #1740 seed 5: real False, candidate True, 1 runs, 1 redeemers
+DIFF #4502 seed 5: real False, candidate True, 1 runs, 0 redeemers
+b13.sq.src: 8000 ledger-shaped transactions, 774 allowed, 4113 other contracts' inputs, 3 differences
+   b13.sq.src: 15000 token transactions, 4500 allowed, 0 differences
+   b13.sq.src: 11040 datum-as-winner cases, 0 allowed, 0 differences
+.venv/bin/python candidates/n1-tools/check.py --full   111.22s user 1.23s system 53% cpu 3:30.30 total

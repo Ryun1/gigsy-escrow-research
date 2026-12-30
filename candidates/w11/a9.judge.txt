@@ -1,0 +1,1 @@
+candidates/w11/a9.hex: award 11194 refund 9763 188B mem 33144 cpu 13991810 | SAFE on 50789 [47.0s]

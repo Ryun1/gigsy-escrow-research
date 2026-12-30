@@ -1,0 +1,8 @@
+depth 1: 23 new, best +0.0 ('abstract [[find_4 (\\x_23 x_23)] ?0]',) 1s
+depth 2: 176 new, best +0.0 ('abstract [[find_4 (\\x_23 x_23)] ?0]', 'inline g_104') 13s
+depth 3: 440 new, best +0.0 ('abstract [[find_4 (\\x_23 x_23)] ?0]', 'float-arg', 'swap-eq') 31s
+depth 4: 518 new, best +0.0 ('abstract [[find_4 (\\x_23 x_23)] ?0]', 'float-arg', 'swap-eq', 'swap-eq') 43s
++0.0 bits 1766 rt 3494 award 13306 :: 
++0.0 bits 1766 rt 3494 award 13306 :: abstract [[find_4 (\x_23 x_23)] ?0]
++0.0 bits 1766 rt 3494 award 13306 :: swap-params find_4
++0.0 bits 1766 rt 3494 award 13306 :: float-arg

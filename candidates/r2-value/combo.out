@@ -1,0 +1,64 @@
+12856 217 bytes 1719 bits 352.3 steps lovelace=ada ff=0 return-h=0 marker=datum own-let=0
+12865 217 bytes 1719 bits 353.8 steps lovelace=ada ff=0 return-h=0 marker=f0 datum own-let=0
+12874 216 bytes 1711 bits 361.3 steps lovelace=ada ff=3 return-h=0 marker=datum own-let=0
+12884 216 bytes 1711 bits 362.8 steps lovelace=ada ff=3 return-h=0 marker=f0 datum own-let=0
+12889 217 bytes 1719 bits 355.3 steps lovelace=ada ff=0 return-h=0 marker=datum own-let=1
+12889 216 bytes 1710 bits 363.5 steps lovelace=lov ff=0 return-h=0 marker=datum own-let=0
+12898 217 bytes 1719 bits 356.8 steps lovelace=ada ff=0 return-h=0 marker=f0 datum own-let=1
+12899 216 bytes 1710 bits 365.0 steps lovelace=lov ff=0 return-h=0 marker=f0 datum own-let=0
+12907 216 bytes 1711 bits 364.3 steps lovelace=ada ff=3 return-h=0 marker=datum own-let=1
+12908 215 bytes 1702 bits 372.5 steps lovelace=lov ff=3 return-h=0 marker=datum own-let=0
+12917 216 bytes 1711 bits 365.8 steps lovelace=ada ff=3 return-h=0 marker=f0 datum own-let=1
+12917 215 bytes 1702 bits 374.0 steps lovelace=lov ff=3 return-h=0 marker=f0 datum own-let=0
+12931 216 bytes 1710 bits 367.7 steps lovelace=lov ff=0 return-h=0 marker=datum own-let=1
+12940 216 bytes 1710 bits 369.2 steps lovelace=lov ff=0 return-h=0 marker=f0 datum own-let=1
+12941 218 bytes 1727 bits 358.3 steps lovelace=ada ff=1 return-h=0 marker=datum own-let=0
+12949 215 bytes 1702 bits 376.7 steps lovelace=lov ff=3 return-h=0 marker=datum own-let=1
+12951 218 bytes 1727 bits 359.8 steps lovelace=ada ff=1 return-h=0 marker=f0 datum own-let=0
+12958 215 bytes 1702 bits 378.2 steps lovelace=lov ff=3 return-h=0 marker=f0 datum own-let=1
+12973 216 bytes 1710 bits 372.5 steps lovelace=lov ff=0 return-h=1 marker=datum own-let=0
+12975 218 bytes 1727 bits 361.3 steps lovelace=ada ff=1 return-h=0 marker=datum own-let=1
+12975 217 bytes 1718 bits 369.5 steps lovelace=lov ff=1 return-h=0 marker=datum own-let=0
+12982 216 bytes 1710 bits 374.0 steps lovelace=lov ff=0 return-h=1 marker=f0 datum own-let=0
+12983 218 bytes 1720 bits 361.3 steps lovelace=ada ff=0 return-h=1 marker=datum own-let=0
+12984 218 bytes 1727 bits 362.8 steps lovelace=ada ff=1 return-h=0 marker=f0 datum own-let=1
+12984 217 bytes 1718 bits 371.0 steps lovelace=lov ff=1 return-h=0 marker=f0 datum own-let=0
+12991 215 bytes 1702 bits 381.5 steps lovelace=lov ff=3 return-h=1 marker=datum own-let=0
+12993 218 bytes 1720 bits 362.8 steps lovelace=ada ff=0 return-h=1 marker=f0 datum own-let=0
+13000 215 bytes 1702 bits 383.0 steps lovelace=lov ff=3 return-h=1 marker=f0 datum own-let=0
+13002 217 bytes 1712 bits 370.3 steps lovelace=ada ff=3 return-h=1 marker=datum own-let=0
+13011 217 bytes 1712 bits 371.8 steps lovelace=ada ff=3 return-h=1 marker=f0 datum own-let=0
+13014 216 bytes 1710 bits 376.7 steps lovelace=lov ff=0 return-h=1 marker=datum own-let=1
+13016 217 bytes 1718 bits 373.7 steps lovelace=lov ff=1 return-h=0 marker=datum own-let=1
+13017 218 bytes 1720 bits 364.3 steps lovelace=ada ff=0 return-h=1 marker=datum own-let=1
+13023 216 bytes 1710 bits 378.2 steps lovelace=lov ff=0 return-h=1 marker=f0 datum own-let=1
+13025 217 bytes 1718 bits 375.2 steps lovelace=lov ff=1 return-h=0 marker=f0 datum own-let=1
+13026 218 bytes 1720 bits 365.8 steps lovelace=ada ff=0 return-h=1 marker=f0 datum own-let=1
+13029 220 bytes 1743 bits 358.3 steps lovelace=ada ff=2 return-h=0 marker=datum own-let=0
+13032 215 bytes 1702 bits 385.7 steps lovelace=lov ff=3 return-h=1 marker=datum own-let=1
+13035 217 bytes 1712 bits 373.3 steps lovelace=ada ff=3 return-h=1 marker=datum own-let=1
+13039 220 bytes 1743 bits 359.8 steps lovelace=ada ff=2 return-h=0 marker=f0 datum own-let=0
+13042 215 bytes 1702 bits 387.2 steps lovelace=lov ff=3 return-h=1 marker=f0 datum own-let=1
+13044 217 bytes 1712 bits 374.8 steps lovelace=ada ff=3 return-h=1 marker=f0 datum own-let=1
+13058 217 bytes 1718 bits 378.5 steps lovelace=lov ff=1 return-h=1 marker=datum own-let=0
+13063 220 bytes 1743 bits 361.3 steps lovelace=ada ff=2 return-h=0 marker=datum own-let=1
+13063 219 bytes 1734 bits 369.5 steps lovelace=lov ff=2 return-h=0 marker=datum own-let=0
+13067 217 bytes 1718 bits 380.0 steps lovelace=lov ff=1 return-h=1 marker=f0 datum own-let=0
+13069 219 bytes 1728 bits 367.3 steps lovelace=ada ff=1 return-h=1 marker=datum own-let=0
+13072 220 bytes 1743 bits 362.8 steps lovelace=ada ff=2 return-h=0 marker=f0 datum own-let=1
+13072 219 bytes 1734 bits 371.0 steps lovelace=lov ff=2 return-h=0 marker=f0 datum own-let=0
+13078 219 bytes 1728 bits 368.8 steps lovelace=ada ff=1 return-h=1 marker=f0 datum own-let=0
+13099 217 bytes 1718 bits 382.7 steps lovelace=lov ff=1 return-h=1 marker=datum own-let=1
+13102 219 bytes 1728 bits 370.3 steps lovelace=ada ff=1 return-h=1 marker=datum own-let=1
+13104 219 bytes 1734 bits 373.7 steps lovelace=lov ff=2 return-h=0 marker=datum own-let=1
+13109 217 bytes 1718 bits 384.2 steps lovelace=lov ff=1 return-h=1 marker=f0 datum own-let=1
+13111 219 bytes 1728 bits 371.8 steps lovelace=ada ff=1 return-h=1 marker=f0 datum own-let=1
+13113 219 bytes 1734 bits 375.2 steps lovelace=lov ff=2 return-h=0 marker=f0 datum own-let=1
+13146 219 bytes 1734 bits 378.5 steps lovelace=lov ff=2 return-h=1 marker=datum own-let=0
+13155 219 bytes 1734 bits 380.0 steps lovelace=lov ff=2 return-h=1 marker=f0 datum own-let=0
+13157 221 bytes 1744 bits 367.3 steps lovelace=ada ff=2 return-h=1 marker=datum own-let=0
+13166 221 bytes 1744 bits 368.8 steps lovelace=ada ff=2 return-h=1 marker=f0 datum own-let=0
+13187 219 bytes 1734 bits 382.7 steps lovelace=lov ff=2 return-h=1 marker=datum own-let=1
+13190 221 bytes 1744 bits 370.3 steps lovelace=ada ff=2 return-h=1 marker=datum own-let=1
+13197 219 bytes 1734 bits 384.2 steps lovelace=lov ff=2 return-h=1 marker=f0 datum own-let=1
+13199 221 bytes 1744 bits 371.8 steps lovelace=ada ff=2 return-h=1 marker=f0 datum own-let=1

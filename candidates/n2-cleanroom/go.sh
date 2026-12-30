@@ -1,0 +1,2 @@
+cd /Users/xxxx/auto-research/gigsy-escrow-research
+for f in "$@"; do .venv/bin/python candidates/n2-cleanroom/t.py candidates/n2-cleanroom/$f.src | cut -c1-250;.venv/bin/python candidates/n2-cleanroom/squash.py candidates/n2-cleanroom/$f.src 3 > candidates/n2-cleanroom/$f.log; tail -2 candidates/n2-cleanroom/$f.log| cut -c1-2500;  .venv/bin/python candidates/n1-tools/check.py candidates/n2-cleanroom/$f.sq.src | cut -c1-400; done; date -u

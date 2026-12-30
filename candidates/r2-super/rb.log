@@ -1,0 +1,12 @@
+491707 groups, 68619 allowed, labelled in 5.9s
+seed 1736 bits rt Some(3355.243271116667) differences 0
+seed 1742 bits rt Some(3355.243271116667) differences 0
+seed 1750 bits rt Some(3277.9297377833336) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1750 bits rt Some(3414.065410083333) differences 0
+5 safe seeds
+NEW found/13002-1750-rb.src smooth 12902.9 bits 1750 rt 3277.9 award 13001.93
+37s props 1163000 evals 335161 acc 9343 sr 273000 fulls 8 filt 19304 killers 261 elites 7 best smooth 12902.9 award 13001.9
+67s props 2100000 evals 642568 acc 16460 sr 497000 fulls 16 filt 35904 killers 261 elites 8 best smooth 12902.9 award 13001.9
+97s props 3117000 evals 961376 acc 24335 sr 730000 fulls 28 filt 53407 killers 261 elites 8 best smooth 12902.9 award 13001.9
+127s props 3973000 evals 1126304 acc 33079 sr 911000 fulls 33 filt 64835 killers 261 elites 8 best smooth 12902.9 award 13001.9

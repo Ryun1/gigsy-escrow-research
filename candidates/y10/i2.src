@@ -1,0 +1,23 @@
+; CONSTRAINED. The lock has its own loop, which yields the value; S l x only finds a whole item.
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d [#headList (case [#unConstrData d] (\ _ #tailList))])
+ S (\ l x [(\ s (case [#unListData [#headList l]] [s s]))
+      (\ s h t (case [#equalsData x h] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case i (\ inf _
+ (case [#unConstrData tx] (\ _ x
+ (let (D [P [C inf]])
+ (case [#dropList 7 x] (\ val u
+ (case [#unConstrData red] (\ tag f
+ (case [#unConstrData [P [P (case f (\ w e
+   (case e error
+   (case [#tailList [#unMapData (case u (\ _ #headList))]] error
+   [S (case x (\ _ #tailList))
+        [#constrData tag [#mkCons w [#mkCons [(\ s (case [#unListData [#headList x]] [s s])) (\ s i n (case [#equalsData [P inf] [P i]] (case n [s s]) [C [C i]]))] [#unListData (data 82d87980d87a80)]]]]]))) val)]]] (\ g a
+ (case a (\ y _
+ (case [#equalsData y [S u [P D]]] 
+   (case (case tag g [#lessThanEqualsInteger [#unIData y] [#unIData [C D]]]) unit))
+ )))))))))))))))))))

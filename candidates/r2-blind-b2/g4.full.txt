@@ -1,0 +1,2 @@
+candidates/r2-blind-b2/g4.src: award 12417 216B 1707 bits (5 spare) steps 311 exec 2913 | EXACT | full 0 diffs of 440544 (42658 allowed) [245s]
+exit 0

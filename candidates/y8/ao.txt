@@ -1,0 +1,2 @@
+c3 prefix 476.00, bound at the start 458.00
+helpers AO : best 492.00 bits-equivalent, 135483 states, 0 endings within slack

@@ -1,0 +1,3 @@
+; exact: the purpose has to be spending (tag 1), the datum has to be a number
+(\ c (case [#unConstrData c] (\ t f (let (g [#tailList f]) (case [#unConstrData [#headList [#tailList g]]] (\ p i
+  (case p error (case [#equalsInteger [#unIData [#headList g]] [#unIData [#headList [#sndPair [#unConstrData [#headList [#tailList i]]]]]]] error unit))))))))

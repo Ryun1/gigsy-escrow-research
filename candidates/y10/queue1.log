@@ -1,0 +1,24 @@
+== judge candidates/y10/f4.src 23:19:42
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/y0/slot.py", line 4, in <module>
+    cmd = {"price": [py, "lab/r2/price.py", "round2", *f], "check": [py, "lab/r2/check.py", "round2", *f],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'judge candidates/y10/f4.src'
+== full candidates/y10/f4.src candidates/y10/b5.src 23:19:42
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/y0/slot.py", line 4, in <module>
+    cmd = {"price": [py, "lab/r2/price.py", "round2", *f], "check": [py, "lab/r2/check.py", "round2", *f],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'full candidates/y10/f4.src candidates/y10/b5.src'
+== judge candidates/y10/b5.src 23:19:43
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/y0/slot.py", line 4, in <module>
+    cmd = {"price": [py, "lab/r2/price.py", "round2", *f], "check": [py, "lab/r2/check.py", "round2", *f],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'judge candidates/y10/b5.src'
+== check candidates/y10/i1.src candidates/y10/n1.src candidates/y10/b2.src candidates/y10/f5.src 23:19:43
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/y0/slot.py", line 4, in <module>
+    cmd = {"price": [py, "lab/r2/price.py", "round2", *f], "check": [py, "lab/r2/check.py", "round2", *f],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'check candidates/y10/i1.src candidates/y10/n1.src candidates/y10/b2.src candidates/y10/f5.src'

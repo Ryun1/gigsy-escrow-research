@@ -1,0 +1,12 @@
+base price 11822.6 bits 1628 steps 299.8 wrong None in 2.215035125s
+b 14 states 6 sols 0 tests 17 tabs 1 trunc false out false ks [("[#equalsData v11]", 4)]
+b 22 states 6 sols 0 tests 75 tabs 2 trunc false out false ks [("[#equalsData v11]", 4)]
+b 30 states 6 sols 0 tests 430 tabs 3 trunc false out false ks [("[#equalsData v11]", 4)]
+b 38 states 6 sols 2 tests 3677 tabs 5 trunc false out false ks [("[#equalsData v11]", 4)]
+  -748.472867299999 37 Some(Err(15)) (case v16 (\ v255 #headList))
+  -386.8123999999989 61 Some(Err(15)) (case v16 [v2 [#equalsData v11]])
+b 46 states 6 sols 2 tests 31022 tabs 10 trunc false out false ks [("[#equalsData v11]", 4)]
+  -748.472867299999 37 Some(Err(15)) (case v16 (\ v255 #headList))
+  -386.8123999999989 61 Some(Err(15)) (case v16 [v2 [#equalsData v11]])
+JOB|headList.h.tr@s1|orig 120|to 69|none|0.0s|sharp 16
+END 10.2055ms

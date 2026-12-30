@@ -1,0 +1,78 @@
+id: Q75
+track: research
+title: R2 W2 deadline by the order of serialised bytes, with a sign repair
+status: refuted
+created: '2026-12-29T00:53:50+00:00'
+updated: '2026-12-29T13:50:22+00:00'
+hypothesis: Comparing serialised bounds saves 28 bits (X6 z5) and is wrong only for negative deadlines
+  and extra datum fields; a repair under 20 bits exists
+prediction: an exact refund at least 8 bits smaller than 11,038's
+confidence: 0.12
+impact: 0.02
+cost: 2.0
+mechanisms:
+- serialised-order
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q75-w2.md
+  at: '2026-12-29T13:50:22+00:00'
+  session: w2
+  summary: 'Comparing the deadline as serialised bytes saves 28 bits on the 11,124 shape, 8 on e1 and
+    1 on 11,038, but passes deadlines from -1 down. The only repair a controlled search found costs the
+    same 28 bits: today''s integer comparison.'
+  closure_kind: slope
+  reopen_condition: 'Band: comparisons built from about 45 builtins without loops. A repair for negative
+    deadlines that costs 5 bits or fewer on the 10,992 program.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - serialised-order
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:58:33+00:00'
+  kind: queued->in-progress
+  who: w2
+  detail: 'w2: deadline by serialised order, exact repair'
+  snapshot: {}
+- at: '2026-12-29T13:44:52+00:00'
+  kind: in-progress->queued
+  who: w2
+  detail: the machine was asleep from about 02:15 to 13:41 UTC, so the claim's hours passed; claiming
+    again until 15:30 UTC
+  snapshot: {}
+- at: '2026-12-29T13:44:52.731676+00:00'
+  kind: released
+  who: w2
+  detail: the machine was asleep from about 02:15 to 13:41 UTC, so the claim's hours passed; claiming
+    again until 15:30 UTC
+  snapshot: {}
+- at: '2026-12-29T13:44:53+00:00'
+  kind: queued->in-progress
+  who: w2
+  detail: 'w2: finish and write up after the machine''s pause, until 15:30 UTC'
+  snapshot: {}
+- at: '2026-12-29T13:50:22+00:00'
+  kind: in-progress->refuted
+  who: w2
+  detail: ''
+  snapshot: {}

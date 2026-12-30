@@ -1,0 +1,6 @@
+start q2.src: 1771 bits rt 3302.8 smooth 13043.3 award 13158.8
+round 1: 42s tested 859 pool 31 best smooth 13043.3 award 13158.8
+    128s smooth 12897.5 award 13013.0 bits 1747 rt 3289.0 q2 local mut
+round 2: 260s tested 16599 pool 495 best smooth 12897.5 award 13013.0
+    276s smooth 12876.6 award 12986.6 bits 1756 rt 3218.6 q2 local mut cse
+    281s smooth 12875.5 award 12969.0 bits 1743 rt 3289.0 q2 local mut local

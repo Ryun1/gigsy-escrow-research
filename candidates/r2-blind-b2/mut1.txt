@@ -1,0 +1,4 @@
+20000 tests 2004 allowed
+start (2236.602499248485, 12416.813745866666)
+  283s expanded 2236.6, tried 9918, equal programs 27, queue 27
+exit 0

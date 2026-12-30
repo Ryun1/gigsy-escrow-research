@@ -1,0 +1,446 @@
+/cheaper
+58bf0101003232300230022229001914800cc01c88a400a601460144445266af61200c00b9149c9baa00b914800c8a4006d93375e01526eaa4dd5001495d0a5200333014375e66e94014cd5d000199aba0330152574266028602a45266ebc008042943003001004cdd62610782d87980d87a8000901292ba11574464cdc49bad33012301230122222004004375a6ae8401e40060dd5c800cc03cdd78032d49804526eb00066460020024452600a00590019801801aae8422937540032290018021
+
+SPARK for Cardano + UPLC, Build 311. My local result is 193 bytes, 11,116 lovelace per award and 9,976 per refund.
+
+I compiled nine SPARK predicates and specialized them in a handwritten Plutus V3 adapter. The award path uses a fixed output suffix and returns tailList as the redeemer-map consumer. The final case checks that the tail is empty. The refund path reads the time and allows batched refunds. Both paths require the creator to sign. I rely on ledger-shaped contexts, including the script's own redeemer in the map.
+
+I tested this locally with Gigsy’s Round 2 judge at commit 7f5f850fad67. It passed 1,193 fixed and 50,000 entry-seeded cases. The board had no saved cases at 11:36 UTC on December 29, 2026. Direct comparison with the compiled reference found no differences in whole-transaction acceptance across 201,060 distinct context sequences. These overlapping tests share an evaluator. This is unaudited Preprod work.
+
+Thanks to [Ryun1](https://github.com/Ennyw/Gigsy/issues/47#issuecomment-8168100282) and [odinfree](https://github.com/Ennyw/Gigsy/issues/47#issuecomment-8166198525) for the shared search and whole-output ideas. Built with Codex. This entry follows Gigsy's MIT terms.
+
+<details>
+<summary>SPARK predicates, specialization, linker and UPLC</summary>
+
+I used SPARK for Cardano at `5c3977f6ae89c7ee3030c9f53afd12ced56df514`, GNAT 16.1.0, Python 3.9.6 and Aiken 1.1.24+bacbeb3. Save the Ada and Python sources in one directory, set SPC_ROOT to the compiler checkout and AIKEN to the encoder, put GNAT on PATH and run `python3 link.py`. The result is `build/sp311/plutus.json`. The encoder wrapper makes the CBOR list literal definite length.
+
+**authorize.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Authorize (body)
+--  Abstract: Require a spending purpose and a matching creator signature.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+
+---------------
+-- Authorize --
+---------------
+function Authorize
+  (Purpose : Big_Integer; Signed : Boolean) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Purpose = 1 and then Signed;
+end Authorize;
+```
+
+**is_award.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Is_Award (body)
+--  Abstract: Only an Award with the winner as its sole field can pay out.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+--------------
+-- Is_Award --
+--------------
+function Is_Award (Action, Winner : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Action = Cardano.Data.Make_Constructor
+     (0, Cardano.Data.Prepend (Winner, Cardano.Data.Empty_List));
+end Is_Award;
+```
+
+**is_creator.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Is_Creator (body)
+--  Abstract: A required signer must match the creator's complete payment
+--    key hash. The transaction search fails if no signer matches.
+
+with Cardano.Data; use type Cardano.Data.Value;
+
+----------------
+-- Is_Creator --
+----------------
+function Is_Creator
+  (Creator, Signer : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Creator = Signer;
+end Is_Creator;
+```
+
+**is_refund.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Is_Refund (body)
+--  Abstract: Only the exact nullary Refund action selects the refund rules.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+---------------
+-- Is_Refund --
+---------------
+function Is_Refund (Action : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Action = Cardano.Data.Make_Constructor (1, Cardano.Data.Empty_List);
+end Is_Refund;
+```
+
+**own_input.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Own_Input (body)
+--  Abstract: Select the deposit using its complete output reference,
+--    including both the transaction identifier and output index.
+
+with Cardano.Data; use type Cardano.Data.Value;
+
+---------------
+-- Own_Input --
+---------------
+function Own_Input
+  (Candidate, Spending_Reference : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Candidate = Spending_Reference;
+end Own_Input;
+```
+
+**qualifies.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Qualifies (body)
+--  Abstract: Match the complete payment with its exact address, full locked
+--    value, NoDatum and no reference script.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+---------------
+-- Qualifies --
+---------------
+function Qualifies
+  (Output, Winner, Locked_Value : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Output = Cardano.Data.Make_Constructor
+     (0, Cardano.Data.Prepend
+        (Winner, Cardano.Data.Prepend
+           (Locked_Value, Cardano.Data.Prepend
+              (Cardano.Data.Make_Constructor (0, Cardano.Data.Empty_List),
+               Cardano.Data.Prepend
+                 (Cardano.Data.Make_Constructor (1, Cardano.Data.Empty_List),
+                  Cardano.Data.Empty_List)))));
+end Qualifies;
+```
+
+**refundable.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Refundable (body)
+--  Abstract: A refund must start strictly after the datum deadline.
+--    The ledger adapter requires a finite bound before supplying First_Time.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+
+----------------
+-- Refundable --
+----------------
+function Refundable (Deadline, First_Time : Big_Integer) return Boolean
+  with SPARK_Mode
+is
+begin
+   return First_Time > Deadline;
+end Refundable;
+```
+
+**solo.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Solo (body)
+--  Abstract: An award requires exactly one transaction redeemer.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+
+----------
+-- Solo --
+----------
+function Solo (Redeemer_Count : Big_Integer) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Redeemer_Count = 1;
+end Solo;
+```
+
+**wallet.adb**
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Wallet (body)
+--  Abstract: Require a verification-key credential distinct from the poster.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+------------
+-- Wallet --
+------------
+function Wallet
+  (Kind : Big_Integer; Creator, Key : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Kind = 0 and then Creator /= Key;
+end Wallet;
+```
+
+**compile_policy.py**
+
+```python
+# SPDX-License-Identifier: Apache-2.0
+# File: compile_policy.py
+# Abstract: Type-check the SPARK escrow predicates and emit standalone UPLC
+#   programs for the Round 2 ledger adapter.
+
+import os
+from pathlib import Path
+import re
+import subprocess
+
+
+ROOT = Path(__file__).resolve().parent
+BUILD = ROOT / "build"
+NAMES = ("authorize", "is_creator", "own_input", "solo", "is_award",
+         "is_refund", "refundable", "wallet", "qualifies")
+
+
+def compile_policy():
+    compiler = Path(os.environ["SPC_ROOT"])
+    BUILD.mkdir(exist_ok=True)
+    result = {}
+    for name in NAMES:
+        src = ROOT / (name + ".adb")
+        subprocess.run(
+            ["gnatmake", "-q", "-f", "-u", "-c", "-gnatc", "-gnat2022",
+             "-gnata", "-gnato11", "-I" + str(compiler / "library"), src],
+            cwd=BUILD, check=True)
+        program = subprocess.check_output(
+            [compiler / "bin/spark_cardano_ada", src], cwd=BUILD,
+            text=True).strip()
+        match = re.fullmatch(r"\(program\s+1\.0\.0\s+(\(lam .+\))\)", program, re.S)
+        if not match:
+            raise ValueError("Unexpected compiler output for " + name)
+        (BUILD / (name + ".uplc")).write_text(program + "\n")
+        result[name] = match.group(1)
+    return result
+
+
+if __name__ == "__main__":
+    print("Compiled SPARK predicates:", ", ".join(compile_policy()))
+```
+
+**lower.py**
+
+```python
+# SPDX-License-Identifier: Apache-2.0
+# File: lower.py
+# Abstract: Normalize SPARK for Cardano's emitted Data constructors and
+#   specialize the nine checked predicates to native Plutus V3 case terms.
+
+import re
+
+class Policy:
+    def __init__(self, programs):
+        make = ("(lam tag (lam xs [(builtin constrData) tag "
+                "[(builtin unListData) xs]]))")
+        push = ("(lam x (lam xs [(builtin listData) [(force (builtin mkCons)) "
+                "x [(builtin unListData) xs]]]))")
+        empty = "[(builtin listData) [(builtin mkNilData) (con unit ())]]"
+        def normalize(term):
+            return term.replace(make, "C").replace(push,"cons").replace(empty,"nil")
+        p = {k: normalize(v) for k,v in programs.items()}
+        def match(name, pattern):
+            m = re.fullmatch(re.escape(pattern).replace("@", r"([a-zA-Z0-9]+)"),p[name])
+            if not m:
+                raise ValueError(f"Unexpected SPARK lowering of {name}: {p[name]}")
+            return m.groups()
+
+        # Each rule consumes the actual lowered operation or constructor.
+        # Fail closed on a different compiler form or a changed policy.
+        eq = "(lam v0 (lam v1 [(builtin @) v0 v1]))"
+        self.creator, = match("is_creator",eq)
+        self.own, = match("own_input",eq)
+        self.before, = match("refundable",eq)
+        self.spend, = match("authorize",
+            "(lam v0 (lam v1 (force [(force (builtin ifThenElse)) "
+            "[(builtin equalsInteger) v0 (con integer @)] "
+            "(delay v1) (delay (con bool False))])))")
+        self.count, = match("solo","(lam v0 [(builtin equalsInteger) v0 (con integer @)])")
+        self.award, = match("is_award",
+            "(lam v0 (lam v1 [(builtin equalsData) v0 [C (con integer @) [cons v1 nil]]]))")
+        self.refund, = match("is_refund",
+            "(lam v0 [(builtin equalsData) v0 [C (con integer @) nil]])")
+        self.kind,self.compare = match("wallet",
+            "(lam v0 (lam v1 (lam v2 (force [(force (builtin ifThenElse)) "
+            "[(builtin equalsInteger) v0 (con integer @)] (delay (force "
+            "[(force (builtin ifThenElse)) [(builtin @) v1 v2] (delay (con bool False)) "
+            "(delay (con bool True))])) (delay (con bool False))]))))")
+        self.payment,self.output,self.no_datum,self.no_script = match("qualifies",
+            "(lam v0 (lam v1 (lam v2 [(builtin @) v0 [C (con integer @) "
+            "[cons v1 [cons v2 [cons [C (con integer @) nil] [cons [C (con integer @) nil] nil]]]]]])))")
+        if (self.creator,self.own,self.payment,self.compare) != ("equalsData",)*4:
+            raise ValueError("Expected whole-Data equality")
+        if (self.spend,self.count,self.refund,self.award,self.kind,self.output,
+            self.no_datum,self.no_script) != ("1","1","1","0","0","0","0","1"):
+            raise ValueError("Constructor or cardinality mismatch")
+        self.too_early = {"lessThanInteger":"lessThanEqualsInteger"}[self.before]
+        self.suffix = f"(con data (List [Constr {self.no_datum} [], Constr {self.no_script} []]))"
+```
+
+**link.py**
+
+```python
+# SPDX-License-Identifier: Apache-2.0
+# File: link.py
+# Abstract: Link the compiled SPARK predicates with a specialized Plutus V3 adapter.
+#   The shared search builds on Ryun1 and odinfree in Gigsy issue 47.
+
+from compile_policy import compile_policy, BUILD
+from lower import Policy
+import hashlib
+import json
+import os
+from pathlib import Path
+import subprocess
+import tempfile
+
+def app(f, *args):
+    for x in args:
+        f = f"[{f} {x}]"
+    return f
+
+def lam(names, body):
+    for name in reversed(names.split()):
+        body = f"(lam {name} {body})"
+    return body
+
+def let(pairs, body):
+    for name, expr in reversed(pairs):
+        body = app(lam(name, body), expr)
+    return body
+
+def b(name, *args):
+    return app(f"(builtin {name})", *args)
+
+def force(x):
+    return f"(force {x})"
+
+def case(value, *arms):
+    return "(case " + value + " " + " ".join(arms) + ")"
+
+def encode(program):
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d)/"escrow.uplc"
+        f.write_text(program + "\n")
+        raw = subprocess.check_output([os.environ["AIKEN"], "uplc", "encode", "--hex", "-c", str(f)],text=True).strip()
+    # Canonical definite-length list for [NoDatum, None], after Aiken
+    # serializes that constant with an indefinite-length CBOR array.
+    old = "089fd87980d87a80ff00"
+    if old in raw:
+        if not raw.startswith("58") or raw.count(old) != 1:
+            raise ValueError("Unexpected encoding of the Data constant")
+        raw = "58%02x" % (int(raw[2:4],16)-1) + raw[4:].replace(old,"0782d87980d87a8000")
+    if "(con data" in program and raw.count("0782d87980d87a8000") != 1:
+        raise ValueError("Missing canonical output suffix")
+    return raw
+
+def link(p):
+    op = lambda *xs: app("open", *xs)
+    hd = force(b("headList"))
+    cons = force(b("mkCons"))
+    second = lam("_", hd)
+    reader = lam("k x", case(b("unConstrData", "x"), lam("_ fs", case("fs", "k"))))
+    # Ryun1's shared scan yields headList. Its pending arguments recover
+    # the redeemers, the matched input's resolved output and the wallet key.
+    step = lam("s h t", case(app("test", "h"), case("t", app("s", "s")), hd))
+    search = lam("test raw", case(b("unListData", "raw"), app(lam("p", app("p", "p")), step)))
+    row = op(lam("r res", case(b(p.own, "r", "own"), "(con bool False)", "(constr 1 res)")))
+    value = op(second, app("search", row, "ins"))
+    suffix = b("unListData", p.suffix)
+    pay = b("constrData", "tag", app(cons, "w", app(cons, value, suffix)))
+    payout = app("search", b(p.payment, pay), case("txr", second))
+    cred = case(b("unConstrData", "w"), second)
+    key = case(b("unConstrData", cred), lam("kt", case("kt", payout)))
+    # A matching full ledger output forces tag 0 and both metadata markers.
+    # The branch accepts exactly one field. Its result consumes the entire
+    # redeemer map by returning its tail, which must then be empty.
+    verified = case(b(p.compare, "poster", key), force(b("tailList")))
+    award = lam("w extra", case("extra", "(error)", verified))
+    # Only refunds need to project the finite start of the lower interval.
+    time = op(op(op(lam("t _ _ _", "t"))), "range")
+    early = b(p.too_early, b("unIData", time), b("unIData", app(hd, "dl")))
+    refund = case(early, lam("_", "tag"))
+    action = case(b("unConstrData", "red"), lam("tag fields", case("fields", award, refund)))
+    signed = case("g", app("search", b(p.creator, "poster")))
+    # Strict application checks the creator signature on both paths. Ledger
+    # script invocations always include their own entry in the redeemer map.
+    # Refunds can share a transaction and return the exact tag for checking.
+    consume = app(action, b("unMapData", signed))
+    finish = case(consume, "(error)", "(con unit ())")
+    body = case(app(force(b("dropList")), "(con integer 6)", "txr"), lam("range g", finish))
+    datum = op(op(lam("poster dl _ _", body)))
+    info = op(lam("own opt _", case("opt", datum)))
+    ctx = op(op(lam("ins txr cr", case("cr", lam("red more", case("more", info))))))
+    return "(program 1.1.0 " + let([("open", reader), ("search", search)], ctx) + ")"
+
+def emit(name,program):
+    out = BUILD / name
+    out.mkdir(exist_ok=True)
+    (out/"escrow.uplc").write_text(program+"\n")
+    code = encode(program)
+    (out/"candidate.hex").write_text(code+"\n")
+    bp = {"preamble":{"plutusVersion":"v3","title":"Gigsy Round 2 SPARK escrow","version":"1.0.0"},
+          "validators":[{"title":"escrow.escrow.else","compiledCode":code}]}
+    (out/"plutus.json").write_text(json.dumps(bp,indent=2)+"\n")
+    print(name,len(code)//2,hashlib.sha256(bytes.fromhex(code)).hexdigest())
+    return code
+if __name__ == "__main__":
+    emit("sp311", link(Policy(compile_policy())))
+```
+
+**escrow.uplc**
+
+```text
+(program 1.1.0 [(lam open [(lam search [open [open (lam ins (lam txr (lam cr (case cr (lam red (lam more (case more [open (lam own (lam opt (lam _ (case opt [open [open (lam poster (lam dl (lam _ (lam _ (case [[(force (builtin dropList)) (con integer 6)] txr] (lam range (lam g (case [(case [(builtin unConstrData) red] (lam tag (lam fields (case fields (lam w (lam extra (case extra (error) (case [[(builtin equalsData) poster] (case [(builtin unConstrData) (case [(builtin unConstrData) w] (lam _ (force (builtin headList))))] (lam kt (case kt [[search [(builtin equalsData) [[(builtin constrData) tag] [[(force (builtin mkCons)) w] [[(force (builtin mkCons)) [[open (lam _ (force (builtin headList)))] [[search [open (lam r (lam res (case [[(builtin equalsData) r] own] (con bool False) (constr 1 res))))]] ins]]] [(builtin unListData) (con data (List [Constr 0 [], Constr 1 []]))]]]]]] (case txr (lam _ (force (builtin headList))))])))] (force (builtin tailList)))))) (case [[(builtin lessThanEqualsInteger) [(builtin unIData) [[open [open [open (lam t (lam _ (lam _ (lam _ t))))]]] range]]] [(builtin unIData) [(force (builtin headList)) dl]]] (lam _ tag)))))) [(builtin unMapData) (case g [search [(builtin equalsData) poster]])]] (error) (con unit ())))))))))]]))))])))))))]]) (lam test (lam raw (case [(builtin unListData) raw] [(lam p [p p]) (lam s (lam h (lam t (case [test h] (case t [s s]) (force (builtin headList))))))])))]) (lam k (lam x (case [(builtin unConstrData) x] (lam _ (lam fs (case fs k))))))])
+```
+
+</details>
+

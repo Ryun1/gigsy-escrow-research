@@ -1,0 +1,25 @@
+; RELAXED: search takes a predicate; endings merged as in b3
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d (case [#unConstrData d] (\ _ f (case f (\ _ #headList)))))
+ S (\ q l [(\ s (case [#unListData l] [s s]))
+      (\ s h t (case [q h] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case i (\ inf _
+ (case (case [#unConstrData tx] #dropList) (\ ins t
+ (let (D [P [C inf]])
+ (case [#dropList 6 t] (\ val u
+ (case u (\ sigs v
+ (case [#unConstrData red] (\ tag f
+ (case [#unConstrData [P [P (case f (\ w e
+   (case e error
+   (case [#tailList [#unMapData [#headList v]]] error
+   [S [#equalsData
+        [#constrData tag [#mkCons w [#mkCons [C [C [S (\ i [#equalsData [P inf] [P i]]) ins]]] [#unListData (data 82d87980d87a80)]]]]]
+        (case t (\ _ #headList))]))) val)]]] (\ g x
+ (case x (\ y _
+ (case [#equalsData y [S [#equalsData [P D]] sigs]] 
+   (case (case tag g [#lessThanEqualsInteger [#unIData y] [#unIData [C D]]]) unit))
+ )))))))))))))))))))))

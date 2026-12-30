@@ -1,0 +1,56 @@
+id: Q38
+track: research
+title: Round 2 blind design a1
+status: refuted
+created: '2026-12-28T22:03:37+00:00'
+updated: '2026-12-28T22:43:29+00:00'
+hypothesis: A designer who sees only the Round 2 contract finds a structure others miss
+prediction: an EXACT program under 11,000 lovelace
+confidence: 0.5
+impact: 0.2
+cost: 2.0
+mechanisms:
+- clean-room
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q38-r2-blind-a1.md
+  at: '2026-12-28T22:43:29+00:00'
+  session: orch
+  summary: 'Prediction (under 11,000) missed: best exact 12,077. Useful: one loop taking a field number,
+    tag reuse.'
+  closure_kind: cell
+  reopen_condition: 'Band: one blind agent, about 35 minutes. Reopen with a new starting shape.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - clean-room
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+gea7b140
+history:
+- at: '2026-12-28T22:04:32+00:00'
+  kind: queued->in-progress
+  who: r2-blind-a1
+  detail: clean-room design
+  snapshot: {}
+- at: '2026-12-28T22:43:29+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

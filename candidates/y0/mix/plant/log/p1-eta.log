@@ -1,0 +1,15 @@
+427470 groups, 41846 allowed, labelled in 2.0ms
+8ms s0 jobs 0 depth 0 pri 0 tried 0 near 0 queue 0 killers 458
+EXACT found/11156-1526-p1-eta-26.src smooth 11056.4 (+0.0) raw 1526 award 11155.4 s0 d1
+EXACT found/11047-1506-p1-eta-36.src smooth 10925.6 (-130.8) raw 1506 award 11046.6 s0 d1
+EXACT found/11179-1526-p1-eta-40.src smooth 11035.6 (-20.8) raw 1526 award 11178.6 s0 d1
+46s s0* jobs 1 depth 0 pri 0 tried 37620 near 1868 queue 1875 killers 458
+EXACT found/11047-1506-p1-eta-1920.src smooth 10925.6 (-130.8) raw 1506 award 11046.6 s0* d1
+EXACT found/11179-1526-p1-eta-1923.src smooth 11035.6 (-20.8) raw 1526 award 11178.6 s0* d1
+66s s0* jobs 2 depth 0 pri 0 tried 75349 near 3723 queue 3737 killers 458
+76s s0* jobs 3 depth 0 pri 0 tried 112135 near 5571 queue 5587 killers 458
+88s s0** jobs 4 depth 0 pri 0 tried 149850 near 6653 queue 6672 killers 458
+109s s0** jobs 5 depth 0 pri 0 tried 186728 near 8494 queue 8516 killers 458
+EXACT found/11135-1526-p1-eta-8538.src smooth 11035.6 (+0.0) raw 1526 award 11134.6 s0** d1
+134s s0*** jobs 6 depth 0 pri 0 tried 224534 near 9563 queue 9589 killers 458
+end: jobs 9 tried 327681 near 11750 queue 11778

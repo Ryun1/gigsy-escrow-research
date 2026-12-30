@@ -1,0 +1,25 @@
+2880 valid 0 fail []
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'zero'} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'zero', 'fcu': 1} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'tag'} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'tag', 'fcu': 1} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 4, 'zero': 'zero'} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 4, 'zero': 'zero', 'fcu': 1} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 4, 'zero': 'tag'} diffs 0
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 4, 'zero': 'tag', 'fcu': 1} diffs 0
+smallest
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'zero'}
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'zero', 'fcu': 1}
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'tag'}
+13195.9 1759 3427.9 {'miss': 'unit', 'order': ('f0', 'f1', 'find'), 'low': 3, 'zero': 'tag', 'fcu': 1}
+18144 cases, real allows 198
+candidates/n2-packer/p6-best.src 0 differences
+start p6-best.src: 1759 bits rt 3427.9 smooth 13102.4 award 13195.9
+     13s smooth 13096.9 award 13195.9 bits 1758 rt 3427.9 p6-best local
+round 1: 13s tested 829 pool 24 best smooth 13096.9 award 13195.9
+     24s smooth 13091.4 award 13195.9 bits 1757 rt 3427.9 p6-best local local
+round 2: 72s tested 4894 pool 156 best smooth 13091.4 award 13195.9
+round 3: 123s tested 4833 pool 282 best smooth 13091.4 award 13195.9
+round 4: 169s tested 4932 pool 390 best smooth 13091.4 award 13195.9
+round 5: 212s tested 4573 pool 455 best smooth 13091.4 award 13195.9
+round 6: 240s tested 3160 pool 508 best smooth 13091.4 award 13195.9

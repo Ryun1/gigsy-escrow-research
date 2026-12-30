@@ -1,0 +1,5 @@
+base price 11090.6 bits 1472 steps 312.8 wrong None in 1.211437083s
+0 mutants, 0 exact, 0 cheaper; 18 sharp cases (6 allowed) in 1.212019625s
+the marked program without its marks is the base
+regions of [18, 43] bits, 61 in all; looking for 61 or less
+STOPPED at 1504 MB: not finished

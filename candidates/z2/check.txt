@@ -1,0 +1,13 @@
+candidates/z2/a6.src: award 11478 194B 1535 bits (1 spare) steps 327 exec 2942 | EXACT | quick 0 diffs of 20416 (2039 allowed) [11s]
+candidates/z2/a7.src: award 11554 197B 1552 bits (8 spare) steps 319 exec 2886 | EXACT | quick 0 diffs of 20416 (2039 allowed) [11s]
+candidates/z2/b4.src: award 11553 195B 1541 bits (3 spare) steps 331 exec 2973 | EXACT | quick 0 diffs of 20416 (2039 allowed) [11s]
+candidates/z2/b5.src: award 11633 194B 1535 bits (1 spare) steps 348 exec 3097 | EXACT | quick 0 diffs of 20416 (2039 allowed) [11s]
+candidates/z2/b3.src: award 11639 199B 1573 bits (3 spare) steps 319 exec 2883 | EXACT on everything the chain can produce | quick 4 diffs of 20416 (2039 allowed) [11s]
+   4 x refuses what the reference allows   [impossible 4]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0101..(32 bytes)/0 from <address: poster> 77 ADA
+      no outputs
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+finished

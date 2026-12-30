@@ -1,0 +1,24 @@
+terms 2030 up to 25 bits
+spares ['p'], range not waiting: 2030 terms, 6 orders, 2 exact
+spares ['n'], range not waiting: 2030 terms, 6 orders, 0 exact
+spares ['p'], range waiting: 2030 terms, 24 orders, 4 exact
+spares ['n'], range waiting: 2030 terms, 24 orders, 2 exact
+spares ['n', 'n'], range not waiting: 2030 terms, 12 orders, 0 exact
+spares ['n', 'p'], range not waiting: 2030 terms, 24 orders, 2 exact
+spares ['n', 'n'], range waiting: 2030 terms, 60 orders, 0 exact
+spares ['n', 'p'], range waiting: 2030 terms, 120 orders, 0 exact
+spares ['n', 'n', 'p'], range not waiting: 2030 terms, 60 orders, 0 exact
+spares ['n', 'n', 'n'], range not waiting: 2030 terms, 20 orders, 0 exact
+spares ['n', 'n', 'p'], range waiting: 2030 terms, 360 orders, 0 exact
+spares ['n', 'n', 'n', 'p'], range not waiting: 2030 terms, 120 orders, 0 exact
+   19 bits (force (force (builtin chooseList))) | order: extra rest PAIR | ending: case X error unit
+   19 bits (force (force (builtin chooseList))) | order: rest extra PAIR | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: range extra rest PAIR | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: range rest extra PAIR | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: NIL extra rest range | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: NIL extra rest PAIR | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: NIL rest extra range | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: NIL rest extra PAIR | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: PAIR extra rest range | ending: case X error unit
+   23 bits (lam v5 (force (force (builtin chooseList)))) | order: PAIR rest extra range | ending: case X error unit
+total 10

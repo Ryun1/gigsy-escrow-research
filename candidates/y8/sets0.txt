@@ -1,0 +1,17 @@
+c3 prefix 484.00, bound at the start 526.00
+helpers AF : best 484.00 bits-equivalent, 0 states, 0 endings within slack
+c3 prefix 492.00, bound at the start 465.00
+c3 prefix 492.00, bound at the start 523.00
+helpers AB : best 492.00 bits-equivalent, 0 states, 0 endings within slack
+c3 prefix 492.00, bound at the start 489.00
+helpers AL : best 492.00 bits-equivalent, 4 states, 0 endings within slack
+c3 prefix 492.00, bound at the start 482.00
+c3 prefix 485.00, bound at the start 457.00
+c3 prefix 492.00, bound at the start 462.00
+c3 prefix 492.00, bound at the start 458.00
+helpers AM : best 492.00 bits-equivalent, 385 states, 0 endings within slack
+helpers AS : best 492.00 bits-equivalent, 3423 states, 0 endings within slack
+helpers AO : best 492.00 bits-equivalent, 8169 states, 0 endings within slack
+helpers A2 : best 485.00 bits-equivalent, 12563 states, 0 endings within slack
+helpers A : best 492.00 bits-equivalent, 24080 states, 1 endings within slack
+  492.00  open ; open ; \ins ; \tx_1 ; \ctx_1 ; case  ; case  ; \red ; \ctx_2 ; case  ; open ; \own ; \sinfo_1 ; case  ; open ; open ; \poster ; \datum_1 ; \_ ; \_ ; \_ ; \range ; \tx_8 => [BODY range] | ins=ins outs=(case tx_1 (\ _ #headList)) own=own poster=poster d=[#headList datum_1] red=red g=tx_8

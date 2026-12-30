@@ -1,0 +1,23 @@
+415470 groups, 39312 allowed, labelled in 2.3ms
+seed 1487 bits rt Some(2851.1781288666666) differences 0
+seed 1484 bits rt Some(2859.8237919666667) differences 0
+seed 1480 bits rt Some(2941.9890769666667) differences 0
+seed 1487 bits rt Some(2912.572613866667) differences 0
+4 safe seeds
+NEW found/11132-1484-a2.src smooth 11021.8 bits 1484 rt 2859.8 award 11131.82
+42s props 61000 evals 23696 acc 650 sr 0 fulls 1 filt 1425 killers 333 elites 4 best smooth 11021.8 award 11123.2
+72s props 162000 evals 63029 acc 1793 sr 0 fulls 4 filt 3893 killers 338 elites 4 best smooth 11021.8 award 11123.2
+102s props 241000 evals 93179 acc 2577 sr 0 fulls 5 filt 5448 killers 338 elites 4 best smooth 11021.8 award 11123.2
+132s props 296000 evals 113788 acc 3182 sr 0 fulls 6 filt 6581 killers 338 elites 4 best smooth 11021.8 award 11123.2
+162s props 360000 evals 137922 acc 3864 sr 0 fulls 6 filt 8010 killers 340 elites 4 best smooth 11021.8 award 11123.2
+192s props 444000 evals 169158 acc 4804 sr 0 fulls 8 filt 9858 killers 340 elites 4 best smooth 11021.8 award 11123.2
+222s props 573000 evals 199510 acc 6637 sr 0 fulls 9 filt 11985 killers 340 elites 5 best smooth 11021.8 award 11123.2
+252s props 746000 evals 225271 acc 9260 sr 0 fulls 9 filt 13737 killers 340 elites 5 best smooth 11021.8 award 11123.2
+282s props 865000 evals 268269 acc 10616 sr 0 fulls 10 filt 16572 killers 340 elites 5 best smooth 11021.8 award 11123.2
+312s props 974000 evals 307731 acc 11785 sr 0 fulls 11 filt 18919 killers 340 elites 5 best smooth 11021.8 award 11123.2
+342s props 1061000 evals 331951 acc 12836 sr 0 fulls 12 filt 20356 killers 340 elites 5 best smooth 11021.8 award 11123.2
+372s props 1127000 evals 346647 acc 13706 sr 0 fulls 13 filt 21326 killers 340 elites 5 best smooth 11021.8 award 11123.2
+402s props 1182000 evals 358974 acc 14387 sr 0 fulls 14 filt 22061 killers 340 elites 5 best smooth 11021.8 award 11123.2
+432s props 1240000 evals 372489 acc 15095 sr 0 fulls 15 filt 23041 killers 340 elites 5 best smooth 11021.8 award 11123.2
+462s props 1306000 evals 385629 acc 15909 sr 0 fulls 16 filt 23786 killers 340 elites 5 best smooth 11021.8 award 11123.2
+492s props 1329000 evals 388774 acc 16307 sr 0 fulls 16 filt 24156 killers 340 elites 5 best smooth 11021.8 award 11123.2

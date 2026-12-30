@@ -1,0 +1,10 @@
+(\ ctx (let (fs (@ lib (\ x (case [#unConstrData x] (\ _ f f)))) f0 (@ lib (\ x [#headList [fs x]])) f1 (@ lib (\ x [#headList [#tailList [fs x]]]))
+ find (@ search (\ p (let (s (\ s xs (case xs (\ h t (case [p h] [s s t] xs)) xs))) [s s]))) c (@ onelock (\ i [f0 [f0 [f1 i]]])) lov (@ lovelace (\ o [#lookupCoin $ $ [#unValueData [f1 o]]])))
+ (case [fs ctx] (\ tx c1 (case c1 (\ red c2 (case c2 (\ inf _
+ (case [fs tx] (\ ins x1 (case x1 (\ _ x2 (case x2 (\ outs x3 (case [#dropList 4 x3] (\ rng w
+ (@ signer (case [find [#equalsData [c inf]] [#unListData [#headList w]]] (\ cr _
+ (@ own (case [find (\ x [#equalsData [f0 inf] [f0 x]]) [#unListData ins]] (\ i t
+ (@ onelock (case [find (\ x [#equalsData [c i] [c x]]) t] error
+ (@ tagfields (case [#unConstrData red] (\ tg f (case tg
+   (case f (\ ad r (case r error (@ selfaward (case [#equalsData cr [f0 [f0 ad]]] (@ payout (case [find (\ o (case [#equalsData ad [f0 o]] false (@ lovelace [#lessThanEqualsInteger [lov [f1 i]] [lov o]]))) [#unListData outs]] (@ result (\ _ _ unit)))))))))
+   (case f error (@ time (case [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 rng]]]] [#unIData [f1 [f0 [f1 inf]]]]] (@ result unit))))))))))))))))))))))))))))))))

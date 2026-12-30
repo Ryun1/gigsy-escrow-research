@@ -1,0 +1,10 @@
+(let (u (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))) lov (\ r [#lookupCoin $ $ [#unValueData [#headList r]]]) loop (\ f l (case l [f f])) fst [u (\ a _ a)])
+ [u [u (\ ins txr rem (case rem (\ red more (case more [u (\ own opt _ (case opt [u [u (\ creator dl _ _ (case [#dropList 6 txr] (\ range sg
+  [loop (\ s h (case [#equalsData creator h] [loop s] [(\ _ _ unit)
+    [loop (\ s [u (\ ref r (case r [u [u (\ cred _ or _ t (case [#equalsData ref own]
+        [(\ z (case [#equalsData z cred] z)) [loop s t]]
+        (case (case [#unConstrData red] (\ tag fields (case tag
+            (case fields (\ w rest (case [#equalsData [#constrData tag [#mkCons creator rest]] [fst w]]
+               [loop (\ s [u (\ a r (case (case [#equalsData a w] false [#lessThanEqualsInteger [lov or] [lov r]]) [loop s] (\ _ rest)))]) [#unListData (case txr (\ _ #headList))]])))
+            (case [#lessThanEqualsInteger [#unIData [fst [fst [fst range]]]] [#unIData [#headList dl]]] fields))))
+          error cred)))]]))]) [#unListData ins]]])) [#unListData [#headList sg]]])))]]))]))))]])

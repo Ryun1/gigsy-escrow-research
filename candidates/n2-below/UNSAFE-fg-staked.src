@@ -1,0 +1,20 @@
+; UNSAFE: final-g with whole addresses compared, misses a second lock with another staking half
+(let (op (\ k x (case [#unConstrData x] (\ _ fields (case fields k))))
+      fst [op (\ a _ a)]
+      lov (\ v _ [#lookupCoin $ $ [#unValueData v]])
+      walk (\ f raw (case [#unListData raw] [f f]))
+      search (\ g [walk (\ s h t (case [g h] (case t [s s]) (\ _ unit)))]))
+ [op [op (\ ins rem rr (case rr (\ red more (case more
+  [op (\ own opt _ (case opt [op [op (\ cre dl _ _
+   (case [#dropList 6 rem] (\ range signers
+    [(\ _ (case signers [search [#equalsData cre]]))
+     [walk (\ s [op (\ ref r (case r [op (\ cred or _ t
+       (case [#equalsData ref own]
+         [(\ z (case [#equalsData z cred] z)) (case t [s s])]
+         (case (case [#unConstrData red] (\ tag fields (case tag
+            (case fields (\ w rest
+              (case [#equalsData cre (case [#unConstrData [fst w]] (\ k (case k #headList #listData)))]
+              (case (case [#tailList rem] [search [op (\ a r
+                  (case [#equalsData a w] false [#lessThanEqualsInteger (case or lov) (case r lov)]))]]) rest))))
+            (case [#lessThanEqualsInteger [#unIData [fst [fst [fst range]]]] [#unIData [#headList dl]]] fields))))
+          error cred)))]))]) ins]])))]]))]))))]])

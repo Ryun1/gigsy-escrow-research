@@ -1,0 +1,59 @@
+14:02:30 list pairs/l1.txt starts at 21%
+14:03:53 K3-168.log done, 84 s, 22%
+14:06:58 K3-159.log done, 184 s, 25%
+14:06:58 list finished
+14:06:58 list pairs/l2.txt starts at 25%
+14:06:58 HK-29.log done, 0 s, 25%
+14:06:59 HK-30.log done, 0 s, 25%
+14:06:59 HK-31.log done, 1 s, 25%
+14:07:00 HK-32.log done, 0 s, 25%
+14:07:00 HK-33.log done, 0 s, 25%
+14:07:00 HK-34.log done, 0 s, 25%
+14:07:01 HK-35.log done, 0 s, 25%
+14:07:01 HK-36.log done, 0 s, 25%
+14:07:02 HK-37.log done, 0 s, 25%
+14:07:02 HK-38.log done, 0 s, 25%
+14:07:03 HK-39.log done, 1 s, 25%
+14:07:46 HK-40.log done, 43 s, 26%
+14:08:58 HK-6.log done, 71 s, 28%
+14:19:43 list pairs/l4.txt starts at 41%
+14:24:02 HK-7.log done, 259 s, 47%
+14:27:37 HK-8.log done, 215 s, 51%
+14:28:47 HK-12.log done, 70 s, 53%
+14:30:50 list pairs/l5.txt starts at 56%
+14:31:02 Rctl-w.log done, 12 s, 56%
+14:31:58 Rctl-k.log done, 57 s, 57%
+14:31:58 list finished
+14:32:51 list pairs/l6.txt starts at 58%
+14:32:52 Rr1-w.log done, 2 s, 58%
+14:35:33 Rr1-k.log done, 161 s, 60%
+14:36:15 Rr1-kk.log done, 42 s, 61%
+14:36:16 Rr1-rw.log done, 1 s, 61%
+14:36:32 Rr1-rk.log done, 16 s, 61%
+14:36:33 Rr2-w.log done, 1 s, 61%
+14:38:14 Rr2-k.log done, 101 s, 63%
+14:38:37 Rr2-kk.log done, 23 s, 64%
+14:38:37 Rr2-rw.log done, 1 s, 64%
+14:38:47 Rr2-rk.log done, 9 s, 64%
+14:38:47 list finished
+14:38:50 list pairs/l7.txt starts at 64%
+14:43:25 Xr1-w.log done, 275 s, 69%
+14:51:46 Xr1-kk.log done, 501 s, 78%
+15:00:35 Xr1-k.log done, 530 s, 86%
+15:04:34 Xr2-w.log done, 239 s, 89%
+15:14:09 Xr2-kk.log done, 575 s, 95%
+15:24:12 Xr2-k.log ended at 590 s
+15:24:12 Xr2-k.log done, 602 s, 98%
+15:24:12 list finished
+15:24:13 list pairs/l8.txt starts at 98%
+15:33:22 Xr1-rkk.log done, 549 s, 100%
+15:54:29 Xr2-rkk.log ended at 590 s
+15:54:29 Xr2-rkk.log done, 1267 s, 100%
+16:03:34 Xr1-kk2.log done, 545 s, 100%
+16:03:42 c10-whole.log done, 8 s, 100%
+16:13:43 c10-kept.log ended at 590 s
+16:13:43 c10-kept.log done, 601 s, 100%
+16:13:43 list finished
+16:14:24 list pairs/l9.txt starts at 100%
+16:22:40 Xr2-rkk2.log done, 496 s, 100%
+16:22:40 list pairs/l10.txt starts at 100%

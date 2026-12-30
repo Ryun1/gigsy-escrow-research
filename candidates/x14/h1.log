@@ -1,0 +1,36 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 1.134646292s
+15 of 16 sharp cases agree with the base
+JOB|O.t-f@o7|orig 16|to 44|least 42|0.6s|sharp 15
+SOL|O.t-f@o7|42|163.8|20.8|3.00|[v2 (\ v255 v22 (case v22 (constr 210)))]
+JOB|O.t-f@o6|orig 39|to 59|least 58|1.2s|sharp 15
+SOL|O.t-f@o6|58|126.1|21.6|2.00|[#headList [v2 (\ v255 #tailList) (constr 210)]]
+JOB|O.t-f@o3|orig 34|to 54 CUT|least 60|8.6s|sharp 15
+SOL|O.t-f@o3|60|163.8|20.8|3.00|(case v7 [v2 (\ v255 v8 (case v8 (constr 210)))])
+JOB|O.t-f@o1|orig 32|to 52 CUT|none|8.0s|sharp 15
+JOB|O.t-f@o4|orig 50|to 54 CUT|none|8.0s|sharp 15
+JOB|O.t-f@o8|orig 48|to 52 CUT|none|4.5s|sharp 16
+JOB|O.drop@o7|orig 16|to 40|least 38|0.6s|sharp 16
+SOL|O.drop@o7|38|154.7|33.7|3.00|(\ v22 (case [v2 v22] (constr 210)))
+JOB|O.drop@o6|orig 39|to 43|least 41|0.6s|sharp 16
+SOL|O.drop@o6|41|12.7|1.7|-1.00|(case [v2 (constr 210)] (\ v255 #headList))
+JOB|O.drop@o3|orig 34|to 54 CUT|none|8.0s|sharp 16
+JOB|O.drop@o1|orig 32|to 52 CUT|none|8.0s|sharp 16
+JOB|O.drop@o4|orig 50|to 54 CUT|none|8.0s|sharp 16
+JOB|O.drop@o8|orig 48|to 52 CUT|none|4.0s|sharp 16
+JOB|O.fval@o7|orig 16|to 40|least 38|0.6s|sharp 16
+SOL|O.fval@o7|38|152.2|31.2|4.50|(\ v22 (case [v2 v22] (constr 210)))
+JOB|O.fval@o6|orig 39|to 43|least 41|0.6s|sharp 16
+SOL|O.fval@o6|41|11.0|0.0|0.00|(case [v2 (constr 210)] (\ v255 #headList))
+JOB|O.fval@o3|orig 34|to 54 CUT|least 56|8.6s|sharp 16
+SOL|O.fval@o3|56|141.8|20.8|3.00|(case v7 (\ v8 (case [v2 v8] (constr 210))))
+JOB|O.fval@o1|orig 32|to 52 CUT|none|7.6s|sharp 16
+JOB|O.fval@o4|orig 50|to 54 CUT|none|8.0s|sharp 16
+JOB|O.fval@o8|orig 48|to 52 CUT|none|4.0s|sharp 16
+JOB|O.kl-tf@o7|orig 16|to 44|none|0.0s|sharp 16
+JOB|O.kl-tf@o6|orig 39|to 59|least 58|1.2s|sharp 16
+SOL|O.kl-tf@o6|58|126.1|21.6|2.00|[#headList [v2 (constr 210) (\ v255 #tailList)]]
+JOB|O.kl-tf@o3|orig 34|to 54 CUT|none|8.0s|sharp 16
+JOB|O.kl-tf@o1|orig 32|to 52 CUT|none|8.0s|sharp 16
+JOB|O.kl-tf@o4|orig 50|to 54 CUT|none|8.0s|sharp 16
+JOB|O.kl-tf@o8|orig 48|to 52 CUT|none|4.1s|sharp 16
+END 175.420752208s

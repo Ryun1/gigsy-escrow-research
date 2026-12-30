@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 461.3065ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 461.44775ms
+940 definitions
+  (the original comes back, definition 0)
+stopped before definition 749
+749 definitions tried, 1 led to programs passing the sharp cases, cpu 57s, 170.595337833s

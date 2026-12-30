@@ -1,0 +1,23 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 560.56775ms
+15 of 16 sharp cases agree with the base
+JOB|m17@s1|orig 34|to 46|least 46|0.6s|sharp 16
+SOL|m17@s1|46|107.5|41.5|6.00|(case v16 [v2 (\ v255 error) (constr 210)])
+JOB|m18@s1|orig 34|to 54|least 54|0.9s|sharp 16
+SOL|m18@s1|54|151.5|41.5|6.00|(case v16 (\ v17 [v2 v17 (constr 210)]))
+JOB|m34@s1|orig 34|to 46|least 46|0.6s|sharp 16
+SOL|m34@s1|46|107.5|41.5|6.00|(case v16 [v2 (constr 210) (\ v255 error)])
+JOB|m51@s1|orig 34|to 54 CUT|least 56|8.6s|sharp 16
+SOL|m51@s1|56|169.5|48.5|7.00|(case v16 (\ v17 (case v16 [v2 (constr 210)])))
+JOB|m53@s1|orig 34|to 54 CUT|none|8.0s|sharp 16
+JOB|m54@s1|orig 34|to 38|least 34|0.5s|sharp 16
+SOL|m54@s1|34|20.8|20.8|3.00|(case v16 [v2 (constr 210)])
+JOB|m55@s1|orig 34|to 54 CUT|none|7.6s|sharp 16
+JOB|m56@s1|orig 34|to 54 CUT|none|8.0s|sharp 16
+JOB|m57@s1|orig 34|to 54 CUT|none|8.0s|sharp 16
+JOB|m58@s1|orig 34|to 54 CUT|none|7.6s|sharp 16
+JOB|m59@s1|orig 34|to 54 CUT|none|7.7s|sharp 16
+JOB|m60@s1|orig 34|to 54 CUT|none|7.7s|sharp 16
+JOB|m61@s1|orig 34|to 54 CUT|none|7.6s|sharp 16
+JOB|m62@s1|orig 34|to 54 CUT|none|7.5s|sharp 16
+JOB|m63@s1|orig 34|to 54 CUT|none|7.6s|sharp 16
+JOB|m64@s1|orig 34|to 54 CUT|none|7.5s|sharp 16

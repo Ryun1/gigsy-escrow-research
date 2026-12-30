@@ -1,0 +1,45 @@
+signer               reference 0  base 0  without it 1
+winner-kind          reference 0  base 0  without it 1
+winner-not-poster    reference 0  base 0  without it 1
+one-redeemer         reference 0  base 0  without it 1
+own-ref              reference 0  base 0  without it 1
+red-tag-award        reference 0  base 0  without it 1
+red-extra-fields     reference 0  base 0  without it 1
+refund-tag           reference 0  base 0  without it 1
+refund-time          reference 0  base 0  without it 1
+plain award                    reference 1  all agree
+plain refund                   reference 1  all agree
+datum hash, tag 1              reference 0  all agree
+datum hash, tag 0              reference 0  all agree
+inline datum, tag 2            reference 0  all agree
+stored script                  reference 0  all agree
+tag 1 no datum                 reference 0  all agree
+script, tag 1                  reference 0  all agree
+script + hash                  reference 0  all agree
+refund tag 2                   reference 0  all agree
+refund with field              reference 0  all agree
+refund tag 0                   reference 0  all agree
+refund no start                reference 0  all agree
+treasury and gift              reference 1  all agree
+award with bounds              reference 1  all agree
+award, end only                reference 1  all agree
+datum tag 1                    reference 1  all agree
+datum tag 3, extra             reference 1  all agree
+datum deadline bytes, award    reference 1  all agree
+datum hash lock                reference 1  all agree
+lock stores script             reference 1  all agree
+no datum                       reference 0  all agree
+native look-alike first        reference 1  all agree
+pays the look-alike's value    reference 0  all agree
+mint award                     reference 0  all agree
+mint refund                    reference 0  all agree
+withdraw award                 reference 0  all agree
+withdraw refund                reference 0  all agree
+certify reg award              reference 0  all agree
+certify reg refund             reference 0  all agree
+certify, key creds award       reference 0  all agree
+certify, key creds refund      reference 0  all agree
+vote award                     reference 0  all agree
+vote refund                    reference 0  all agree
+propose award                  reference 0  all agree
+propose refund                 reference 0  all agree

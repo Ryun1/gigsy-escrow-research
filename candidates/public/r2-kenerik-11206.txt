@@ -1,0 +1,59 @@
+/cheaper
+58ba010100323232300330032229001914800cc02088a400a601660164445266af61200c00b98079807911149bab900198089baf00848a64dd5007c8a400b20032293375f26ea8c06000a4660306ebccdd280099aba0003335740660344ae84cc060c0688a4cdd780100a528600600200b99aba03374a00a004015202d257420074014c99b89375a602c0106eb4d5d0805c0045a93004526eb00066460020024452600a00590019801801aae84300122002229375400322900180201
+
+Round 2, Plutus V3. Local judge: 188 bytes, 11,206 lovelace per payout, and 9,784 per refund. Passed all 50,789 local judge cases, plus 50,000 direct comparisons with the reference using a separate seed. Aiken 1.1.24 reproduced the Flat bytes.
+
+Derived from [Ryun1’s published UPLC](https://github.com/Ennyw/Gigsy/issues/47#issuecomment-8168100282), which credits odinfree’s shared search. This version reuses the first-field selector for the winner and the refund bound. The timestamp is decoded only for refunds.
+
+Copyright (c) 2025–2026 Ennyw and Gigsy contributors. [MIT License](https://github.com/Ennyw/Gigsy/blob/main/LICENSE).
+
+<details>
+<summary>UPLC source</summary>
+
+```text
+(program 1.1.0 [
+(lam readFields [
+(lam fst [
+(lam scan [readFields [readFields 
+(lam inputs 
+(lam txr 
+(lam cr (case cr 
+(lam red 
+(lam more (case more [readFields 
+(lam own 
+(lam option 
+(lam _ (case option [readFields [readFields 
+(lam poster 
+(lam deadline 
+(lam _ 
+(lam _ (case [[(force (builtin dropList)) (con integer 6)] txr] [readFields [readFields 
+(lam bound 
+(lam closed 
+(lam _ 
+(lam signers (case [(builtin unMapData) (case signers [scan [(builtin equalsData) poster]])] 
+(lam _ 
+(lam rest (case (case [(builtin unConstrData) red] 
+(lam tag 
+(lam fields (case tag (case fields 
+(lam winner 
+(lam extra (case [[(builtin equalsData) (case [(builtin unConstrData) [fst winner]] 
+(lam kt [[scan [(builtin equalsData) [[(builtin constrData) kt] [[(force (builtin mkCons)) winner] [[(force (builtin mkCons)) [[readFields 
+(lam _ (force (builtin headList)))] [[scan [readFields 
+(lam ref 
+(lam outputTail (case [[(builtin equalsData) ref] own] (con bool False) (constr 1 outputTail))))]] inputs]]] [[(force (builtin mkCons)) [[(builtin constrData) tag] extra]] closed]]]]]] (case txr 
+(lam _ (force (builtin headList))))]))] poster] rest)))) (case [[(builtin lessThanEqualsInteger) [(builtin unIData) [fst bound]]] [(builtin unIData) [(force (builtin headList)) deadline]]] fields))))) (error) (con unit ())))))))))]])))))]]))))])))))))]]) 
+(lam test 
+(lam raw (case [(builtin unListData) raw] [
+(lam p [p p]) 
+(lam self 
+(lam h 
+(lam t (case [test h] (case t [self self]) (force (builtin headList))))))])))]) [readFields 
+(lam a 
+(lam _ a))]]) 
+(lam k 
+(lam x (case [(builtin unConstrData) x] 
+(lam _ 
+(lam fs (case fs k))))))])
+```
+
+</details>

@@ -1,0 +1,6 @@
+(\ nil [(\ p [p p]) (\ s e ps xs (case ps (\ p pt (case xs (\ x xt [(\ r (case r (\ _ _ [s s r pt xt]) r))
+  (case [#unConstrData p] (\ t qs (case t
+    [#mkCons x e]
+    (case [#unConstrData x] (\ u fs [s s e qs [#dropList u fs]]))
+    (case [#unListData x] [(\ p [p p]) (\ z y yt [(\ r (case r (\ _ _ r) (case yt [z z] r))) [s s e qs [#mkCons y nil]]])])
+    (case [#equalsData x [#headList (case qs (\ n _ [#dropList [#unIData n] e]))]] nil e))))]))) e))])

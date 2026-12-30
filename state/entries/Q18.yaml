@@ -1,0 +1,59 @@
+id: Q18
+track: research
+title: Exotic builtin census (arrays, bitwise, hashing, Value algebra)
+status: refuted
+created: '2026-12-28T17:54:30+00:00'
+updated: '2026-12-28T18:20:34+00:00'
+hypothesis: Some protocol 11 builtin outside the dozen everyone uses does a whole job (membership, uniqueness,
+  lovelace, field access) in fewer bits
+prediction: a candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.1
+impact: 0.05
+cost: 3.0
+mechanisms:
+- exotic-builtins
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q18-n1-exotic.md
+  at: '2026-12-28T18:20:34+00:00'
+  session: cli
+  summary: 'Every non-crypto builtin searched by exact bits: the ADA-only valueContains cut costs at least
+    95 bits where 57 (hash-only) or 25 (exact) is allowed. Best 12,918 hash-only and 13,195 exact. Exactness,
+    refund-time and same-credential tests are already minimal.'
+  closure_kind: cell
+  reopen_condition: a new builtin set (protocol 12, case on Data), or a skeleton where one term does two
+    of today's jobs
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - exotic-builtins
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:46+00:00'
+  kind: queued->in-progress
+  who: n1-exotic
+  detail: 'builtin census: exotic builtins doing whole jobs'
+  snapshot: {}
+- at: '2026-12-28T18:20:34+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

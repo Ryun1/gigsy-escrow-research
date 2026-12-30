@@ -1,0 +1,17 @@
+base price 11111.9 bits 1490 steps 305.8 wrong None in 211.319208ms
+0 mutants, 0 exact, 0 cheaper; 18 sharp cases (6 allowed) in 211.9395ms
+before the constant: up to 2 more raw bits cost nothing, up to 10 cost 8, up to 18 cost 16
+17 regions
+#0 area 99 region 61 bits, searched to 0 5.5s tests 5892182 tabs 25 sols 1 back 2 sharp 18 | (case v15 [v0 [#equalsData v10]]) | keep 
+#1 area 99 region 61 bits, searched to 0 5.5s tests 10847025 tabs 86 sols 1 back 2 sharp 18 | [#lessThanEqualsInteger [#unIData [#headList v22]]] | keep 
+#2 area 99 region 71 bits, searched to 0 60.0s tests 24295645 tabs 373 sols 2 back 2 sharp 18 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep 
+#3 area 99 region 75 bits, searched to 0 60.0s tests 26333230 tabs 374 sols 2 back 2 sharp 18 | (\ v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep 
+#4 area 99 region 76 bits, searched to 0 60.0s tests 100608894 tabs 645 sols 0 back 0 sharp 18 | [#unMapData (case v15 [v0 [#equalsData v10]])] | keep 
+#5 area 99 region 79 bits, searched to 0 60.0s tests 29877701 tabs 410 sols 2 back 2 sharp 18 | (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep 
+#6 area 99 region 87 bits, searched to 0 60.0s tests 599000545 tabs 3785 sols 0 back 0 sharp 18 | (case [#equalsData v23 v7] false (constr 1 v24)) | keep 
+#7 area 99 region 88 bits, searched to 0 60.0s tests 923859059 tabs 4962 sols 0 back 0 sharp 18 | (data 82d87980d87a80) | keep 
+#8 area 99 region 91 bits, searched to 0 60.0s tests 599630245 tabs 3786 sols 0 back 0 sharp 18 | (\ v24 (case [#equalsData v23 v7] false (constr 1 v24))) | keep 
+#9 area 99 region 95 bits, searched to 0 60.0s tests 608634955 tabs 3787 sols 0 back 0 sharp 18 | (\ v23 v24 (case [#equalsData v23 v7] false (constr 1 v24))) | keep 
+#10 area 99 region 96 bits, searched to 0 60.0s tests 784019412 tabs 2284 sols 0 back 0 sharp 18 | (case [v0 v3] (case v4 [v2 v2]) #headList) | keep 
+#11 area 99 region 100 bits, searched to 0 60.0s tests 783089302 tabs 2274 sols 0 back 0 sharp 18 | (\ v4 (case [v0 v3] (case v4 [v2 v2]) #headList)) | keep 
+STOPPED at 1507 MB: not finished

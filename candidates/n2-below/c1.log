@@ -1,0 +1,12 @@
+total weight 17.60
+[584ms] BEST loss 1.043 award 12541.9 bits 1667 n 3: no---bad-datum ok-A-scriptwinner-samehash ok-A-tokenlock
+[2s] BEST loss 1.000 award 12855.5 bits 1719 n 1: ok-A-scriptwinner-samehash
+WROTE found/UNSAFE-12856-ok-A-scriptwinner-samehash-1719.src
+[6s] BEST loss 0.648 award 12957.9 bits 1742 n 2: no---refund-extrafield zz-fakewinner
+WROTE found/UNSAFE-12843-ok-A-scriptwinner-samehash-1720.src
+[26s] archive after seeds 242
+[54s] archive after deletions 242
+[81s] chains 8 props 92791 evals 3062 fulls 632 panel 239 archive 242 (221 in budget) best 0.648 fewest classes 1 (pr 11277)
+[112s] chains 17 props 198980 evals 6212 fulls 642 panel 239 archive 242 (221 in budget) best 0.648 fewest classes 1 (pr 13091)
+[140s] chains 25 props 292169 evals 10749 fulls 690 panel 239 archive 245 (224 in budget) best 0.648 fewest classes 1 (pr 12904)
+exit 0

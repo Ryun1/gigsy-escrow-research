@@ -1,0 +1,4 @@
+candidates/z2/a6.src: award 11478 194B 1535 bits (1 spare) steps 327 exec 2942 | EXACT | full 0 diffs of 440544 (42658 allowed) [248s]
+candidates/z2/b5.hex: award 11633 refund 9975 194B mem 35704 cpu 14379863 | SAFE on 3789 [6.2s]
+candidates/z2/b3.hex: award 11639 refund 10802 199B mem 32708 cpu 13799594 | SAFE on 3789 [5.4s]
+finished

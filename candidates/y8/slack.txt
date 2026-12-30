@@ -1,0 +1,13 @@
+str budget 140 : 0 solutions, best 9999, 7972243 nodes, 32.4s complete
+srt budget 140 : 0 solutions, best 9999, 5516060 nodes, 21.9s complete
+tsr budget 140 : 0 solutions, best 9999, 9685640 nodes, 41.2s complete
+trs budget 140 : 0 solutions, best 9999, 8953044 nodes, 26.2s complete
+rst budget 140 : 0 solutions, best 9999, 4998171 nodes, 13.6s complete
+rts budget 140 : 0 solutions, best 9999, 6673773 nodes, 16.4s complete
+tl budget 140 : 0 solutions, best 9999, 63580057 nodes, 135.3s complete
+lt budget 140 : 0 solutions, best 9999, 54108757 nodes, 246.5s complete
+thu budget 132 : 0 solutions, best 9999, 19970910 nodes, 66.0s complete
+wr budget 120 : 0 solutions, best 9999, 125556 nodes, 0.5s complete
+rw budget 120 : 0 solutions, best 9999, 96153 nodes, 0.2s complete
+sthu budget 112 : 0 solutions, best 9999, 500122 nodes, 2.5s complete
+tr budget 156 : 0 solutions, best 9999, 50909552 nodes, 207.6s complete

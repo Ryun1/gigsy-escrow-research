@@ -1,0 +1,10 @@
+13032 valid 0 fail
+13156.5 1775 3300.5 {'held': 'funded', 'dl': 1, 'chk': 'list', 'fall': 'purpose'} f0 f1 find ada diffs 0
+13156.5 1775 3300.5 {'held': 'funded', 'dl': 1, 'chk': 'list', 'fall': 'range'} f0 f1 find ada diffs 0
+13158.8 1774 3302.8 {'held': 'funded', 'miss': 1, 'dl': 1, 'chk': 'list', 'fall': 'purpose'} f0 f1 find ada diffs 0
+13158.8 1774 3302.8 {'held': 'funded', 'miss': 1, 'dl': 1, 'chk': 'list', 'fall': 'range'} f0 f1 find ada diffs 0
+13164.6 1767 3352.6 {'ctx': 1, 'held': 'funded', 'dl': 1, 'chk': 'list', 'fall': 'purpose'} f0 f1 find ada diffs 0
+13164.6 1767 3352.6 {'ctx': 1, 'held': 'funded', 'dl': 1, 'chk': 'list', 'fall': 'range'} f0 f1 find ada diffs 0
+13165.8 1775 3309.8 {'held': 'funded', 'lov': 1, 'hd': 1, 'miss': 1, 'dl': 1, 'chk': 'list', 'fall': 'purpose'} hd f0 f1 ada find diffs 0
+13165.8 1775 3309.8 {'held': 'funded', 'lov': 1, 'hd': 1, 'miss': 1, 'dl': 1, 'chk': 'list', 'fall': 'range'} hd f0 f1 ada find diffs 0
+smallest [(13197.935700966682, 1758, 3429.9, {'ctx': 1, 'held': 'funded', 'lov': 1, 'dl': 1, 'chk': 'list', 'fall': 'purpose'}), (13197.935700966682, 1758, 3429.9, {'ctx': 1, 'held': 'funded', 'lov': 1, 'dl': 1, 'chk': 'list', 'fall': 'purpose'})]

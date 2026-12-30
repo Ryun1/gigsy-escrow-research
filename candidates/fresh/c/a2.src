@@ -1,0 +1,21 @@
+(let (F (\ g d (case [#sndPair [#unConstrData d]] g))
+      L (\ p d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) true))]))
+ [F [F (\ ins t1 r1
+   (case r1 (\ rdm r2
+    (case r2 [F (\ own r3
+     (case r3 [F [F (\ c dl _ _ _
+       (case [#dropList 6 t1] (\ range u (case u (\ sigs v
+         [(\ _
+          (case (case [#unConstrData rdm] (\ tag fs (case tag
+             (case fs (\ w lo (case lo error
+               (case [#tailList [#unMapData [#headList v]]] error
+                 [F (\ cred _ (case [#unConstrData cred] (\ ct hs
+                    (case [#equalsData c [#headList hs]]
+                     [L [F (\ r o (case [#equalsData own r] false
+                         (case o [F (\ _ r2 _
+                         [L [#equalsData [#constrData ct [#mkCons w [#mkCons [#headList r2] [#unListData (data 82d87980d87a80)]]]]]
+                        [#headList [#tailList t1]]])])))] ins]
+                        )))) w]))))
+             (case fs error [#lessThanInteger [#unIData [#headList dl]] [F [F [F (\ t _ _ _ [#unIData t])]] range]]))))
+            error unit)) [L [#equalsData c] sigs]]))))
+      )]]))]))))]])

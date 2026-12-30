@@ -1,0 +1,20 @@
+id: Q65
+track: research
+title: Round 2 blind design b1
+status: queued
+created: '2026-12-28T23:08:11+00:00'
+updated: '2026-12-28T23:08:11+00:00'
+hypothesis: Another blind designer finds a different structure
+prediction: an EXACT program under 11,150 lovelace
+confidence: 0.4
+impact: 0.2
+cost: 2.0
+mechanisms:
+- clean-room
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}

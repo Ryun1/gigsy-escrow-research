@@ -1,0 +1,4 @@
+427470 groups, 12 priced awards, 4 refunds, 52 other allowed, 455 killers, loaded at 0.9 cpu s
+start 1628 bits, true 11822.6, smooth 11707.1
+  EXACT true 11038.0 bits 1511 smooth 10933.5 by join in
+depth 1: opened 1 of 1, priced candidates 261, exact kept 54 [18, 10, 12, 14], unsafe waypoints kept 6 (of 6), cut 188; best true 11038.0, best smooth 10933.5; dearest kept +166.6; 4 cpu s

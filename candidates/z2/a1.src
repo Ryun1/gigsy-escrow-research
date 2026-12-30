@@ -1,0 +1,15 @@
+; A: loop returns the hit; found output and validity range opened by the same code
+(let (O (\ k x (case [#unConstrData x] (\ t f (case f k))))
+      S (\ f r (case [#unListData r] [(\ p [p p]) (\ s h t (case [f h] (case t [s s]) h))])))
+[O [O (\ in T r (case r (\ red p (case p [O (\ ref q u (case q [O [O (\ c z x y
+ (case [#dropList 6 T] (\ v G (case G (\ sg H
+  [O [O (\ e m n (case [#unConstrData e] (\ g ss
+     (case [(case g #equalsData (\ i s [#lessThanEqualsInteger [#unIData s] [#unIData [#headList z]]]))
+            [S [#equalsData c] sg] [#headList ss]] unit))))]
+   (case [#unConstrData red] (\ tag l (case l
+      (\ w t (case t error (case [#tailList [#unMapData [#headList H]]] error
+         [S [#equalsData [#constrData tag [#mkCons w [#mkCons
+              [O (\ a j (case j [O (\ a b d [#headList b])])) [S [O (\ a b [#equalsData ref a])] in]]
+              [#unListData (data 82d87980d87a80)]]]]] [#headList [#tailList T]]])))
+      (case tag error v))))]
+ )))))]]))]))))]])

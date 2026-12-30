@@ -1,0 +1,7 @@
+hs-best.src: 144 cases, 0 differences
+hs-best.src: 11040 datum-as-winner cases, 0 allowed, 0 differences
+hs-best.src: 567 fake winners, 0 differences
+hs-best.src: 8000 ledger-shaped transactions, 817 allowed, 4218 other contracts' inputs, 0 differences
+hs-best.src: 147200 redeemer cases, 144 allowed, 0 differences
+hs-best.src: grid of 97740 transactions, 705 allowed, 0 differences
+ALL CLEAN

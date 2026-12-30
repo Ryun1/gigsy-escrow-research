@@ -1,0 +1,2 @@
+Rctl-w.log|./refill20 cases/q7.txt r1.tok --sharp cases/r1c.sharp --repair 1510 --deep 18 --pre 18 --slack 16 --lo 12 --hi 32 --secs 60 --total 300 --tag ctlw
+Rctl-k.log|./refill20 cases/q7.txt r1.tok --sharp cases/r1c.sharp --repair 1510 --deep 18 --pre 18 --slack 16 --kept 1 --lo 12 --hi 30 --secs 40 --total 400 --tag ctlk

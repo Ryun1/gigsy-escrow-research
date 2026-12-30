@@ -1,0 +1,12 @@
+frozen3 2026-12-29 18:32:24 UTC. Since frozen2: join.rs (joint edits of a helper and its callers: join, arg, entry, each in and out); helpers bound several at once are now recognised (gen.rs, Cx::new); ending (case x unit). Trimming at 600,000 to 400,000 as in frozen2.
+SAME=4 frozen3/search search PLANT.tok 5000 1200 160 6 200
+de68d30ef8faf3510bc49d91b7ae9f27fa981271f023a7947f9119387393bb96  frozen3/search
+130df56885c8fe70500a34d4c3c510bc18eb48a650b281fb48edb12535cf29e3  frozen3/data.rs
+1a887327b7d6ed499059940082554954c65cdcc79ff3829a0d5b0474fb24934a  frozen3/eval.rs
+9290a055717ece73f7d1d0ae2005ed5ae340d5c6f4d16da421775f907a7512e8  frozen3/gen.rs
+1378dd349e2538d489f0fcc7a8cd406eee4da06da3fc26ba060b9671755be968  frozen3/join.rs
+d59f2b499fdba0d84fa8544a14b4e1074cf576ebcb64671d67289175aa755ce3  frozen3/main.rs
+b8a503c49fab7520c1ba2b5a744aa573f2c1255743afe35f8f4ec5f002bdf9e0  frozen3/moves.rs
+81f295ea33b2922f6c05bd6e64dc535fec62d6cfc297bdb1954813d83f8bd8f2  frozen3/run.rs
+dcb93ee54b734a87904b1e5957c607781ee5e4283b6740abcf262e676ad61ae1  frozen3/term.rs
+8d96f74a72b0fb79b1efcd68c2d50b06f9cb3aa692c4e20c4e1bc850b3c2e29e  frozen3/kill.txt

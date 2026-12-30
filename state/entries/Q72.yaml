@@ -1,0 +1,41 @@
+id: Q72
+track: research
+title: 'R2 X13 linked-pair refilling: two distant regions changed at once'
+status: queued
+created: '2026-12-29T00:45:27+00:00'
+updated: '2026-12-29T13:52:07+00:00'
+hypothesis: Single regions of 11,038 have no shorter filling, but two regions joined by a value that travels
+  between them may, when neither change is exact alone
+prediction: an exact program under 11,000 from base-11038 or c10
+confidence: 0.15
+impact: 0.01
+cost: 2.0
+mechanisms:
+- region-refilling
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-29T00:46:00+00:00'
+  kind: queued->in-progress
+  who: x13
+  detail: linked-pair refilling
+  snapshot: {}
+- at: '2026-12-29T13:52:07+00:00'
+  kind: in-progress->queued
+  who: cli
+  detail: 'Not decided: the refill tool missed both harder planted tests (p3 too slow, p5 out of reach),
+    so no linked pair counts as covered. The pairs pass to session 77ea5f''s restructuring search. Memo:
+    inbox/Q72-x13.md'
+  snapshot: {}
+- at: '2026-12-29T13:52:07.231656+00:00'
+  kind: released
+  who: cli
+  detail: 'Not decided: the refill tool missed both harder planted tests (p3 too slow, p5 out of reach),
+    so no linked pair counts as covered. The pairs pass to session 77ea5f''s restructuring search. Memo:
+    inbox/Q72-x13.md'
+  snapshot: {}

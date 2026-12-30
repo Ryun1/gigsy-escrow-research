@@ -1,0 +1,24 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 513.144625ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 513.33475ms
+41 regions
+#0 area 1 region 16 bits, searched to 25 COMPLETE 0.0s tests 307 tabs 5 sols 1 back 2 sharp 16 | (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList)) | keep (case [v0 v3] (case v4 [v2 v2]) #headList)
+#1 area 1 region 22 bits, searched to 31 COMPLETE 0.0s tests 2027 tabs 1 sols 4 back 2 sharp 16 | (case v4 [v2 v2]) | keep [v2 v2]
+#2 area 1 region 37 bits, searched to 46 COMPLETE 0.1s tests 204127 tabs 14 sols 3 back 2 sharp 16 | (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]) | keep [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]
+#3 area 1 region 40 bits, searched to 49 COMPLETE 0.6s tests 537385 tabs 56 sols 6080 back 2 sharp 16 | [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))] | keep (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))
+#4 area 1 region 41 bits, searched to 50 COMPLETE 0.2s tests 666106 tabs 30 sols 3 back 2 sharp 16 | (\ v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))])) | keep [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]
+#5 area 1 region 44 bits, searched to 53 COMPLETE 39.1s tests 1150808 tabs 1298 sols 1 back 2 sharp 16 | [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))] | keep (\ v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))
+#6 area 1 region 45 bits, searched to 0 40.0s tests 1437295 tabs 1140 sols 2 back 2 sharp 16 | (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))])) | keep [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]
+#7 area 1 region 48 bits, searched to 0 40.0s tests 1803602 tabs 179 sols 0 back 0 sharp 16 | [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))] | keep (\ v4 (case [v0 v3] (case v4 [v2 v2]) #headList))
+#8 area 1 region 52 bits, searched to 0 40.0s tests 721806 tabs 1326 sols 0 back 0 sharp 16 | [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))] | keep (case [v0 v3] (case v4 [v2 v2]) #headList)
+#9 area 2 region 37 bits, searched to 46 COMPLETE 0.0s tests 166438 tabs 5 sols 2 back 2 sharp 16 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep (\ v3 v4 (case v4 v1))
+#10 area 2 region 41 bits, searched to 50 COMPLETE 0.2s tests 684975 tabs 16 sols 2 back 2 sharp 16 | (\ v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep (\ v3 v4 (case v4 v1))
+#11 area 2 region 41 bits, searched to 50 COMPLETE 0.1s tests 337055 tabs 7 sols 2 back 2 sharp 16 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep (\ v4 (case v4 v1))
+#12 area 2 region 45 bits, searched to 0 40.0s tests 960216 tabs 492 sols 2 back 2 sharp 16 | (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep (\ v3 v4 (case v4 v1))
+#13 area 2 region 45 bits, searched to 54 COMPLETE 0.5s tests 1318785 tabs 31 sols 2 back 2 sharp 16 | (\ v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep (\ v4 (case v4 v1))
+#14 area 2 region 45 bits, searched to 54 COMPLETE 35.6s tests 349796 tabs 515 sols 1 back 2 sharp 16 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep (case v4 v1)
+#15 area 2 region 48 bits, searched to 57 COMPLETE 2.2s tests 1863270 tabs 71 sols 3 back 2 sharp 16 | (case [#unConstrData v2] (\ v3 v4 (case v4 v1))) | keep [#unConstrData v2]
+#16 area 2 region 49 bits, searched to 0 40.0s tests 693582 tabs 326 sols 2 back 2 sharp 16 | (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep (\ v4 (case v4 v1))
+#17 area 2 region 49 bits, searched to 0 40.0s tests 1257419 tabs 2610 sols 1 back 2 sharp 16 | (\ v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1)))) | keep (case v4 v1)
+stopped before region 18
+1 exact alternatives kept
+18 regions tried, 12 complete, 625.948573209s

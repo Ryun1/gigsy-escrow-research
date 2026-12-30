@@ -1,0 +1,28 @@
+; nested search, field-number helper
+(\ ctx
+(let (g (\ l [#sndPair [#unConstrData [#headList l]]]))
+(case [#unConstrData ctx] (\ _ c
+(let (tx [g c]
+      H (\ p n (case [#unListData [#headList [#dropList n tx]]]
+           [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) true))])))
+(case [#tailList c] (\ red p
+(case [g p] (\ own o
+(case [g [g o]] (\ creator dl
+(case
+[(\ _ (case [#unConstrData red] (\ r rf
+  (case rf
+    (\ winner rest
+      (case rest error
+      (case [#tailList [#unMapData [#headList [#dropList 9 tx]]]] error
+      (case [#unConstrData [#headList [g rf]]] (\ t h
+      (case [#equalsData creator [#headList h]]
+        [H (\ i (case [#unConstrData i] (\ _ io (case io (\ ref o
+              (case [#equalsData own ref] false
+                [H [#equalsData [#constrData t [#mkCons winner [#mkCons [#headList [#tailList [g o]]]
+                      [#unListData (data 82d87980d87a80)]]]]] 2])))))) r]))))))
+    (case r error
+      [#lessThanInteger [#unIData [#headList dl]] [#unIData [#headList [g [g [g [#dropList 7 tx]]]]]]])))))
+ [H [#equalsData creator] 8]]
+ error unit)
+))))))))))
+)

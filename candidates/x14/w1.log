@@ -1,0 +1,379 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 506.324209ms
+15 of 16 sharp cases agree with the base
+JOB|O.w0@o7|orig 16|to 28|least 28|0.5s|sharp 15
+SOL|O.w0@o7|28|107.5|41.5|6.00|[v2 (\ v255 error) (constr 210)]
+JOB|O.w1@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w2@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w3@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w4@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w5@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w6@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w7@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w8@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w9@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w10@o7|orig 16|to 28|least 28|0.5s|sharp 15
+SOL|O.w10@o7|28|107.5|41.5|6.00|[v2 (constr 210) (\ v255 error)]
+JOB|O.w11@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w12@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w13@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w14@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w15@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w16@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w17@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w18@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w19@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w20@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w21@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w22@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w23@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w24@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w25@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w26@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w27@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w28@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w29@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w30@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w31@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w32@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w33@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w34@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w35@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w36@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w37@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w38@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w39@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w40@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w41@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w42@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w43@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w44@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w45@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w46@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w47@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w48@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w49@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w50@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w51@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w52@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w53@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w54@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w55@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w56@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w57@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w58@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w59@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w60@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w61@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w62@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w63@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w64@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w65@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w66@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w67@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w68@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w69@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w70@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w71@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w72@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w73@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w74@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w75@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w76@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w77@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w78@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w79@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w80@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w81@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w82@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w83@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w84@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w85@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w86@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w87@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w88@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w89@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w90@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w91@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w92@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w93@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w94@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w95@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w96@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w97@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w98@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w99@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w100@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w101@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w102@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w103@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w104@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w105@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w106@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w107@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w108@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w109@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w110@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w111@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w112@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w113@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w114@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w115@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w116@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w117@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w118@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w119@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w120@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w121@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w122@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w123@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w124@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w125@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w126@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w127@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w128@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w129@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w130@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w131@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w132@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w133@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w134@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w135@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w136@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w137@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w138@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w139@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w140@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w141@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w142@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w143@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w144@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w145@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w146@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w147@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w148@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w149@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w150@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w151@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w152@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w153@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w154@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w155@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w156@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w157@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w158@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w159@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w160@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w161@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w162@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w163@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w164@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w165@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w166@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w167@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w168@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w169@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w170@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w171@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w172@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w173@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w174@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w175@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w176@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w177@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w178@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w179@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w180@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w181@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w182@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w183@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w184@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w185@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w186@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w187@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w188@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w189@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w190@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w191@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w192@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w193@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w194@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w195@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w196@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w197@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w198@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w199@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w200@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w201@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w202@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w203@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w204@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w205@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w206@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w207@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w208@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w209@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w210@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w211@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w212@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w213@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w214@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w214@o7|16|41.5|41.5|6.00|[v2 (constr 210)]
+JOB|O.w215@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w216@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w217@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w218@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w219@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w220@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w221@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w222@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w223@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w224@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w225@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w226@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w227@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w228@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w229@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w230@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w231@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w232@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w233@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w234@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w235@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w236@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w237@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w238@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w239@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w240@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w241@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w242@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w243@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w244@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w245@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w246@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w247@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w248@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w249@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w250@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w251@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w252@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w253@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w254@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w255@o7|orig 16|to 24|least 24|0.5s|sharp 15
+SOL|O.w255@o7|24|106.3|62.3|9.00|[v2 (\ v255 v255 (constr 210))]
+JOB|O.w256@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w256@o7|16|41.5|41.5|6.00|[v2 (constr 210)]
+JOB|O.w257@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w258@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w259@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w260@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w261@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w262@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w262@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w263@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w263@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w264@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w264@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w265@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w265@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w266@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w266@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w267@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w267@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w268@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w268@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w269@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w269@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w270@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w270@o7|16|20.8|20.8|3.00|[v2 (constr 210)]
+JOB|O.w271@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w272@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w273@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w274@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w275@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w276@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w277@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w278@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w279@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w280@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w281@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w282@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w283@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w284@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w285@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w286@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w287@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w288@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w289@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w290@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w291@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w292@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w293@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w294@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w295@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w296@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w297@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w298@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w299@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w300@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w301@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w302@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w303@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w304@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w305@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w306@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w307@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w307@o7|16|41.5|41.5|6.00|[v2 (constr 210)]
+JOB|O.w308@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w309@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w310@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w311@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w312@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w313@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w314@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w315@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w316@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w317@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w318@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w319@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w320@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w321@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w322@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w323@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w324@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w325@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w326@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w327@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w328@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w329@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w330@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w331@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w332@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w333@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w334@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w335@o7|orig 16|to 24|least 20|0.5s|sharp 15
+SOL|O.w335@o7|20|73.9|51.9|7.50|[v2 (\ v255 (constr 210))]
+JOB|O.w336@o7|orig 16|to 24|least 20|0.5s|sharp 15
+SOL|O.w336@o7|20|73.9|51.9|7.50|[v2 (\ v255 (constr 210))]
+JOB|O.w337@o7|orig 16|to 24|least 20|0.5s|sharp 15
+SOL|O.w337@o7|20|73.9|51.9|7.50|[v2 (\ v255 (constr 210))]
+JOB|O.w338@o7|orig 16|to 24|least 20|0.5s|sharp 15
+SOL|O.w338@o7|20|73.9|51.9|7.50|[v2 (\ v255 (constr 210))]
+JOB|O.w339@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w340@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w341@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w342@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w343@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w344@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w345@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w346@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w347@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w348@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w349@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w350@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w351@o7|orig 16|to 16|least 16|0.5s|sharp 15
+SOL|O.w351@o7|16|41.5|41.5|6.00|[v2 (constr 210)]
+JOB|O.w352@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w353@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w354@o7|orig 16|to 28|none|0.0s|sharp 15
+JOB|O.w355@o7|orig 16|to 28|none|0.0s|sharp 15
+END 11.83821925s

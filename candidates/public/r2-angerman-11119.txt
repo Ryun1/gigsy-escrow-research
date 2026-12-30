@@ -1,0 +1,75 @@
+/cheaper
+58ba010100323232300230022229001914800cc01c88a400a601460144445266af61200c00b98071807111149c9baa00d914800c8a4cdd780619980a9baf3374a00866ae80008cd5d01980b100c1980a980b11499baf002011a50c00c00401433574066e9401000401e404e40309375526ea800a4030abd855d13266e24dd6c9baa006900b0dd6980a804c800c1bab900198089baf0085a93008a4dd6000cc8c00400488a4c01400b20033003003401c22937540032290018020ae85
+
+Compiled from **`uwu`** (resurrected inside `cabol` with compile-time quasiquote `` ` `` / unquote `~` macros, targeting PV11 — compiles identically at `-O0` and `-O3`).
+
+Local judge (`7f5f850`, 51,193 transactions incl. `#61` datum-hash cases): **188 bytes, 31,908 mem, 13,948,623 cpu — 11,119 lovelace payout** (9,702 lovelace refund). Doesn't clear the 1% crown-takeover margin (`≤ 11,012`), posting to put `uwu` on the scoreboard.
+
+Building on Ryun1's and odinfree's shared-search foundation, this formulation introduces:
+- Shared `let hd = #headList` across projections/searches
+- Field-count dispatch (`case fields [...]`) instead of `case tag`
+- Polymorphic outer `case x [error, unit]` validating both `rest == []` on Award and `tag == 1` on Refund
+- `#dropList`-based payment credential tag check (`case (#unConstrData (first_field w)) #dropList`)
+
+Copyright (c) 2025–2026 Ennyw and Gigsy contributors. [MIT License](https://github.com/Ennyw/Gigsy/blob/main/LICENSE).
+
+<details>
+<summary>uwu source (examples/uwu/gigsy_r2_crown.uwu)</summary>
+
+```text
+1.1.0
+// Use a shared headList in searches and projections.
+
+macro first_field(x) = `case (#unConstrData ~x) (\_ -> hd)`
+macro second_elem(xs) = `case ~xs (\_ -> hd)`
+macro tx_out(tag, winner, value, datum, suffix) =
+  `#constrData ~tag (#mkCons ~winner (#mkCons ~value (#mkCons ~datum ~suffix)))`
+macro require_nil(xs) = `case ~xs [error, unit]`
+let hd = #headList in
+let open = \k x -> case (#unConstrData x) (\_ fs -> case fs k) in
+// A match returns hd. An input hit also applies it to [resolvedOutput].
+// A miss recurses on the tail. Exhausting the list fails the case.
+let search = \test raw ->
+  case (#unListData raw) (
+    (\p -> p p)
+    (\self h t -> case (test h) [case t (self self), hd])
+  ) in
+open (open (\ins txr cr ->
+  case cr (\red more ->
+    case more (open (\own opt _ ->
+      case opt (open (open (\poster dl _ _ ->
+        case (#dropList 6 txr) (open (open (\bnd closed _ g ->
+          // The outer case expects either a nil map tail or Refund tag 1.
+          require_nil (
+            (case (#unConstrData red) (\tag fields ->
+              case fields [
+                // A ledger output forces tag 0. Its NoDatum forces extra = [].
+                (\w extra ->
+                  case (#equalsData poster (
+                      search (#equalsData (
+                        tx_out tag w (
+                          open (\_ -> hd) (
+                            search (open (\r res ->
+                              case (#equalsData r own) [false, constr 1 res]
+                            )) ins
+                          )
+                        ) (#constrData tag extra) closed
+                      )) (second_elem txr)
+                    // Dropping the credential tag from [hash] leaves a head only for a key.
+                    (case (#unConstrData (first_field w)) #dropList)
+                  )) [#tailList]
+                ),
+                case (#lessThanEqualsInteger (#unIData (first_field bnd)) (#unIData (hd dl))) [\_ -> tag]
+              ]
+            // Strict application forces signer membership on both paths.
+            )) (#unMapData (case g (search (#equalsData poster))))
+          )
+        )))
+      )))
+    )))
+  )
+)
+```
+
+</details>
+

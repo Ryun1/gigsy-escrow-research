@@ -1,0 +1,21 @@
+; CONSTRAINED. case l [S m x]: first item of the list at the head of l that equals x (m false) or whose first field does (m true).
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d [#headList (case [#unConstrData d] (\ _ #tailList))])
+ S (\ m x d _ [(\ s (case [#unListData d] [s s]))
+      (\ s h t (case [#equalsData x (case m h [P h])] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case i (\ inf _
+ (case [#unConstrData tx] (\ _ x
+ (let (D [P [C inf]])
+ (case [#dropList 7 x] (\ val u
+ (case [#unConstrData red] (\ tag f
+ (case [#unConstrData [P [P (case f (\ w e
+   (case e error
+   (case (case x (\ _ #tailList)) [S false [#constrData tag [#mkCons w [#mkCons [C [C (case x [S true [P inf]])]] [#unListData (data 82d87980d87a80)]]]]]))) val)]]] (\ g a
+ (case a (\ y _
+ (case [#equalsData y (case u [S false [P D]])] 
+   (case (case tag (case [#tailList [#unMapData (case u (\ _ #headList))]] error g) [#lessThanEqualsInteger [#unIData y] [#unIData [C D]]]) unit))
+ )))))))))))))))))))

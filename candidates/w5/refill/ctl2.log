@@ -1,0 +1,223 @@
+base price 11126.0 bits 1527 steps 281.8 wrong None in 590.805292ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 591.322375ms
+102 regions
+  with force: 0 []
+#0 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unMapData | keep 
+  with force: 0 []
+#1 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #equalsData | keep 
+  with force: 0 []
+#2 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unConstrData | keep 
+  with force: 0 []
+#3 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #equalsData | keep 
+  with force: 0 []
+#4 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unConstrData | keep 
+  with force: 0 []
+#5 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unConstrData | keep 
+  with force: 0 []
+#6 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #equalsData | keep 
+  with force: 0 []
+#7 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #constrData | keep 
+  with force: 0 []
+#8 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #equalsData | keep 
+  with force: 0 []
+#9 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 1 sols 1 sharp 16 | false | keep 
+  with force: 0 []
+#10 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unListData | keep 
+  with force: 0 []
+#11 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #lessThanEqualsInteger | keep 
+  with force: 0 []
+#12 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unIData | keep 
+  with force: 0 []
+#13 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unIData | keep 
+  with force: 1 [(11, "RAWheadList")]
+#14 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 1 sols 1 sharp 16 | RAWheadList | keep 
+  with force: 0 []
+#15 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unConstrData | keep 
+  with force: 0 []
+#16 region 11 bits, searched to 11 COMPLETE 0.0s tests 20 tabs 2 sols 1 sharp 16 | #unListData | keep 
+  with force: 0 []
+#17 region 12 bits, searched to 12 COMPLETE 0.0s tests 25 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#18 region 12 bits, searched to 12 COMPLETE 0.0s tests 25 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#19 region 12 bits, searched to 12 COMPLETE 0.0s tests 27 tabs 1 sols 1 sharp 16 | v4 | keep 
+  with force: 0 []
+#20 region 12 bits, searched to 12 COMPLETE 0.0s tests 29 tabs 1 sols 1 sharp 16 | v6 | keep 
+  with force: 0 []
+#21 region 12 bits, searched to 12 COMPLETE 0.0s tests 30 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#22 region 12 bits, searched to 12 COMPLETE 0.0s tests 32 tabs 1 sols 1 sharp 16 | v8 | keep 
+  with force: 0 []
+#23 region 12 bits, searched to 12 COMPLETE 0.0s tests 33 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#24 region 12 bits, searched to 12 COMPLETE 0.0s tests 33 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#25 region 12 bits, searched to 12 COMPLETE 0.0s tests 34 tabs 1 sols 1 sharp 16 | v3 | keep 
+  with force: 0 []
+#26 region 12 bits, searched to 12 COMPLETE 0.0s tests 36 tabs 1 sols 1 sharp 16 | v15 | keep 
+  with force: 0 []
+#27 region 12 bits, searched to 12 COMPLETE 0.0s tests 37 tabs 3 sols 1 sharp 16 | v0 | keep 
+  with force: 0 []
+#28 region 12 bits, searched to 12 COMPLETE 0.0s tests 36 tabs 1 sols 1 sharp 16 | v10 | keep 
+  with force: 0 []
+#29 region 12 bits, searched to 12 COMPLETE 0.0s tests 37 tabs 1 sols 1 sharp 16 | v5 | keep 
+  with force: 0 []
+#30 region 12 bits, searched to 12 COMPLETE 0.0s tests 39 tabs 1 sols 1 sharp 16 | v17 | keep 
+  with force: 0 []
+#31 region 12 bits, searched to 12 COMPLETE 0.0s tests 39 tabs 1 sols 1 sharp 16 | v18 | keep 
+  with force: 0 []
+#32 region 12 bits, searched to 12 COMPLETE 0.0s tests 40 tabs 1 sols 1 sharp 16 | v19 | keep 
+  with force: 0 []
+#33 region 12 bits, searched to 12 COMPLETE 0.0s tests 42 tabs 3 sols 1 sharp 16 | v0 | keep 
+  with force: 0 []
+#34 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 1 sols 1 sharp 16 | v20 | keep 
+  with force: 0 []
+#35 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 1 sols 1 sharp 16 | v19 | keep 
+  with force: 0 []
+#36 region 12 bits, searched to 12 COMPLETE 0.0s tests 42 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#37 region 12 bits, searched to 12 COMPLETE 0.0s tests 42 tabs 3 sols 1 sharp 16 | v0 | keep 
+  with force: 0 []
+#38 region 12 bits, searched to 12 COMPLETE 0.0s tests 42 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#39 region 12 bits, searched to 12 COMPLETE 0.0s tests 43 tabs 1 sols 1 sharp 16 | v21 | keep 
+  with force: 0 []
+#40 region 12 bits, searched to 12 COMPLETE 0.0s tests 43 tabs 1 sols 1 sharp 16 | v7 | keep 
+  with force: 0 []
+#41 region 12 bits, searched to 12 COMPLETE 0.0s tests 42 tabs 1 sols 1 sharp 16 | v22 | keep 
+  with force: 0 []
+#42 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 1 sols 1 sharp 16 | v2 | keep 
+  with force: 0 []
+#43 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 1 sols 1 sharp 16 | v3 | keep 
+  with force: 0 []
+#44 region 12 bits, searched to 12 COMPLETE 0.0s tests 40 tabs 1 sols 1 sharp 16 | v10 | keep 
+  with force: 0 []
+#45 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#46 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#47 region 12 bits, searched to 12 COMPLETE 0.0s tests 41 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#48 region 12 bits, searched to 12 COMPLETE 0.0s tests 43 tabs 1 sols 1 sharp 16 | v20 | keep 
+  with force: 0 []
+#49 region 12 bits, searched to 12 COMPLETE 0.0s tests 43 tabs 1 sols 1 sharp 16 | v11 | keep 
+  with force: 0 []
+#50 region 12 bits, searched to 12 COMPLETE 0.0s tests 43 tabs 1 sols 1 sharp 16 | v18 | keep 
+  with force: 0 []
+#51 region 12 bits, searched to 12 COMPLETE 0.0s tests 36 tabs 1 sols 1 sharp 16 | v14 | keep 
+  with force: 0 []
+#52 region 12 bits, searched to 12 COMPLETE 0.0s tests 25 tabs 1 sols 1 sharp 16 | v2 | keep 
+  with force: 0 []
+#53 region 12 bits, searched to 12 COMPLETE 0.0s tests 27 tabs 1 sols 1 sharp 16 | v4 | keep 
+  with force: 0 []
+#54 region 12 bits, searched to 12 COMPLETE 0.0s tests 28 tabs 3 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#55 region 12 bits, searched to 12 COMPLETE 0.0s tests 24 tabs 1 sols 1 sharp 16 | v1 | keep 
+  with force: 0 []
+#56 region 12 bits, searched to 12 COMPLETE 0.0s tests 26 tabs 3 sols 1 sharp 16 | v2 | keep 
+  with force: 0 []
+#57 region 12 bits, searched to 12 COMPLETE 0.0s tests 26 tabs 3 sols 1 sharp 16 | v2 | keep 
+  with force: 0 []
+#58 region 12 bits, searched to 12 COMPLETE 0.0s tests 28 tabs 2 sols 1 sharp 16 | v0 | keep 
+  with force: 0 []
+#59 region 12 bits, searched to 12 COMPLETE 0.0s tests 27 tabs 1 sols 1 sharp 16 | v3 | keep 
+  with force: 0 []
+#60 region 12 bits, searched to 12 COMPLETE 0.0s tests 27 tabs 1 sols 1 sharp 16 | v4 | keep 
+  with force: 0 []
+#61 region 12 bits, searched to 12 COMPLETE 0.0s tests 28 tabs 3 sols 1 sharp 16 | v2 | keep 
+  with force: 0 []
+#62 region 12 bits, searched to 12 COMPLETE 0.0s tests 28 tabs 3 sols 1 sharp 16 | v2 | keep 
+  with force: 0 []
+#63 region 15 bits, searched to 15 COMPLETE 0.0s tests 102 tabs 3 sols 1 sharp 16 | #dropList | keep 
+  with force: 0 []
+#64 region 15 bits, searched to 15 COMPLETE 0.0s tests 108 tabs 2 sols 1 sharp 16 | #headList | keep 
+  with force: 0 []
+#65 region 15 bits, searched to 15 COMPLETE 0.0s tests 109 tabs 3 sols 1 sharp 16 | #mkCons | keep 
+  with force: 0 []
+#66 region 15 bits, searched to 15 COMPLETE 0.0s tests 109 tabs 3 sols 1 sharp 16 | #mkCons | keep 
+  with force: 0 []
+#67 region 15 bits, searched to 15 COMPLETE 0.0s tests 110 tabs 2 sols 1 sharp 16 | #headList | keep 
+  with force: 0 []
+#68 region 15 bits, searched to 15 COMPLETE 0.0s tests 110 tabs 2 sols 1 sharp 16 | #headList | keep 
+  with force: 0 []
+#69 region 15 bits, searched to 15 COMPLETE 0.0s tests 95 tabs 2 sols 1 sharp 16 | #headList | keep 
+  with force: 0 []
+#70 region 18 bits, searched to 18 COMPLETE 0.0s tests 131 tabs 1 sols 1 sharp 16 | 6 | keep 
+  with force: 0 []
+#71 region 19 bits, searched to 19 COMPLETE 0.0s tests 341 tabs 3 sols 2 sharp 16 | (\ v20 #headList) | keep 
+  with force: 0 []
+#72 region 19 bits, searched to 19 COMPLETE 0.0s tests 346 tabs 3 sols 2 sharp 16 | (\ v21 #headList) | keep 
+  with force: 0 []
+#73 region 19 bits, searched to 19 COMPLETE 0.0s tests 346 tabs 3 sols 2 sharp 16 | (\ v21 #headList) | keep 
+  with force: 0 []
+#74 region 19 bits, searched to 19 COMPLETE 0.0s tests 341 tabs 4 sols 1 sharp 16 | #chooseList | keep 
+  with force: 0 []
+#75 region 26 bits, searched to 26 COMPLETE 0.0s tests 950 tabs 1 sols 1 sharp 16 | (constr 1 v22) | keep 
+  with force: 0 []
+#76 region 27 bits, searched to 27 COMPLETE 0.0s tests 1850 tabs 2 sols 1 sharp 16 | [#equalsData v10] | keep 
+  with force: 0 []
+#77 region 27 bits, searched to 27 COMPLETE 0.0s tests 1360 tabs 1 sols 1 sharp 16 | [#unConstrData v5] | keep 
+  with force: 0 []
+#78 region 27 bits, searched to 27 COMPLETE 0.0s tests 1420 tabs 1 sols 1 sharp 16 | [#unConstrData v19] | keep 
+  with force: 0 []
+#79 region 27 bits, searched to 27 COMPLETE 0.0s tests 1988 tabs 2 sols 1 sharp 16 | [#constrData v20] | keep 
+  with force: 0 []
+#80 region 27 bits, searched to 27 COMPLETE 0.0s tests 2040 tabs 2 sols 1 sharp 16 | [#equalsData v21] | keep 
+  with force: 0 []
+#81 region 27 bits, searched to 27 COMPLETE 0.0s tests 1486 tabs 1 sols 1 sharp 16 | [#unIData v20] | keep 
+  with force: 1 [(11, "RAWheadList")]
+#82 region 27 bits, searched to 27 COMPLETE 0.5s tests 1486 tabs 1 sols 2 sharp 16 | (case unit RAWheadList) | keep 
+  FOUND 11038.0 1511 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (case [#unConstrData v5] (\ v17 v18 (case v17 (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a80)]]]]] (case v3 (\ v21 #headList))])) v10] #chooseList))) (\ v19 [v1 [v1 [v1 (\ v20 v21 v22 v23 (case [#lessThanEqualsInteger [#unIData v20] [#unIData [(! RAWheadList) v11]]] v18))]]])))))) v14] error unit))))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]
+  FOUND 11082.0 1519 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (case [#unConstrData v5] (\ v17 v18 (case v17 (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a80)]]]]] (case v3 (\ v21 #headList))])) v10] #chooseList))) (\ v19 [v1 [v1 [v1 (\ v20 v21 v22 v23 (case [#lessThanEqualsInteger [#unIData v20] [#unIData [(! (~ #headList)) v11]]] v18))]]])))))) v14] error unit))))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]
+  with force: 0 []
+#83 region 27 bits, searched to 27 COMPLETE 0.0s tests 1091 tabs 1 sols 1 sharp 16 | [#unConstrData v2] | keep 
+  with force: 0 []
+#84 region 27 bits, searched to 27 COMPLETE 0.0s tests 1030 tabs 1 sols 1 sharp 16 | [#unListData v1] | keep 
+  with force: 0 []
+#85 region 28 bits, searched to 28 COMPLETE 0.0s tests 1967 tabs 4 sols 1 sharp 16 | [v2 v2] | keep 
+  with force: 0 []
+#86 region 28 bits, searched to 28 COMPLETE 0.0s tests 1199 tabs 1 sols 1 sharp 16 | [v0 v3] | keep 
+  with force: 0 []
+#87 region 28 bits, searched to 28 COMPLETE 0.0s tests 1976 tabs 3 sols 1 sharp 16 | [v2 v2] | keep 
+  with force: 0 []
+#88 region 30 bits, searched to 30 COMPLETE 0.0s tests 2173 tabs 1 sols 1 sharp 16 | (case v4 v1) | keep 
+  with force: 0 []
+#89 region 31 bits, searched to 31 COMPLETE 0.0s tests 6029 tabs 2 sols 1 sharp 16 | [#mkCons v19] | keep 
+  with force: 0 []
+#90 region 31 bits, searched to 31 COMPLETE 0.3s tests 6246 tabs 2 sols 2 sharp 16 | (! (case unit RAWheadList)) | keep 
+  FOUND 11038.0 1511 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (case [#unConstrData v5] (\ v17 v18 (case v17 (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a80)]]]]] (case v3 (\ v21 #headList))])) v10] #chooseList))) (\ v19 [v1 [v1 [v1 (\ v20 v21 v22 v23 (case [#lessThanEqualsInteger [#unIData v20] [#unIData [#headList v11]]] v18))]]])))))) v14] error unit))))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]
+  with force: 0 []
+#91 region 32 bits, searched to 32 COMPLETE 0.0s tests 5906 tabs 5 sols 1 sharp 16 | (\ v2 [v2 v2]) | keep 
+  with force: 0 []
+#92 region 34 bits, searched to 34 COMPLETE 0.0s tests 10539 tabs 2 sols 1 sharp 16 | (\ v4 (case v4 v1)) | keep 
+  with force: 0 []
+#93 region 35 bits, searched to 35 COMPLETE 0.0s tests 24083 tabs 2 sols 1 sharp 16 | [v1 (\ v21 #headList)] | keep 
+  with force: 0 []
+#94 region 37 bits, searched to 37 COMPLETE 0.0s tests 27561 tabs 2 sols 1 sharp 16 | [#dropList 6] | keep 
+  with force: 0 []
+#95 region 37 bits, searched to 37 COMPLETE 0.0s tests 27298 tabs 1 sols 1 sharp 16 | (case v3 (\ v21 #headList)) | keep 
+  with force: 0 []
+#96 region 38 bits, searched to 38 COMPLETE 0.0s tests 34835 tabs 3 sols 1 sharp 16 | (\ v3 v4 (case v4 v1)) | keep 
+  with force: 0 []
+#97 region 42 bits, searched to 42 COMPLETE 0.0s tests 176132 tabs 2 sols 1 sharp 16 | [#lessThanEqualsInteger [#unIData v20]] | keep 
+  with force: 0 []
+#98 region 43 bits, searched to 43 COMPLETE 0.0s tests 228219 tabs 3 sols 1 sharp 16 | [v0 [#equalsData v10]] | keep 
+  with force: 0 []
+#99 region 43 bits, searched to 43 COMPLETE 0.0s tests 202813 tabs 1 sols 2 sharp 16 | [#equalsData v21 v7] | keep 
+  with force: 0 []
+#100 region 46 bits, searched to 46 COMPLETE 0.0s tests 259601 tabs 1 sols 1 sharp 16 | (case v4 [v2 v2]) | keep 
+  with force: 1 [(46, "(! (case v11 (\\ v24 v255 (~ v24))))")]
+#101 region 47 bits, searched to 47 COMPLETE 0.8s tests 658426 tabs 1 sols 4 sharp 16 | [(! (case unit RAWheadList)) v11] | keep 
+  FOUND 11038.0 1511 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (case [#unConstrData v5] (\ v17 v18 (case v17 (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a80)]]]]] (case v3 (\ v21 #headList))])) v10] #chooseList))) (\ v19 [v1 [v1 [v1 (\ v20 v21 v22 v23 (case [#lessThanEqualsInteger [#unIData v20] [#unIData [#headList v11]]] v18))]]])))))) v14] error unit))))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]
+  FOUND 11082.0 1518 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (case [#unConstrData v5] (\ v17 v18 (case v17 (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a80)]]]]] (case v3 (\ v21 #headList))])) v10] #chooseList))) (\ v19 [v1 [v1 [v1 (\ v20 v21 v22 v23 (case [#lessThanEqualsInteger [#unIData v20] [#unIData (case v11 (\ v24 v25 v24))]] v18))]]])))))) v14] error unit))))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]
+  FOUND 11126.0 1526 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] (\ v14 v15 (case [(case [#unMapData (case v15 [v0 [#equalsData v10]])] (\ v16 (case [#unConstrData v5] (\ v17 v18 (case v17 (case v18 (\ v19 (case [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] (\ v20 [v0 [#equalsData [#constrData v20 [#mkCons v19 [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]] [#unListData (data 82d87980d87a80)]]]]] (case v3 (\ v21 #headList))])) v10] #chooseList))) (\ v19 [v1 [v1 [v1 (\ v20 v21 v22 v23 (case [#lessThanEqualsInteger [#unIData v20] [#unIData (! (case v11 (\ v24 v25 (~ v24))))]] v18))]]])))))) v14] error unit))))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]
+102 regions tried, 102 complete, 5.670967125s
+base price 11146.7 bits 1527 steps 284.8 wrong None in 799.453459ms
+7452 mutants, 42 exact, 0 cheaper; 16 sharp cases (6 allowed) in 20.124049875s
+7 regions
+  with force: 0 []
+#0 region 61 bits, searched to 0 17.8s tests 37943087 tabs 31 sols 1 sharp 16 | (case v15 [v0 [#equalsData v10]]) | keep 
+  with force: 0 []
+#1 region 67 bits, searched to 0 20.0s tests 100766067 tabs 41 sols 0 sharp 16 | [#unConstrData (case [#unConstrData v19] (\ v20 #headList))] | keep 
+stopped before region 2
+2 regions tried, 0 complete, 150.053927792s

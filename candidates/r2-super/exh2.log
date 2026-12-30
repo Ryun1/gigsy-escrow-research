@@ -1,0 +1,11 @@
+491707 groups, 68619 allowed, labelled in 7.2s
+0/447 base 12903.2
++9.2 seed 0 bits 1736 award 13044.4 | (case [funded1 [lov2 r3]] creator4 q5) => (case [funded1 [lov2 r3]] ins4 q5)
++9.2 seed 0 bits 1736 award 13044.4 | (case [funded1 [lov2 r3]] creator4 q5) => (case [funded1 [lov2 r3]] red4 q5)
++3.0 seed 0 bits 1736 award 13038.2 | (case [funded1 [lov2 r3]] creator4 q5) => (case [funded1 [lov2 r3]] own4 q5)
+100/447 base 12903.2
+200/447 base 12903.2
++0.0 seed 0 bits 1736 award 13035.2 | (case c1 [#headList b2] v3) => (case c1 [#headList b2] a3)
+300/447 base 12902.9
++9.2 seed 1 bits 1750 award 13011.1 | (case [funded1 [ada2 [#unValueData [#headList r3]]]] creator4 a5) => (case [funded1 [ada2 [#unValueData [#headList r3]]]] ins4 a5)
++9.2 seed 1 bits 1750 award 13011.1 | (case [funded1 [ada2 [#unValueData [#headList r3]]]] creator4 a5) => (case [funded1 [ada2 [#unValueData [#headList r3]]]] red4 a5)

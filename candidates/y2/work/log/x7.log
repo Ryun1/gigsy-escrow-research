@@ -1,0 +1,4 @@
+427470 groups, 41846 allowed, labelled in 14.8ms
+0:164 1:113 2:85 3:78 4:75 5:143 6:113 7:134 8:106 10:90 11:70 12:73 13:111 14:120 15:135 16:140 17:75 2 recipients, 17 donors, 1825 subterms, 22s
+gen 0 r0 10925.6: 416 exact splices, best 10925.6, tried 179594 [214s]
+   helper swaps: 12 foreign helpers, 67 exact within 350, lowest smooth 10926 (base bits 1506) [242s]

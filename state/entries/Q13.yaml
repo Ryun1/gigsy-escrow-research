@@ -1,0 +1,57 @@
+id: Q13
+track: research
+title: Fewest-steps design (3,307 lovelace of run time)
+status: refuted
+created: '2026-12-28T17:50:17+00:00'
+updated: '2026-12-28T17:53:45+00:00'
+hypothesis: Trading a few bits for many fewer steps and equalsData calls beats the size-first design
+prediction: a candidate <= 12727 with 0 differences
+confidence: 0.15
+impact: 0.02
+cost: 4.0
+mechanisms:
+- run-time
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q13-fewest-steps.md
+  at: '2026-12-28T17:53:45+00:00'
+  session: lead-b
+  summary: 'No bits-for-steps trade beats 12,856: best is a headList let at 4.1 lovelace of run time per
+    bit against a cost of 5.5'
+  closure_kind: slope
+  reopen_condition: Holds for variants of the 217-byte skeleton; a skeleton with 4 or more written uses
+    of headList, or a different search shape, would need measuring again
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - run-time
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:52:09+00:00'
+  kind: queued->in-progress
+  who: q13-steps
+  detail: run-time-first variants of 217, measured one by one and in combination
+  snapshot: {}
+- at: '2026-12-28T17:53:45+00:00'
+  kind: in-progress->refuted
+  who: lead-b
+  detail: ''
+  snapshot: {}

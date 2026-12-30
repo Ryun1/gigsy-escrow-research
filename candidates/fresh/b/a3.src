@@ -1,0 +1,27 @@
+; linear flow: searches take a continuation, and the list tail waits for it
+(\ ctx
+(let (U (\ d (case [#unConstrData d] (\ t fs fs)))
+      F (\ d [#headList [U d]])
+      find (\ p k d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) [k h]))]))
+(case [U ctx] (\ tx r
+(case r (\ red r2
+(case [U [#headList r2]] (\ own z
+(case [U [F [#headList z]]] (\ creator dl
+(case [#dropList 7 [U tx]] (\ range l
+(case l
+ [find [#equalsData creator] (\ q l
+ (case [#unConstrData red] (\ tag fs
+ (case fs
+  (\ w rest
+   (case rest error
+   (case [#tailList [#unMapData [#headList l]]] error
+   (case [#unConstrData [F w]] (\ ct k
+   (case ct
+   (case [#equalsData [#headList k] creator]
+   (case [U tx] [find (\ i [#equalsData own [F i]]) (\ h l
+     (case [#tailList l] [find [#equalsData
+       [#constrData tag [#mkCons w [#mkCons
+          [#headList [#tailList [U [#headList [#tailList [U h]]]]]]
+          [#unListData (data 82d87980d87a80)]]]]] (\ q l unit)]))]))))))))
+  (case tag error (case [#lessThanEqualsInteger [#unIData [F [F [F range]]]] [#unIData [#headList dl]]] unit))))))])
+))))))))))))

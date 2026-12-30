@@ -1,0 +1,24 @@
+; RELAXED (search takes a predicate). S l q: first item of the list at the head of l that satisfies q.
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d [#headList (case [#unConstrData d] (\ _ #tailList))])
+ S (\ q l [(\ s (case [#unListData [#headList l]] [s s]))
+      (\ s h t (case [q h] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (let (inf [#headList i])
+ (case [#unConstrData tx] (\ _ x
+ (let (D [P [C inf]])
+ (case [#dropList 7 x] (\ val u
+ (case [#unConstrData red] (\ tag f
+ (case [#unConstrData [P [P (case f (\ w e
+   (case e error
+   (case [#tailList [#unMapData (case u (\ _ #headList))]] error
+   [S [#equalsData
+        [#constrData tag [#mkCons w [#mkCons [C [C [S (\ i [#equalsData [P inf] [P i]]) x]]] [#unListData (data 82d87980d87a80)]]]]]
+      (case x (\ _ #tailList))]))) val)]]] (\ g a
+ (case a (\ y _
+ (case [#equalsData y [S [#equalsData [P D]] u]] 
+   (case (case tag g [#lessThanEqualsInteger [#unIData y] [#unIData [C D]]]) unit))
+ ))))))))))))))))))

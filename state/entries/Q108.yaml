@@ -1,0 +1,60 @@
+id: Q108
+track: research
+title: 'R2 fresh designer c: tricks without our layout, start from the shared helper'
+status: refuted
+created: '2026-12-29T19:43:35+00:00'
+updated: '2026-12-29T20:30:57+00:00'
+hypothesis: A designer who has our tricks but not our layout, asked to start from the shared helper, finds
+  an exact organisation that differs from 11,038's and is as cheap
+prediction: An exact program of a new shape under 11,400, usable as a search start
+confidence: 0.08
+impact: 0.012
+cost: 4.0
+mechanisms:
+- fresh-design
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/fresh/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/fresh/c/REPORT.md
+  at: '2026-12-29T20:30:57+00:00'
+  session: cli
+  summary: 'Fresh designer C, from the shared helper: best 11,395 (a7). Rediscovered our opener and our
+    search with a headList hit without being shown them. Direct style without continuations 11,852; no
+    helpers 13,594. All pass verify.sh except h1 (fast only). Now a frozen4 start.'
+  closure_kind: slope
+  reopen_condition: a search from candidates/fresh/c/a7.src gets under 11,038
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - fresh-design
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:43:38+00:00'
+  kind: queued->in-progress
+  who: fresh-c
+  detail: fresh designer; claimed by the coordinator so that the agent never opens the record
+  snapshot: {}
+- at: '2026-12-29T20:30:57+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,11 @@
+(\ ctx (let (hd (@ lib #headList) f0 (@ lib (\ x (case [#unConstrData x] (\ _ hd)))) f1 (@ lib (\ x (case [#unConstrData x] (\ _ fs (case fs (\ _ hd))))))
+ find (@ search (\ p key fs (let (go (\ s h t (case [p h] (@ onelock (let (z (@ search (case t [s s]))) (case [#equalsData [key h] [key z]] z))) h))) (case [#unListData [hd fs]] [go go])))))
+ (case [#unConstrData ctx] (\ _ a (case a (\ tx b (case b (\ red c (case c (\ purpose nil
+ (@ tagfields (case [#unConstrData red] (\ tag fields (@ open (case [#unConstrData tx] (\ _ ins (let (ada (@ lovelace (\ o [#lookupCoin $ $ [#unValueData [f1 o]]])))
+ (case [#dropList 7 ins] (\ range signers
+ (let (datum [f0 [f1 purpose]] funded (@ lovelace [#lessThanEqualsInteger [ada (@ own [f1 [find (\ i [#equalsData [f0 purpose] [f0 i]]) (@ onelock (\ i [f0 [f0 [f1 i]]])) ins]])]]))
+ (@ selfaward (case [(@ tagfields (case tag
+    (case fields (\ win rest (case rest error
+       (@ selfaward [#equalsData (let (paid (@ payout [find (\ o (case [#equalsData win [f0 o]] false (@ lovelace [funded [ada o]]))) (\ x x) [#dropList 2 ins]])) [f0 win])]))))
+    (\ _ (case fields error (@ time [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 range]]]] [#unIData [f1 datum]]])))))
+   [#constrData tag [#mkCons (@ signer [find [#equalsData [f0 datum]] (\ x x) signers]) nil]]] (@ result unit)))))))))))))))))))))))

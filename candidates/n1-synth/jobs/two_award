@@ -1,0 +1,11 @@
+var fields l(C0(C0(B33) C1)) | l(C0(C1(B22) C1)) | l(C0(C0(B55) C0(C0(C0(B77))))) | l(C0(C0(B22) C1)) | l(C0(C0(B44) C0(C0(C0(B77))))) | l(C0(C0(B33) C1)) | l(C0(C0(B33) C1))
+var outs l(L(I7 I0) I3 I0) | l(L(I7 I1) I3 I1) | l(L(I7 I2) I3 I2) | l(L(I7 I3) I3 I3) | l(L(I7 I4) I3 I4) | l(L(I7 I5) I3 I5) | l(L(I7 I6) I3 I6)
+var S #srch(C0(C0(B33) C1) L(I7 I0) C0(C0(B33) C1)) | #srch(C0(C1(B22) C1) L(I7 I1) C0(C1(B22) C1)) | #srch(C0(C0(B55) C0(C0(C0(B77)))) L(I7 I2) C0(C0(B55) C0(C0(C0(B77))))) | #srch(C0(C0(B22) C1) L(I7 I3) C0(C0(B22) C1)) | #srch(C0(C0(B44) C0(C0(C0(B77)))) L(I7 I4) C0(C0(B44) C0(C0(C0(B77))))) | #srch(C0(C0(B33) C1) L(I7 I5) C0(C0(B33) C1)) | #srch(C0(C0(B33) C1) L(I7 I6) F)
+var datum C0(B22 I1000) | C0(B22 I1001) | C0(B44 I1002) | C0(B22 I1003) | C0(B44 I1004) | C0(B22 I1005) | C0(B22 I1006)
+var nil l | l | l | l | l | l | l
+var zero i0 | i0 | i0 | i0 | i0 | i0 | i0
+var sigs l(L(B22 B00 I0) M I0) | l(L(B22 B01 I1) M I1) | l(L(B44 B02 I2) M I2) | l(L(B22 B03 I3) M I3) | l(L(B44 B04 I4) M I4) | l(L(B22 B05 I5) M I5) | l(L(B22 B06 I6) M I6)
+var f0 #f0
+var fidk #srch(B22 L(B22 B00 I0) B22 B22 l) | #srch(B22 L(B22 B01 I1) B22 B22 l) | #srch(B44 L(B44 B02 I2) B44 B44 l) | #srch(B22 L(B22 B03 I3) B22 B22 l) | #srch(B44 L(B44 B04 I4) B44 B44 l) | #srch(B22 L(B22 B05 I5) F B22 l) | #srch(B22 L(B22 B06 I6) B22 B22 l)
+without unMapData unBData unIData unValueData lessThanEqualsInteger lessThanInteger lookupCoin subtractInteger valueContains mapData mkNilPairData mkPairData unionValue insertCoin scaleValue valueData iData bData equalsByteString
+accept 1 1 1 0 0 0 0

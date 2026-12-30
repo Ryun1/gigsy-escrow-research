@@ -1,0 +1,61 @@
+id: Q104
+track: research
+title: 'R2 W21 no general opener: tag-proving open, or bare unConstrData and case'
+status: refuted
+created: '2026-12-29T19:18:30+00:00'
+updated: '2026-12-29T19:28:31+00:00'
+hypothesis: Without the general open helper, a tag-proving opener or fewer bare openings covers the same
+  work in fewer bits and steps
+prediction: A paper count at or under 11,150, then an exact program that becomes a search start
+confidence: 0.08
+impact: 0.012
+cost: 3.0
+mechanisms:
+- helper-pair
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 47753's request, 29 Dec
+result:
+  verdict: refuted
+  memo: inbox/Q104-w21.md
+  at: '2026-12-29T19:28:31+00:00'
+  session: cli
+  summary: 'No cheaper opener found: tag-proving 11,822, no helper 12,307, best other form 11,129 (sndPair,
+    3 bits shorter, dearer to run). Ten separate records need opening at 16 bits a call. Prices and single
+    fast runs repeated by the coordinator; not a proof for other layouts.'
+  closure_kind: slope
+  reopen_condition: a layout with fewer than ten record openings, or an opener that also removes case
+    and binder work around its calls
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - helper-pair
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:19:04+00:00'
+  kind: queued->in-progress
+  who: w21
+  detail: 'W21: other forms of open, and no open helper at all; paper counts first'
+  snapshot: {}
+- at: '2026-12-29T19:28:31+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

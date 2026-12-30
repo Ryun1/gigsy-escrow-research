@@ -1,0 +1,24 @@
+(let (U (\ k x (case [#unConstrData x] (\ n f (case f k))))
+      H [U (\ a b a)]
+      V (\ o [#lookupCoin $ $ [#unValueData [#headList o]]])
+      A (\ k c l x [(\ g [g g l]) (\ g l (case l (\ h (case [#equalsData x [k h]] [g g] [c h])) false))]))
+[U [U (\ ins u r
+(case [#dropList 6 u] (\ range sg
+(case r (\ red p
+(case p [U [A H [U (\ ref r t q pp
+(case q [U [U [A (\ x x) (\ cr b dl dd qq
+(case r [U (\ ad v rr
+(case [A [U (\ ref r (case r [U (\ ad2 v rr [H ad2])]))] V t [H ad]]
+(case (case [#unConstrData red] (\ tag fs
+(case tag
+  (case fs (\ w z
+     (case [#equalsData [H w] [#constrData tag [#mkCons cr z]]]
+     [A [U (\ a v2 (case [#lessThanEqualsInteger [V v] [V v2]] cr a))] (\ o b z) [#unListData [#headList [#tailList u]]] w]
+     )))
+     (case [#lessThanEqualsInteger [#unIData [H [H [H range]]]] [#unIData [#headList dl]]] fs)
+))) error unit)))])
+) [#unListData [#headList sg]]]]])
+)] [#unListData ins]]])
+))
+))
+)]]

@@ -1,0 +1,21 @@
+; A and R each end as a function of the redeemers map; the signer search supplies the map
+(let (F (\ g d (case [#unConstrData d] (\ _ f (case f g))))
+      L (\ p d [(\ s (case [#unListData d] [s s])) (\ s h t (case [p h] (case t [s s]) #headList))]))
+ [F [F (\ ins t1 r1
+   (case r1 (\ rdm r2
+    (case r2 [F (\ own r3
+     (case r3 [F [F (\ c dl _ _ _
+       (case [#dropList 6 t1] (\ range u
+          (case [(case [#unConstrData rdm] (\ tag fs (case tag
+             (case fs (\ w lo
+                 [F (\ cred _ (case [#unConstrData cred] (\ ct hs
+                    (case [#equalsData c
+                      [L [F (\ r o (case [#equalsData own r] unit
+                         (case o [F (\ _ r2 _
+                         [(\ _ lo) (case [#tailList false] [L [#equalsData [#constrData false [#mkCons w [#mkCons [#chooseList r2] [#unListData (data 82d87980d87a80)]]]]]])])])))] ins hs]]
+                     #tailList
+                        )))) w]))
+             (case [#lessThanEqualsInteger [F [F [F (\ t _ _ _ [#unIData t])]] range] [#unIData [#headList dl]]] (\ _ fs)))))
+             [#unMapData (case u [L [#equalsData c]])]]
+            error unit)))
+      )]]))]))))]])

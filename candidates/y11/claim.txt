@@ -1,0 +1,4 @@
+Q95 claim token 00000000000000000000000000000000
+Q95 claimed by y11 (ceiling: 3 runs / 4.0 h)
+token 00000000000000000000000000000000  (pass --claim-token, or add it to AR_CLAIM_TOKEN to release or update this claim; several tokens are comma-separated)
+  export AR_CLAIM_TOKEN="${AR_CLAIM_TOKEN:+$AR_CLAIM_TOKEN,}00000000000000000000000000000000"

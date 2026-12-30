@@ -1,0 +1,7 @@
+base price 11090.6 bits 1472 steps 312.8 wrong None in 423.395875ms
+0 mutants, 0 exact, 0 cheaper; 18 sharp cases (6 allowed) in 423.724ms
+the marked program without its marks is the base
+regions of [18, 43] bits, 61 in all; looking for 61 or less
+  region 1: 1573 fillings, 1 different for the later regions
+round 0: 1 fillings pass the sharp cases, 1 new exact, 0 new sharp cases, original not among them; per region (searches, fillings, cut short) [(1, 1573, 1), (1, 1, 0)]; cpu 5s, 8.089447375s
+exact 11090.6 1472 [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 v6 (case v6 [v1 (\ v7 v8 v9 (case v8 [v1 [v1 (\ v10 v11 v12 v13 (case [#dropList 6 v3] [v1 [v1 (\ v14 v15 v16 v17 (case [(case [#unMapData (case v17 [v0 [#equalsData v10]])] (\ v18 (case [#unConstrData v5] (\ v19 v20 (case v20 (\ v21 (case [#equalsData v10 (case [#unConstrData (case [#unConstrData v21] (\ v22 #headList))] (\ v22 [v0 [#equalsData [#constrData v22 [#mkCons v21 [#mkCons [v1 (\ v23 #headList) [v0 [v1 (\ v23 v24 (case [#equalsData v23 v7] false (constr 1 v24)))] v2]] [#mkCons [#constrData v19 v9] v15]]]]] (case v3 (\ v23 #headList))]))] #chooseList)) (\ v21 [v1 (\ v22 v23 (case [#lessThanEqualsInteger [#unIData v22] [#unIData [#headList v11]]] v19))])))))) v14] error unit))]]))]]))]))))]]) (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))]) (\ v0 v1 (case [#unListData v1] [(\ v2 [v2 v2]) (\ v2 v3 v4 (case [v0 v3] (case v4 [v2 v2]) #headList))]))]

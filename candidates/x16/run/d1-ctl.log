@@ -1,0 +1,7 @@
+base price 10939.4 bits 1454 steps 313.8 wrong None in 76.958µs
+the seed is wrong on 759 groups (759 let through); 19 sharp cases
+0 mutants, 0 exact, 0 cheaper; 19 sharp cases (6 allowed) in 275.507708ms
+before the constant: up to 2 more raw bits cost nothing, up to 10 cost 8, up to 18 cost 16
+2 regions
+#0 area 99 region 53 bits, searched to 0 40.0s tests 563230512 tabs 2944 sols 0 back 0 sharp 19 | [#dropList 6 v3] | keep 
+STOPPED at 1513 MB: not finished

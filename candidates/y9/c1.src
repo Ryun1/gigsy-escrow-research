@@ -1,0 +1,19 @@
+; one helper H: opens a Constr and hands its continuation (first field, other fields, a list searcher g)
+; g predicate list-as-Data: true if the predicate holds for some element, else failure
+[(\ H [H [H (\ ins t _ c2 _
+ (case c2 (\ red c3 (case c3 [H (\ ref i2 _ (case i2 [H [H (\ creator d2 _ _ _ _ _
+ (case [#dropList 6 t] [H [H (\ ext ltl g _ _ r (case r (\ sigs r2
+  (case
+   (case [#unConstrData red] (\ tg f (case f
+    (\ w rt [H (\ cred _ _ (case [#unConstrData cred] (\ at k
+      (case [#equalsData creator [#headList k]]
+      (case [#tailList [#unMapData [#headList r2]]] error
+      [g [H (\ rf o _ (case [#equalsData rf ref] false
+          (case o [H (\ _ v _ _ [g 
+             [#equalsData [#constrData at [#mkCons w [#mkCons [#headList v] [#mkCons [#constrData tg rt] ltl]]]]] [#headList [#tailList t]]])])))] ins]))))
+      ) w])
+    (case tg error [H (\ start _ _ [#lessThanInteger [#unIData [#headList d2]] [#unIData start]]) ext]))))
+   error [(\ _ unit) [g [#equalsData creator] sigs]])
+ )))]]))]]))])))
+ )]])
+ (\ k d (case [#unConstrData d] (\ t f [(case f k) (\ p d (case [#unListData d] [(\ s [s s]) (\ s x xs (case [p x] (case xs [s s]) true))]))])))]

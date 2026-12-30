@@ -1,0 +1,42 @@
+455667 groups, 58443 allowed, labelled in 6.2s
+seed 1768 bits rt Some(3322.9046767500004) differences 0
+seed 1773 bits rt Some(3300.5312186333335) differences 0
+seed 1771 bits rt Some(3320.596810083334) differences 0
+seed 1771 bits rt Some(3320.596810083334) differences 0
+seed 1775 bits rt Some(3300.5312186333335) differences 0
+seed 1758 bits rt Some(3397.910343416667) differences 0
+seed 1758 bits rt Some(3397.910343416667) differences 0
+seed 1758 bits rt Some(3400.2182100833343) differences 0
+seed 1775 bits rt Some(3306.7594689833336) differences 0
+seed 1773 bits rt Some(3322.9046767500004) differences 0
+seed 1775 bits rt Some(3314.3685597333333) differences 1
+seed 1775 bits rt Some(3314.3685597333333) differences 1
+seed 1775 bits rt Some(3320.596810083334) differences 0
+seed 1775 bits rt Some(3320.596810083334) differences 0
+seed 1776 bits rt Some(3320.596810083334) differences 0
+seed 1776 bits rt Some(3320.596810083334) differences 0
+seed 1762 bits rt Some(3397.910343416667) differences 0
+seed 1779 bits rt Some(3308.2589667333336) differences 0
+seed 1754 bits rt Some(3450.001292416667) differences 0
+seed 1783 bits rt Some(3314.4872170833332) differences 0
+seed 1770 bits rt Some(3391.800750416667) differences 0
+seed 1779 bits rt Some(3362.1384100833334) differences 0
+seed 1766 bits rt Some(3439.451943416667) differences 0
+seed 1766 bits rt Some(3441.7598100833334) differences 0
+seed 1774 bits rt Some(3397.910343416667) differences 0
+seed 1781 bits rt Some(3364.4462767500004) differences 0
+seed 1791 bits rt Some(3320.596810083334) differences 0
+seed 1776 bits rt Some(3403.9674259333337) differences 1
+seed 1799 bits rt Some(3307.454818633334) differences 0
+seed 1799 bits rt Some(3329.029766733333) differences 0
+seed 1779 bits rt Some(3445.5090259333324) differences 1
+seed 1779 bits rt Some(3455.894425933333) differences 1
+seed 1798 bits rt Some(3418.681143416668) differences 0
+seed 1787 bits rt Some(3518.206825933333) differences 1
+seed 1879 bits rt Some(3032.779373533333) differences 0
+seed 1831 bits rt Some(3307.5876861333327) differences 0
+41s props 962000 evals 252708 acc 13078 fulls 10 filt 17164 killers 201 elites 30 best smooth 13046.9 award 13156.5
+NEW found/13159-1771-e1.src smooth 13043.3 bits 1771 rt 3302.8 award 13158.84
+71s props 1566000 evals 409853 acc 21389 fulls 19 filt 27934 killers 208 elites 31 best smooth 13043.3 award 13156.5
+101s props 2346000 evals 618415 acc 31733 fulls 29 filt 41932 killers 208 elites 32 best smooth 13043.3 award 13156.5
+131s props 3543000 evals 895761 acc 48409 fulls 39 filt 61368 killers 208 elites 33 best smooth 13043.3 award 13156.5

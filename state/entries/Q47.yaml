@@ -1,0 +1,58 @@
+id: Q47
+track: research
+title: 'R2 X5 one coroutine for every list: the contract as a single pattern match'
+status: refuted
+created: '2026-12-28T22:40:22+00:00'
+updated: '2026-12-28T23:55:32+00:00'
+hypothesis: One loop that is re-entered with new states beats a search helper called three times
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.3
+impact: 0.05
+cost: 2.0
+mechanisms:
+- coroutine
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q47-x5.md
+  at: '2026-12-28T23:55:32+00:00'
+  session: cli
+  summary: 'One loop re-entered for each search: best 11,388 (search with lists opened by the caller),
+    11,515 (never left) against 11,253. All agree with the reference on 150,000 transactions. The base''s
+    search, 186 bits, is the smallest in a typed enumeration of loops.'
+  closure_kind: cell
+  reopen_condition: Holds for three searches on the 11,253 and 11,153 bases; reopen for a design with
+    five or more searches, or with lists already open when searched
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - coroutine
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g9331a84
+history:
+- at: '2026-12-28T22:43:13+00:00'
+  kind: queued->in-progress
+  who: x5
+  detail: Test one-loop and coroutine searches, knot enumeration
+  snapshot: {}
+- at: '2026-12-28T23:55:32+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

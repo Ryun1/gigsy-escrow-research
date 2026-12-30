@@ -1,0 +1,1 @@
+F budget 147 : 0 solutions, 84875915 nodes, 219.8s complete

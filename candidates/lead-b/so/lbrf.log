@@ -1,0 +1,16 @@
+491707 groups, 68619 allowed, labelled in 20.9s
+seed 1757 bits rt Some(3169.087983516667) differences 0
+seed 1773 bits rt Some(3190.6694858166666) differences 0
+NEW found/12938-1757-lbrf.src smooth 12832.6 bits 1757 rt 3169.1 award 12937.09
+51s props 339000 evals 170081 acc 2639 fulls 6 filt 10961 killers 256 elites 3 best smooth 12832.6 award 12937.1
+81s props 1070000 evals 484090 acc 8413 fulls 10 filt 29628 killers 256 elites 3 best smooth 12832.6 award 12937.1
+111s props 1715000 evals 728863 acc 14459 fulls 15 filt 45146 killers 256 elites 3 best smooth 12832.6 award 12937.1
+141s props 2281000 evals 992260 acc 18924 fulls 17 filt 61746 killers 256 elites 3 best smooth 12832.6 award 12937.1
+171s props 2785000 evals 1234263 acc 22840 fulls 21 filt 77826 killers 256 elites 3 best smooth 12832.6 award 12937.1
+201s props 3237000 evals 1453855 acc 26092 fulls 24 filt 91614 killers 256 elites 3 best smooth 12832.6 award 12937.1
+231s props 3714000 evals 1681857 acc 29925 fulls 26 filt 106740 killers 256 elites 3 best smooth 12832.6 award 12937.1
+261s props 4307000 evals 1961144 acc 34367 fulls 31 filt 124893 killers 256 elites 3 best smooth 12832.6 award 12937.1
+291s props 4806000 evals 2228428 acc 37436 fulls 33 filt 141332 killers 256 elites 3 best smooth 12832.6 award 12937.1
+321s props 5186000 evals 2434754 acc 39726 fulls 34 filt 154443 killers 256 elites 3 best smooth 12832.6 award 12937.1
+351s props 5496000 evals 2597492 acc 41521 fulls 36 filt 164459 killers 261 elites 3 best smooth 12832.6 award 12937.1
+381s props 5763000 evals 2743176 acc 43177 fulls 38 filt 173896 killers 261 elites 3 best smooth 12832.6 award 12937.1

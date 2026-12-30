@@ -1,0 +1,1 @@
+Superseded by sizes.py (measured sizes) and the table in inbox/Q55-y3.md.

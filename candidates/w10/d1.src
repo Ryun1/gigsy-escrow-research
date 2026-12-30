@@ -1,0 +1,25 @@
+; D1 direct projections (F fields, A first, B second), membership-by-equality E, own-input loop inside the payment expression
+(\ ctx
+(let (F (\ x [#sndPair [#unConstrData x]])
+      A (\ x [#headList [F x]])
+      B (\ x [#headList [#tailList [F x]]])
+      U (\ q [q q])
+      E (\ key raw (case [#unListData raw] [U (\ s h t (case [#equalsData key h] (case t [s s]) unit))])))
+(case [F ctx] (\ tx r
+(case r (\ red pr
+(let (p [#headList pr] txf [F tx])
+(case [F [A [B p]]] (\ creator dl
+(case [#dropList 7 txf] (\ range u
+(case u (\ sg rr
+(case [E creator sg]
+(case [F [A range]] (\ bound none
+(case [#unConstrData red] (\ tag rf
+(case rf
+ (\ winner extra
+   (case (case [#unMapData [#headList rr]] [#ifThenElse [#equalsData creator [#headList (case [#unConstrData [A winner]] #dropList)]]])
+      error
+      [E [#constrData tag [#mkCons winner [#mkCons (case [#unListData [#headList txf]] [U (\ s i t (case [#equalsData [A p] [A i]] (case t [s s]) [B [B i]]))])
+                          [#mkCons [#constrData tag extra] none]]]]
+         [#headList [#dropList 2 txf]]]))
+ (case tag error (case [#lessThanInteger [#unIData [#headList dl]] [#unIData [A bound]]] error unit))
+)))))))))))))))))))

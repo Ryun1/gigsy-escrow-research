@@ -1,0 +1,59 @@
+id: Q16
+track: research
+title: The found lock is an object (Scott-encoded result closure)
+status: refuted
+created: '2026-12-28T17:54:30+00:00'
+updated: '2026-12-28T18:04:39+00:00'
+hypothesis: If the input search returns a closure that already knows how to judge an output, the funded
+  let, the lovelace reader and the credential comparison collapse into one term
+prediction: a candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.2
+impact: 0.04
+cost: 3.0
+mechanisms:
+- result-closure
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q16-n1-object.md
+  at: '2026-12-28T18:04:38+00:00'
+  session: cli
+  summary: 14 safe variants; best 12,874 hash-only and 13,166 exact (11 under the previous exact form).
+    A result object moves the credential and lovelace reads but saves no bits; carrying both costs +64
+    to +100 bits.
+  closure_kind: cell
+  reopen_condition: a design whose found lock is needed for only one of its two facts (credential, lovelace),
+    or a pair-like result costing under 20 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - result-closure
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:42+00:00'
+  kind: queued->in-progress
+  who: n1-object
+  detail: result closure for the found lock
+  snapshot: {}
+- at: '2026-12-28T18:04:39+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

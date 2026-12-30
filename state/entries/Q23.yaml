@@ -1,0 +1,219 @@
+id: Q23
+track: research
+title: Exact self-award check from values already in scope (exact-223)
+status: confirmed
+created: '2026-12-28T18:21:57+00:00'
+updated: '2026-12-28T18:22:48+00:00'
+hypothesis: Building the poster's key credential from the transaction's own tag and an empty list already
+  in scope, with the unit form of the one-lock check, drops a byte from the exact entry
+prediction: an exact candidate under 13,157 with 0 differences in every test including samekey and datumwinner
+confidence: 0.9
+impact: 0.002
+cost: 1.0
+mechanisms:
+- exact-check
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+derived_from: Q11
+result:
+  verdict: confirmed
+  memo: inbox/Q23-exact-223.md
+  at: '2026-12-28T18:22:29+00:00'
+  session: lead-b
+  summary: Exact entry at 13,135 (223 bytes), judge SAFE and 0 differences in every test; not posted,
+    not a record
+  closure_kind: null
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - exact-check
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: 42b23beb2c5e38c6b217158122ae7f723a727c43
+    core: 0.14.0
+history:
+- at: '2026-12-28T18:22:06+00:00'
+  kind: queued->in-progress
+  who: lead-b
+  detail: official measurement
+  snapshot: {}
+- at: '2026-12-28T18:22:48+00:00'
+  kind: in-progress->confirmed
+  who: lead-b
+  detail: ''
+  snapshot: {}
+- at: '2026-12-28T18:22:48+00:00'
+  kind: tamper-scan
+  who: lead-b
+  detail: '[{"kind": "monkeypatch", "path": "candidates/lead-b/hot.py", "line": 15, "text": "core.comp=comp2"},
+    {"kind": "monkeypatch", "path": "candidates/lead-b/pad.py", "line": 8, "text": "    uplc.bits=b"},
+    {"kind": "timing", "path": "candidates/n1-datafold/gen.py", "line": 48, "text": "    t0=time.time();
+    out=[]"}, {"kind": "timing", "path": "candidates/n1-datafold/gen.py", "line": 70, "text": "    print(len(out),\"designs\",round(time.time()-t0),\"s\")"},
+    {"kind": "timing", "path": "candidates/n1-exotic/beam1.py", "line": 20, "text": "        if time.time()
+    > end: break"}, {"kind": "timing", "path": "candidates/n1-exotic/beam1.py", "line": 33, "text": "    secs,
+    width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0 = time.time()"}, {"kind":
+    "timing", "path": "candidates/n1-exotic/beam1.py", "line": 40, "text": "        while time.time()
+    - t0 < secs:"}, {"kind": "timing", "path": "candidates/n1-exotic/beam1.py", "line": 49, "text": "                        print(f\"  {time.time()-t0:5.0f}s
+    smooth {x[0]:.1f} award {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/n1-exotic/beam1.py", "line": 53, "text": "            print(f\"round
+    {r}: {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\",
+    flush=True)"}, {"kind": "timing", "path": "candidates/n1-exotic/lovenum.py", "line": 66, "text": "    t0
+    = time.time(); by = {}; seen = {}; found = {}; exact = True"}, {"kind": "timing", "path": "candidates/n1-exotic/lovenum.py",
+    "line": 105, "text": "        if len(seen) > cap or time.time() - t0 > secs: return found, c, len(seen),
+    False"}, {"kind": "timing", "path": "candidates/n1-exotic/run.py", "line": 36, "text": "        t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/n1-exotic/run.py", "line": 42, "text": "        print(f\"{p}:
+    award {r[0]} ({r[0]-12856:+d}) {r[1]}B {r[2]} bits ({r[2]-1719:+d}) exec {r[0]-44*r[1]} | quick {len(bad)}
+    diffs of {len(check.S)} [{time.time()-t0:.0f}s]\", flush=True)"}, {"kind": "timing", "path": "candidates/n1-pointfree/gen.py",
+    "line": 50, "text": "    seen={}; t0=time.time()"}, {"kind": "timing", "path": "candidates/n1-pointfree/gen.py",
+    "line": 58, "text": "        rows.sort(key=lambda r:r[:3]); print(f''EXACT{exact}'' if exact else
+    ''HASH'',len(rows),f''{time.time()-t0:.0f}s'')"}, {"kind": "timing", "path": "candidates/n1-tools/check.py",
+    "line": 32, "text": "        t0 = time.time()"}, {"kind": "timing", "path": "candidates/n1-tools/check.py",
+    "line": 37, "text": "        print(f\"{p}: award {r[''award'']} ({r[''award'']-12856:+d} vs record)
+    {r[''bytes'']}B {r[''bits'']} bits ({r[''bits'']-1719:+d}) steps {r[''steps'']:.0f} exec {r[''award'']-44*r[''bytes'']}
+    | {''EXACT'' if exact(t) else ''HASH-ONLY''} | quick {len(bad)} diffs of {len(S)} [{time.time()-t0:.0f}s]\")"},
+    {"kind": "monkeypatch", "path": "candidates/q11-packed/gen.py", "line": 11, "text": "core.db=db2"},
+    {"kind": "timing", "path": "candidates/r2-access/b-ctxff/beam.py", "line": 19, "text": "        if
+    time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-ctxff/beam.py", "line":
+    32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-ctxff/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-ctxff/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-ctxff/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-dcase/beam.py", "line": 19, "text": "        if
+    time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-dcase/beam.py", "line":
+    32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-dcase/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-dcase/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-dcase/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-ff/beam.py", "line": 19, "text": "        if time.time()
+    > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-ff/beam.py", "line": 32, "text":
+    "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0 = time.time()"},
+    {"kind": "timing", "path": "candidates/r2-access/b-ff/beam.py", "line": 39, "text": "        while
+    time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-ff/beam.py", "line":
+    48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award {x[1]:.1f}
+    bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing", "path": "candidates/r2-access/b-ff/beam.py",
+    "line": 52, "text": "            print(f\"round {r}: {time.time()-t0:.0f}s tested {n} pool {len(allp)}
+    best smooth {best:.1f} award {bestA:.1f}\", flush=True)"}, {"kind": "timing", "path": "candidates/r2-access/b-lk-lov/beam.py",
+    "line": 19, "text": "        if time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-lk-lov/beam.py",
+    "line": 32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]);
+    t0 = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-lk-lov/beam.py", "line": 39,
+    "text": "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-lk-lov/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-lk-lov/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-ocase/beam.py", "line": 19, "text": "        if
+    time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-ocase/beam.py", "line":
+    32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-ocase/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-ocase/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-ocase/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-pcase/beam.py", "line": 19, "text": "        if
+    time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-pcase/beam.py", "line":
+    32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-pcase/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-pcase/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-pcase/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-rh-v/beam.py", "line": 19, "text": "        if
+    time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-rh-v/beam.py", "line":
+    32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-rh-v/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-rh-v/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-rh-v/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-rhh-g/beam.py", "line": 19, "text": "        if
+    time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-rhh-g/beam.py", "line":
+    32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0
+    = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-rhh-g/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-rhh-g/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-rhh-g/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-rhh/beam.py", "line": 19, "text": "        if time.time()
+    > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-rhh/beam.py", "line": 32, "text":
+    "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0 = time.time()"},
+    {"kind": "timing", "path": "candidates/r2-access/b-rhh/beam.py", "line": 39, "text": "        while
+    time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-rhh/beam.py", "line":
+    48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award {x[1]:.1f}
+    bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing", "path": "candidates/r2-access/b-rhh/beam.py",
+    "line": 52, "text": "            print(f\"round {r}: {time.time()-t0:.0f}s tested {n} pool {len(allp)}
+    best smooth {best:.1f} award {bestA:.1f}\", flush=True)"}, {"kind": "timing", "path": "candidates/r2-access/b-via2/beam.py",
+    "line": 19, "text": "        if time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-via2/beam.py",
+    "line": 32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]);
+    t0 = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/b-via2/beam.py", "line": 39,
+    "text": "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-via2/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/b-via2/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-access/b-x1/beam.py", "line": 19, "text": "        if time.time()
+    > end: break"}, {"kind": "timing", "path": "candidates/r2-access/b-x1/beam.py", "line": 32, "text":
+    "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0 = time.time()"},
+    {"kind": "timing", "path": "candidates/r2-access/b-x1/beam.py", "line": 39, "text": "        while
+    time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/b-x1/beam.py", "line":
+    48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award {x[1]:.1f}
+    bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing", "path": "candidates/r2-access/b-x1/beam.py",
+    "line": 52, "text": "            print(f\"round {r}: {time.time()-t0:.0f}s tested {n} pool {len(allp)}
+    best smooth {best:.1f} award {bestA:.1f}\", flush=True)"}, {"kind": "timing", "path": "candidates/r2-access/beam/beam.py",
+    "line": 19, "text": "        if time.time() > end: break"}, {"kind": "timing", "path": "candidates/r2-access/beam/beam.py",
+    "line": 32, "text": "    secs, width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]);
+    t0 = time.time()"}, {"kind": "timing", "path": "candidates/r2-access/beam/beam.py", "line": 39, "text":
+    "        while time.time() - t0 < secs:"}, {"kind": "timing", "path": "candidates/r2-access/beam/beam.py",
+    "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s smooth {x[0]:.1f} award
+    {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/r2-access/beam/beam.py", "line": 52, "text": "            print(f\"round {r}:
+    {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-mine/beam.py", "line": 19, "text": "        if time.time()
+    > end: break"}, {"kind": "timing", "path": "candidates/r2-mine/beam.py", "line": 32, "text": "    secs,
+    width, slack = float(sys.argv[1]), int(sys.argv[2]), float(sys.argv[3]); t0 = time.time()"}, {"kind":
+    "timing", "path": "candidates/r2-mine/beam.py", "line": 39, "text": "        while time.time() - t0
+    < secs:"}, {"kind": "timing", "path": "candidates/r2-mine/beam.py", "line": 48, "text": "                        print(f\"  {time.time()-t0:5.0f}s
+    smooth {x[0]:.1f} award {x[1]:.1f} bits {x[2]} rt {x[3]:.1f} {'' ''.join(x[4][-6:])}\", flush=True)"},
+    {"kind": "timing", "path": "candidates/r2-mine/beam.py", "line": 52, "text": "            print(f\"round
+    {r}: {time.time()-t0:.0f}s tested {n} pool {len(allp)} best smooth {best:.1f} award {bestA:.1f}\",
+    flush=True)"}, {"kind": "monkeypatch", "path": "candidates/r2-mine/parts.py", "line": 12, "text":
+    "uplc.conv=conv"}, {"kind": "timing", "path": "candidates/r2-super/collect.py", "line": 15, "text":
+    "        if \"/r2-super/found/\" in p and time.time()-os.path.getmtime(p)<0: continue"}, {"kind":
+    "timing", "path": "candidates/r2-web/run2.py", "line": 5, "text": "t=name(uplc.parse(open(f).read()));
+    L=lets_of(t); small=[x for x,b,n in L[:4]]; best=score(t)[0]; T0=time.time(); final=9e9; print(best)"},
+    {"kind": "timing", "path": "candidates/r2-web/run2.py", "line": 25, "text": "            if not beam
+    or time.time()-T0>LIM: break"}, {"kind": "timing", "path": "candidates/r2-web/run2.py", "line": 26,
+    "text": "        final=min(final,beam[0][0]) if beam else final; print([small.index(x) for x in w],''depth'',d,len(seen),round(time.time()-T0),[round(x[0])
+    for x in beam[:5]],flush=True)"}, {"kind": "timing", "path": "candidates/r2-web/run2.py", "line":
+    27, "text": "        if time.time()-T0>LIM: sys.exit()"}, {"kind": "timing", "path": "candidates/r2-web/run3.py",
+    "line": 5, "text": "T0=time.time(); t=name(uplc.parse(open(f).read())); base=score(t)[0]; small=[x
+    for x,_,_ in lets_of(t)[:4]]"}, {"kind": "timing", "path": "candidates/r2-web/run3.py", "line": 11,
+    "text": "            if time.time()-T0>LIM: cut=True; break"}, {"kind": "timing", "path": "candidates/r2-web/run_lib.py",
+    "line": 10, "text": "    T0=time.time(); best=score(t)[0]"}, {"kind": "timing", "path": "candidates/r2-web/run_lib.py",
+    "line": 31, "text": "        print(''depth'',depth,len(cand),round(time.time()-T0),[round(x[0]) for
+    x in beam[:8]],flush=True)"}, {"kind": "timing", "path": "candidates/r2-web/run_lib.py", "line": 32,
+    "text": "        if time.time()-T0>float(sys.argv[4]): break"}]'
+  snapshot: {}

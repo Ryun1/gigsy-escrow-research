@@ -1,0 +1,24 @@
+; e2 + waiting arguments: rest and the map's tail fall into L's last argument
+(\ c
+(let (H #headList
+      G (\ l (case [#unConstrData [H l]] (\ _ f f)))
+      L (\ p d k (case [#unListData d] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) k))])))
+(case [#unConstrData c] (\ _ x
+(case [#tailList x] (\ red p
+(case [G p] (\ ref ds
+(case [G [G ds]] (\ creator dl
+(case [G x] (\ ins a
+(let (g (case [#dropList 7 a] [L [#equalsData creator]]))
+(case [#unConstrData red] (\ tag fs
+(case (case tag
+  (case fs (\ winner
+   (case [#unConstrData [H [G fs]]] (\ ct h
+   (case [#equalsData [H h] creator]
+   [L (\ i (case [#sndPair [#unConstrData i]] (\ r o
+        (case [#equalsData ref r] false
+          (case [#unMapData [H g]] (\ _ [L [#equalsData [#constrData ct [#mkCons winner [#mkCons [H [#tailList [G o]]] [#unListData (data 82d87980d87a80)]]]]]
+             [H [#tailList a]]]))))))
+      ins])))))
+  (case [#lessThanEqualsInteger [#unIData [H [G [G [G [#dropList 6 a]]]]]] [#unIData [H dl]]] fs))
+ error unit)
+)))))))))))))))

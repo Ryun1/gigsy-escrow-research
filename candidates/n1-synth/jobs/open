@@ -1,0 +1,3 @@
+var ctx C0(C0(L(I1) L I3) C0(C0(B33)) C1(C0(Baa I1) C0(C0(B22 I1000)))) | C0(C0(L(I2) L I4) C1 C1(C0(Bab I0) C0(C0(B23 I1001))))
+var need #need
+goal #need(C0(L(I1) L I3) C0(C0(B33)) C1(C0(Baa I1) C0(C0(B22 I1000)))) | #need(C0(L(I2) L I4) C1 C1(C0(Bab I0) C0(C0(B23 I1001))))

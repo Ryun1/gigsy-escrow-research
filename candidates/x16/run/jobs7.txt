@@ -1,0 +1,3 @@
+s3-w s3 --slack 0 --lo 12 --hi 60 --secs 4 --total 40
+s3-k s3 --slack 0 --kept 1 --lo 12 --hi 40 --secs 3 --total 45
+s3-kk s3 --slack 0 --kept 2 --lo 12 --hi 34 --secs 3 --total 45

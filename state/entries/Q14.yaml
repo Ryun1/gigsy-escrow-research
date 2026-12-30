@@ -1,0 +1,59 @@
+id: Q14
+track: research
+title: Two must-be-false tests share one final comparison
+status: refuted
+created: '2026-12-28T17:54:28+00:00'
+updated: '2026-12-28T18:17:02+00:00'
+hypothesis: 'Self-award (winner key = poster) and too-early (start <= deadline) must both be false, and
+  both sit behind f0 f0: one final case, one accessor chain and one operator chosen by the redeemer save
+  more than the dispatch costs'
+prediction: a candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.2
+impact: 0.03
+cost: 3.0
+mechanisms:
+- branch-fusion
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q14-n1-fusion.md
+  at: '2026-12-28T18:17:02+00:00'
+  session: cli
+  summary: 'Sharing the final comparison saves exactly 24 bits and closing the hole it opens (Constr 0
+    with no fields) costs at least 24: ties the record at 12,856 hash-only, 13,197 exact.'
+  closure_kind: cell
+  reopen_condition: a way to refuse Constr 0 with no fields in under 24 bits once the operator is chosen
+    by the tag
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - branch-fusion
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: 42b23beb2c5e38c6b217158122ae7f723a727c43
+    core: 0.14.0
+history:
+- at: '2026-12-28T17:55:43+00:00'
+  kind: queued->in-progress
+  who: n1-fusion
+  detail: branch fusion of self-award and deadline tests
+  snapshot: {}
+- at: '2026-12-28T18:17:02+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

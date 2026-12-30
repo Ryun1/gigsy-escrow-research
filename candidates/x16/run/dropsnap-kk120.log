@@ -1,0 +1,7 @@
+base price 11013.5 bits 1506 steps 278.8 wrong None in 251.917µs
+the seed is wrong on 529 groups (529 let through); 92 sharp cases
+0 mutants, 0 exact, 0 cheaper; 92 sharp cases (6 allowed) in 1.19042425s
+before the constant: up to 2 more raw bits cost nothing, up to 10 cost 8, up to 18 cost 16
+90 regions
+0 exact alternatives kept
+0 regions tried, 0 complete, 2.0624125s

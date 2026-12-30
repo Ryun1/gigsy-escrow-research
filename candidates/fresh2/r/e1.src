@@ -1,0 +1,24 @@
+; unbanned-style baseline E: signers up front, tag case
+(\ c
+(let (G (\ l [#sndPair [#unConstrData [#headList l]]])
+      L (\ p d k (case [#unListData d] [(\ s [s s]) (\ s h t (case [p h] (case t [s s]) k))])))
+(case [#unConstrData c] (\ _ x
+(case [#tailList x] (\ red p
+(case [G p] (\ ref ds
+(case [G [G ds]] (\ creator dl
+(case [G x] (\ ins a
+(let (g (case [#dropList 7 a] [L [#equalsData creator]]))
+(case [#unConstrData red] (\ tag fs
+(case tag
+  (case fs (\ winner rest (case rest error
+   (case [#unConstrData [#headList [G fs]]] (\ ct h
+   (case [#equalsData [#headList h] creator]
+   (case [#tailList [#unMapData [#headList g]]] error
+   [L (\ i (case [#sndPair [#unConstrData i]] (\ r o
+        (case [#equalsData ref r] false
+          [L [#equalsData [#constrData ct [#mkCons winner [#mkCons [#headList [#tailList [G o]]] [#unListData (data 82d87980d87a80)]]]]]
+             [#headList [#tailList a]] true]))))
+      ins unit]))))))
+  (case fs error (case [#lessThanEqualsInteger [#unIData [#headList [G [G [G [#dropList 6 a]]]]]] [#unIData [#headList dl]]] unit))
+)))))))))))))))
+))

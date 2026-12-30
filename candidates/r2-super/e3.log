@@ -1,0 +1,93 @@
+491707 groups, 68619 allowed, labelled in 2.3s
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1767 bits rt Some(3322.9046767500004) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1771 bits rt Some(3302.8390853000005) differences 0
+seed 1768 bits rt Some(3322.9046767500004) differences 0
+seed 1768 bits rt Some(3322.9046767500004) differences 0
+seed 1771 bits rt Some(3309.0673356500006) differences 0
+seed 1771 bits rt Some(3309.0673356500006) differences 0
+seed 1771 bits rt Some(3309.0673356500006) differences 0
+seed 1773 bits rt Some(3300.531218633334) differences 0
+seed 1773 bits rt Some(3302.8390853000005) differences 0
+seed 1773 bits rt Some(3306.7594689833336) differences 0
+seed 1771 bits rt Some(3320.596810083334) differences 0
+seed 1771 bits rt Some(3320.596810083334) differences 0
+seed 1775 bits rt Some(3300.531218633334) differences 0
+seed 1775 bits rt Some(3300.531218633334) differences 0
+seed 1758 bits rt Some(3397.910343416667) differences 0
+seed 1758 bits rt Some(3397.910343416667) differences 0
+seed 1758 bits rt Some(3400.218210083333) differences 0
+seed 1775 bits rt Some(3306.7594689833336) differences 0
+seed 1773 bits rt Some(3322.9046767500004) differences 0
+seed 1775 bits rt Some(3314.3685597333338) differences 1
+seed 1775 bits rt Some(3314.3685597333338) differences 1
+seed 1775 bits rt Some(3320.596810083334) differences 0
+seed 1775 bits rt Some(3320.596810083334) differences 0
+seed 1776 bits rt Some(3320.596810083334) differences 0
+seed 1776 bits rt Some(3320.596810083334) differences 0
+seed 1762 bits rt Some(3397.910343416667) differences 0
+seed 1779 bits rt Some(3308.2589667333336) differences 0
+seed 1753 bits rt Some(3452.3091590833337) differences 0
+seed 1766 bits rt Some(3384.0730023166666) differences 0
+seed 1766 bits rt Some(3384.0730023166666) differences 0
+seed 1758 bits rt Some(3450.0012924166663) differences 0
+seed 1783 bits rt Some(3314.4872170833337) differences 0
+seed 1770 bits rt Some(3391.800750416667) differences 0
+seed 1779 bits rt Some(3362.1384100833343) differences 0
+seed 1766 bits rt Some(3439.4519434166664) differences 0
+seed 1766 bits rt Some(3441.759810083333) differences 0
+seed 1766 bits rt Some(3441.759810083333) differences 0
+seed 1774 bits rt Some(3397.910343416667) differences 0
+seed 1774 bits rt Some(3397.910343416667) differences 0
+seed 1781 bits rt Some(3364.4462767500004) differences 0
+seed 1791 bits rt Some(3320.596810083334) differences 0
+seed 1791 bits rt Some(3320.596810083334) differences 0
+seed 1791 bits rt Some(3321.302018633333) differences 0
+seed 1776 bits rt Some(3403.9674259333333) differences 1
+seed 1799 bits rt Some(3307.454818633334) differences 0
+seed 1799 bits rt Some(3329.029766733333) differences 0
+seed 1779 bits rt Some(3445.5090259333338) differences 1
+seed 1779 bits rt Some(3455.8944259333343) differences 1
+seed 1790 bits rt Some(3412.571550416667) differences 0
+seed 1807 bits rt Some(3321.302018633333) differences 0
+seed 1798 bits rt Some(3418.681143416667) differences 0
+seed 1787 bits rt Some(3518.206825933333) differences 1
+seed 1879 bits rt Some(3032.779373533333) differences 0
+seed 1831 bits rt Some(3301.3594357833335) differences 1
+seed 1831 bits rt Some(3307.587686133333) differences 0
+seed 1822 bits rt Some(3371.063878366667) differences 0
+seed 1790 bits rt Some(3596.1326425499997) differences 0
+seed 1814 bits rt Some(3476.7438494666662) differences 0
+seed 1809 bits rt Some(3504.9817681166664) differences 0
+seed 1811 bits rt Some(3504.9817681166664) differences 0
+seed 1809 bits rt Some(3518.819109216667) differences 0
+seed 1798 bits rt Some(3596.1326425499997) differences 0
+35s props 3233000 evals 1104485 acc 38842 fulls 42 filt 66432 killers 261 elites 79 best smooth 13041.4 award 13134.9
+65s props 6002000 evals 1774689 acc 79366 fulls 74 filt 114901 killers 266 elites 82 best smooth 13041.4 award 13134.9
+95s props 7961000 evals 2406609 acc 103438 fulls 98 filt 153991 killers 266 elites 83 best smooth 13041.4 award 13134.9
+125s props 9679000 evals 2937626 acc 125191 fulls 107 filt 187251 killers 271 elites 85 best smooth 13041.4 award 13134.9
+155s props 10879000 evals 3408591 acc 137325 fulls 119 filt 213556 killers 271 elites 88 best smooth 13041.4 award 13134.9
+185s props 12329000 evals 3926300 acc 154657 fulls 129 filt 244259 killers 271 elites 89 best smooth 13041.4 award 13134.9
+215s props 13663000 evals 4329755 acc 172165 fulls 142 filt 270073 killers 271 elites 90 best smooth 13041.4 award 13134.9
+245s props 15280000 evals 4901791 acc 190627 fulls 157 filt 303501 killers 271 elites 91 best smooth 13041.4 award 13134.9
+275s props 16722000 evals 5323947 acc 209031 fulls 174 filt 330853 killers 271 elites 92 best smooth 13041.4 award 13134.9
+305s props 18082000 evals 5740115 acc 225174 fulls 188 filt 355877 killers 271 elites 92 best smooth 13041.4 award 13134.9

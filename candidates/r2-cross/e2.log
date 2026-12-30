@@ -1,0 +1,4 @@
+candidates/r2-cross/e2.src 195 bytes
+candidates/r2-cross/e2.hex: award 11327 refund 10067 195B mem 30816 cpu 13437417 | SAFE on 50789 [86.3s]
+candidates/r2-cross/e2.hex: award 11327 195B 1542 bits (2 spare) steps 301 exec 2747 | EXACT | full 0 diffs of 383544 (40027 allowed) [142s]
+NEW BEST 11327

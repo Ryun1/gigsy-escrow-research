@@ -1,0 +1,12 @@
+116 [[open (\ v4 (\ v5 [[#equalsData poster] (case [#unConstrData v4] P)]))] w]
+116 [[open (\ v4 (\ v5 [[#equalsData (case [#unConstrData v4] P)] poster]))] w]
+116 [[#equalsData poster] [[open (\ v4 (\ v5 (case [#unConstrData v4] P)))] w]]
+116 [[#equalsData poster] (case [#unConstrData [[open (\ v4 (\ v5 v4))] w]] P)]
+116 [[#equalsData poster] (case [#unConstrData (case [#unConstrData w] (\ v4 #headList))] P)]
+116 [[#equalsData poster] (case [[open (\ v4 (\ v5 [#unConstrData v4]))] w] P)]
+116 [[#equalsData [[open (\ v4 (\ v5 (case [#unConstrData v4] P)))] w]] poster]
+116 [[#equalsData (case [#unConstrData [[open (\ v4 (\ v5 v4))] w]] P)] poster]
+116 [[#equalsData (case [#unConstrData (case [#unConstrData w] (\ v4 #headList))] P)] poster]
+116 [[#equalsData (case [[open (\ v4 (\ v5 [#unConstrData v4]))] w] P)] poster]
+116 [[[open (\ v4 (\ v5 [#equalsData (case [#unConstrData v4] P)]))] w] poster]
+J budget 116 : 11 solutions, 81426857 nodes, 116.3s complete

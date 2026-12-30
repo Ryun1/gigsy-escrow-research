@@ -1,0 +1,60 @@
+id: Q85
+track: research
+title: R2 W7 tag-0 opener with a layout that avoids tag-1 records
+status: refuted
+created: '2026-12-29T00:54:03+00:00'
+updated: '2026-12-29T01:22:40+00:00'
+hypothesis: The 74-bit opener that drops tag-many fields proves the redeemer's and winner's tags for free,
+  if own reference, datum and start time are reached another way
+prediction: an exact program with this opener, under 11,038
+confidence: 0.1
+impact: 0.02
+cost: 2.0
+mechanisms:
+- tag-dropping-opener
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q85-w7.md
+  at: '2026-12-29T01:22:40+00:00'
+  session: w7
+  summary: Best exact 11,588 against 11,038. The opener saves 5 bits; any-tag datum costs 47, own reference
+    37 or more, credential proof 15.
+  closure_kind: slope
+  reopen_condition: 'Band: contracts that accept any datum tag. A layout reaching poster and own reference
+    without opening either record by hand.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - tag-dropping-opener
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:56:20+00:00'
+  kind: queued->in-progress
+  who: w7
+  detail: 'tag-dropping opener: paper costing, near-miss rescue, then builds'
+  snapshot: {}
+- at: '2026-12-29T01:22:40+00:00'
+  kind: in-progress->refuted
+  who: w7
+  detail: ''
+  snapshot: {}

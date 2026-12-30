@@ -1,0 +1,14 @@
+base price 10911.6 bits 1489 steps 276.8 wrong None in 101.583µs
+the seed is wrong on 945 groups (945 let through); 99 sharp cases
+0 mutants, 0 exact, 0 cheaper; 99 sharp cases (6 allowed) in 609.176417ms
+before the constant: up to 3 more raw bits cost nothing, up to 11 cost 8, up to 19 cost 16
+82 regions
+#72 area 99 region 31 bits, searched to 56 COMPLETE 0.6s tests 1658155 tabs 31 sols 105 back 2 sharp 99 | [#headList v11] | keep 
+#73 area 99 region 32 bits, searched to 57 COMPLETE 1.2s tests 1095491 tabs 31 sols 0 back 0 sharp 99 | (\ v2 [v2 v2]) | keep 
+#74 area 99 region 34 bits, searched to 59 COMPLETE 2.5s tests 1902352 tabs 19 sols 0 back 0 sharp 99 | (\ v4 (case v4 v1)) | keep 
+#75 area 99 region 35 bits, searched to 0 10.0s tests 6231391 tabs 61 sols 0 back 0 sharp 99 | [v1 (\ v21 #headList)] | keep 
+#76 area 99 region 37 bits, searched to 0 10.0s tests 6441601 tabs 57 sols 0 back 0 sharp 99 | [#dropList 6] | keep 
+#77 area 99 region 37 bits, searched to 0 10.0s tests 6849956 tabs 37 sols 0 back 0 sharp 99 | (case v3 (\ v21 #headList)) | keep 
+stopped before region 78
+0 exact alternatives kept
+6 regions tried, 3 complete, 71.406117083s

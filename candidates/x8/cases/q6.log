@@ -1,0 +1,6 @@
+cache round2-e2d1af7bd67b.pkl True
+445347 nodes 143416 groups 10637 allowed 30000 not in cache
+research/gigsy-escrow-research/candidates/x8/dump.py", line 34, in <module>
+    pool = [inner, d, sc, v, w, o, w.v[1][0], w.v[1][1], w.v[1][0].v[1][0], good, h28(1), I(0), I(1), NONE, UNIT0, L(), L(d, sc), L(v, d, sc), C(1, inner), C(0, inner), C(2, inner), ref(5), B(b"")]
+                                                                                                                                                                                      ^^^^^^
+TypeError: 'Program' object is not callable

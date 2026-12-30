@@ -1,0 +1,16 @@
+contexts 33486, base wrong in 0 of 28683 groups
+JOB 0:0:1:170:174 own 49 best 49 found 1 fills 33448761 11.0s ok
+JOB 2:0:9:154 own 52 best 52 found 1 fills 11163325 2.2s ok
+JOB 10:0:18:19 own 52 best 52 found 1 fills 55038019 12.0s TIMEOUT
+JOB 20:0:23:29 own 50 best 50 found 3 fills 75014191 12.0s TIMEOUT
+JOB 29:0:33:42:149 own 51 best 51 found 2 fills 55398459 12.0s TIMEOUT
+JOB 39:0:43:53 own 51 best 51 found 1 fills 58089328 11.1s ok
+JOB 45:0:46 own 49 best 49 found 1 fills 1464390 0.4s ok
+JOB 59:0:60:64:128 own 49 best 999 found 0 fills 46325825 12.0s TIMEOUT
+JOB 68:0:69:81:122 own 52 best 999 found 0 fills 14450803 12.0s TIMEOUT
+JOB 79:0:82:87 own 51 best 51 found 1 fills 20791343 12.0s TIMEOUT
+JOB 106:0:110:112:114 own 52 best 999 found 0 fills 26665058 12.0s TIMEOUT
+JOB 134:0:138:146:148 own 49 best 49 found 2 fills 28962884 12.0s TIMEOUT
+JOB 152:0:155 own 52 best 52 found 2 fills 2055489 0.6s ok
+JOB 164:0:168:173:174 own 49 best 49 found 18 fills 37945408 12.1s TIMEOUT
+JOB 175:0:178:182:186 own 49 best 49 found 3 fills 38309932 12.0s TIMEOUT

@@ -1,0 +1,24 @@
+; d4 with the redeemers' tail and the winner fed by case
+(let (U (\ f d (case [#sndPair [#unConstrData d]] f))
+      F (\ q l (case [#unListData l] [(\ s [s s]) (\ s h t (case [q h] (case t [s s]) #nullList))])))
+[U [U (\ inputs txs cs
+ (case cs (\ red ps
+ (case ps [U (\ ref os
+ (case os [U [U (\ creator dl _ _ _
+ (case [#dropList 6 txs] (\ range ss
+ (case (case ss [F [#equalsData creator]])
+ (case 
+   (case [#unConstrData red] (\ r fs
+   (case fs
+      [U (\ cred _ (case [#unConstrData cred] (\ t ks
+         (case t (case [#equalsData [#headList ks] creator]
+           [F [U (\ x is (case [#equalsData ref x] false
+             (case is [U (\ _ vs _
+             (case [#unMapData [#headList [#tailList ss]]] (\ _
+             [F [#equalsData [#constrData r [#mkCons [#headList fs] [#mkCons [#headList vs] [#unListData (data 82d87980d87a80)]]]]]
+                [#headList [#tailList txs]]]
+                )))])))]
+            inputs])))))]
+    (case r error
+      [U [U [U (\ start _ _ _ [#lessThanInteger [#unIData [#headList dl]] [#unIData start]])]] range]))))
+    error unit)))))]])))])))]])

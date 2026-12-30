@@ -1,0 +1,22 @@
+427470 groups, 41846 allowed, labelled in 1.8ms
+seed 1565 bits rt Some(2684.1396517666667) differences 0
+1 safe seeds
+NEW found/11441-1569-walk-p3-range.src smooth 11275.1 bits 1569 raw 1562 rt 2684.1 award 11440.14
+NEW found/11397-1565-walk-p3-range-pack.src packed award 11396.14
+NEW found/11397-1565-walk-p3-range.src smooth 11275.1 bits 1565 raw 1562 rt 2684.1 award 11396.14
+NEW found/11441-1568-walk-p3-range.src smooth 11269.6 bits 1568 raw 1561 rt 2684.1 award 11440.14
+NEW found/11397-1564-walk-p3-range-pack.src packed award 11396.14
+31s props 17000 evals 7367 acc 189 sr 0 fulls 3 filt 558 killers 404 elites 3 best smooth 11269.6 award 11396.1
+NEW found/11441-1568-walk-p3-range.src smooth 11269.6 bits 1568 raw 1561 rt 2684.1 award 11440.14
+NEW found/11397-1564-walk-p3-range-pack.src packed award 11396.14
+NEW found/11397-1567-walk-p3-range.src smooth 11264.1 bits 1567 raw 1560 rt 2684.1 award 11396.14
+NEW found/11397-1563-walk-p3-range.src smooth 11264.1 bits 1563 raw 1560 rt 2684.1 award 11396.14
+68s props 66000 evals 27314 acc 624 sr 0 fulls 5 filt 2059 killers 404 elites 5 best smooth 11264.1 award 11396.1
+98s props 571000 evals 198448 acc 5879 sr 0 fulls 10 filt 15097 killers 404 elites 6 best smooth 11264.1 award 11396.1
+128s props 1067000 evals 336273 acc 11216 sr 0 fulls 17 filt 25558 killers 404 elites 6 best smooth 11264.1 award 11396.1
+158s props 1526000 evals 494375 acc 15762 sr 0 fulls 22 filt 37463 killers 404 elites 6 best smooth 11264.1 award 11396.1
+188s props 1951000 evals 633898 acc 19825 sr 0 fulls 29 filt 47808 killers 404 elites 6 best smooth 11264.1 award 11396.1
+NEW found/11397-1561-walk-p3-range.src smooth 11253.1 bits 1561 raw 1558 rt 2684.1 award 11396.14
+NEW found/11397-1561-walk-p3-range.src smooth 11253.1 bits 1561 raw 1558 rt 2684.1 award 11396.14
+218s props 1973000 evals 641489 acc 20006 sr 0 fulls 30 filt 48359 killers 404 elites 7 best smooth 11253.1 award 11396.1
+248s props 2341000 evals 731693 acc 24044 sr 0 fulls 33 filt 54531 killers 404 elites 7 best smooth 11253.1 award 11396.1

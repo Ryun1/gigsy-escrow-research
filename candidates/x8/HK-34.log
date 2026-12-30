@@ -1,0 +1,6 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 190.804333ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 190.9145ms
+41 regions
+#34 area 4 region 23 bits, searched to 32 COMPLETE 0.0s tests 4443 tabs 2 sols 1 back 2 sharp 16 | [#mkCons [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]]] | keep [v1 (\ v21 #headList) [v0 [v1 (\ v21 v22 (case [#equalsData v21 v7] false (constr 1 v22)))] v2]]
+0 exact alternatives kept
+1 regions tried, 1 complete, 213.489583ms

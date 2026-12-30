@@ -1,0 +1,22 @@
+491707 groups, 68619 allowed, labelled in 25.3s
+seed 1723 bits rt Some(3176.612425816667) differences 0
+seed 1739 bits rt Some(3135.070825816667) differences 0
+seed 1754 bits rt Some(3114.300025816666) differences 0
+seed 1742 bits rt Some(3135.070825816667) differences 0
+4 safe seeds
+58s props 360000 evals 57572 acc 5303 sr 0 fulls 0 filt 5908 killers 256 elites 4 best smooth 12653.1 award 12768.6
+NEW found/12769-1723-rk.src smooth 12653.1 bits 1723 rt 3176.6 award 12768.61
+88s props 593000 evals 113861 acc 8393 sr 0 fulls 2 filt 10925 killers 256 elites 4 best smooth 12653.1 award 12768.6
+NEW found/12769-1722-rk.src smooth 12647.6 bits 1722 rt 3176.6 award 12768.61
+NEW found/12769-1722-rk.src smooth 12647.6 bits 1722 rt 3176.6 award 12768.61
+118s props 991000 evals 220255 acc 12425 sr 0 fulls 6 filt 19387 killers 261 elites 6 best smooth 12647.6 award 12768.6
+148s props 1375000 evals 321586 acc 17110 sr 0 fulls 9 filt 28293 killers 261 elites 6 best smooth 12647.6 award 12768.6
+178s props 1712000 evals 412883 acc 21548 sr 0 fulls 13 filt 36743 killers 261 elites 6 best smooth 12647.6 award 12768.6
+208s props 2051000 evals 500427 acc 26117 sr 0 fulls 16 filt 44720 killers 261 elites 6 best smooth 12647.6 award 12768.6
+238s props 2367000 evals 596730 acc 30176 sr 0 fulls 16 filt 53773 killers 261 elites 6 best smooth 12647.6 award 12768.6
+268s props 2629000 evals 689943 acc 33122 sr 0 fulls 16 filt 61952 killers 261 elites 6 best smooth 12647.6 award 12768.6
+298s props 2906000 evals 797680 acc 35989 sr 0 fulls 16 filt 70974 killers 261 elites 6 best smooth 12647.6 award 12768.6
+328s props 3145000 evals 885862 acc 38757 sr 0 fulls 18 filt 78516 killers 261 elites 7 best smooth 12647.6 award 12768.6
+358s props 3420000 evals 978930 acc 41997 sr 0 fulls 22 filt 86364 killers 261 elites 7 best smooth 12647.6 award 12768.6
+388s props 3649000 evals 1057847 acc 44555 sr 0 fulls 25 filt 92802 killers 261 elites 7 best smooth 12647.6 award 12768.6
+418s props 3907000 evals 1133102 acc 47816 sr 0 fulls 28 filt 99421 killers 261 elites 7 best smooth 12647.6 award 12768.6

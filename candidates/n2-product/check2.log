@@ -1,0 +1,45 @@
+candidates/n2-product/r01.src: award 13002 (+146 vs record) 221B 1750 bits (+31) steps 367 exec 3278 | EXACT | quick 0 diffs of 3463 [9s]
+candidates/n2-product/r02.src: award 13005 (+149 vs record) 221B 1750 bits (+31) steps 367 exec 3281 | EXACT | quick 369 diffs of 3463 [3s]
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=1 nOut=3 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '03'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '02'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=2 nOut=2 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+candidates/n2-product/r03.src: award 13012 (+156 vs record) 221B 1750 bits (+31) steps 367 exec 3288 | EXACT | quick 0 diffs of 3463 [8s]
+candidates/n2-product/r04.src: award 13014 (+158 vs record) 221B 1750 bits (+31) steps 367 exec 3290 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r05.src: award 13016 (+160 vs record) 221B 1751 bits (+32) steps 369 exec 3292 | EXACT | quick 0 diffs of 3463 [2s]
+candidates/n2-product/r06.src: award 13019 (+163 vs record) 221B 1751 bits (+32) steps 369 exec 3295 | EXACT | quick 0 diffs of 3463 [2s]
+candidates/n2-product/r07.src: award 13023 (+167 vs record) 221B 1750 bits (+31) steps 368 exec 3299 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r08.src: award 13025 (+169 vs record) 221B 1751 bits (+32) steps 369 exec 3301 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r09.src: award 13028 (+172 vs record) 221B 1751 bits (+32) steps 369 exec 3304 | EXACT | quick 0 diffs of 3463 [4s]
+candidates/n2-product/r10.src: award 13032 (+176 vs record) 221B 1750 bits (+31) steps 368 exec 3308 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r11.src: award 13036 (+180 vs record) 220B 1736 bits (+17) steps 378 exec 3356 | EXACT | quick 369 diffs of 3463 [3s]
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=1 nOut=3 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '03'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '02'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=2 nOut=2 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+candidates/n2-product/r12.src: award 13037 (+181 vs record) 221B 1751 bits (+32) steps 370 exec 3313 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r13.src: award 13038 (+182 vs record) 220B 1736 bits (+17) steps 378 exec 3358 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r14.src: award 13038 (+182 vs record) 222B 1755 bits (+36) steps 366 exec 3270 | EXACT | quick 369 diffs of 3463 [3s]
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=1 nOut=3 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '03'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '02'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=2 nOut=2 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+candidates/n2-product/r15.src: award 13041 (+185 vs record) 222B 1758 bits (+39) steps 366 exec 3273 | EXACT | quick 369 diffs of 3463 [3s]
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=1 nOut=3 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '03'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '02'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=2 nOut=2 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+candidates/n2-product/r16.src: award 13045 (+189 vs record) 220B 1736 bits (+17) steps 378 exec 3365 | EXACT | quick 369 diffs of 3463 [3s]
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=1 nOut=3 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '03'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=4 nOut=2 signers=['01', '02'] lo=('C', 1, ('I', 1800172800001))
+   real True cand False runs 1: red=('C', 1) purposeTag=1 datum=('C', 0, ('C', 0, ('B', b'\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01\x01 nIn=2 nOut=2 signers=['01'] lo=('C', 1, ('I', 1800172800001))
+candidates/n2-product/r17.src: award 13046 (+190 vs record) 221B 1751 bits (+32) steps 370 exec 3322 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r18.src: award 13047 (+191 vs record) 220B 1736 bits (+17) steps 378 exec 3367 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r19.src: award 13048 (+192 vs record) 222B 1755 bits (+36) steps 366 exec 3280 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/r20.src: AssertionError #mapData
+candidates/n2-product/p1736.src: award 13036 (+180 vs record) 220B 1736 bits (+17) steps 378 exec 3356 | EXACT | quick 0 diffs of 3463 [4s]
+candidates/n2-product/p1744.src: award 13072 (+216 vs record) 221B 1744 bits (+25) steps 377 exec 3348 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/p1747.src: AssertionError #mapData
+candidates/n2-product/p1755.src: award 13038 (+182 vs record) 222B 1755 bits (+36) steps 366 exec 3270 | EXACT | quick 0 diffs of 3463 [3s]
+candidates/n2-product/p1763.src: award 13079 (+223 vs record) 223B 1763 bits (+44) steps 365 exec 3267 | EXACT | quick 0 diffs of 3463 [3s]

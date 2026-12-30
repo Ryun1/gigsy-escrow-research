@@ -1,0 +1,59 @@
+id: Q24
+track: research
+title: 'Anneal from below: hold the price under the target, minimise wrong answers'
+status: refuted
+created: '2026-12-28T18:27:19+00:00'
+updated: '2026-12-28T19:43:40+00:00'
+hypothesis: Searches so far start correct and shrink. Starting from programs already under 12,727 and
+  minimising the number of wrong answers reaches a different part of the space
+prediction: an exact candidate <= 12727 with 0 differences in check.py --full
+confidence: 0.12
+impact: 0.05
+cost: 3.0
+mechanisms:
+- repair-search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q24-n2-below.md
+  at: '2026-12-28T19:43:39+00:00'
+  session: cli
+  summary: Searching from under the target found no exact program at or under 12,727. Every program under
+    the cap fails a required check; nearest are 12,653 (award tag unchecked) and 12,658 (extra award fields
+    unchecked).
+  closure_kind: cell
+  reopen_condition: an award tag check within 9 bits and 4 steps on the fields-first dispatch, or an extra-field
+    check within 9 bits on UNSAFE-g1-awardextra.src
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - repair-search
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T18:28:43+00:00'
+  kind: queued->in-progress
+  who: n2-below
+  detail: 'below-the-line search: price as constraint, wrong answers as objective'
+  snapshot: {}
+- at: '2026-12-28T19:43:40+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

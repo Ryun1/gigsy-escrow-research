@@ -1,0 +1,23 @@
+; B: helpers P (first field), C (second field), S (search, m picks whole item or its first field)
+(\ c (let (
+ P (\ d (case [#unConstrData d] (\ _ #headList)))
+ C (\ d (case [#unConstrData d] (\ _ f (case f (\ _ #headList)))))
+ S (\ m x l [(\ s (case [#unListData l] [s s]))
+      (\ s h t (case [#equalsData (case m h [P h]) x] (case t [s s]) h))])
+ )
+ (case (case [#unConstrData c] #dropList) (\ tx r
+ (case r (\ red i
+ (case (case [#unConstrData tx] #dropList) (\ ins t
+ (let (D [P [C [#headList i]]])
+ (case [#dropList 6 t] (\ val u
+ (case u (\ sigs v
+ (let (k [S false [P D] sigs])
+ (case [#unConstrData red] (\ tag f
+ (case f (\ w e
+   (case e error
+   (case [#tailList [#unMapData [#headList v]]] error
+   (case [#equalsData k [#headList (case [#unConstrData [P [P [S false
+        [#constrData tag [#mkCons w [#mkCons [C [C [S true [P [#headList i]] ins]]] [#unListData (data 82d87980d87a80)]]]]
+        [#headList [#tailList t]]]]]] #dropList)]] unit))))
+   (case tag error (case [#lessThanEqualsInteger [#unIData [P [P [P val]]]] [#unIData [C D]]] unit))
+ )))))))))))))))))

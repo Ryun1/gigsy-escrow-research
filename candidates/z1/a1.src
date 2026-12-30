@@ -1,0 +1,20 @@
+; a1: one descent for both: output->address->credential->key, or range->lower bound->bound->start
+[(\ O [(\ S [O [O (\ in t1 r
+ (case r (\ red i
+ (case i [O (\ ref jd _
+ (case jd [O [O (\ c ds _ _
+ (case [#dropList 6 t1] (\ time u (case u (\ sigs v
+ (case [O [O (\ y _ _ (case [#unConstrData y] (\ t fs
+          [(case t #equalsData (\ s _ [#lessThanEqualsInteger [#unIData s] [#unIData [#headList ds]]]))
+           [#headList fs] [S [#equalsData c] sigs]])))]
+        (case [#unConstrData red] (\ tag fs (case fs
+           (\ w rest (case rest error (case [#tailList [#unMapData [#headList v]]] error
+             [S [#equalsData [#constrData tag [#mkCons w [#mkCons
+                 [(\ G [G [G [S [O (\ a b [#equalsData ref a])] in]]]) [O (\ _ b [#headList b])]]
+                 [#unListData (data 82d87980d87a80)]]]]] [#headList [#tailList t1]]])))
+           (case tag error time))))]
+   unit)))))
+ )]]))])))
+ )]])
+ (\ q raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [q h] (case t [s s]) h))]))])
+ (\ k x (case [#unConstrData x] (\ t f (case f k))))]

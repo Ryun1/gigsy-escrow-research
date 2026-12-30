@@ -1,0 +1,25 @@
+; D2: field lists as values (F, A), membership-by-equality E, the payment search is the hit of the input walk, range opened at once
+(\ ctx
+(let (F (\ x (case [#unConstrData x] (\ t f f)))
+      A (\ x [#headList [F x]])
+      E (\ key raw (case [#unListData raw] [(\ q [q q]) (\ s h t (case [#equalsData key h] (case t [s s]) unit))])))
+(case [F ctx] (\ tx r
+(case r (\ red pr
+(case [F [#headList pr]] (\ own jl
+(case [F [A [#headList jl]]] (\ creator dl
+(case [F tx] (\ ins r1
+(case [#dropList 6 r1] (\ range u
+(case u (\ sg rr
+(case [E creator sg]
+(case [F [A range]] (\ bound none
+(case [#unConstrData red] (\ tag rf
+(case rf
+ (\ winner extra
+   (case (case [#unMapData [#headList rr]] [#ifThenElse [#equalsData creator [#headList (case [#unConstrData [A winner]] #dropList)]]])
+      error
+      (case [#unListData ins] [(\ q [q q]) (\ s i t (case [F i] (\ ref o (case [#equalsData own ref] (case t [s s])
+         [E [#constrData tag [#mkCons winner [#mkCons [#headList [#tailList [F [#headList o]]]] [#mkCons [#constrData tag extra] none]]]]
+            [#headList [#tailList r1]]]))))])))
+ (case tag error (case [#lessThanInteger [#unIData [#headList dl]] [#unIData [A bound]]] error unit))
+)))))))))))))))))))))
+)

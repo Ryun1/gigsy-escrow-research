@@ -1,0 +1,60 @@
+id: Q73
+track: research
+title: 'R2 W1 flat transaction: is X an item of any field'
+status: refuted
+created: '2026-12-29T00:53:48+00:00'
+updated: '2026-12-29T01:22:40+00:00'
+hypothesis: Poster, payment and own input can each be looked up in all transaction fields at once, because
+  their types never collide with another field's items, so no code is needed to reach signers or outputs
+prediction: an exact program without dropList and without fetching outputs, under 11,300
+confidence: 0.05
+impact: 0.02
+cost: 2.0
+mechanisms:
+- type-confusion
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q73-w1.md
+  at: '2026-12-29T01:22:39+00:00'
+  session: w1
+  summary: Best exact 11,661 against 11,038. List items never collide, but skipping the way to the outputs
+    saves 23 bits and the chaining loop costs 64.
+  closure_kind: slope
+  reopen_condition: 'Band: built on the 11,038 shape. A design whose loop already moves on to another
+    list at its end.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - type-confusion
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T00:58:58+00:00'
+  kind: queued->in-progress
+  who: w1
+  detail: 'W1: flat transaction, any-field item search'
+  snapshot: {}
+- at: '2026-12-29T01:22:40+00:00'
+  kind: in-progress->refuted
+  who: w1
+  detail: ''
+  snapshot: {}

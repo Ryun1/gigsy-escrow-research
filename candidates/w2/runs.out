@@ -1,0 +1,18 @@
+== 78 109 s 1
+int: 9874 values, 273507 pairs, 0 hits, best 999
+bytes: 17100 values, 45106 pairs, 0 hits, best 999
+== 78 109 s 2
+int: 13841 values, 1266437 pairs, 0 hits, best 999
+bytes: 17663 values, 46656 pairs, 0 hits, best 999
+== 78 83 sd 1
+int: 10542 values, 5632 pairs, 0 hits, best 999
+bytes: 17409 values, 36 pairs, 0 hits, best 999
+== 78 83 sd 2
+int: 14680 values, 7435 pairs, 0 hits, best 999
+bytes: 17988 values, 36 pairs, 0 hits, best 999
+== 80 149 bnd 1
+int: 10625 values, 23435716 pairs, 0 hits, best 999
+bytes: 20074 values, 124552985 pairs, 0 hits, best 999
+== 80 149 bnd 2
+int: 18019 values, 125621356 pairs, 0 hits, best 999
+bytes: 23474 values, 134520434 pairs, 0 hits, best 999

@@ -1,0 +1,22 @@
+; second helper V: hand over the first field, the second field and the rest
+(let (U (\ f d (case [#unConstrData d] (\ _ q (case q f))))
+      V (\ f [U (\ a as (case as [f a]))])
+      F (\ q l k (case [#unListData l] [(\ s [s s]) (\ s h t (case [q h] (case t [s s]) k))])))
+[V [V (\ inputs _ outs red ps
+ (case ps [V (\ ref [U [U (\ creator dl _ _ _
+ (case [#dropList 5 outs] (\ range ss
+ (case (case ss [F [#equalsData creator]]) (\ R _
+ (case 
+   (case [#unConstrData red] (\ r fs
+   (case fs
+      [U (\ cred _
+         (case [#equalsData creator [#headList (case [#unConstrData cred] #dropList)]]
+           [F [V (\ x out _ (case [#equalsData ref x] false
+             [V (\ _ v _
+             (case [#unMapData R] (\ _
+             [F [#equalsData [#constrData r [#mkCons [#headList fs] [#mkCons v [#unListData (data 82d87980d87a80)]]]]]
+                [#headList outs]]
+                ))) out]))]
+            inputs]))]
+      [U [U [U (\ start _ _ _ (case [#lessThanEqualsInteger [#unIData start] [#unIData [#headList dl]]] r))]] range])))
+    error unit))))))]])]))]])

@@ -1,0 +1,8 @@
+(\ ctx (let (f0 (@f0def (\ x (case [#unConstrData x] (\ _ #headList)))) f1 (@f1def (\ x [#headList (case [#unConstrData x] (\ _ #tailList))])) find (@findloop (\ k v c raw _ [(\ w (case [#unListData raw] [w w])) (\ s h t (case [#equalsData [k h] v] (@onelock [(\ z (case c (case [#equalsData (@credacc [f0 [f0 [f1 h]]]) (@credacc [f0 [f0 z]])] z) z)) (@findloop (case t [s s]))]) (@matchret (case c [f1 h] v))))])) ada (@value [#lookupCoin $ $]))
+ (@openctx (case (case [#unConstrData ctx] #dropList) (\ tx rem (case rem (\ red more (case more (\ purpose nil
+ (@openred (case [#unConstrData red] (\ tag fields (@opentx (case [#unConstrData tx] (\ _ ins (case [#dropList 7 ins] (\ range signers
+ (@lets (let (datum (@datumacc [f0 [f1 purpose]]) funded (@value [#lessThanEqualsInteger [ada [#unValueData [f1 (@inputscall (case ins [find f0 [f0 purpose] false]))]]]]))
+  (@final (case [#equalsData
+     [f0 [f0 (@select (case (case tag (@outs (case ins (\ _ #tailList))) (@late [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 range]]]] [#unIData [f1 datum]]]))
+                   (case fields (@outcall [find (\ o (case (@value [funded [ada [#unValueData [f1 o]]]]) datum [f0 o]))]) purpose)))]]
+     (@sigcall (case signers [find (\ x x) [f0 datum] true]))] unit)))))))))))))))))))))

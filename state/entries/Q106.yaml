@@ -1,0 +1,60 @@
+id: Q106
+track: research
+title: 'R2 fresh designer a: tricks without our layout, start from the payment check'
+status: refuted
+created: '2026-12-29T19:43:34+00:00'
+updated: '2026-12-29T20:30:56+00:00'
+hypothesis: A designer who has our tricks but not our layout, asked to start from the payment check, finds
+  an exact organisation that differs from 11,038's and is as cheap
+prediction: An exact program of a new shape under 11,400, usable as a search start
+confidence: 0.08
+impact: 0.012
+cost: 4.0
+mechanisms:
+- fresh-design
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/fresh/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/fresh/a/REPORT.md
+  at: '2026-12-29T20:30:56+00:00'
+  session: cli
+  summary: 'Fresh designer A (tricks, no layout), from the payment check: best 11,430 (d8), 11,327 with
+    our opener swapped in (w22/d8u). A search returns the argument waiting for it, so emptiness checks
+    are free. Nine shapes, all pass verify.sh. Now a frozen4 start.'
+  closure_kind: slope
+  reopen_condition: a search from candidates/w22/d8u.src gets under 11,038
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - fresh-design
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-29T19:43:36+00:00'
+  kind: queued->in-progress
+  who: fresh-a
+  detail: fresh designer; claimed by the coordinator so that the agent never opens the record
+  snapshot: {}
+- at: '2026-12-29T20:30:56+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}

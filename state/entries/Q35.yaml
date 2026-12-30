@@ -1,0 +1,60 @@
+id: Q35
+track: research
+title: 'Round 2 review: break escrow2.ak before we propose it'
+status: refuted
+created: '2026-12-28T20:11:27+00:00'
+updated: '2026-12-28T20:22:48+00:00'
+hypothesis: The one-contract Round 2 design has no theft or stuck-funds case beyond its stated limits
+prediction: an adversarial review in the judge's emulator finds no allowed theft and no honest award refused
+  beyond the documented ones
+confidence: 0.6
+impact: 0.3
+cost: 1.0
+mechanisms:
+- rule-change
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q35-round2-review.md
+  at: '2026-12-28T20:22:48+00:00'
+  session: orch
+  summary: 'Prediction failed: the review found an early-recovery route (award to the escrow or another
+    script, then refund) and a double refund, both reproduced in the emulator. Requiring a key as winner
+    and applying the one-contract rule to refunds closes both, at 9,702 lovelace and 172 bytes. Also found
+    that both real Round 1 breaks paid a script address with the poster''s own key hash; confirmed on-chain.'
+  closure_kind: cell
+  reopen_condition: 'Band: escrow2.ak as first written. Reopen for the corrected version in candidates/r2-review,
+    which needs its own review.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - rule-change
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1
+history:
+- at: '2026-12-28T20:12:17+00:00'
+  kind: queued->in-progress
+  who: r2-review
+  detail: adversarial review
+  snapshot: {}
+- at: '2026-12-28T20:22:48+00:00'
+  kind: in-progress->refuted
+  who: orch
+  detail: ''
+  snapshot: {}

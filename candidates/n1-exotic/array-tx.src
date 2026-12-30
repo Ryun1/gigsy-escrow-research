@@ -1,0 +1,6 @@
+(\ ctx (let (f0 (\ x (case [#unConstrData x] (\ _ #headList))) f1 (\ x [#headList (case [#unConstrData x] (\ _ #tailList))]) find (\ k v c raw _ [(\ w (case [#unListData raw] [w w])) (\ s h t (case [#equalsData [k h] v] [(\ z (case c (case [#equalsData [f0 [f0 [f1 h]]] [f0 [f0 z]]] z) z)) (case t [s s])] (case c [f1 h] v)))]) ada [#lookupCoin $ $])
+ (case (case [#unConstrData ctx] #dropList) (\ tx rem (case rem (\ red more (case more (\ purpose nil
+ (case [#unConstrData red] (\ tag fields (let (t [#indexArray (case [#unConstrData tx] (\ _ #listToArray))] datum [f0 [f1 purpose]] funded [#lessThanEqualsInteger [ada [#unValueData [f1 [find f0 [f0 purpose] false [t 0] t]]]]])
+  (case [#equalsData
+     [f0 [f0 (case tag [(case fields [find (\ o (case [funded [ada [#unValueData [f1 o]]]] datum [f0 o]))]) [t 2] t] (case [#lessThanEqualsInteger [#unIData [f0 [f0 [f0 [t 7]]]]] [#unIData [f1 datum]]] (case fields error purpose)))]]
+     [find (\ x x) [f0 datum] true [t 8] t]] unit))))))))))))

@@ -1,0 +1,10 @@
+202866 groups
+seed Some(11013.988831166667) bits 1484 quick true
+seed Some(11006.134494266667) bits 1481 quick true
+seed Some(11029.662784366667) bits 1527 quick true
+   AWARD 11132.63 bits 1481 seed 1
+   AWARD 11123.99 bits 1484 seed 0
+   AWARD 11123.16 bits 1527 seed 2
+30s n 353 learn 162 acc 21 evals 2271 kinds [[17, 9], [23, 8], [7, 4]] cur [11013, 11006, 11029] best [11014, 11006, 11030]
+   AWARD 11118.79 bits 1486 seed 1
+90s n 1961 learn 895 acc 51 evals 10504 kinds [[71, 21], [117, 23], [35, 7]] cur [11013, 11006, 11029] best [11014, 11006, 11030]

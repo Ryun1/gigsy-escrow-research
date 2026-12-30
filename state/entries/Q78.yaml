@@ -1,0 +1,60 @@
+id: Q78
+track: research
+title: R2 W3 the contract as integer arithmetic on serialised data
+status: refuted
+created: '2026-12-29T00:53:54+00:00'
+updated: '2026-12-29T01:22:39+00:00'
+hypothesis: Turning a record into one integer lets tag checks and key tests become one subtraction or
+  division
+prediction: a redeemer check cheaper than 11,038's
+confidence: 0.03
+impact: 0.02
+cost: 2.0
+mechanisms:
+- integer-encoding
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- 'session 77ea5f, 29 Dec: architectures that remove whole parts'
+result:
+  verdict: refuted
+  memo: inbox/Q78-w3.md
+  at: '2026-12-29T01:22:39+00:00'
+  session: w3
+  summary: Best exact 11,751 against 11,038. Record integers need serialised bytes plus about 285 more;
+    the tag checks they would merge are already free.
+  closure_kind: slope
+  reopen_condition: 'Band: programs sharing parts with 11,038. A way from a record to an integer without
+    serialiseData.'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - integer-encoding
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+g919b907
+history:
+- at: '2026-12-29T01:02:39+00:00'
+  kind: queued->in-progress
+  who: w3
+  detail: 'w3: integer arithmetic on records and serialised bytes, bound then build if within 11,600'
+  snapshot: {}
+- at: '2026-12-29T01:22:39+00:00'
+  kind: in-progress->refuted
+  who: w3
+  detail: ''
+  snapshot: {}

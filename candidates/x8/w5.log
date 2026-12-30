@@ -1,0 +1,40 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 276.94175ms
+0 mutants, 0 exact, 0 cheaper; 16 sharp cases (6 allowed) in 277.142792ms
+35 regions
+#0 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 22 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#1 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 22 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#2 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 24 tabs 1 sols 1 back 2 sharp 16 | v4 | keep 
+#3 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 26 tabs 1 sols 1 back 2 sharp 16 | v6 | keep 
+#4 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 27 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#5 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 29 tabs 1 sols 1 back 2 sharp 16 | v8 | keep 
+#6 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 30 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#7 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 30 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#8 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 31 tabs 1 sols 1 back 2 sharp 16 | v3 | keep 
+#9 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 22 tabs 1 sols 1 back 2 sharp 16 | v2 | keep 
+#10 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 24 tabs 1 sols 1 back 2 sharp 16 | v4 | keep 
+#11 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 25 tabs 3 sols 1 back 2 sharp 16 | v1 | keep 
+#12 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 21 tabs 1 sols 1 back 2 sharp 16 | v1 | keep 
+#13 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 23 tabs 3 sols 1 back 2 sharp 16 | v2 | keep 
+#14 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 23 tabs 3 sols 1 back 2 sharp 16 | v2 | keep 
+#15 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 25 tabs 2 sols 1 back 2 sharp 16 | v0 | keep 
+#16 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 24 tabs 1 sols 1 back 2 sharp 16 | v3 | keep 
+#17 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 24 tabs 1 sols 1 back 2 sharp 16 | v4 | keep 
+#18 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 25 tabs 3 sols 1 back 2 sharp 16 | v2 | keep 
+#19 area 99 region 12 bits, searched to 13 COMPLETE 0.0s tests 25 tabs 3 sols 1 back 2 sharp 16 | v2 | keep 
+#20 area 99 region 15 bits, searched to 16 COMPLETE 0.0s tests 92 tabs 3 sols 1 back 2 sharp 16 | #dropList | keep 
+#21 area 99 region 15 bits, searched to 16 COMPLETE 0.0s tests 70 tabs 2 sols 1 back 2 sharp 16 | #headList | keep 
+#22 area 99 region 18 bits, searched to 19 COMPLETE 0.0s tests 94 tabs 1 sols 1 back 2 sharp 16 | 6 | keep 
+#23 area 99 region 27 bits, searched to 28 COMPLETE 0.0s tests 352 tabs 1 sols 1 back 2 sharp 16 | [#unConstrData v2] | keep 
+#24 area 99 region 27 bits, searched to 28 COMPLETE 0.0s tests 306 tabs 1 sols 1 back 2 sharp 16 | [#unListData v1] | keep 
+#25 area 99 region 28 bits, searched to 29 COMPLETE 0.0s tests 682 tabs 4 sols 1 back 2 sharp 16 | [v2 v2] | keep 
+#26 area 99 region 28 bits, searched to 29 COMPLETE 0.0s tests 428 tabs 1 sols 1 back 2 sharp 16 | [v0 v3] | keep 
+#27 area 99 region 28 bits, searched to 29 COMPLETE 0.0s tests 687 tabs 3 sols 1 back 2 sharp 16 | [v2 v2] | keep 
+#28 area 99 region 30 bits, searched to 31 COMPLETE 0.0s tests 1200 tabs 1 sols 1 back 2 sharp 16 | (case v4 v1) | keep 
+#29 area 99 region 32 bits, searched to 33 COMPLETE 0.0s tests 2039 tabs 5 sols 1 back 2 sharp 16 | (\ v2 [v2 v2]) | keep 
+#30 area 99 region 34 bits, searched to 35 COMPLETE 0.0s tests 4074 tabs 2 sols 1 back 2 sharp 16 | (\ v4 (case v4 v1)) | keep 
+#31 area 99 region 37 bits, searched to 38 COMPLETE 0.0s tests 11264 tabs 2 sols 1 back 2 sharp 16 | [#dropList 6] | keep 
+#32 area 99 region 38 bits, searched to 39 COMPLETE 0.0s tests 10098 tabs 3 sols 1 back 2 sharp 16 | (\ v3 v4 (case v4 v1)) | keep 
+#33 area 99 region 46 bits, searched to 47 COMPLETE 0.0s tests 60001 tabs 3 sols 1 back 2 sharp 16 | (case v4 [v2 v2]) | keep 
+#34 area 99 region 53 bits, searched to 54 COMPLETE 0.2s tests 681344 tabs 18 sols 1 back 2 sharp 16 | [#dropList 6 v3] | keep 
+0 exact alternatives kept
+35 regions tried, 35 complete, 784.875625ms

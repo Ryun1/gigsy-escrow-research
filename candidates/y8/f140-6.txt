@@ -1,0 +1,1 @@
+F budget 140 : 0 solutions, 76873748 nodes, 90.1s TIMED OUT

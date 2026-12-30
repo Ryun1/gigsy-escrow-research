@@ -1,0 +1,27 @@
+candidates/x3/v2-digits.src: award 18946 233B 1846 bits (2 spare) steps 1036 exec 8694 | EXACT | quick 0 diffs of 19216 (1784 allowed) [206s]
+candidates/x3/learned-base-11307.src: award 11198 193B 1523 bits (5 spare) steps 294 exec 2706 | NOT EXACT | quick 170 diffs of 19216 (1784 allowed) [206s]
+   170 x UNSAFE: allows what the reference refuses   [times 45, near misses 28, wild 28, datum 25, crossed credentials 18, dressed 15, signers 6, redeemer 3, impossible 2]
+      run 1 spends lock #0303..(32 bytes)/0, datum Constr0[BUILDER, deadline]
+         redeemer Constr1[]
+      input 0: #0303..(32 bytes)/0 from <address: contract> 100 ADA
+      no outputs
+      signed by [POSTER], valid from deadline+1ms until forever
+candidates/x3/v1b-nofirst.src: award 11220 194B 1531 bits (5 spare) steps 292 exec 2684 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [206s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)
+candidates/x3/v4-nth.src: award 14948 244B 1930 bits (6 spare) steps 476 exec 4212 | EXACT | quick 0 diffs of 19216 (1784 allowed) [206s]
+candidates/x3/v5-early2.src: award 11384 193B 1527 bits (1 spare) steps 321 exec 2892 | EXACT on everything the chain can produce | quick 2 diffs of 19216 (1784 allowed) [206s]
+   2 x refuses what the reference allows   [impossible 2]
+      run 1 spends lock #0505..(32 bytes)/0, datum Constr0[POSTER, deadline]
+         redeemer Constr1[]
+      input 0: #0505..(32 bytes)/0 from <address: contract> 100 ADA
+      input 1: #0909..(32 bytes)/0 from <address: poster> 77 ADA
+      output 0: to <address: poster> 100 ADA
+      signed by [POSTER], valid from deadline+1ms until forever
+      (the chain can't produce this one)

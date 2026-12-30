@@ -1,0 +1,13 @@
+== redkind
+  stopped inside 69 bits, 94317 terms
+== redrefund
+  stopped inside 70 bits, 113625 terms
+== redaward
+   67 caseable: [#tailList (case [#unConstrData red] #dropList)]
+  stopped inside 72 bits, 138617 terms
+== redaward_w
+  stopped inside 73 bits, 159109 terms
+== key
+  stopped inside 74 bits, 189601 terms
+== winkey
+  stopped inside 73 bits, 208124 terms

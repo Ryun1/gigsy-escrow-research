@@ -1,0 +1,50 @@
+202866 groups
+== seed 0: price Some(11013.988831166667) bits 1484; helper-free: Some(13762.270631166666) bits 2046 nodes 270 quick true
+  depth 0: best 12404.3 worst kept 13072.3  exp 5543 done 1445 377ms
+  depth 1: best 11014.0 worst kept 11530.1  exp 51066 done 13519 6s
+  11014.0 (award 11124) bits 1484 exact true
+      9 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11120.9 (award 11214) bits 1511 exact true
+      8 uses, 79 bits: (\ p1 x2 (case [#unConstrData x2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11351.3 (award 11450) bits 1534 exact true
+      9 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 190 bits: (\ p1 p2 p3 (case [p1 p3] [(\ p4 [p4 p4]) (\ s5 h6 t7 (case [p2 h6] (case t7 [s5 s5]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  patterns opened 58700, completed 15876, programs priced 3260, 24s
+== seed 1: price Some(11006.134494266667) bits 1481; helper-free: Some(13754.416294266666) bits 2043 nodes 269 quick true
+  depth 0: best 12396.4 worst kept 13064.5  exp 5519 done 1444 24s
+  depth 1: best 11006.1 worst kept 11522.3  exp 50945 done 13504 29s
+  11006.1 (award 11133) bits 1481 exact true
+      9 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11113.1 (award 11223) bits 1508 exact true
+      8 uses, 79 bits: (\ p1 x2 (case [#unConstrData x2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11343.4 (award 11459) bits 1531 exact true
+      9 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 190 bits: (\ p1 p2 p3 (case [p1 p3] [(\ p4 [p4 p4]) (\ s5 h6 t7 (case [p2 h6] (case t7 [s5 s5]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  patterns opened 58446, completed 15845, programs priced 3260, 53s
+== seed 2: price Some(11029.662784366667) bits 1527; helper-free: Some(14000.986184366668) bits 2122 nodes 272 quick true
+  depth 0: best 12447.5 worst kept 13285.3  exp 5998 done 1301 53s
+  depth 1: best 11029.7 worst kept 11620.0  exp 44995 done 10638 60s
+  depth 2: best 11508.7 worst kept 11508.7  exp 51298 done 12273 60s
+  11029.7 (award 11123) bits 1527 exact true
+      10 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11312.6 (award 11434) bits 1586 exact true
+      8 uses, 79 bits: (\ p1 x2 (case [#unConstrData x2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 185 bits: (\ p1 p2 (case [#unListData p2] [(\ p3 [p3 p3]) (\ s4 h5 t6 (case [p1 h5] (case t6 [s4 s4]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  11383.5 (award 11493) bits 1580 exact true
+      10 uses, 79 bits: (\ p1 p2 (case [#unConstrData p2] (\ u3 fs4 (case fs4 p1))))
+      3 uses, 190 bits: (\ p1 p2 p3 (case [p1 p3] [(\ p4 [p4 p4]) (\ s5 h6 t7 (case [p2 h6] (case t7 [s5 s5]) #headList))]))
+      2 uses, 108 bits: (\ s1 h2 t3 (case [p4 h2] (case t3 [s1 s1]) #headList))
+  patterns opened 51771, completed 12393, programs priced 4634, 82s

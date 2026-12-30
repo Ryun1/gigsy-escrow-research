@@ -1,0 +1,119 @@
+base price 11038.0 bits 1511 steps 281.8 wrong None in 531.594875ms
+15 of 16 sharp cases agree with the base
+JOB|headList.h.rt@s1|orig 34|to 54|least 54|0.9s|sharp 16
+SOL|headList.h.rt@s1|54|151.5|41.5|6.00|(case v16 (\ v17 [v2 v17 (constr 210)]))
+JOB|tailList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|tailList.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|chooseList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|dropList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unConstrData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unListData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unMapData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|listData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|nullList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|equalsData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|constrData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|mkCons.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|ifThenElse.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|test.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|raw.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|s.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|t.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unit.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unit.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|false.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|true.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|id.h.tr@s1|orig 34|to 54|least 53|0.9s|sharp 16
+SOL|id.h.tr@s1|53|146.0|41.5|6.00|[#headList (case v16 [v2 (constr 210)])]
+JOB|id.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|second.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-headList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-tailList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-h.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-raw.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-test.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-unit.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-s.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-unConstrData.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-chooseList.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|KK-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|K-id.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|open-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|test-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|head-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|cons-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|cons-h-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|eq-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h-list.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unlist-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|openhd.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|open-test.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|open.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c0.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c0-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c0-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c0-h-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c1.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c1-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c1-h.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c1-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|c1-h-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|k-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|k-h.h.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|k-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|k-h-t.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|k-t-h.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|k-r-h.h.tr@s1|orig 34|to 54|least 53|0.9s|sharp 16
+SOL|k-r-h.h.tr@s1|53|166.8|62.3|9.00|[(case v16 [v2 (constr 210)]) #headList]
+JOB|swap.h.tr@s1|orig 34|to 54|least 53|0.9s|sharp 16
+SOL|swap.h.tr@s1|53|166.8|62.3|9.00|[(case v16 [v2 (constr 210)]) #headList]
+JOB|caseof.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|case-k.h.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|headList.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|headList.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|tailList.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|tailList.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|t.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|t.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unit.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unit.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|id.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|id.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd.ht.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd.ht.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|headList.th.tr@s1|orig 34|to 38|least 38|0.5s|sharp 16
+SOL|headList.th.tr@s1|38|63.5|41.5|6.00|(case v16 [v2 (\ v255 (constr 210))])
+JOB|headList.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|tailList.th.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|tailList.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h.th.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|h.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|t.th.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|t.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unit.th.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|unit.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|id.th.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|id.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd.th.tr@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|snd.th.rt@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|given-k-test-raw.h@s1|orig 34|to 54|least 53|0.8s|sharp 16
+SOL|given-k-test-raw.h@s1|53|146.0|41.5|6.00|(case v16 [v2 #headList (constr 210)])
+JOB|given-test-k-raw.h@s1|orig 34|to 54|least 53|0.8s|sharp 16
+SOL|given-test-k-raw.h@s1|53|146.0|41.5|6.00|(case v16 [v2 (constr 210) #headList])
+JOB|given-test-raw-k.h@s1|orig 34|to 54|least 53|0.9s|sharp 16
+SOL|given-test-raw-k.h@s1|53|146.0|41.5|6.00|[#headList (case v16 [v2 (constr 210)])]
+JOB|given-h.h@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|cps.h@s1|orig 34|to 54|none|0.3s|sharp 16
+JOB|miss-last@s1|orig 34|to 38|least 34|0.5s|sharp 16
+SOL|miss-last@s1|34|62.3|62.3|9.00|(case v16 [v2 (constr 210)])
+END 41.921639416s

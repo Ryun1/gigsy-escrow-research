@@ -1,0 +1,2 @@
+candidates/r2-blind-b2/g4.hex: award 12417 refund 11085 216B mem 32267 cpu 14577352 | SAFE on 50789 [246.9s]
+Mon 28 Dec 2026 23:55:05 UTC

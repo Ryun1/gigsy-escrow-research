@@ -1,0 +1,182 @@
+id: Q50
+track: research
+title: 'R2 X8 hole filling: large neighbourhood search with contextual don''t-cares'
+status: refuted
+created: '2026-12-28T22:40:28+00:00'
+updated: '2026-12-30T09:02:32+00:00'
+hypothesis: Exhaustive refills of joined regions find what annealing misses
+prediction: an EXACT program under 11,140 (1% below 11,253), or a measured reason it can't
+confidence: 0.4
+impact: 0.03
+cost: 2.0
+mechanisms:
+- hole-filling
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: inbox/Q50-x8.md
+  at: '2026-12-30T09:02:32+00:00'
+  session: b87ff1
+  summary: 'Exhaustive refilling with the repaired tool found nothing cheaper. Whole regions of 12-60
+    bits: 87/87 on 11,038 and 87/87 on c10. One kept part, 12-48 bits: 178/178 and 151/176. No repair
+    of UNSAFE-10937 at or under 1503 bits: 367 of 368 smaller regions finished over its two bases, larger
+    ones only partly covered; the control found 44 repairs at 1510 bits.'
+  closure_kind: cell
+  reopen_condition: Regions over 60 bits whole or 48 with a kept part, distant changes made together,
+    a wider grammar, or another layout
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - hole-filling
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-28T22:43:11+00:00'
+  kind: queued->in-progress
+  who: x8
+  detail: whole-region exhaustive refill (x8)
+  snapshot: {}
+- at: '2026-12-29T00:44:47+00:00'
+  kind: in-progress->refuted
+  who: cli
+  detail: ''
+  snapshot: {}
+- at: '2026-12-29T01:32:05+00:00'
+  kind: result-archived
+  who: cli
+  detail: 'refuted: Exhaustive refilling: nothing cheaper than 11,038. All 87 regions of 12 to 54 bits
+    have no shorter exact filling in its grammar. Found nil, an always-empty list for 12 bits, which makes
+    the crown''s shape 15 bits shorter (e1, 11,091, exact on the fast checker; --full and judge not run)
+    but still dearer than 11,038.'
+  snapshot:
+    verdict: refuted
+    memo: inbox/Q50-x8.md
+    at: '2026-12-29T00:44:46+00:00'
+    session: cli
+    summary: 'Exhaustive refilling: nothing cheaper than 11,038. All 87 regions of 12 to 54 bits have
+      no shorter exact filling in its grammar. Found nil, an always-empty list for 12 bits, which makes
+      the crown''s shape 15 bits shorter (e1, 11,091, exact on the fast checker; --full and judge not
+      run) but still dearer than 11,038.'
+    closure_kind: cell
+    reopen_condition: Covers single regions up to about 55 bits of base-11038 and e1, one-field constr
+      only; reopen for a search that can refill 60 bits or more, two distant regions at once, or multi-field
+      constr
+    verification: {}
+    applicability:
+      baseline: ''
+      source_revision: ''
+      workload: ''
+      hardware: ''
+      parameters: {}
+    disposition: experiment
+    mechanisms:
+    - hole-filling
+    evidence_class: null
+    pin:
+      evaluator_sha: 12ccb471196120d7
+      benchmark_revision: ''
+      source_revision: ''
+      core: 0.14.1+g919b907
+- at: '2026-12-29T01:32:05+00:00'
+  kind: refuted->queued
+  who: cli
+  detail: 'The refill tool had faults in its shared search routine: 53 of 159 ''complete'' one-kept-part
+    searches on 11,038 never returned the original program. Those results are withdrawn; the whole-region
+    and [None] results are unproven until rerun. e1 and the nil trick stand.'
+  snapshot:
+    reopen_reason: overclaim
+- at: '2026-12-29T17:03:44+00:00'
+  kind: queued->in-progress
+  who: 92df5d
+  detail: Closing after the repaired tool's rerun and the 10,937 repair search
+  snapshot: {}
+- at: '2026-12-29T17:03:45+00:00'
+  kind: in-progress->refuted
+  who: 92df5d
+  detail: ''
+  snapshot: {}
+- at: '2026-12-29T17:03:54+00:00'
+  kind: result-archived
+  who: 92df5d
+  detail: 'refuted: Exhaustive refilling with the repaired tool found nothing cheaper. Whole regions of
+    12-60 bits: 87/87 on 11,038 and 87/87 on c10 (11,047). One kept part, 12-48 bits: 178/178 and 151/176.
+    No repair of UNSAFE-10937 at or under 1503 bits in any finished region (218 of 219 smaller ones on
+    the two bases together 367 of 368, larger ones partly covered); the control found 44 repairs at 1510
+    bits. Best made here: e1, 11,091. e1''s own regions, helper edits, 11,124 and 11,153 stay withdrawn.'
+  snapshot:
+    verdict: refuted
+    memo: inbox/Q50-x8.md
+    at: '2026-12-29T17:03:45+00:00'
+    session: 92df5d
+    summary: 'Exhaustive refilling with the repaired tool found nothing cheaper. Whole regions of 12-60
+      bits: 87/87 on 11,038 and 87/87 on c10 (11,047). One kept part, 12-48 bits: 178/178 and 151/176.
+      No repair of UNSAFE-10937 at or under 1503 bits in any finished region (218 of 219 smaller ones
+      on the two bases together 367 of 368, larger ones partly covered); the control found 44 repairs
+      at 1510 bits. Best made here: e1, 11,091. e1''s own regions, helper edits, 11,124 and 11,153 stay
+      withdrawn.'
+    closure_kind: cell
+    reopen_condition: Regions over 60 bits whole or 48 with a kept part, two or more distant changes at
+      once, a wider grammar (force, delay, bytes), or a base with a different layout
+    verification: {}
+    applicability:
+      baseline: ''
+      source_revision: ''
+      workload: ''
+      hardware: ''
+      parameters: {}
+    disposition: experiment
+    mechanisms:
+    - hole-filling
+    evidence_class: null
+    pin:
+      evaluator_sha: 12ccb471196120d7
+      benchmark_revision: ''
+      source_revision: ''
+      core: 0.14.1+g919b907
+- at: '2026-12-29T17:03:54+00:00'
+  kind: refuted->queued
+  who: 92df5d
+  detail: Closing summary had a wrong region count (218 of 219); the memo is right
+  snapshot:
+    reopen_reason: clerical
+- at: '2026-12-29T17:03:54+00:00'
+  kind: queued->in-progress
+  who: 92df5d
+  detail: Reclose with the corrected summary
+  snapshot: {}
+- at: '2026-12-30T09:02:32+00:00'
+  kind: in-progress->queued
+  who: b87ff1
+  detail: 'reaped: 92df5d silent for 11.3 h (TTL 6.0 h)'
+  snapshot: {}
+- at: '2026-12-30T09:02:32.284622+00:00'
+  kind: reaped
+  who: b87ff1
+  detail: 'reaped: 92df5d silent for 11.3 h (TTL 6.0 h)'
+  snapshot: {}
+- at: '2026-12-30T09:02:32+00:00'
+  kind: queued->in-progress
+  who: b87ff1
+  detail: Reclose with the corrected summary
+  snapshot: {}
+- at: '2026-12-30T09:02:32+00:00'
+  kind: in-progress->refuted
+  who: b87ff1
+  detail: ''
+  snapshot: {}

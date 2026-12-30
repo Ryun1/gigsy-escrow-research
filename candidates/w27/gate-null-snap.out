@@ -1,0 +1,10 @@
+=== candidates/w27/gate-null-snap.src
+  ok    price           award 11167  194 bytes (1528 bits, 8 spare)  28940 mem  13324589 cpu  280.8 steps  refund 10020
+  ok    fast.sh         0 WRONG      candidates/w27/gate-null-snap.src: approx 11166.5 bits 1528 steps 280.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 0 [0.8s]
+  ok    trap2           reference [0, 0, 0]; gate-null-snap.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; gate-null-snap.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    228 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run

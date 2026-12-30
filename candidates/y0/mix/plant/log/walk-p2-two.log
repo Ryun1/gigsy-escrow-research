@@ -1,0 +1,15 @@
+427470 groups, 41846 allowed, labelled in 2.1ms
+seed 1546 bits rt Some(2684.9503540666665) differences 0
+1 safe seeds
+NEW found/11265-1542-walk-p2-two.src smooth 11149.5 bits 1542 raw 1539 rt 2685.0 award 11264.95
+NEW found/11091-1513-walk-p2-two-pack.src packed award 11090.60
+32s props 0 evals 160 acc 6 sr 0 fulls 1 filt 16 killers 404 elites 2 best smooth 11149.5 award 11265.0
+NEW found/11157-1522-walk-p2-two.src smooth 11018.7 bits 1522 raw 1519 rt 2664.2 award 11156.18
+NEW found/11157-1522-walk-p2-two.src smooth 11018.7 bits 1522 raw 1519 rt 2664.2 award 11156.18
+107s props 1000 evals 732 acc 28 sr 0 fulls 3 filt 61 killers 404 elites 3 best smooth 11018.7 award 11090.6
+NEW found/11091-1516-walk-p2-two.src smooth 10964.1 bits 1516 raw 1513 rt 2642.6 award 11090.60
+NEW found/11047-1509-walk-p2-two.src smooth 10925.6 bits 1509 raw 1506 rt 2642.6 award 11046.60
+145s props 8000 evals 3529 acc 98 sr 0 fulls 5 filt 307 killers 404 elites 5 best smooth 10925.6 award 11046.6
+183s props 433000 evals 159022 acc 4286 sr 0 fulls 10 filt 11619 killers 404 elites 6 best smooth 10925.6 award 11046.6
+213s props 873000 evals 251541 acc 9278 sr 0 fulls 15 filt 17925 killers 404 elites 6 best smooth 10925.6 award 11046.6
+243s props 1294000 evals 332619 acc 14009 sr 0 fulls 20 filt 23181 killers 404 elites 6 best smooth 10925.6 award 11046.6

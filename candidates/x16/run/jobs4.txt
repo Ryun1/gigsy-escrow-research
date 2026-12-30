@@ -1,0 +1,22 @@
+a4-kk0 a4 --repair 1471 --slack 5 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+a4-kk60 a4 --repair 1471 --slack 5 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 60
+a4-kk120 a4 --repair 1471 --slack 5 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 120
+a1-kk0 a1 --repair 1471 --slack 5 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+a1-kk60 a1 --repair 1471 --slack 5 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 60
+a1-kk120 a1 --repair 1471 --slack 5 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 120
+tailsnap-kk0 tailsnap --repair 1511 --slack 11 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+tailsnap-kk60 tailsnap --repair 1511 --slack 11 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 60
+tailsnap-kk120 tailsnap --repair 1511 --slack 11 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 120
+tailc10-kk0 tailc10 --repair 1511 --slack 14 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+tailc10-kk60 tailc10 --repair 1511 --slack 14 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 60
+tailc10-kk120 tailc10 --repair 1511 --slack 14 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 120
+dropsnap-kk0 dropsnap --repair 1511 --slack 7 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+dropsnap-kk60 dropsnap --repair 1511 --slack 7 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 60
+dropsnap-kk120 dropsnap --repair 1511 --slack 7 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 120
+dropc10-kk0 dropc10 --repair 1511 --slack 10 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+dropc10-kk60 dropc10 --repair 1511 --slack 10 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 60
+dropc10-kk120 dropc10 --repair 1511 --slack 10 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 120
+e1-kk0 e1 --slack 0 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+e1-kk100 e1 --slack 0 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 100
+a2-kk0 a2 --slack 0 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 0
+a2-kk100 a2 --slack 0 --kept 2 --lo 12 --hi 34 --secs 3 --total 55 --skip 100
