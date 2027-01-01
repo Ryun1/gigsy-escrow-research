@@ -1,0 +1,28 @@
+time-lock | slots | pairs | exclude | change |
+| order x fields | 3 | 0 | 1 |
+| order x opens | 1 | 1 | 0 |
+| ctx x g | 20 | 0 | 8 |
+| ctx x hname | 15 | 0 | 4 |
+| path x g | 8 | 0 | 8 |
+| path x hname | 6 | 0 | 6 |
+| g x fields | 12 | 0 | 4 |
+| g x start | 8 | 0 | 4 |
+| g x hname | 12 | 0 | 10 |
+| fields x rest | 6 | 2 | 0 |
+| fields x hname | 9 | 0 | 2 |
+| rest x hname | 6 | 0 | 2 |
+| start x hname | 6 | 0 | 6 |
+| opens x hname | 3 | 0 | 2 |
+cheapest together, among pairs that help each other (bits and run saved by meeting, then the pair's total 5.5 x bits + run):
+  +0 -6.924  total +44.973  ctx=twice WITH hname=yes
+  +0 -6.924  total +75.777  ctx=twice-named WITH hname=yes
+  -3 +0.000  total +127.535  path=info-written WITH hname=yes
+  -3 +0.000  total +127.535  path=option-written WITH hname=yes
+  -3 +0.000  total +127.535  start=g-written WITH hname=yes
+  +0 -6.924  total +153.744  ctx=twice WITH hname=both
+  -7 +0.000  total +165.000  path=info-written WITH hname=second
+  -7 +0.000  total +165.000  path=option-written WITH hname=second
+  -7 +0.000  total +165.000  start=g-written WITH hname=second
+  +0 -6.924  total +184.548  ctx=twice-named WITH hname=both
+  -7 +0.000  total +214.306  path=info-written WITH hname=both
+  -7 +0.000  total +214.306  path=option-written WITH hname=both

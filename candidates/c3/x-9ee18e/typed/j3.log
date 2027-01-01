@@ -1,0 +1,21 @@
+== N-HN under 5063.2, 10 s --cmin 8 --glue 10 --first 10
+FOUND 5063.09 693 bits run 1147.1 0s (case FLD (\ v1 [(case OPT (\ v3 [(\ v4 [v4 (\ v8 (\ v9 (\ v10 (\ v11 [(\ v12 (case [#equalsData v8 v11] [v12 v11] (\ v18 (\ v31 [[v12 [#headList v18]] v18])))) [(case v9 v10 v4) v10]]))))]) (\ v23 (\ v24 (\ v25 (case v25 [(case (KO v3) v23) v23]))))])) [#unListData v1]]))
+round 0: FINISHED | 288753 nodes, 0 dups, 0.1s, parts 5769/5769 done, 1 right, 0 wrong on more cases, best 5063.09 693 bits (case FLD (\ v1 [(case OPT (\ v3 [(\ v4 [v4 (\ v8 (\ v9 (\ v10 (\ v11 [(\ v12 (case [#equalsData v8 v11] [v12 v11] (\ v18 (\ v31 [[v12 [#headList v18]] v18])))) [(case v9 v10 v4) v10]]))))]) (\ v23 (\ v24 (\ v25 (case v25 [(case (KO v3) v23) v23]))))])) [#unListData v1]]))
+== N-HM under 5063.2, 20 s --cmin 8 --glue 10 --first 10
+FOUND 5063.09 693 bits run 1147.1 0s (case FLD (\ v1 [(case OPT (\ v3 [(\ v4 [v4 (\ v8 (\ v9 (\ v10 (\ v11 [(\ v12 (case [#equalsData v8 v11] [v12 v11] (\ v17 (\ v30 [[v12 [#headList v17]] v17])))) [(case v9 v10 v4) v10]]))))]) (\ v22 (\ v23 (\ v24 (case v24 [(case (KO v3) v22) v22]))))])) [#unListData v1]]))
+round 0: FINISHED | 11754981 nodes, 0 dups, 3.0s, parts 8844/8844 done, 1 right, 0 wrong on more cases, best 5063.09 693 bits (case FLD (\ v1 [(case OPT (\ v3 [(\ v4 [v4 (\ v8 (\ v9 (\ v10 (\ v11 [(\ v12 (case [#equalsData v8 v11] [v12 v11] (\ v17 (\ v30 [[v12 [#headList v17]] v17])))) [(case v9 v10 v4) v10]]))))]) (\ v22 (\ v23 (\ v24 (case v24 [(case (KO v3) v22) v22]))))])) [#unListData v1]]))
+== n1-ES under 5063.2, 60 s --cmin 8 --glue 7 --first 8
+FOUND 5063.09 693 bits run 1147.1 2s (case FLD (\ v1 [(case OPT (\ v3 [(\ v4 [v4 (\ v7 (\ v8 (\ v9 (\ v10 [(\ v11 (case [#equalsData v7 v10] [v11 v10] (\ v17 (\ v18 [[v11 [#headList v17]] v17])))) [(case v8 v9 v4) v9]]))))]) (\ v26 (\ v29 (\ v30 (case v30 [(case (KO v3) v26) v26]))))])) [#unListData v1]]))
+round 0: FINISHED | 151927657 nodes, 0 dups, 37.3s, parts 9292/9292 done, 1 right, 0 wrong on more cases, best 5063.09 693 bits (case FLD (\ v1 [(case OPT (\ v3 [(\ v4 [v4 (\ v7 (\ v8 (\ v9 (\ v10 [(\ v11 (case [#equalsData v7 v10] [v11 v10] (\ v17 (\ v18 [[v11 [#headList v17]] v17])))) [(case v8 v9 v4) v9]]))))]) (\ v26 (\ v29 (\ v30 (case v30 [(case (KO v3) v26) v26]))))])) [#unListData v1]]))
+== g668-PSE under 5000.375, 20 s --cmin 12 --glue 10 --first 10
+round 0: FINISHED | 39394329 nodes, 0 dups, 6.5s, parts 13009/13009 done, 0 right, 0 wrong on more cases
+== u1-ES under 5000.375, 20 s --cmin 12 --glue 10 --first 10
+round 0: FINISHED | 994347 nodes, 0 dups, 0.2s, parts 4237/4237 done, 0 right, 0 wrong on more cases
+== u1-SM under 5000.375, 20 s --cmin 12 --glue 10 --first 10
+round 0: FINISHED | 9993040 nodes, 0 dups, 1.6s, parts 7080/7080 done, 0 right, 0 wrong on more cases
+== u3-ES under 5000.375, 20 s --cmin 12 --glue 10 --first 10
+round 0: FINISHED | 3303551 nodes, 0 dups, 0.5s, parts 4068/4068 done, 0 right, 0 wrong on more cases
+== N-HN under 5000.375, 10 s --cmin 8 --glue 10 --first 10
+round 0: FINISHED | 110993 nodes, 0 dups, 0.0s, parts 5525/5525 done, 0 right, 0 wrong on more cases
+== N-HM under 5000.375, 10 s --cmin 8 --glue 10 --first 10
+round 0: FINISHED | 2714912 nodes, 0 dups, 0.5s, parts 8465/8465 done, 0 right, 0 wrong on more cases

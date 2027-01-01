@@ -1,0 +1,46 @@
+alone-r1                     10292.88 1478 bits run 2064.9
+alone-r1.src: 10292.9 1478 bits; lets out 0 {}; refuses 0 good ones
+alone-r2                     10323.04 1486 bits run 2051.0
+alone-r2.src: 10323.0 1486 bits; lets out 0 {}; refuses 0 good ones
+UNSAFE-alone-r3              10353.24 1491 bits run 2037.2
+UNSAFE-alone-r3.src: 10353.2 1491 bits; lets out 70 {'tag': 58, 'tag/nofield': 12}; refuses 0 good ones
+alone-r4                     10562.20 1522 bits run 2070.2
+alone-r4.src: 10562.2 1522 bits; lets out 0 {}; refuses 0 good ones
+tag-r1                       10358.52 1489 bits run 2042.5
+tag-r1.src: 10358.5 1489 bits; lets out 0 {}; refuses 0 good ones
+UNSAFE-tag-r2                10219.54 1466 bits run 2035.5
+UNSAFE-tag-r2.src: 10219.5 1466 bits; lets out 2 {'several': 1, 'nofield': 1}; refuses 0 good ones
+tag-r3                       10358.52 1489 bits run 2042.5
+tag-r3.src: 10358.5 1489 bits; lets out 0 {}; refuses 0 good ones
+tag-r4                       10448.17 1509 bits run 2044.2
+tag-r4.src: 10448.2 1509 bits; lets out 0 {}; refuses 0 good ones
+UNSAFE-tag-r5                10624.82 1542 bits run 2044.8
+UNSAFE-tag-r5.src: 10624.8 1542 bits; lets out 2 {'several': 1, 'nofield': 1}; refuses 0 good ones
+sign-r1                      10546.50 1527 bits run 2054.5
+sign-r1.src: 10546.5 1527 bits; lets out 0 {}; refuses 0 good ones
+sign-r2                      10540.12 1515 bits run 2092.1
+sign-r2.src: 10540.1 1515 bits; lets out 0 {}; refuses 0 good ones
+sign-r3                      10540.17 1519 bits run 2092.2
+sign-r3.src: 10540.2 1519 bits; lets out 0 {}; refuses 0 good ones
+dl-r1                        10448.11 1504 bits run 2044.1
+dl-r1.src: 10448.1 1504 bits; lets out 0 {}; refuses 0 good ones
+dl-r2                        10411.04 1501 bits run 2051.0
+dl-r2.src: 10411.0 1501 bits; lets out 0 {}; refuses 0 good ones
+dl-r3                        10204.48 1463 bits run 2064.5
+dl-r3.src: 10204.5 1463 bits; lets out 0 {}; refuses 0 good ones
+dl-r4                        10411.04 1500 bits run 2051.0
+dl-r4.src: 10411.0 1500 bits; lets out 0 {}; refuses 0 good ones
+poster-r1                    10462.01 1506 bits run 2058.0
+poster-r1.src: 10462.0 1506 bits; lets out 0 {}; refuses 0 good ones
+poster-r2                    10316.17 1483 bits run 2044.2
+poster-r2.src: 10316.2 1483 bits; lets out 0 {}; refuses 0 good ones
+poster-r3                    10312.70 1481 bits run 2040.7
+poster-r3.src: 10312.7 1481 bits; lets out 0 {}; refuses 0 good ones
+UNSAFE-wallet-a              10282.64 1466 bits run 2098.6
+UNSAFE-wallet-a.src: 10282.6 1466 bits; lets out 106 {'wallet': 106}; refuses 0 good ones
+UNSAFE-wallet-b              10173.78 1463 bits run 2033.8
+UNSAFE-wallet-b.src: 10173.8 1463 bits; lets out 106 {'wallet': 106}; refuses 0 good ones
+UNSAFE-extra-a               10173.78 1463 bits run 2033.8
+UNSAFE-extra-a.src: 10173.8 1463 bits; lets out 165 {'one': 165}; refuses 0 good ones
+UNSAFE-extra-b               10547.01 1522 bits run 2055.0
+UNSAFE-extra-b.src: 10547.0 1522 bits; lets out 165 {'one': 165}; refuses 0 good ones

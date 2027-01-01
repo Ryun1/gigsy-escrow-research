@@ -1,0 +1,38 @@
+candidates/c3/time-lock/best-4996.src: 699 bits, run 1035.644, price 4995.644
+8639 different programs made, 595 right on the scored transactions, 1 right on all 10002
+   +0.000 run   +0 bits      0 wrong   [#equalsData ^2 ^4]  =>  [#equalsData ^4 ^2]
+-1002.173 run -661 bits      5 wrong   [(\ v1 (case (case [#unConstrData ^0] #dropList) (\ v2 (\ v3 (case (case [v1 (case [v1 v3]  =>  unit
+ -981.402 run -597 bits      5 wrong   (case (case [#unConstrData ^1] #dropList) (\ v1 (\ v2 (case (case [^0 (case [^0 v2] (\ v3   =>  unit
+ -906.825 run -535 bits      5 wrong   (case (case [^2 (case [^2 ^0] (\ v1 ^2))] #dropList) (\ v2 (\ v3 [(\ v4 [(case [#unListDat  =>  unit
+ -621.471 run -434 bits      5 wrong   [(\ v1 [(case [#unListData (case (case [#unConstrData ^3] (\ v2 [#dropList 7])) (\ v3 (cas  =>  unit
+ -600.700 run -308 bits      5 wrong   [(case [#unListData (case (case [#unConstrData ^4] (\ v1 [#dropList 7])) (\ v2 (case [#les  =>  unit
+ -308.404 run -170 bits      5 wrong   (\ v1 (case [#lessThanInteger [#unIData (case [^5 [^5 [#unConstrData v1]]] (\ v2 #headList  =>  (\ v1 #headList)
+ -294.557 run -146 bits      5 wrong   [#lessThanInteger [#unIData (case [^6 [^6 [#unConstrData ^0]]] (\ v1 #headList))] [#unIDat  =>  0
+ -294.557 run -153 bits      5 wrong   [#lessThanInteger [#unIData (case [^6 [^6 [#unConstrData ^0]]] (\ v1 #headList))] [#unIDat  =>  false
+ -294.557 run -154 bits      5 wrong   [#lessThanInteger [#unIData (case [^6 [^6 [#unConstrData ^0]]] (\ v1 #headList))] [#unIDat  =>  unit
+ -122.090 run  -96 bits      5 wrong   (case [#equalsData ^2 ^4] [(case ^1 ^0) ^0] unit)  =>  unit
+ -108.243 run  -31 bits      5 wrong   [#equalsData ^2 ^4]  =>  var 1
+ -108.243 run  -25 bits      5 wrong   [#equalsData ^2 ^4]  =>  1
+ -108.243 run  -32 bits      5 wrong   [#equalsData ^2 ^4]  =>  true
+ -108.243 run  -22 bits      5 wrong   [#equalsData ^2 ^4]  =>  nil
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  -2
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  -1
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  0
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  1
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  2
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  3
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  4
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  5
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  6
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  7
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  8
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  9
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  10
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  11
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  12
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  13
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  14
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  15
+  -45.802 run  -28 bits      5 wrong   [#unIData [#headList ^2]]  =>  16
+   -0.105 run   +0 bits      5 wrong   #lessThanInteger  =>  #lessThanEqualsInteger
+0 cheaper and right

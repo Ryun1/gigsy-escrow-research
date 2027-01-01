@@ -1,0 +1,490 @@
+frames {'two-a': 127, 'pick': 21, 'swap': 55, 'open': 3, 'two-b': 127, 'd6': 36}
+start 1458 bits, run 2069.738
+frame   frame=d6, map=list, one=test, winner=first                               +2   -27.734   -16.734
+frame   frame=d6, map=list, one=test, winner=first, slot=inner                   +2   -27.734   -16.734
+frame   frame=d6, map=list, one=test, winner=first, slot=miss                    +3   -27.734   -11.234
+frame   as now                                                                   +0    +0.000    +0.000
+frame   slot=inner                                                               +0    +0.000    +0.000
+frame   frame=two-b                                                              +0    +0.000    +0.000
+frame   frame=two-b, slot=inner                                                  +0    +0.000    +0.000
+frame   frame=d6, map=list-case, one=test, winner=first                          +5   -24.678    +2.822
+frame   frame=d6, map=list-case, one=test, winner=first, slot=inner              +5   -24.678    +2.822
+frame   frame=d6, map=list-pair, one=test, winner=first                          +5   -24.678    +2.822
+frame   frame=d6, map=list-pair, one=test, winner=first, slot=inner              +5   -24.678    +2.822
+frame   slot=miss                                                                +1    +0.000    +5.500
+frame   frame=two-b, slot=miss                                                   +1    +0.000    +5.500
+frame   frame=d6, map=list-case, one=test, winner=first, slot=miss               +6   -24.678    +8.322
+frame   frame=d6, map=list-pair, one=test, winner=first, slot=miss               +6   -24.678    +8.322
+frame   map=early                                                                +0    +8.734    +8.734
+frame   map=early, slot=inner                                                    +0    +8.734    +8.734
+frame   frame=two-b, map=early                                                   +0    +8.734    +8.734
+frame   frame=two-b, map=early, slot=inner                                       +0    +8.734    +8.734
+frame   map=split                                                                +0   +12.196   +12.196
+frame   map=split, slot=inner                                                    +0   +12.196   +12.196
+frame   frame=two-b, map=split                                                   +0   +12.196   +12.196
+frame   frame=two-b, map=split, slot=inner                                       +0   +12.196   +12.196
+frame   frame=d6, map=list, one=test, winner=fsplain                             +1    +6.884   +12.384
+frame   frame=d6, map=list, one=test, winner=fsplain, slot=inner                 +1    +6.884   +12.384
+frame   frame=d6, map=list, one=test                                             +2    +2.963   +13.963
+frame   frame=d6, map=list, one=test, slot=inner                                 +2    +2.963   +13.963
+frame   map=early, slot=miss                                                     +1    +8.734   +14.234
+frame   frame=two-b, map=early, slot=miss                                        +1    +8.734   +14.234
+frame   map=split, slot=miss                                                     +1   +12.196   +17.696
+frame   frame=two-b, map=split, slot=miss                                        +1   +12.196   +17.696
+frame   frame=d6, map=list, one=test, winner=fsplain, slot=miss                  +2    +6.884   +17.884
+frame   frame=d6, map=list, one=test, slot=miss                                  +3    +2.963   +19.463
+frame   map=split, one=test, winner=first                                        +8   -24.219   +19.781
+frame   map=split, one=test, winner=first, slot=inner                            +8   -24.219   +19.781
+frame   frame=two-b, map=split, one=test, winner=first                           +8   -24.219   +19.781
+frame   frame=two-b, map=split, one=test, winner=first, slot=inner               +8   -24.219   +19.781
+frame   frame=pick                                                               +4    +0.000   +22.000
+frame   frame=pick, slot=inner                                                   +4    +0.000   +22.000
+frame   frame=swap                                                               +4    +0.000   +22.000
+frame   frame=swap, slot=inner                                                   +4    +0.000   +22.000
+frame   map=split, one=test, winner=first, slot=miss                             +9   -24.219   +25.281
+frame   frame=two-b, map=split, one=test, winner=first, slot=miss                +9   -24.219   +25.281
+frame   map=made                                                                 +0   +26.043   +26.043
+frame   map=made, slot=inner                                                     +0   +26.043   +26.043
+frame   frame=two-b, map=made                                                    +0   +26.043   +26.043
+frame   frame=two-b, map=made, slot=inner                                        +0   +26.043   +26.043
+frame   frame=pick, slot=miss                                                    +5    +0.000   +27.500
+frame   frame=swap, slot=miss                                                    +5    +0.000   +27.500
+frame   refund=record                                                            +0   +30.697   +30.697
+frame   refund=record, slot=inner                                                +0   +30.697   +30.697
+frame   frame=two-b, refund=record                                               +0   +30.697   +30.697
+frame   frame=two-b, refund=record, slot=inner                                   +0   +30.697   +30.697
+frame   frame=swap, map=early                                                    +4    +8.734   +30.734
+frame   frame=swap, map=early, slot=inner                                        +4    +8.734   +30.734
+frame   map=made, slot=miss                                                      +1   +26.043   +31.543
+frame   frame=two-b, map=made, slot=miss                                         +1   +26.043   +31.543
+frame   frame=d6, map=list-case, one=test, winner=fsplain                        +4    +9.940   +31.940
+frame   frame=d6, map=list-case, one=test, winner=fsplain, slot=inner            +4    +9.940   +31.940
+frame   frame=d6, map=list-pair, one=test, winner=fsplain                        +4    +9.940   +31.940
+frame   frame=d6, map=list-pair, one=test, winner=fsplain, slot=inner            +4    +9.940   +31.940
+frame   frame=d6, map=list-case, one=test                                        +5    +6.020   +33.520
+frame   frame=d6, map=list-case, one=test, slot=inner                            +5    +6.020   +33.520
+frame   frame=d6, map=list-pair, one=test                                        +5    +6.020   +33.520
+frame   frame=d6, map=list-pair, one=test, slot=inner                            +5    +6.020   +33.520
+frame   frame=pick, map=pk                                                       +4   +12.196   +34.196
+frame   frame=pick, map=pk, slot=inner                                           +4   +12.196   +34.196
+frame   refund=record, slot=miss                                                 +1   +30.697   +36.197
+frame   frame=two-b, refund=record, slot=miss                                    +1   +30.697   +36.197
+frame   frame=swap, map=early, slot=miss                                         +5    +8.734   +36.234
+frame   frame=d6, map=list-case, one=test, winner=fsplain, slot=miss             +5    +9.940   +37.440
+frame   frame=d6, map=list-pair, one=test, winner=fsplain, slot=miss             +5    +9.940   +37.440
+frame   frame=d6, map=list-case, one=test, slot=miss                             +6    +6.020   +39.020
+frame   frame=d6, map=list-pair, one=test, slot=miss                             +6    +6.020   +39.020
+frame   map=early, refund=record                                                 +0   +39.432   +39.432
+frame   map=early, refund=record, slot=inner                                     +0   +39.432   +39.432
+frame   frame=two-b, map=early, refund=record                                    +0   +39.432   +39.432
+frame   frame=two-b, map=early, refund=record, slot=inner                        +0   +39.432   +39.432
+frame   frame=pick, map=pk, slot=miss                                            +5   +12.196   +39.696
+frame   map=split, refund=record                                                 +0   +42.893   +42.893
+frame   map=split, refund=record, slot=inner                                     +0   +42.893   +42.893
+frame   frame=two-b, map=split, refund=record                                    +0   +42.893   +42.893
+frame   frame=two-b, map=split, refund=record, slot=inner                        +0   +42.893   +42.893
+frame   map=early, refund=record, slot=miss                                      +1   +39.432   +44.932
+frame   frame=two-b, map=early, refund=record, slot=miss                         +1   +39.432   +44.932
+frame   frame=swap, map=made                                                     +4   +26.043   +48.043
+frame   frame=swap, map=made, slot=inner                                         +4   +26.043   +48.043
+frame   map=split, refund=record, slot=miss                                      +1   +42.893   +48.393
+frame   frame=two-b, map=split, refund=record, slot=miss                         +1   +42.893   +48.393
+frame   map=split, one=test, winner=fsplain                                      +7   +10.399   +48.899
+frame   map=split, one=test, winner=fsplain, slot=inner                          +7   +10.399   +48.899
+frame   frame=two-b, map=split, one=test, winner=fsplain                         +7   +10.399   +48.899
+frame   frame=two-b, map=split, one=test, winner=fsplain, slot=inner             +7   +10.399   +48.899
+frame   map=split, one=test                                                      +8    +6.479   +50.479
+frame   map=split, one=test, slot=inner                                          +8    +6.479   +50.479
+frame   map=split, one=test, winner=first, refund=record                         +8    +6.479   +50.479
+frame   map=split, one=test, winner=first, refund=record, slot=inner             +8    +6.479   +50.479
+frame   frame=two-b, map=split, one=test                                         +8    +6.479   +50.479
+frame   frame=two-b, map=split, one=test, slot=inner                             +8    +6.479   +50.479
+frame   frame=two-b, map=split, one=test, winner=first, refund=record            +8    +6.479   +50.479
+frame   frame=two-b, map=split, one=test, winner=first, refund=record, slot=inner   +8    +6.479   +50.479
+frame   frame=pick, refund=record                                                +4   +30.697   +52.697
+frame   frame=pick, refund=record, slot=inner                                    +4   +30.697   +52.697
+frame   frame=swap, refund=record                                                +4   +30.697   +52.697
+frame   frame=swap, refund=record, slot=inner                                    +4   +30.697   +52.697
+frame   frame=swap, map=made, slot=miss                                          +5   +26.043   +53.543
+frame   map=split, one=test, winner=fsplain, slot=miss                           +8   +10.399   +54.399
+frame   frame=two-b, map=split, one=test, winner=fsplain, slot=miss              +8   +10.399   +54.399
+frame   map=split, one=test, slot=miss                                           +9    +6.479   +55.979
+frame   map=split, one=test, winner=first, refund=record, slot=miss              +9    +6.479   +55.979
+frame   frame=two-b, map=split, one=test, slot=miss                              +9    +6.479   +55.979
+frame   frame=two-b, map=split, one=test, winner=first, refund=record, slot=miss   +9    +6.479   +55.979
+frame   frame=swap, map=split                                                    +8   +12.196   +56.196
+frame   frame=swap, map=split, slot=inner                                        +8   +12.196   +56.196
+frame   map=made, refund=record                                                  +0   +56.741   +56.741
+frame   map=made, refund=record, slot=inner                                      +0   +56.741   +56.741
+frame   frame=two-b, map=made, refund=record                                     +0   +56.741   +56.741
+frame   frame=two-b, map=made, refund=record, slot=inner                         +0   +56.741   +56.741
+frame   frame=pick, refund=record, slot=miss                                     +5   +30.697   +58.197
+frame   frame=swap, refund=record, slot=miss                                     +5   +30.697   +58.197
+frame   frame=swap, map=early, refund=record                                     +4   +39.432   +61.432
+frame   frame=swap, map=early, refund=record, slot=inner                         +4   +39.432   +61.432
+frame   frame=swap, map=split, slot=miss                                         +9   +12.196   +61.696
+frame   map=made, refund=record, slot=miss                                       +1   +56.741   +62.241
+frame   frame=two-b, map=made, refund=record, slot=miss                          +1   +56.741   +62.241
+frame   frame=swap, map=split, one=test, winner=first                           +16   -24.219   +63.781
+frame   frame=swap, map=split, one=test, winner=first, slot=inner               +16   -24.219   +63.781
+frame   frame=pick, map=pk, refund=record                                        +4   +42.893   +64.893
+frame   frame=pick, map=pk, refund=record, slot=inner                            +4   +42.893   +64.893
+frame   frame=swap, map=early, refund=record, slot=miss                          +5   +39.432   +66.932
+frame   frame=swap, map=split, one=test, winner=first, slot=miss                +17   -24.219   +69.281
+frame   frame=pick, map=pk, refund=record, slot=miss                             +5   +42.893   +70.393
+frame   frame=swap, map=made, refund=record                                      +4   +56.741   +78.741
+frame   frame=swap, map=made, refund=record, slot=inner                          +4   +56.741   +78.741
+frame   map=split, one=test, winner=fsplain, refund=record                       +7   +41.097   +79.597
+frame   map=split, one=test, winner=fsplain, refund=record, slot=inner           +7   +41.097   +79.597
+frame   frame=two-b, map=split, one=test, winner=fsplain, refund=record          +7   +41.097   +79.597
+frame   frame=two-b, map=split, one=test, winner=fsplain, refund=record, slot=inner   +7   +41.097   +79.597
+frame   map=split, one=test, refund=record                                       +8   +37.176   +81.176
+frame   map=split, one=test, refund=record, slot=inner                           +8   +37.176   +81.176
+frame   frame=two-b, map=split, one=test, refund=record                          +8   +37.176   +81.176
+frame   frame=two-b, map=split, one=test, refund=record, slot=inner              +8   +37.176   +81.176
+frame   frame=swap, map=made, refund=record, slot=miss                           +5   +56.741   +84.241
+frame   map=split, one=test, winner=fsplain, refund=record, slot=miss            +8   +41.097   +85.097
+frame   frame=two-b, map=split, one=test, winner=fsplain, refund=record, slot=miss   +8   +41.097   +85.097
+frame   map=split, one=test, refund=record, slot=miss                            +9   +37.176   +86.676
+frame   frame=two-b, map=split, one=test, refund=record, slot=miss               +9   +37.176   +86.676
+frame   frame=swap, map=split, refund=record                                     +8   +42.893   +86.893
+frame   frame=swap, map=split, refund=record, slot=inner                         +8   +42.893   +86.893
+frame   one=test, winner=first                                                  +21   -25.624   +89.876
+frame   one=test, winner=first, slot=inner                                      +21   -25.624   +89.876
+frame   frame=two-b, one=test, winner=first                                     +21   -25.624   +89.876
+frame   frame=two-b, one=test, winner=first, slot=inner                         +21   -25.624   +89.876
+frame   frame=swap, map=split, refund=record, slot=miss                          +9   +42.893   +92.393
+frame   frame=swap, map=split, one=test, winner=fsplain                         +15   +10.399   +92.899
+frame   frame=swap, map=split, one=test, winner=fsplain, slot=inner             +15   +10.399   +92.899
+frame   frame=d6, map=list, one=test, winner=snd                                +19   -11.307   +93.193
+frame   frame=d6, map=list, one=test, winner=snd, slot=inner                    +19   -11.307   +93.193
+frame   frame=swap, map=split, one=test                                         +16    +6.479   +94.479
+frame   frame=swap, map=split, one=test, slot=inner                             +16    +6.479   +94.479
+frame   frame=swap, map=split, one=test, winner=first, refund=record            +16    +6.479   +94.479
+frame   frame=swap, map=split, one=test, winner=first, refund=record, slot=inner  +16    +6.479   +94.479
+frame   one=test, winner=first, slot=miss                                       +22   -25.624   +95.376
+frame   frame=two-b, one=test, winner=first, slot=miss                          +22   -25.624   +95.376
+frame   frame=swap, map=split, one=test, winner=fsplain, slot=miss              +16   +10.399   +98.399
+frame   map=early, one=test, winner=first                                       +21   -16.890   +98.610
+frame   map=early, one=test, winner=first, slot=inner                           +21   -16.890   +98.610
+frame   frame=two-b, map=early, one=test, winner=first                          +21   -16.890   +98.610
+frame   frame=two-b, map=early, one=test, winner=first, slot=inner              +21   -16.890   +98.610
+frame   frame=d6, map=list, one=test, winner=snd, slot=miss                     +20   -11.307   +98.693
+frame   frame=open                                                              +18    +0.000   +99.000
+frame   frame=open, slot=inner                                                  +18    +0.000   +99.000
+frame   frame=swap, map=split, one=test, slot=miss                              +17    +6.479   +99.979
+frame   frame=swap, map=split, one=test, winner=first, refund=record, slot=miss  +17    +6.479   +99.979
+frame   refund=hands                                                            +17    +6.924  +100.424
+frame   refund=hands, slot=inner                                                +17    +6.924  +100.424
+frame   frame=two-b, refund=hands                                               +17    +6.924  +100.424
+frame   frame=two-b, refund=hands, slot=inner                                   +17    +6.924  +100.424
+frame   winner=drop                                                             +22   -19.910  +101.090
+frame   winner=drop, slot=inner                                                 +22   -19.910  +101.090
+frame   frame=two-b, winner=drop                                                +22   -19.910  +101.090
+frame   frame=two-b, winner=drop, slot=inner                                    +22   -19.910  +101.090
+frame   map=early, one=test, winner=first, slot=miss                            +22   -16.890  +104.110
+frame   frame=two-b, map=early, one=test, winner=first, slot=miss               +22   -16.890  +104.110
+frame   frame=open, slot=miss                                                   +19    +0.000  +104.500
+frame   map=tail                                                                +13   +33.778  +105.278
+frame   map=tail, slot=inner                                                    +13   +33.778  +105.278
+frame   frame=two-b, map=tail                                                   +13   +33.778  +105.278
+frame   frame=two-b, map=tail, slot=inner                                       +13   +33.778  +105.278
+frame   refund=hands, slot=miss                                                 +18    +6.924  +105.924
+frame   frame=two-b, refund=hands, slot=miss                                    +18    +6.924  +105.924
+frame   winner=drop, slot=miss                                                  +23   -19.910  +106.590
+frame   frame=two-b, winner=drop, slot=miss                                     +23   -19.910  +106.590
+frame   map=early, refund=hands                                                 +17   +15.658  +109.158
+frame   map=early, refund=hands, slot=inner                                     +17   +15.658  +109.158
+frame   frame=two-b, map=early, refund=hands                                    +17   +15.658  +109.158
+frame   frame=two-b, map=early, refund=hands, slot=inner                        +17   +15.658  +109.158
+frame   map=early, winner=drop                                                  +22   -11.175  +109.825
+frame   map=early, winner=drop, slot=inner                                      +22   -11.175  +109.825
+frame   frame=two-b, map=early, winner=drop                                     +22   -11.175  +109.825
+frame   frame=two-b, map=early, winner=drop, slot=inner                         +22   -11.175  +109.825
+frame   map=tail, slot=miss                                                     +14   +33.778  +110.778
+frame   frame=two-b, map=tail, slot=miss                                        +14   +33.778  +110.778
+frame   frame=pick, one=test, winner=first                                      +25   -25.624  +111.876
+frame   frame=pick, one=test, winner=first, slot=inner                          +25   -25.624  +111.876
+frame   frame=swap, one=test, winner=first                                      +25   -25.624  +111.876
+frame   frame=swap, one=test, winner=first, slot=inner                          +25   -25.624  +111.876
+frame   map=split, refund=hands                                                 +17   +19.120  +112.620
+frame   map=split, refund=hands, slot=inner                                     +17   +19.120  +112.620
+frame   frame=two-b, map=split, refund=hands                                    +17   +19.120  +112.620
+frame   frame=two-b, map=split, refund=hands, slot=inner                        +17   +19.120  +112.620
+frame   frame=d6, map=list-case, one=test, winner=snd                           +22    -8.250  +112.750
+frame   frame=d6, map=list-case, one=test, winner=snd, slot=inner               +22    -8.250  +112.750
+frame   frame=d6, map=list-pair, one=test, winner=snd                           +22    -8.250  +112.750
+frame   frame=d6, map=list-pair, one=test, winner=snd, slot=inner               +22    -8.250  +112.750
+frame   map=tail, one=test, winner=first                                        +21    -2.637  +112.863
+frame   map=tail, one=test, winner=first, slot=inner                            +21    -2.637  +112.863
+frame   frame=two-b, map=tail, one=test, winner=first                           +21    -2.637  +112.863
+frame   frame=two-b, map=tail, one=test, winner=first, slot=inner               +21    -2.637  +112.863
+frame   map=split, winner=drop                                                  +22    -7.714  +113.286
+frame   map=split, winner=drop, slot=inner                                      +22    -7.714  +113.286
+frame   frame=two-b, map=split, winner=drop                                     +22    -7.714  +113.286
+frame   frame=two-b, map=split, winner=drop, slot=inner                         +22    -7.714  +113.286
+frame   map=early, refund=hands, slot=miss                                      +18   +15.658  +114.658
+frame   frame=two-b, map=early, refund=hands, slot=miss                         +18   +15.658  +114.658
+frame   map=early, winner=drop, slot=miss                                       +23   -11.175  +115.325
+frame   frame=two-b, map=early, winner=drop, slot=miss                          +23   -11.175  +115.325
+frame   winner=snd                                                              +24   -14.729  +117.271
+frame   winner=snd, slot=inner                                                  +24   -14.729  +117.271
+frame   frame=two-b, winner=snd                                                 +24   -14.729  +117.271
+frame   frame=two-b, winner=snd, slot=inner                                     +24   -14.729  +117.271
+frame   frame=pick, one=test, winner=first, slot=miss                           +26   -25.624  +117.376
+frame   frame=swap, one=test, winner=first, slot=miss                           +26   -25.624  +117.376
+frame   map=split, refund=hands, slot=miss                                      +18   +19.120  +118.120
+frame   frame=two-b, map=split, refund=hands, slot=miss                         +18   +19.120  +118.120
+frame   frame=d6, map=list-case, one=test, winner=snd, slot=miss                +23    -8.250  +118.250
+frame   frame=d6, map=list-pair, one=test, winner=snd, slot=miss                +23    -8.250  +118.250
+frame   map=tail, one=test, winner=first, slot=miss                             +22    -2.637  +118.363
+frame   frame=two-b, map=tail, one=test, winner=first, slot=miss                +22    -2.637  +118.363
+frame   map=split, winner=drop, slot=miss                                       +23    -7.714  +118.786
+frame   frame=two-b, map=split, winner=drop, slot=miss                          +23    -7.714  +118.786
+frame   one=test, winner=fsplain                                                +20    +8.994  +118.994
+frame   one=test, winner=fsplain, slot=inner                                    +20    +8.994  +118.994
+frame   frame=two-b, one=test, winner=fsplain                                   +20    +8.994  +118.994
+frame   frame=two-b, one=test, winner=fsplain, slot=inner                       +20    +8.994  +118.994
+frame   map=split, one=test, winner=first, refund=hands                         +25   -17.295  +120.205
+frame   map=split, one=test, winner=first, refund=hands, slot=inner             +25   -17.295  +120.205
+frame   frame=two-b, map=split, one=test, winner=first, refund=hands            +25   -17.295  +120.205
+frame   frame=two-b, map=split, one=test, winner=first, refund=hands, slot=inner  +25   -17.295  +120.205
+frame   refund=swapped                                                          +20   +10.385  +120.385
+frame   refund=swapped, slot=inner                                              +20   +10.385  +120.385
+frame   refund=flip                                                             +20   +10.385  +120.385
+frame   refund=flip, slot=inner                                                 +20   +10.385  +120.385
+frame   refund=whole                                                            +20   +10.385  +120.385
+frame   refund=whole, slot=inner                                                +20   +10.385  +120.385
+frame   refund=hands-lit                                                        +20   +10.385  +120.385
+frame   refund=hands-lit, slot=inner                                            +20   +10.385  +120.385
+frame   frame=two-b, refund=swapped                                             +20   +10.385  +120.385
+frame   frame=two-b, refund=swapped, slot=inner                                 +20   +10.385  +120.385
+frame   frame=two-b, refund=flip                                                +20   +10.385  +120.385
+frame   frame=two-b, refund=flip, slot=inner                                    +20   +10.385  +120.385
+frame   frame=two-b, refund=whole                                               +20   +10.385  +120.385
+frame   frame=two-b, refund=whole, slot=inner                                   +20   +10.385  +120.385
+frame   frame=two-b, refund=hands-lit                                           +20   +10.385  +120.385
+frame   frame=two-b, refund=hands-lit, slot=inner                               +20   +10.385  +120.385
+frame   one=test                                                                +21    +5.073  +120.573
+frame   one=test, slot=inner                                                    +21    +5.073  +120.573
+frame   one=test, winner=first, refund=record                                   +21    +5.073  +120.573
+frame   one=test, winner=first, refund=record, slot=inner                       +21    +5.073  +120.573
+frame   frame=two-b, one=test                                                   +21    +5.073  +120.573
+frame   frame=two-b, one=test, slot=inner                                       +21    +5.073  +120.573
+frame   frame=two-b, one=test, winner=first, refund=record                      +21    +5.073  +120.573
+frame   frame=two-b, one=test, winner=first, refund=record, slot=inner          +21    +5.073  +120.573
+frame   frame=swap, map=early, one=test, winner=first                           +25   -16.890  +120.610
+frame   frame=swap, map=early, one=test, winner=first, slot=inner               +25   -16.890  +120.610
+frame   frame=pick, refund=hands                                                +21    +6.924  +122.424
+frame   frame=pick, refund=hands, slot=inner                                    +21    +6.924  +122.424
+frame   frame=swap, refund=hands                                                +21    +6.924  +122.424
+frame   frame=swap, refund=hands, slot=inner                                    +21    +6.924  +122.424
+frame   winner=snd, slot=miss                                                   +25   -14.729  +122.771
+frame   frame=two-b, winner=snd, slot=miss                                      +25   -14.729  +122.771
+frame   frame=pick, winner=drop                                                 +26   -19.910  +123.090
+frame   frame=pick, winner=drop, slot=inner                                     +26   -19.910  +123.090
+frame   frame=swap, winner=drop                                                 +26   -19.910  +123.090
+frame   frame=swap, winner=drop, slot=inner                                     +26   -19.910  +123.090
+frame   frame=swap, map=split, one=test, winner=fsplain, refund=record          +15   +41.097  +123.597
+frame   frame=swap, map=split, one=test, winner=fsplain, refund=record, slot=inner  +15   +41.097  +123.597
+frame   one=test, winner=fsplain, slot=miss                                     +21    +8.994  +124.494
+frame   frame=two-b, one=test, winner=fsplain, slot=miss                        +21    +8.994  +124.494
+frame   frame=swap, map=split, one=test, refund=record                          +16   +37.176  +125.176
+frame   frame=swap, map=split, one=test, refund=record, slot=inner              +16   +37.176  +125.176
+frame   map=split, one=test, winner=first, refund=hands, slot=miss              +26   -17.295  +125.705
+frame   frame=two-b, map=split, one=test, winner=first, refund=hands, slot=miss  +26   -17.295  +125.705
+frame   refund=swapped, slot=miss                                               +21   +10.385  +125.885
+frame   refund=flip, slot=miss                                                  +21   +10.385  +125.885
+frame   refund=whole, slot=miss                                                 +21   +10.385  +125.885
+frame   refund=hands-lit, slot=miss                                             +21   +10.385  +125.885
+frame   frame=two-b, refund=swapped, slot=miss                                  +21   +10.385  +125.885
+frame   frame=two-b, refund=flip, slot=miss                                     +21   +10.385  +125.885
+frame   frame=two-b, refund=whole, slot=miss                                    +21   +10.385  +125.885
+frame   frame=two-b, refund=hands-lit, slot=miss                                +21   +10.385  +125.885
+frame   map=early, winner=snd                                                   +24    -5.994  +126.006
+frame   map=early, winner=snd, slot=inner                                       +24    -5.994  +126.006
+frame   frame=two-b, map=early, winner=snd                                      +24    -5.994  +126.006
+frame   frame=two-b, map=early, winner=snd, slot=inner                          +24    -5.994  +126.006
+frame   one=test, slot=miss                                                     +22    +5.073  +126.073
+frame   one=test, winner=first, refund=record, slot=miss                        +22    +5.073  +126.073
+frame   frame=two-b, one=test, slot=miss                                        +22    +5.073  +126.073
+frame   frame=two-b, one=test, winner=first, refund=record, slot=miss           +22    +5.073  +126.073
+frame   frame=swap, map=early, one=test, winner=first, slot=miss                +26   -16.890  +126.110
+frame   map=made, refund=hands                                                  +17   +32.967  +126.467
+frame   map=made, refund=hands, slot=inner                                      +17   +32.967  +126.467
+frame   frame=two-b, map=made, refund=hands                                     +17   +32.967  +126.467
+frame   frame=two-b, map=made, refund=hands, slot=inner                         +17   +32.967  +126.467
+frame   map=made, winner=drop                                                   +22    +6.134  +127.134
+frame   map=made, winner=drop, slot=inner                                       +22    +6.134  +127.134
+frame   frame=two-b, map=made, winner=drop                                      +22    +6.134  +127.134
+frame   frame=two-b, map=made, winner=drop, slot=inner                          +22    +6.134  +127.134
+frame   frame=swap, map=tail                                                    +17   +33.778  +127.278
+frame   frame=swap, map=tail, slot=inner                                        +17   +33.778  +127.278
+frame   map=early, one=test, winner=fsplain                                     +20   +17.728  +127.728
+frame   map=early, one=test, winner=fsplain, slot=inner                         +20   +17.728  +127.728
+frame   frame=two-b, map=early, one=test, winner=fsplain                        +20   +17.728  +127.728
+frame   frame=two-b, map=early, one=test, winner=fsplain, slot=inner            +20   +17.728  +127.728
+frame   winner=pair                                                             +27   -20.771  +127.729
+frame   winner=pair, slot=inner                                                 +27   -20.771  +127.729
+frame   frame=two-b, winner=pair                                                +27   -20.771  +127.729
+frame   frame=two-b, winner=pair, slot=inner                                    +27   -20.771  +127.729
+frame   frame=pick, refund=hands, slot=miss                                     +22    +6.924  +127.924
+frame   frame=swap, refund=hands, slot=miss                                     +22    +6.924  +127.924
+frame   one=testcase, winner=first                                              +28   -26.029  +127.971
+frame   one=testcase, winner=first, slot=inner                                  +28   -26.029  +127.971
+frame   frame=two-b, one=testcase, winner=first                                 +28   -26.029  +127.971
+frame   frame=two-b, one=testcase, winner=first, slot=inner                     +28   -26.029  +127.971
+frame   frame=pick, winner=drop, slot=miss                                      +27   -19.910  +128.590
+frame   frame=swap, winner=drop, slot=miss                                      +27   -19.910  +128.590
+frame   frame=swap, map=split, one=test, winner=fsplain, refund=record, slot=miss  +16   +41.097  +129.097
+frame   map=early, refund=swapped                                               +20   +19.120  +129.120
+frame   map=early, refund=swapped, slot=inner                                   +20   +19.120  +129.120
+frame   map=early, refund=flip                                                  +20   +19.120  +129.120
+frame   map=early, refund=flip, slot=inner                                      +20   +19.120  +129.120
+frame   map=early, refund=whole                                                 +20   +19.120  +129.120
+frame   map=early, refund=whole, slot=inner                                     +20   +19.120  +129.120
+frame   map=early, refund=hands-lit                                             +20   +19.120  +129.120
+frame   map=early, refund=hands-lit, slot=inner                                 +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=swapped                                  +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=swapped, slot=inner                      +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=flip                                     +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=flip, slot=inner                         +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=whole                                    +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=whole, slot=inner                        +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=hands-lit                                +20   +19.120  +129.120
+frame   frame=two-b, map=early, refund=hands-lit, slot=inner                    +20   +19.120  +129.120
+frame   map=early, one=test                                                     +21   +13.808  +129.308
+frame   map=early, one=test, slot=inner                                         +21   +13.808  +129.308
+frame   map=early, one=test, winner=first, refund=record                        +21   +13.808  +129.308
+frame   map=early, one=test, winner=first, refund=record, slot=inner            +21   +13.808  +129.308
+frame   frame=two-b, map=early, one=test                                        +21   +13.808  +129.308
+frame   frame=two-b, map=early, one=test, slot=inner                            +21   +13.808  +129.308
+frame   frame=two-b, map=early, one=test, winner=first, refund=record           +21   +13.808  +129.308
+frame   frame=two-b, map=early, one=test, winner=first, refund=record, slot=inner  +21   +13.808  +129.308
+frame   map=split, winner=snd                                                   +24    -2.532  +129.468
+frame   map=split, winner=snd, slot=inner                                       +24    -2.532  +129.468
+frame   frame=two-b, map=split, winner=snd                                      +24    -2.532  +129.468
+frame   frame=two-b, map=split, winner=snd, slot=inner                          +24    -2.532  +129.468
+frame   map=split, one=test, winner=snd                                         +25    -7.791  +129.709
+frame   map=split, one=test, winner=snd, slot=inner                             +25    -7.791  +129.709
+frame   frame=two-b, map=split, one=test, winner=snd                            +25    -7.791  +129.709
+frame   frame=two-b, map=split, one=test, winner=snd, slot=inner                +25    -7.791  +129.709
+time    as now                                                                   +0    +0.000    +0.000
+time    start=o                                                                  +0   +30.697   +30.697
+time    dl=case                                                                  +7    -0.459   +38.041
+time    start=o, dl=case                                                         +7   +30.238   +68.738
+time    start=sndhead                                                           +17   +16.427  +109.927
+red     as now                                                                   +0    +0.000    +0.000
+red     infov=value                                                             +13   +21.689   +93.189
+red     red=early-list                                                          +12   +29.530   +95.530
+datum   as now                                                                   +0    +0.000    +0.000
+datum   eqname=yes                                                               +5   +13.847   +41.347
+datum   somev=value                                                             +13   +21.689   +93.189
+sign    as now                                                                   +0    +0.000    +0.000
+pay     as now                                                                   +0    +0.000    +0.000
+pay     cname=yes                                                                +5    +3.462   +30.962
+pay     cred=drop                                                               +15   +11.246   +93.746
+pay     cred=fields                                                             +20   +10.385  +120.385
+pay     cred=drop, cname=yes                                                    +20   +14.708  +124.708
+search  as now                                                                   +0    +0.000    +0.000
+search  value=inside                                                             +7    -0.459   +38.041
+search  value=tail                                                              +20   -20.365   +89.635
+search  value=drop                                                              +22   -19.910  +101.090
+search  value=pair                                                              +27   -20.771  +127.729
+opener  as now                                                                   +0    +0.000    +0.000
+opener  opener=snd                                                               -3  +102.714   +86.214
+opener  opener=all                                                             +234    +0.000 +1287.000
+ctx     as now                                                                   +0    +0.000    +0.000
+ctx     ctx=drop                                                                +42   -19.049  +211.951
+ctx     ctx=snd                                                                 +44    -8.687  +233.313
+ctx     ctx=pair                                                                +47   -20.771  +237.729
+ctx     ctx=list                                                                +99   +50.194  +594.694
+tx      as now                                                                   +0    +0.000    +0.000
+tx      tx=drop                                                                 +42   -19.049  +211.951
+tx      tx=snd                                                                  +44    -8.687  +233.313
+tx      tx=pair                                                                 +47   -20.771  +237.729
+tx      tx=list                                                                 +75   -15.707  +396.793
+range   as now                                                                   +0    +0.000    +0.000
+range   range=drop                                                              +42   -19.049  +211.951
+range   range=snd                                                               +44    -8.687  +233.313
+range   range=pair                                                              +47   -20.771  +237.729
+range   range=list                                                              +80   +21.689  +461.689
+bound   as now                                                                   +0    +0.000    +0.000
+bound   bound=drop                                                              +42   -19.049  +211.951
+bound   bound=snd                                                               +44    -8.687  +233.313
+bound   bound=pair                                                              +47   -20.771  +237.729
+bound   bound=each                                                              +60   -40.677  +289.323
+bound   bound=list                                                              +59   -19.907  +304.593
+bound   bound=const                                                             +87   -58.343  +420.157
+bound   bound=shut-const                                                       +107  -125.468  +463.032
+bound   bound=shut                                                             +120   -81.301  +578.699
+elem    as now                                                                   +0    +0.000    +0.000
+elem    elem=drop                                                               +42    -9.524  +221.476
+elem    elem=snd                                                                +44    -4.343  +237.657
+elem    elem=pair                                                               +47   -10.385  +248.115
+elem    elem=twice                                                              +60    +6.136  +336.136
+order   as now                                                                   +0    +0.000    +0.000
+place   as now                                                                   +0    +0.000    +0.000
+outs    as now                                                                   +0    +0.000    +0.000
+outs    outs=head-tail                                                          +13   +10.791   +82.291
+outs    outs=fee                                                                +26   +13.847  +156.847
+outs    outs=case-case                                                          +27    +9.926  +158.426
+own     as now                                                                   +0    +0.000    +0.000
+payment as now                                                                   +0    +0.000    +0.000
+payment payment=inline                                                         +153   -10.385  +831.115
+inputs  as now                                                                   +0    +0.000    +0.000
+inputs  inputs=inline                                                          +133   -20.771  +710.729
+mkname  as now                                                                   +0    +0.000    +0.000
+mkname  mkname=yes                                                              +14   +17.309   +94.309
+pairs   as now                                                                   +0    +0.000    +0.000
+pairs   pairs=yes                                                                +8   +83.083  +127.083
+pairs   pairs=eat                                                               +40  +103.854  +323.854
+left    as now                                                                   +0    +0.000    +0.000
+names   as now                                                                   +0    +0.000    +0.000
+names   names=H                                                                  +8    +0.000   +44.000
+names   names=N                                                                  +6   +20.771   +53.771
+names   names=NH                                                                +20   +20.771  +130.771
+names   names=FO                                                                +20   +61.853  +171.853
+names   names=F                                                                 +40   +31.156  +251.156
+names   names=FON                                                               +33   +82.624  +264.124
+names   names=FN                                                                +46   +51.927  +304.927
+two: start 10209.738; frame 369, time 5, red 3, datum 3, sign 1, pay 5, search 5 within 130, 57 others, 4 fail alone (opener=drop; place=in; names=I; names=IN); 26025 programs priced; 366 sets that could come within 70 of 10,173.78 (0 don't build), 1440243 nodes; guess off by 0.00 to 0.00; 7.0 + 14.6 + 83.3 s
+  1456 bits: least run 2124.170, 10264.170 | frame=d6, map=list, one=test; names=FO
+  1457 bits: least run 2124.170, 10264.170 | frame=d6, map=list, one=test, slot=miss; names=FO
+  1458 bits: least run 2069.738, 10209.738 | as now
+  1459 bits: least run 2062.775, 10202.775 | frame=d6, map=list, one=test, winner=first; names=N
+  1460 bits: least run 2042.004, 10182.004 | frame=d6, map=list, one=test, winner=first
+  1461 bits: least run 2042.004, 10182.004 | frame=d6, map=list, one=test, winner=first, slot=miss
+  1462 bits: least run 2065.831, 10205.831 | frame=d6, map=list-case, one=test, winner=first; names=N
+  1463 bits: least run 2045.061, 10185.061 | frame=d6, map=list-case, one=test, winner=first
+  1464 bits: least run 2045.061, 10229.061 | frame=d6, map=list-case, one=test, winner=first, slot=miss
+  1465 bits: least run 2045.466, 10229.466 | frame=d6, map=list, one=test, winner=first; cname=yes
+  1466 bits: least run 2045.466, 10229.466 | frame=d6, map=list, one=test, winner=first, slot=miss; cname=yes
+  1467 bits: least run 2041.545, 10225.545 | frame=d6, map=list, one=test, winner=first; value=inside
+  1468 bits: least run 2041.545, 10225.545 | frame=d6, map=list, one=test, winner=first, slot=miss; value=inside
+  1469 bits: least run 2042.004, 10226.004 | frame=d6, map=list, one=test, winner=first, slot=miss; names=H
+  1470 bits: least run 2044.602, 10228.602 | frame=d6, map=list-case, one=test, winner=first; value=inside
+  1471 bits: least run 2042.058, 10226.058 | map=split, one=test, winner=first; names=H
+  1472 bits: least run 2042.058, 10270.058 | map=split, one=test, winner=first, slot=miss; names=H
+  1473 bits: least run 2045.007, 10273.007 | frame=d6, map=list, one=test, winner=first, slot=miss; cname=yes; value=inside
+ 0 10182.004 1460 2042.004 frame=d6, map=list, one=test, winner=first  (2 alike)
+ 1 10182.004 1461 2042.004 frame=d6, map=list, one=test, winner=first, slot=miss
+ 2 10185.061 1463 2045.061 frame=d6, map=list-case, one=test, winner=first  (4 alike)
+ 3 10202.775 1459 2062.775 frame=d6, map=list, one=test, winner=first; names=N  (2 alike)
+ 4 10202.775 1460 2062.775 frame=d6, map=list, one=test, winner=first, slot=miss; names=N
+ 5 10205.831 1462 2065.831 frame=d6, map=list-case, one=test, winner=first; names=N  (4 alike)
+ 6 10205.831 1463 2065.831 frame=d6, map=list-case, one=test, winner=first, slot=miss; names=N  (2 alike)
+ 7 10209.738 1458 2069.738 as now  (4 alike)
+ 8 10209.738 1462 2069.738 frame=pick  (4 alike)
+ 9 10209.738 1463 2069.738 frame=pick, slot=miss  (2 alike)
+10 10209.738 1459 2069.738 slot=miss  (2 alike)
+11 10212.701 1460 2072.701 frame=d6, map=list, one=test  (4 alike)
+12 10212.701 1461 2072.701 frame=d6, map=list, one=test, slot=miss  (2 alike)
+13 10213.200 1463 2073.200 cname=yes  (2 alike)
+14 10215.758 1463 2075.758 frame=d6, map=list-case, one=test  (8 alike)
+15 10216.622 1459 2076.622 frame=d6, map=list, one=test, winner=fsplain  (2 alike)
+16 10216.622 1460 2076.622 frame=d6, map=list, one=test, winner=fsplain, slot=miss
+17 10218.473 1462 2078.473 frame=swap, map=early  (2 alike)
+18 10218.473 1463 2078.473 frame=swap, map=early, slot=miss
+19 10218.473 1458 2078.473 map=early  (4 alike)
+nothing at 10,173.78 or less

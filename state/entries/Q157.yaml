@@ -1,0 +1,58 @@
+id: Q157
+track: research
+title: 'C3 H13 (two-of-three): The knot j that isn''t applied to itself, shared by the two loops'
+status: refuted
+created: '2026-12-30T22:29:03+00:00'
+updated: '2026-12-30T23:36:13+00:00'
+hypothesis: The knot j that isn't applied to itself, shared by the two loops
+prediction: 'An exact program cheaper than the best for: two-of-three'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-two
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/two/memo.md
+  at: '2026-12-30T23:36:13+00:00'
+  session: x398-H13
+  summary: Seven exact layouts round a named knot, best j-once 5,238.8 (703 bits) against 5,086.7. The
+    knot costs 58 bits and saves 36, and the inner loop can't use it, because it alone must go on after
+    its list ends.
+  closure_kind: slope
+  reopen_condition: A contract with three loops whose lists may simply fail at the end, or an inner end
+    that costs j under 10 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-two
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:03+00:00'
+  kind: queued->in-progress
+  who: x398-H13
+  detail: 'C3 H13 (two-of-three): The knot j that isn''t applied to itself, shared by the two loops'
+  snapshot: {}
+- at: '2026-12-30T23:36:13+00:00'
+  kind: in-progress->refuted
+  who: x398-H13
+  detail: ''
+  snapshot: {}

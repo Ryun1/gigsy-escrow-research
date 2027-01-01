@@ -1,0 +1,12 @@
+start 4995.64 699 bits, 0 wrong of 10002
+19 jobs
+job 3: up 1 down 1, the function at [0, 0, 0, 1, 0, 0, 1, 0, 0, 1] held by {7, 11}: 99 bits open, 2 holes, 3 pieces
+    (3 s in all, taken up at depth 16)
+    CUT OFF after 2.2 s, 9979904 fills, 13 whole programs, 0 right
+job 4: up 1 down 1, the function at [0, 1] held by {1}: 102 bits open, 4 holes, 5 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 12766208 fills, 0 whole programs, 0 right
+job 5: up 3 down 0, the function at [0, 0, 0, 1, 0, 0, 1, 0, 0, 1] held by {7, 11}: 113 bits open, 2 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 12096512 fills, 152 whole programs, 0 right
+job 6: up 1 down 2, the function at [0, 0, 0, 1, 0, 0, 1, 0, 0, 1] held by {7, 11}: 117 bits open, 1 holes, 2 pieces

@@ -1,0 +1,8 @@
+(let (E (\ k h (case (case [#unConstrData h] #dropList) k)))
+[E [E (\ x v r
+ (let (f (\ f [E (\ a w t
+   (case [#tailList r] [E [E [E (\ m d z1 z2 z3
+   (case (case [#lessThanEqualsInteger [#unIData [#headList d]] [#lookupCoin $ $ [#unValueData [#headList w]]]] false [#equalsData a m])
+     (case t [f f])
+     (case [#tailList [#unMapData [#headList [#dropList 8 v]]]] error unit)))]]]))]))
+  (case [#unListData (case v (\ u #headList))] [f f])))]])

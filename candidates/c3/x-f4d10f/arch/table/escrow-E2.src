@@ -1,0 +1,2 @@
+[(\ F [(\ J [J [J (\ ins T q (case q (\ red inf (case inf [J (\ own some _ (case some [J [J (\ cr dls _ _ 
+ [(\ g (case (ints 1 4 0) [g g])) (\ s n r k l (case [#dropList n l] (\ h [k h (case r [s s])]))) (\ outs R [R (\ tm _ r3 [J (\ lb _ @ebody) tm])]) T])]]))]))))]]) @o]) @F]

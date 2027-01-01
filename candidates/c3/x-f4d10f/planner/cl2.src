@@ -1,0 +1,11 @@
+(let (J (\ k x (case [#unConstrData x] (\ _ f (case f k)))))
+ [J [J (\ ins T q
+   (case [#tailList [#unMapData [#headList (case [#tailList T] (\ outs
+    (let (W [J (\ key V k [(\ z [z z]) (\ z l (case l [J (\ a r (case [#equalsData a key] [z z] (case r (case V k))))] k))])])
+     [W (case q (\ _ #headList))
+       [J (\ n _ _ o _ _ (let (G [W o]) [G
+          (\ val _ v D
+            (case [#equalsData v val] error
+             (case D [J (\ m _ _ (case [#subtractInteger [#unIData m] [#unIData n]] error [G [#dropList 6]]))])))
+          [#unListData outs]]))]
+       [#unListData ins]])))]]] error unit))]])

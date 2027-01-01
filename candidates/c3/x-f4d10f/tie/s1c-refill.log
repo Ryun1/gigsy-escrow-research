@@ -1,0 +1,8 @@
+base price 6320.011 bits 862 steps 158.0 wrong None in 101.083917ms
+3243 mutants, 16 exact, 0 cheaper; 7 sharp cases (4 allowed) in 1.913360792s
+104 regions
+#0 region 105 bits, searched to 0 6.1s tests 48 tabs 14 sols 0 sharp 7 | (\ v4 [(\ v5 (case [#unListData v4] [v5 v5])) (\ v5 [v0 (\ v6 v7 v8 (case [#tailList v3] [v0 [v0 [v0 (\ v9 v10 v11 v12 v13 (case (case [#equalsData v6.. | keep (\ v8 (case [#tailList v3] [v0 [v0 [v0 (\ v9 v10 v11 v12 v13 (case (case [#equalsData v6 v9] false (case v10 (\ v14 v15 (case v15 (\ v16 v17 [#lessTha..
+#1 region 105 bits, searched to 0 6.0s tests 91423605 tabs 56 sols 0 sharp 7 | [(\ v5 (case [#unListData v4] [v5 v5])) (\ v5 [v0 (\ v6 v7 v8 (case [#tailList v3] [v0 [v0 [v0 (\ v9 v10 v11 v12 v13 (case (case [#equalsData v6 v9] f.. | keep (case [#tailList v3] [v0 [v0 [v0 (\ v9 v10 v11 v12 v13 (case (case [#equalsData v6 v9] false (case v10 (\ v14 v15 (case v15 (\ v16 v17 [#lessThanEqual..
+#2 region 105 bits, searched to 0 6.0s tests 13750353 tabs 29 sols 0 sharp 7 | (\ v5 [v0 (\ v6 v7 v8 (case [#tailList v3] [v0 [v0 [v0 (\ v9 v10 v11 v12 v13 (case (case [#equalsData v6 v9] false (case v10 (\ v14 v15 (case v15 (\ v.. | keep [v0 (\ v9 v10 v11 v12 v13 (case (case [#equalsData v6 v9] false (case v10 (\ v14 v15 (case v15 (\ v16 v17 [#lessThanEqualsInteger [#unIData [#headList..
+stopped before region 3
+3 regions tried, 0 complete, 63.523088625s

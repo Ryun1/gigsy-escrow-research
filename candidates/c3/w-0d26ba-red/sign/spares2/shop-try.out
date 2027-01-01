@@ -1,0 +1,66 @@
+sha256 of the hex text, no newline: b450aa4e4d5eda8e1712a1e0072c2427e5629435345250fc4b1e2f4c7db48b46 107 bytes with the CBOR head
+group: contexts, allowed, differences
+  rows, one redeemer                   85 45 0
+  rows, no redeemers (impossible)      85 0 0
+  rows, two redeemers                  850 0 0
+  rows, three                          85 0 0
+  rows, six                            85 0 0
+  rows without change, one redeemer    84 45 0
+  rows without change, two             840 0 0
+  long rows, one hit or none           73 61 0
+  the same, two redeemers              2501 0 0
+  each purpose beside ours             1106 0 0
+  one redeemer, not ours (impossible)  294 210 0
+  many redeemers                       14 0 0
+  two redeemers, price 0, -1, 1        105 0 0
+  any redeemer                         140 100 0
+  price x ADA x tokens                 1648 499 0
+  two halves                           1 0 0
+  what follows the value               388 194 0
+  address x address                    563 27 0
+  other purposes, alone                1554 0 0
+  another purpose beside a spend       777 0 0
+  datum of our coin                    7 3 0
+  place of our coin, two locks         14 8 0
+  random                               400 112 0
+total 11699 1304 0
+  mutant no redeemers check                                 caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant one or two redeemers                               caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant any address                                        caught, first by: rows, one redeemer | right ones it allows: 1, looked at 40
+  mutant credential only                                    caught, first by: rows, one redeemer | right ones it allows: 7, looked at 209
+  mutant more than, not at least                            caught, first by: rows, one redeemer | right ones it allows: 1, looked at 3541
+  mutant price one lower                                    caught, first by: rows, one redeemer | right ones it allows: 6, looked at 144
+  mutant price ignored                                      caught, first by: rows, one redeemer | right ones it allows: 6, looked at 131
+  mutant first output only                                  caught, first by: rows, one redeemer | right ones it allows: 5, looked at 222
+  mutant no hit at all opens                                caught, first by: rows, one redeemer | right ones it allows: 1, looked at 14
+  mutant last output only                                   caught, first by: rows, one redeemer | right ones it allows: 1, looked at 170
+  mutant first output skipped                               caught, first by: rows, one redeemer | right ones it allows: 1, looked at 92
+  mutant another address gives up                           caught, first by: rows, one redeemer | right ones it allows: 35, looked at 846
+  mutant too little at the seller fails                     caught, first by: rows, one redeemer | right ones it allows: 22, looked at 482
+  mutant opener ignores tags                                caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant opens for any mint                                 caught, first by: other purposes, alone | right ones it allows: 971, looked at 8571
+  mutant opens for any withdrawal                           caught, first by: other purposes, alone | right ones it allows: 971, looked at 8697
+  mutant opens for any certificate                          caught, first by: other purposes, alone | right ones it allows: 971, looked at 8823
+  mutant opens for any vote                                 caught, first by: other purposes, alone | right ones it allows: 971, looked at 10524
+  mutant opens for any proposal                             caught, first by: other purposes, alone | right ones it allows: 971, looked at 10650
+impossible on the ledger, notes
+  output fields 1 one redeemer 0 0 two 0 0
+  output fields 2 one redeemer 1 1 two 0 0
+  output fields 3 one redeemer 1 1 two 0 0
+  output fields 5 one redeemer 1 1 two 0 0
+  no ADA entry, a token, price 2000000: organiser 0 ours 0
+  no ADA entry, a token, price 0: organiser 1 ours 1
+  empty value, price 2000000: organiser 0 ours 0
+  empty value, price 0: organiser 1 ours 1
+  ADA 0, price 2000000: organiser 0 ours 0
+  ADA 0, price 0: organiser 1 ours 0
+  datum with tag 1: organiser 1 ours 0
+  datum with tag 1, a field in front: organiser 0 ours 1
+  datum with a field too many: organiser 1 ours 1
+budget, % of 16.5M mem and 10G cpu: organiser, ours
+  440 to the seller, last enough             1 63.6 41.3   1 13.4 16.5  
+  440 elsewhere, last right                  1 12.5 12.7   1 7.1 8.8  
+  225 of one token                           1 32.6 21.2   1 6.9 9.3  
+  3 values of 1,250 tokens                   1 0.6 0.4   1 0.6 7.5  
+  3 values of 145 policies                   1 0.6 0.4   1 0.2 1.3  
+  60 values of 60 tokens                     1 8.8 5.7   1 2.3 9.2  

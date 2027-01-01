@@ -1,0 +1,5 @@
+== owner
+owner-8231800975.hex: 3328  62 bytes (478 bits, 2 spare)  6701 mem  2949111 cpu  64.0 steps
+owner-8231779991.hex: 3307  62 bytes (478 bits, 2 spare)  6401 mem  2901111 cpu  61.0 steps
+owner-8231032402.hex: 3349  63 bytes (487 bits, 1 spare)  6497 mem  2800400 cpu  62.0 steps
+6978 runs; differ from the reference: [('owner-8231800975.hex', 633, (True, 3)), ('owner-8231779991.hex', 0, None), ('owner-8231032402.hex', 0, None)]

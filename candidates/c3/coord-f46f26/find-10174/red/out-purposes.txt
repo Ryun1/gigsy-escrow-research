@@ -1,0 +1,33 @@
+122232 contexts, 33856 where the ledger could run our script; threw: 0 | engine against the judge's machine: 0 differences
+use: contexts, possible, accepted by theirs, accepted by target (these two may count the impossible signer), then possible ones each control opens for
+   certificate 0 register | 1176 784 0 0 0 0 0 180 64
+   certificate 1 unregister | 1248 832 0 0 0 0 0 192 64
+   certificate 2 delegate | 7488 4992 0 0 0 1456 0 1152 384
+   certificate 3 register and delegate | 7488 4992 0 0 0 1456 0 1152 384
+   certificate 4 register a DRep | 624 416 0 0 96 0 0 96 32
+   certificate 5 update a DRep | 624 416 0 0 0 0 0 96 32
+   certificate 6 retire a DRep | 624 416 0 0 96 0 0 96 32
+   certificate 9 committee hot key | 2496 1664 0 0 0 624 0 384 128
+   certificate 10 committee resigns | 624 416 0 0 0 0 0 96 32
+   certificate 7 register a pool | 1872 0 0 0 0 0 0 0 0
+   certificate 8 retire a pool | 1872 0 0 0 0 0 0 0 0
+   proposal 0 parameters | 19968 6656 0 0 0 2496 768 1536 512
+   proposal 1 hard fork | 4992 0 0 0 0 0 0 0 0
+   proposal 2 treasury | 29952 9984 0 0 0 3744 1152 2304 768
+   proposal 3 no confidence | 9984 0 0 0 0 0 0 0 0
+   proposal 4 committee | 9984 0 0 0 0 0 0 0 0
+   proposal 5 constitution | 9984 0 0 0 0 0 0 0 0
+   proposal 6 info | 4992 0 0 0 0 0 0 0 0
+   vote voter 0 | 936 624 0 0 0 0 0 144 48
+   vote voter 1 | 936 624 0 0 0 0 0 144 48
+   vote voter 2 | 2808 0 0 0 0 0 0 0 0
+   mint  | 936 624 0 0 0 0 0 144 48
+   withdrawal  | 624 416 0 0 0 0 0 96 32
+accepted on a possible context by either: {}
+target against theirs, all contexts: 0 differences []
+control 0 certificate: the deposit is the deadline, nobody checked for signing (refund)
+control 1 certificate: the delegatee's key signs (any redeemer)
+control 2 proposal: the return address's key signs and the deposit is the deadline (refund)
+control 3 any purpose: only the start time is needed (refund)
+control 4 any purpose: an award is a payment to the winner (award, first winner's key not looked at)
+243s

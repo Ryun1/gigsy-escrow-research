@@ -1,0 +1,3 @@
+: 3134078 choices, 2.6s, finished: 0 right, 36 that open too much 
+--par 4: 2567424 choices, 4.0s, CUT OFF: 0 right, 0 that open too much 
+--par 8 --aref 6: 2145536 choices, 4.0s, CUT OFF: 0 right, 0 that open too much 

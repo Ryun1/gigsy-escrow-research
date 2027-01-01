@@ -1,0 +1,37 @@
+=== escrow:skelA
+reference.hex: 24511  443 bytes (3514 bits, 6 spare)  58708 mem  22628080 cpu  546.0 steps
+skelA.hex: 10301  186 bytes (1471 bits, 1 spare)  25695 mem  8792664 cpu  250.0 steps
+reference.hex: other uses all refused, of 7638
+skelA.hex: other uses all refused, of 7638
+{"file":"candidates/c3/w-0d26ba-red/sign/spares2/skelA.hex","ok":true,"mem":25695,"cpu":8792664,"bytes":186,"cost":10301,"par":24511,"checks":20002,"hard":20000,"extra":60000,"allowed":31300}
+Round 2: === candidates/c3/w-0d26ba-red/sign/spares2/skelA.src
+Round 2:   ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+exit 0
+=== swap:g-maker
+reference.hex: 26204  499 bytes (3961 bits, 7 spare)  50799 mem  18257032 cpu  478.0 steps
+g-maker.hex: 6321  110 bytes (863 bits, 1 spare)  16497 mem  7326514 cpu  158.0 steps
+reference.hex: other uses all refused, of 6840
+g-maker.hex: other uses all refused, of 6840
+{"file":"candidates/c3/w-0d26ba-red/sign/spares2/g-maker.hex","ok":true,"mem":16497,"cpu":7326514,"bytes":110,"cost":6321,"par":26204,"checks":20002,"hard":20000,"extra":60000,"allowed":36913}
+exit 0
+=== counter:X1
+reference.hex: 23277  421 bytes (3341 bits, 3 spare)  51974 mem  24319368 cpu  485.0 steps
+X1.hex: 7955  126 bytes (991 bits, 1 spare)  28054 mem  10981306 cpu  275.0 steps
+reference.hex: other uses all refused, of 6574
+X1.hex: other uses all refused, of 6574
+{"file":"candidates/c3/w-0d26ba-red/sign/spares2/X1.hex","ok":true,"mem":28054,"cpu":10981306,"bytes":126,"cost":7955,"par":23277,"checks":20002,"hard":20000,"extra":60000,"allowed":21800}
+exit 0
+=== shop:best-6118
+reference.hex: 25072  479 bytes (3807 bits, 1 spare)  46742 mem  18003622 cpu  440.0 steps
+best-6118.hex: 6118  107 bytes (839 bits, 1 spare)  15182 mem  7403088 cpu  146.0 steps
+reference.hex: other uses all refused, of 6916
+best-6118.hex: other uses all refused, of 6916
+{"file":"candidates/c3/w-0d26ba-red/sign/spares2/best-6118.hex","ok":true,"mem":15182,"cpu":7403089,"bytes":107,"cost":6118,"par":25072,"checks":20002,"hard":20000,"extra":60000,"allowed":35665}
+exit 0
+=== counter:best-7905
+reference.hex: 23277  421 bytes (3341 bits, 3 spare)  51974 mem  24319368 cpu  485.0 steps
+best-7905.hex: 7905  126 bytes (987 bits, 5 spare)  27118 mem  11037450 cpu  265.0 steps
+reference.hex: other uses all refused, of 6574
+best-7905.hex: other uses all refused, of 6574
+{"file":"candidates/c3/w-0d26ba-red/sign/spares2/best-7905.hex","ok":true,"mem":27118,"cpu":11037450,"bytes":126,"cost":7905,"par":23277,"checks":20002,"hard":20000,"extra":60000,"allowed":21987}
+exit 0

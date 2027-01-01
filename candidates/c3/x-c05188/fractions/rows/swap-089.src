@@ -1,0 +1,2 @@
+; hname=yes
+[(\ hh [(\ o [o [o (\ inp t i (case [#tailList i] [o [o [o (\ m f _ _ _ [(\ s (case [#unListData (case t (\ _ hh))] [s s])) (\ s [o (\ a v r (case (case [#equalsData a m] false (case f (\ p g [#lessThanEqualsInteger [#unIData (case g (\ _ hh))] [#lookupCoin [#unBData p] [#unBData [hh g]] [#unValueData (case v (case [#unMapData [hh [#dropList 8 t]]] (\ _ #chooseList)))]]]))) (case r [s s]) unit))])])]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]) #headList]

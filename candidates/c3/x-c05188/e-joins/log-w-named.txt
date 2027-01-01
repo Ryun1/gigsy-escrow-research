@@ -1,0 +1,33 @@
+43 cases (8 good), 18 values, 5 pairs, joins up to 28, base 290, fixed 1129, least run 2619.7 1345.2
+cost 25: 50 terms, 2+0 open, 66 tried, 458 values, 0 s
+cost 50: 1014 terms, 337+0 open, 2127 tried, 3293 values, 0 s
+cost 75: 8135 terms, 956+0 open, 35812 tried, 29375 values, 0 s
+cost 100: 22757 terms, 2327+0 open, 117714 tried, 39830 values, 0 s
+cost 125: 29837 terms, 2327+0 open, 175950 tried, 41511 values, 0 s
+cost 150: 36475 terms, 2327+0 open, 225935 tried, 43039 values, 0 s
+cost 175: 47766 terms, 2327+0 open, 309958 tried, 44456 values, 0 s
+cost 200: 70731 terms, 2327+0 open, 468329 tried, 45816 values, 1 s
+cost 225: 83886 terms, 2327+0 open, 556700 tried, 46606 values, 1 s
+cost 250: 91176 terms, 2327+0 open, 606257 tried, 46796 values, 1 s
+cost 275: 99036 terms, 2327+0 open, 661831 tried, 46906 values, 1 s
+cost 300: 102797 terms, 2327+0 open, 696800 tried, 47007 values, 1 s
+looked at only 590, replaced 1516, dead 1188304, cut by price 14065, split on one path 105219, function on one path 96321, comparison that never varies 0, idle 13192, branches of two kinds 53181, constr 12664, thrown away 1815164, tag compared or start counted 69, choice always the same 8
+complete: 103856 terms, 47042 values, 705952 tried, 1.4 s
+        1.95 real         1.37 user         0.01 sys
+            81166336  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                5135  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  32  involuntary context switches
+         19827020502  instructions retired
+          4425150633  cycles elapsed
+            80691632  peak memory footprint

@@ -1,0 +1,1 @@
+(\ c [(\ f [(\ d [(\ tx (case [#lessThanInteger [#unIData [f 0 [f 0 [f 0 [f 7 tx]]]]] [#unIData [f 1 d]]] [(\ s [(case [#unListData [f 8 tx]] s) s]) (\ x r s (case [#equalsData x [f 0 d]] [(case r s) s] unit))])) [f 0 c]]) [f 0 [f 1 [f 2 c]]]]) (\ n x [#headList (case [#unConstrData x] (\ _ [#dropList n]))])])

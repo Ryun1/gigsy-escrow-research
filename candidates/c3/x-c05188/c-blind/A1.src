@@ -1,0 +1,19 @@
+(\ ctx (let (
+ R (\ k l (case [#unConstrData [#headList l]] (\ _ f (case f k))))
+ N [R (\ d _ [#unIData d])])
+ (case [#unConstrData ctx] (\ _ f1
+ [R (\ own s
+  [R (\ ins r
+   (case [#unMapData [#headList [#dropList 8 r]]] (\ _ rt
+    [(\ F
+     [R (\ addr v
+       (case [F addr [#unListData [#headList [#tailList r]]]] (\ val q
+         (case [#equalsData [#headList v] val] error
+          (case [#subtractInteger [N q] [N s]] error unit)))))
+      [F own [#unListData ins]]])
+     (\ key [(\ s [s s]) (\ s l
+        (case l
+          (\ _ t [R (\ k r [(\ x (case [#equalsData k key] x (case x error r))) [s s t]]) l])
+          rt))])])))
+  f1])
+ [#dropList 2 f1]]))))

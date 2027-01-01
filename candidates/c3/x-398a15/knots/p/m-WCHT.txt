@@ -1,0 +1,12 @@
+; WCHT on the stack
+loops
+dups 1
+need 3
+leaves 
+probe hit 0 40 1 keys:hm [(\ w [(case L [w w]) H T]) ?P]
+probe hit 0 60 0 keys:mhm [(\ w [(case L [w w]) H T]) ?P]
+probe hit 0 80 0 keys:mmhm [(\ w [(case L [w w]) H T]) ?P]
+probe hit 0 40 0 keys:hh [(\ w [(case L [w w]) H T]) ?P]
+probe end 1 30 0 keys: [(\ w [(case L [w w]) H T]) ?P]
+probe end 1 50 0 keys:m [(\ w [(case L [w w]) H T]) ?P]
+probe end 1 70 0 keys:mm [(\ w [(case L [w w]) H T]) ?P]

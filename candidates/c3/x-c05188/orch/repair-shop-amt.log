@@ -1,0 +1,4 @@
+c051-shop-live-amt-w c051-shop-live-amt-w: base price 3904.270 bits 487 steps 120.0 wrong Some(Ok(0)) in 53.75µs repair: the start is wrong on 1425, to beat 5934.6  29 regions tried, 29 complete, 1.208564875s
+c051-shop-live-amt-k c051-shop-live-amt-k: base price 3904.270 bits 487 steps 120.0 wrong Some(Ok(0)) in 56.541µs repair: the start is wrong on 1425, to beat 5934.6  54 regions tried, 54 complete, 2.51543875s
+c051-shop-value-amt-w c051-shop-value-amt-w: base price 3904.270 bits 487 steps 120.0 wrong Some(Ok(0)) in 120.666µs repair: the start is wrong on 1425, to beat 5934.6  29 regions tried, 29 complete, 1.287419041s
+c051-shop-value-amt-k c051-shop-value-amt-k: base price 3904.270 bits 487 steps 120.0 wrong Some(Ok(0)) in 67.792µs repair: the start is wrong on 1425, to beat 5934.6  55 regions tried, 55 complete, 3.741387417s

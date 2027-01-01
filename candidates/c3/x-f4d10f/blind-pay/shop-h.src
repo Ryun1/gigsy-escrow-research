@@ -1,0 +1,10 @@
+; v is a case branch that opens the head of a list: (case LIST v). The redeemer count is checked once a payment is found.
+(\ c (let (v (\ h _ (case [#unConstrData h] (\ _ f f))))
+ (case [#unConstrData c] (\ _ f
+ (case (case (case [#tailList (case [#tailList [#tailList f]] v)] v) v) (\ s p
+ (case [#tailList [#tailList (case f v)]] (\ outs t
+ (case [#unListData outs] [(\ g [g g])
+  (\ g o t2 (case
+    (case [#unConstrData o] (\ _ f (case f (\ a w (case [#equalsData a s] true [#lessThanInteger [#lookupCoin $ $ [#unValueData [#headList w]]] [#unIData [#headList p]]])))))
+ (case [#tailList [#unMapData [#headList [#dropList 6 t]]]] error unit)
+    (case t2 [g g])))])))))))))

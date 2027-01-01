@@ -1,0 +1,59 @@
+id: Q175
+track: research
+title: 'C3 R2 (all): research on small fixpoints and lambda calculus golf'
+status: refuted
+created: '2026-12-30T23:40:01+00:00'
+updated: '2026-12-31T02:52:47+00:00'
+hypothesis: Binary lambda calculus, combinator and point-free work has a self-application or sharing trick
+  we don't use
+prediction: A loop, opener or helper below ours
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-literature
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/r2-lambda/memo.md
+  at: '2026-12-31T02:52:47+00:00'
+  session: x9f6-R2
+  summary: No published fixpoint or lambda-golf trick beats a best. Nearest is a new two-of-three layout,
+    one knot giving two functions, 5,145.78 at 710 bits against 5,086.73; the swap only ties at 6,229.18
+  closure_kind: cell
+  reopen_condition: 'Band: 43 programs built from published lambda-calculus tricks on two-of-three, shop,
+    swap and escrow; counter not built. Reopen if two__s2 (710 bits, 5,145.78) gets a hit of about 6 bits
+    or an end of signers of about 44, or a contract searches one list three times or more'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-literature
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:40:01+00:00'
+  kind: queued->in-progress
+  who: x9f6-R2
+  detail: 'C3 R2 (all): research on small fixpoints and lambda calculus golf'
+  snapshot: {}
+- at: '2026-12-31T02:52:47+00:00'
+  kind: in-progress->refuted
+  who: x9f6-R2
+  detail: ''
+  snapshot: {}

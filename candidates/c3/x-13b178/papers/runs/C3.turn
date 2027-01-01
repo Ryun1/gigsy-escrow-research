@@ -1,0 +1,17 @@
+start 7733.43 974 bits, 0 wrong of 10002
+89 jobs
+job 28: up 2 down 0, the function at [1] held by {0}: 131 bits open, 5 holes, 7 pieces
+    (133 s in all, taken up at depth 24)
+    CUT OFF after 17.3 s, 70237184 fills, 0 whole programs, 0 right
+job 29: up 1 down 2, the function at [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1] held by {27}: 133 bits open, 2 holes, 2 pieces
+    (133 s in all, taken up at depth 22)
+    CUT OFF after 90.0 s, 407640064 fills, 0 whole programs, 0 right
+job 30: up 2 down 1, the function at [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 1] held by {21}: 134 bits open, 3 holes, 3 pieces
+    (133 s in all, taken up at depth 18)
+    CUT OFF after 90.0 s, 404128768 fills, 0 whole programs, 0 right
+job 31: up 1 down 3, the function at [0, 0, 1, 1, 0, 0, 0, 1] held by {22, 23}: 134 bits open, 1 holes, 2 pieces
+    (70 s in all, taken up at depth 17)
+    CUT OFF after 27.4 s, 109870080 fills, 0 whole programs, 0 right
+turn over at job 32 of the round up to 133 s
+in all: 13 of 89 jobs finished, 18 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 4 cut off, 0 of the finished ones lost the start

@@ -1,0 +1,8 @@
+8 | UNSAFE-shop-8-null.src | 5875.72 | 787 | 1431.7 | 1482 of 10002 wrong: lets out 1482, refuses 0 | hole: opens with two redeemers. #nullList for the `true` of a wrong address
+8 | shop-8-after.src | 6247.15 | 834 | 1539.1 | 0 of 10002 wrong: lets out 0, refuses 0 | the fields after the redeemers, or a leftover [], opened by the hit
+8 | shop-8-after-false.src | 6247.25 | 832 | 1539.3 | 0 of 10002 wrong: lets out 0, refuses 0 | the same with the leftover [] as the join
+8 | shop-8-tail-pick.src | 6044.27 | 805 | 1512.3 | 0 of 10002 wrong: lets out 0, refuses 0 | the pick on element 1 of the transaction's rest (the outputs)
+8 | UNSAFE-swap-8-null.src | 6107.52 | 845 | 1355.5 | 1409 of 10002 wrong: lets out 1409, refuses 0 | hole: opens with two redeemers. #nullList for the `true` of a wrong address
+8 | swap-8-after.src | 6541.64 | 893 | 1525.6 | 0 of 10002 wrong: lets out 0, refuses 0 | the fields after the redeemers, or a leftover [], opened by the hit
+8 | swap-8-after-false.src | 6541.75 | 894 | 1525.7 | 0 of 10002 wrong: lets out 0, refuses 0 | the same with the leftover [] as the join
+8 | swap-8-tail-pick.src | 6338.76 | 860 | 1498.8 | 0 of 10002 wrong: lets out 0, refuses 0 | the pick on element 1 of the transaction's rest (the outputs)

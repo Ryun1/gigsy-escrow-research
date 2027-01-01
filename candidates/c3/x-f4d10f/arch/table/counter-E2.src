@@ -1,0 +1,2 @@
+[(\ J [(\ W [J (\ t q [(\ info [J (\ ins [(\ g (case (ints 1 6 0) [g g])) (\ s n r k l (case [#dropList n l] (\ h [k h (case r [s s])])))
+   (\ outs R [R (\ reds _ _ @body)])]) t]) (case q (\ _ #headList))])]) @W]) @o]

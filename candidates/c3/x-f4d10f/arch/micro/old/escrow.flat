@@ -1,0 +1,5 @@
+start 10288.569, 1471 bits, 0 free, 0 wrong of 14046; target 10288
+10590 micro changes, 2665 whole moves
+30 programs opened, 29 waiting
+made 385902, cheap enough and allowed 7897, right 60; OUT OF TIME in 40 s
+10288.569 (+0.000) 1471 bits [] [(\ v1 [(\ v2 [v2 [v2 (\ v3 v4 v5 (case v5 (\ v6 v7 (case v7 [v2 (\ v8 v9 v10 (case v9 [v2 [v2 (\ v11 v12 v13 v14 (case [#dropList 6 v4] [v2 (\ v15 v16 v17 (case (case [#unConstrData v6] (\ v18 (case [#unMapData (case v17 [v1 [#equalsData v11]])] (\ v19 [v2 (\ v20 [v2 (\ v21 v22 (case (case v18 [#equalsData v11 (case [#unConstrData v21] (\ v23 [v1 [#equalsData [#constrData v23 [#mkCons v20 [#mkCons [v2 (\ v24 #headList) [v1 [v2 (\ v25 v26 (case [#equalsData v25 v8] false (constr 1 v26)))] v3]] [#unListData (data 82d87980d87a80)]]]]] (case v4 (\ v27 #headList))]))] [#lessThanEqualsInteger [#unIData v21] [#unIData [#headList v12]]]) #chooseList)) v20]) (case v18 v6 v15)])))) error unit))]))]]))]))))]]) (\ v28 v29 (case [#unConstrData v29] (\ v30 v31 (case v31 v28))))]) (\ v32 v33 (case [#unListData v33] [(\ v34 [v34 v34]) (\ v35 v36 v37 (case [v32 v36] (case v37 [v35 v35]) #headList))]))]

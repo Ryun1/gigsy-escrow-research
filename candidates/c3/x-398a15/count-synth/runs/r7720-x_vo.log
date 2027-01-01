@@ -1,0 +1,32 @@
+== r7720-x_vo: --w x_vo --beat 7720
+Wed 30 Dec 2026 23:37:15 GMT
+form x_vo: 388 bits fixed, bound for the rest 5410.56, lower bound at the start 5395.38
+bound 5410.6: 30021 states, 62024 solved, 0 answers, 1.1s
+   15130 618.0 names {INSD REDD} waiting [] facts 1 want A2OUT *
+   14879 737.0 names {TF1 INSD} waiting [TF2 TF3 TF3] facts 0 want A2OUT *
+    7678 3696.4 names {TF1 INSD} waiting [OUTSL' RT] facts 7 want DIFF (k)
+    2110 2624.3 names {TF1 OUT} waiting [OUT'] facts 7 want DF0 (take)
+    1806 559.2 names {TF1 N N1} waiting [JUNK TF2 JUNK JUNK RT] facts 1 want DIFF *
+    1077 2488.6 names {C1 INSD OUTSD RT N} waiting [OUTSL' TF3 JUNK OUT JUNK JUNK] facts 14 want RT (k)
+    1072 779.2 names {TF1 OUTSD} waiting [TF3] facts 1 want OUTSL *
+     926 298.4 names {TF1 TF2} waiting [JUNK TF3 TF2 TF3] facts 0 want TF8 (pop)
+     882 679.2 names {TF1 SOME} waiting [TF2] facts 1 want SF0 *
+     828 28.9 names {TF1} waiting [TF2 TF2] facts 0 want TF2 *
+     618 2574.0 names {C1 TF1 INSD N} waiting [K OUTSL' C2 JUNK OUT JUNK JUNK RT] facts 15 want UNIT (finder)
+     574 290.5 names {TF1} waiting [JUNK RT] facts 1 want OUTSD (pop)
+     535 2960.0 names {C1 TF1 INSD N} waiting [JUNK TF2 OUT JUNK JUNK] facts 14 want TF8 (pop)
+     498 57.8 names {T} waiting [JUNK TF1 JUNK] facts 0 want TF1 (pop)
+     490 403.7 names {TF1} waiting [JUNK RT] facts 0 want A2OUTSD (pop)
+     478 779.8 names {N DAT} waiting [JUNK JUNK JUNK] facts 0 want DIFF *
+     387 507.4 names {TF1 TF3 INSD} waiting [REDD JUNK] facts 1 want INSL (pop)
+     379 57.8 names {TF1} waiting [JUNK TF2 TF2 TF3] facts 0 want TF3 (pop)
+     352 125.3 names {C1} waiting [JUNK C2] facts 0 want INFO *
+     351 52.3 names {TF1 RT} waiting [TF2 JUNK] facts 1 want TF2 *
+     341 398.6 names {TF1 SOME} waiting [JUNK RT] facts 0 want A2N (pop)
+     333 283.7 names {TF1 TF2 TF3 OUT} waiting [RT] facts 1 want FO *
+     326 262.0 names {C1 REDD} waiting [JUNK C2 RT] facts 0 want A2INFO (pop)
+     323 781.0 names {C1 TF1} waiting [] facts 1 want A2INFO
+     322 23.4 names {REDD OUT} waiting [OUT' RT] facts 1 want OUT (take)
+exit 0
+Wed 30 Dec 2026 23:37:17 GMT
+finished

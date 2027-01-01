@@ -1,0 +1,2 @@
+; guard=amount, nils=end
+[(\ o [o [o (\ inp t i (case [#tailList i] [o [o [o (\ m f [(\ s [(case [#unListData (case t (\ _ #headList))] s) s]) [o (\ a v r s (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData (case f (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))] [#lookupCoin $ $ [#unValueData [#headList v]]]]) [(case r s) s] (\ _ _ _ unit)))]])]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

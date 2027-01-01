@@ -1,0 +1,46 @@
+ctl-u0 --w w_vr --beat 7720.5 --show 12
+ctl-t1 --w x_vr --beat 7751.7 --show 6
+ctl-r7734-endk --w wvo --end-k --no-kend --beat 7733.5 --show 6
+ctl-t7756-endk --w w_vr --end-k --no-kend --beat 7774.9 --show 12
+t7720-w_vr --w w_vr --beat 7720.3 --show 12
+t7720-wvr --w wvr --beat 7720.3 --show 12
+t7720-w_ov --w w_ov --beat 7720.3 --show 12
+t7720-w_vo --w w_vo --beat 7720.3 --show 12
+t7720-wov --w wov --beat 7720.3 --show 12
+t7720-wvo --w wvo --beat 7720.3 --show 12
+t7720-w_rv --w w_rv --beat 7720.3 --show 12
+t7720-wrv --w wrv --beat 7720.3 --show 12
+t7720-x_vr --w x_vr --beat 7720.3 --show 12
+t7720-x_rv --w x_rv --beat 7720.3 --show 12
+t7720-xrv --w xrv --beat 7720.3 --show 12
+t7720-w_rCapV --w w_rV --beat 7720.3 --show 12
+t7720-wrCapV --w wrV --beat 7720.3 --show 12
+t7720-yx_r --w yx_r --beat 7720.3 --show 12
+t7720-yxr --w yxr --beat 7720.3 --show 12
+t7720-x_ov --w x_ov --beat 7720.3 --show 12
+t7720-x_vo --w x_vo --beat 7720.3 --show 12
+t7720-w_oCapV --w w_oV --beat 7720.3 --show 12
+t7720-w_CapVo --w w_Vo --beat 7720.3 --show 12
+t7720-xov --w xov --beat 7720.3 --show 12
+t7720-xvo --w xvo --beat 7720.3 --show 12
+t7720-woCapV --w woV --beat 7720.3 --show 12
+t7720-wCapVo --w wVo --beat 7720.3 --show 12
+t7720-w_CapVr --w w_Vr --beat 7720.3 --show 12
+t7720-y_o --w y_o --beat 7720.3 --show 12
+t7720-xvr --w xvr --beat 7720.3 --show 12
+t7720-wCapVr --w wVr --beat 7720.3 --show 12
+t7720-yo --w yo --beat 7720.3 --show 12
+t7720-y_r --w y_r --beat 7720.3 --show 12
+t7720-yr --w yr --beat 7720.3 --show 12
+loose-w_vr --w w_vr --beat 7720.3 --round 25 --show 12
+loose-wvr --w wvr --beat 7720.3 --round 25 --show 12
+loose-w_ov --w w_ov --beat 7720.3 --round 25 --show 12
+loose-wvo --w wvo --beat 7720.3 --round 25 --show 12
+loose-x_vr --w x_vr --beat 7720.3 --round 25 --show 12
+far-w_rCapV --w w_rV --beat 7790 --show 12
+far-wrCapV --w wrV --beat 7790 --show 12
+far-w_rv --w w_rv --beat 7790 --show 12
+far-wrv --w wrv --beat 7790 --show 12
+far-x_rv --w x_rv --beat 7790 --show 12
+far-xrv --w xrv --beat 7790 --show 12
+far-yx_r --w yx_r --beat 7790 --show 12

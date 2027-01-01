@@ -1,0 +1,6 @@
+escrow {'cpu': 55.6, 'sets': 307, 'full': True, 'w': {'1': 1, 'a': 0.5, 'r': 0.5}, 'fixed': 5854.5}
+   10301 1471 model 10207.1 real 10207.1 ((), (), ('open',))
+   10454 1488 model 10321.3 real 10321.3 ((), ('hd',), ('open',))
+   10454 1491 model 10337.8 real 10337.8 ((), ('U',), ('open',))
+   10454 1491 model 10337.8 real 10337.8 ((), ('drop',), ('open',))
+      [(\ hopen [(\ search [hopen [hopen (\ n0 n1 n2 (case n2 (\ n3 n4 (case n4 [hopen (\ n5 n6 _ (case n6 [hopen [hopen (\ n7 n8 n9 _ (case [#dropList 6 n1] [hopen [hopen (\ n10 n11 _ n12 (case [(case [#unMapData (case n12 [search [#equalsData n7]])] (\ _ (case [#unConstrData n3] (\ tag fields (case fields [hopen (\ c _ (case [#equalsData n7 (case [#unConstrData c] (\ kt [search [#equalsData [#constrData kt [#mkCons [#headList fields] [#mkCons [hopen (\ _ #headList) [search [hopen (\ r res (case [#equalsData r n5] false (constr 1 res)))] n0]] [#mkCons [#constrData tag n9] n11]]]]] (case n1 (\ _ #headList))]))] #chooseList))] (\ _ [hopen (\ s _ (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList n8]]] tag))])))))) n10] error unit))]]))]]))]))))]]) (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))]))]) (\ k x (case [#unConstrData x] (\ _ y (case y k))))]

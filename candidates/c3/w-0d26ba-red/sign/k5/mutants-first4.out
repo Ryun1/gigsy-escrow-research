@@ -1,0 +1,5 @@
+== mutants
+   mutant caught: one key is enough: 782 possible, 8 notes, opens wrongly on 782
+   mutant caught: no miss allowed: 784 possible, 1 notes, opens wrongly on 0
+   mutant caught: a hit gives the signers left, not the keys: 848 possible, 4 notes, opens wrongly on 548
+   mutant caught: no signers counts as a hit: 44 possible, 14 notes, opens wrongly on 44

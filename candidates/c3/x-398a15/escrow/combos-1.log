@@ -1,0 +1,20 @@
+26088 programs, bits 1465 to 1571
+10449 of at most 1500 bits
+Counter({'wrong-letsout': 8940, 'right': 1509})
+least bits right: [1471, 1472, 1478, 1479, 1480, 1481, 1483, 1484, 1485, 1486, 1487, 1488]
+right 10288.569 1471 m1 const O wait La 0 0 0 tag 0 0 0
+right 10300.553 1471 early E fs fs P kt tag nil CL bnd wait tag 0 0 0 0 0
+right 10300.553 1471 early E fs fs P tag kt nil CL bnd wait tag 0 0 0 0 0
+right 10300.553 1471 early La fs fs P kt tag nil CL bnd wait tag 0 0 0 0 0
+right 10300.553 1471 early La fs fs P tag kt nil CL bnd wait tag 0 0 0 0 0
+right 10300.553 1471 early Li fs fs P kt tag nil CL bnd wait tag 0 0 0 0 0
+right 10300.553 1471 early Li fs fs P tag kt nil CL bnd wait tag 0 0 0 0 0
+right 10309.476 1479 early E fs named P kt tag nil CL bnd wait tag 0 1 0 0 0
+right 10309.476 1479 early E fs named P kt tag nil CL bnd wait tag 1 0 0 0 0
+right 10309.476 1479 early E fs named P tag kt nil CL bnd wait tag 0 1 0 0 0
+right 10309.476 1479 early E fs named P tag kt nil CL bnd wait tag 1 0 0 0 0
+right 10309.476 1479 early La fs named P kt tag nil CL bnd wait tag 0 1 0 0 0
+right 10309.476 1479 early La fs named P kt tag nil CL bnd wait tag 1 0 0 0 0
+right 10309.476 1479 early La fs named P tag kt nil CL bnd wait tag 0 1 0 0 0
+right 10309.476 1479 early La fs named P tag kt nil CL bnd wait tag 1 0 0 0 0
+../slot.sh ../../../../.venv/bin/python combos.py combos-1  82.80s user 7.10s system 10% cpu 14:35.70 total

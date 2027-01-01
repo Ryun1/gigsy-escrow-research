@@ -1,0 +1,187 @@
+start 975 bits, run 2264.389
+frame   as now                                                                   +0    +0.000    +0.000
+frame   ilist=case                                                               +7    -0.811   +37.689
+frame   opener=snd                                                               -3   +96.672   +80.172
+frame   who=o+o                                                                 +16   +20.771  +108.771
+frame   ilist=head                                                              +17   +21.796  +115.296
+frame   opener=snd, ilist=case                                                   +4   +95.861  +117.861
+frame   who=o+o, ilist=case                                                     +23   +19.960  +146.460
+work    pick=state, work=hit                                                     +2   -18.359    -7.359
+work    pick=state, work=hit, place=out                                          +2   -18.359    -7.359
+work    pick=end-number, work=number                                             +1    -7.842    -2.342
+work    pick=list, work=list                                                     +1    -7.842    -2.342
+work    pick=list, work=list, place=out                                          +1    -7.842    -2.342
+work    as now                                                                   +0    +0.000    +0.000
+work    pick=datum, datum=J, V=opened                                           -10   +75.242   +20.242
+work    pick=datum, datum=J, V=opened, place=out                                -10   +75.242   +20.242
+work    pick=datum, datum=J, work=hit                                            -6   +54.471   +21.471
+work    pick=datum, datum=J, work=hit, place=out                                 -6   +54.471   +21.471
+work    pick=datum, datum=J, work=list                                           -6   +54.471   +21.471
+work    pick=datum, datum=J, work=list, place=out                                -6   +54.471   +21.471
+work    pick=datum, datum=J                                                      -7   +62.312   +23.812
+work    pick=datum, datum=J, place=out                                           -7   +62.312   +23.812
+work    pick=state, datum=J, work=hit                                            +2   +43.036   +54.036
+work    pick=state, datum=J, work=hit, place=out                                 +2   +43.036   +54.036
+work    pick=list, datum=J, work=list                                            +1   +53.553   +59.053
+work    pick=list, datum=J, work=list, place=out                                 +1   +53.553   +59.053
+work    datum=J                                                                  +0   +61.394   +61.394
+work    pick=state, work=hit, option=late                                       +22   -58.983   +62.017
+work    pick=state, work=hit, option=late, place=out                            +22   -58.983   +62.017
+work    pick=end-number, work=number, option=late                               +21   -48.465   +67.035
+work    pick=list, work=list, option=late                                       +21   -48.465   +67.035
+work    pick=list, work=list, option=late, place=out                            +21   -48.465   +67.035
+work    option=late                                                             +20   -40.624   +69.376
+work    pick=error, V=opened                                                    +11   +23.993   +84.493
+work    pick=error, V=opened, place=out                                         +11   +23.993   +84.493
+work    pick=error, work=hit                                                    +15    +3.223   +85.723
+work    pick=error, work=hit, place=out                                         +15    +3.223   +85.723
+work    pick=error, work=number                                                 +15    +3.223   +85.723
+work    pick=error, work=number, place=out                                      +15    +3.223   +85.723
+work    pick=error, work=list                                                   +15    +3.223   +85.723
+work    pick=error, work=list, place=out                                        +15    +3.223   +85.723
+work    pick=error                                                              +14   +11.064   +88.064
+work    pick=error, place=out                                                   +14   +11.064   +88.064
+work    pick=outs, V=opened                                                     +10   +34.511   +89.511
+work    pick=outs, V=opened, place=out                                          +10   +34.511   +89.511
+work    pick=datum, datum=J, V=opened, option=late                              +10   +34.618   +89.618
+work    pick=datum, datum=J, V=opened, option=late, place=out                   +10   +34.618   +89.618
+work    pick=n, V=opened, option=late-J                                         +10   +34.618   +89.618
+work    pick=n, V=opened, option=late-J, place=out                              +10   +34.618   +89.618
+work    pick=outs, work=hit                                                     +14   +13.740   +90.740
+work    pick=outs, work=hit, place=out                                          +14   +13.740   +90.740
+work    pick=outs, work=number                                                  +14   +13.740   +90.740
+work    pick=outs, work=number, place=out                                       +14   +13.740   +90.740
+work    pick=outs, work=list                                                    +14   +13.740   +90.740
+work    pick=outs, work=list, place=out                                         +14   +13.740   +90.740
+work    pick=datum, datum=J, work=hit, option=late                              +14   +13.847   +90.847
+work    pick=datum, datum=J, work=hit, option=late, place=out                   +14   +13.847   +90.847
+work    pick=datum, datum=J, work=list, option=late                             +14   +13.847   +90.847
+work    pick=datum, datum=J, work=list, option=late, place=out                  +14   +13.847   +90.847
+work    pick=n, work=hit, option=late-J                                         +14   +13.847   +90.847
+work    pick=n, work=hit, option=late-J, place=out                              +14   +13.847   +90.847
+work    pick=n, work=list, option=late-J                                        +14   +13.847   +90.847
+work    pick=n, work=list, option=late-J, place=out                             +14   +13.847   +90.847
+work    pick=outs                                                               +13   +21.582   +93.082
+work    pick=outs, place=out                                                    +13   +21.582   +93.082
+work    pick=datum, datum=J, option=late                                        +13   +21.689   +93.189
+work    pick=datum, datum=J, option=late, place=out                             +13   +21.689   +93.189
+work    pick=n, option=late-J                                                   +13   +21.689   +93.189
+work    pick=n, option=late-J, place=out                                        +13   +21.689   +93.189
+work    pick=state, datum=head-snd, work=hit                                    +19   +14.496  +118.996
+work    pick=state, datum=head-snd, work=hit, place=out                         +19   +14.496  +118.996
+work    pick=state, work=hit, V=opened                                          +18   +23.183  +122.183
+work    pick=state, work=hit, V=opened, place=out                               +18   +23.183  +122.183
+work    pick=datum, datum=snd, V=opened                                         +14   +45.784  +122.784
+work    pick=datum, datum=snd, V=opened, place=out                              +14   +45.784  +122.784
+work    pick=state, work=hit, option=late-J                                     +22    +2.412  +123.412
+work    pick=state, work=hit, option=late-J, place=out                          +22    +2.412  +123.412
+work    pick=state, datum=J, work=hit, option=late                              +22    +2.412  +123.412
+work    pick=state, datum=J, work=hit, option=late, place=out                   +22    +2.412  +123.412
+work    pick=datum, datum=snd, work=hit                                         +18   +25.013  +124.013
+work    pick=datum, datum=snd, work=hit, place=out                              +18   +25.013  +124.013
+work    pick=datum, datum=snd, work=list                                        +18   +25.013  +124.013
+work    pick=datum, datum=snd, work=list, place=out                             +18   +25.013  +124.013
+work    pick=list, datum=head-snd, work=list                                    +18   +25.013  +124.013
+work    pick=list, datum=head-snd, work=list, place=out                         +18   +25.013  +124.013
+work    datum=head-snd                                                          +17   +32.855  +126.355
+work    pick=datum, datum=snd                                                   +17   +32.855  +126.355
+work    pick=datum, datum=snd, place=out                                        +17   +32.855  +126.355
+work    pick=datum, datum=pair, V=opened                                        +17   +33.700  +127.200
+work    pick=datum, datum=pair, V=opened, place=out                             +17   +33.700  +127.200
+work    pick=field, V=opened                                                    +17   +33.700  +127.200
+work    pick=end-number, work=number, V=opened                                  +17   +33.700  +127.200
+work    pick=list, work=list, V=opened                                          +17   +33.700  +127.200
+work    pick=list, work=list, V=opened, place=out                               +17   +33.700  +127.200
+work    pick=datum, datum=pair, work=hit                                        +21   +12.929  +128.429
+work    pick=datum, datum=pair, work=hit, place=out                             +21   +12.929  +128.429
+work    pick=datum, datum=pair, work=list                                       +21   +12.929  +128.429
+work    pick=datum, datum=pair, work=list, place=out                            +21   +12.929  +128.429
+work    pick=end-number, work=number, option=late-J                             +21   +12.929  +128.429
+work    pick=list, work=list, option=late-J                                     +21   +12.929  +128.429
+work    pick=list, work=list, option=late-J, place=out                          +21   +12.929  +128.429
+work    pick=list, datum=J, work=list, option=late                              +21   +12.929  +128.429
+work    pick=list, datum=J, work=list, option=late, place=out                   +21   +12.929  +128.429
+work    option=late-J                                                           +20   +20.771  +130.771
+work    datum=J, option=late                                                    +20   +20.771  +130.771
+work    pick=datum, datum=pair                                                  +20   +20.771  +130.771
+work    pick=datum, datum=pair, place=out                                       +20   +20.771  +130.771
+work    pick=field                                                              +20   +20.771  +130.771
+work    pick=error, datum=J, V=opened                                           +11   +85.388  +145.888
+work    pick=error, datum=J, V=opened, place=out                                +11   +85.388  +145.888
+work    pick=error, datum=J, work=hit                                           +15   +64.617  +147.117
+work    pick=error, datum=J, work=hit, place=out                                +15   +64.617  +147.117
+work    pick=error, datum=J, work=list                                          +15   +64.617  +147.117
+work    pick=error, datum=J, work=list, place=out                               +15   +64.617  +147.117
+work    pick=error, datum=J                                                     +14   +72.459  +149.459
+work    pick=error, datum=J, place=out                                          +14   +72.459  +149.459
+ctx     as now                                                                   +0    +0.000    +0.000
+ctx     ctx=drop                                                                +42   -19.049  +211.951
+ctx     ctx=snd                                                                 +44    -8.687  +233.313
+ctx     ctx=pair                                                                +47   -20.771  +237.729
+ctx     ctx=again                                                               +63   +60.202  +406.702
+ctx     ctx=list                                                                +82   +15.959  +466.959
+tx      as now                                                                   +0    +0.000    +0.000
+tx      tx=drop                                                                 +42   -19.049  +211.951
+tx      tx=snd                                                                  +44    -8.687  +233.313
+tx      tx=pair                                                                 +47   -20.771  +237.729
+tx      tx=list                                                                 +75   +16.910  +429.410
+tx      tx=each                                                                 +97   +44.920  +578.420
+elem    as now                                                                   +0    +0.000    +0.000
+elem    elem=drop                                                               +42   -57.146  +173.854
+elem    elem=pair                                                               +47   -62.312  +196.188
+elem    elem=snd                                                                +44   -26.060  +215.940
+elem    elem=twice                                                              +76   +25.461  +443.461
+elem    elem=list                                                               +75   +38.993  +451.493
+elem    elem=twice-J                                                            +76  +148.464  +566.464
+map     as now                                                                   +0    +0.000    +0.000
+map     map=case8                                                                +7    -0.918   +37.582
+map     map=case7                                                                +6    +6.783   +39.783
+map     map=tail7                                                               +19   +28.364  +132.864
+outs    as now                                                                   +0    +0.000    +0.000
+outs    outs=head-tail                                                          +13   +21.582   +93.082
+outs    outs=case-case                                                          +27   +19.853  +168.353
+search  as now                                                                   +0    +0.000    +0.000
+search  search=karg                                                             +16   -20.771   +67.229
+search  search=twice                                                             -2   +79.779   +68.779
+eq      as now                                                                   +0    +0.000    +0.000
+eq      eq=ak                                                                    +0    +0.000    +0.000
+hname   as now                                                                   +0    +0.000    +0.000
+hname   hname=yes                                                               +11    +0.000   +60.500
+hname   hname=second                                                            +13   +20.771   +92.271
+hname   hname=both                                                              +27   +20.771  +169.271
+hname   hname=first                                                             +40   +41.542  +261.542
+now: start 7720.389; 7 frames and 108 ways of working within 150, 36 others, 2 fail alone (tx=late; elem=rest-open); 6403 programs priced; 104 sets that could come within 60 of 7,720.39 (0 don't build), 1845 nodes; guess off by 0.00 to 0.00; 1.3 + 2.3 + 0.1 s
+  965 bits: least run 2339.631, 7751.631 | pick=datum, datum=J, V=opened
+  968 bits: least run 2326.701, 7782.701 | pick=datum, datum=J
+  969 bits: least run 2318.860, 7774.860 | pick=datum, datum=J, work=hit
+  972 bits: least run 2338.713, 7794.713 | pick=datum, datum=J, V=opened; map=case8
+  975 bits: least run 2264.389, 7720.389 | as now
+  976 bits: least run 2256.548, 7756.548 | pick=end-number, work=number
+  977 bits: least run 2246.030, 7746.030 | pick=state, work=hit
+  981 bits: least run 2271.172, 7771.172 | map=case7
+  982 bits: least run 2263.330, 7763.330 | pick=end-number, work=number; map=case7
+  983 bits: least run 2252.813, 7752.813 | pick=state, work=hit; map=case7
+  984 bits: least run 2245.112, 7789.112 | pick=state, work=hit; map=case8
+  988 bits: least run 2246.030, 7790.030 | pick=state, work=hit; hname=yes
+  993 bits: least run 2225.259, 7813.259 | pick=state, work=hit; search=karg
+ 0 7720.389 975 2264.389 as now  (2 alike)
+ 1 7746.030 977 2246.030 pick=state, work=hit  (4 alike)
+ 2 7751.631 965 2339.631 pick=datum, datum=J, V=opened  (4 alike)
+ 3 7752.813 983 2252.813 pick=state, work=hit; map=case7  (4 alike)
+ 4 7755.630 983 2255.630 pick=end-number, work=number; map=case8  (6 alike)
+ 5 7755.737 983 2255.737 pick=end-number, work=number; ilist=case  (6 alike)
+ 6 7756.548 976 2256.548 pick=end-number, work=number  (6 alike)
+ 7 7763.330 982 2263.330 pick=end-number, work=number; map=case7  (6 alike)
+ 8 7763.471 982 2263.471 map=case8  (2 alike)
+ 9 7763.578 982 2263.578 ilist=case  (2 alike)
+10 7771.172 981 2271.172 map=case7  (2 alike)
+11 7774.860 969 2318.860 pick=datum, datum=J, work=hit  (8 alike)
+12 7782.701 968 2326.701 pick=datum, datum=J  (4 alike)
+13 7789.112 984 2245.112 pick=state, work=hit; map=case8  (4 alike)
+14 7789.219 984 2245.219 pick=state, work=hit; ilist=case  (4 alike)
+15 7790.030 988 2246.030 pick=state, work=hit; hname=yes  (4 alike)
+16 7794.713 972 2338.713 pick=datum, datum=J, V=opened; map=case8  (4 alike)
+17 7794.820 972 2338.820 pick=datum, datum=J, V=opened; ilist=case  (4 alike)
+18 7807.425 977 2307.425 pick=state, datum=J, work=hit  (4 alike)
+19 7813.259 993 2225.259 pick=state, work=hit; search=karg  (4 alike)
+nothing at 7,720 or less

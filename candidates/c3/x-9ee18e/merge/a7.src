@@ -1,0 +1,3 @@
+; a6 with the winner opened by O
+(let (W (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))])) O (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+[O [O (\ ins tx cr (case cr (\ red more (case more [O (\ own opt _ (case opt [O [O (\ cre _ _ _ (case [#unConstrData red] (\ tag fs (case fs [O (\ c _ ex (case [#equalsData cre [W [#equalsData [#constrData tag [#mkCons [#headList fs] [#mkCons [O (\ _ #headList) [W [O (\ r res (case [#equalsData r own] false (constr 1 res)))] ins]] [#mkCons [#constrData tag ex] [#unListData (data 81d87a80)]]]]]] (case tx (\ _ #headList)) (case [#unConstrData c] #dropList)]] (case [#unMapData (case [#dropList 7 tx] [W [#equalsData cre]])] (\ _ r (case r error unit)))))]))))]]))]))))]])

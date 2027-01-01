@@ -1,0 +1,59 @@
+id: Q190
+track: research
+title: 'C3 N7 (escrow): best award-only and best refund-only programs, then their merge'
+status: refuted
+created: '2026-12-31T13:16:21+00:00'
+updated: '2026-12-31T13:30:39+00:00'
+hypothesis: The two paths designed alone, then merged, share other code than the known layouts do
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- product
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/merge/memo.md
+  at: '2026-12-31T13:30:39+00:00'
+  session: x9ee-merge
+  summary: Award alone 9,721.01 (1,311 bits), refund alone 5,614.82 (791 bits, refuses one case outside
+    the promised datum shape), hand-tuned, average 7,668. Best new merge m2 10,513.99, 0 wrong on check.sh;
+    more sharing only moves cost around. The merge's own cost sits in the second choice, (case tag red
+    low), 43 bits
+  closure_kind: slope
+  reopen_condition: A merge whose choice between the paths' third records costs 35 bits or less at the
+    same run (43 today), or cheaper one-path programs than a5 and r5
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - product
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:22+00:00'
+  kind: queued->in-progress
+  who: x9ee-merge
+  detail: 'C3 N7 (escrow): best award-only and best refund-only programs, then their merge'
+  snapshot: {}
+- at: '2026-12-31T13:30:39+00:00'
+  kind: in-progress->refuted
+  who: x9ee-merge
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,9 @@
+main = (\ ctx [(\ h (case (case [#unConstrData ctx] #dropList) (\ tx rest @info))) #headList])
+info = (case [#unConstrData (case rest (\ _ h))] (\ one info @tx))
+tx = (case (case [#unConstrData tx] #dropList) (\ ins t (case [#tailList [#unMapData [h [#dropList 8 t]]]] error [(\ f @go) @find])))
+find = (\ key k [(\ s [s s]) (\ s l (case l (\ x (case (case [#unConstrData x] #dropList) (\ a r (case [#equalsData a key] [s s] [k r])))) k))])
+go = [f [h info] (\ r _ @own) [#unListData ins]]
+own = (case (case [#unConstrData [h r]] #dropList) (\ addr mine [f addr @back [#unListData (case t (\ _ h))]]))
+back = (\ r2 xs (case [#equalsData [h r2] [h mine]] error (case [#subtractInteger @new @old] error [f addr unit xs])))
+new = [#unIData (case [#unConstrData (case r2 (\ _ h))] (\ _ h))]
+old = [#unIData (case [#unConstrData (case info (\ _ h))] (\ _ h))]

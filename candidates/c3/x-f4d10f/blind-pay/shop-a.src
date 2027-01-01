@@ -1,0 +1,8 @@
+; opener takes a Data; loop takes (o t)
+(\ c (let (u (\ x [#sndPair [#unConstrData x]]))
+ (case [u c] (\ tx r
+ (case [u [#headList [u [#headList [#tailList [u [#headList [#tailList r]]]]]]]] (\ s p
+ (case [#tailList [#tailList [u tx]]] (\ outs t
+ (case [#tailList [#unMapData [#headList [#dropList 6 t]]]] error
+ (let (g (\ g o t (case [#lessThanEqualsInteger [#unIData [#headList p]] (case [u o] (\ a w (case [#equalsData a s] 0 [#lookupCoin $ $ [#unValueData [#headList w]]])))] (case t [g g]) unit)))
+ (case [#unListData outs] [g g])))))))))))

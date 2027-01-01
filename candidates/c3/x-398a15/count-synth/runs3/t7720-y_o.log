@@ -1,0 +1,32 @@
+== t7720-y_o: --w y_o --beat 7720.3 --show 12
+Thu 31 Dec 2026 04:15:32 GMT
+form y_o: 346 bits fixed, bound for the rest 5641.86, lower bound at the start 5556.22
+bound 5641.9: 243878 states, 590344 solved, 0 answers, 1.7s
+  165089 737.0 names {TF1 INSD} waiting [TF2 TF2 TF3] facts 1 want A2OUT *
+  161655 708.1 names {TF1 INSD} waiting [INSL' TF2 TF3] facts 0 want A2OUT (k)
+   38940 636.3 names {TF1 TF3 INSD} waiting [REDD JUNK] facts 1 want SF0 (pop)
+   37017 1128.8 names {TF1 INSD N1} waiting [TF3 RT] facts 1 want DIFF *
+   25831 708.1 names {TF1 TF3 INSD} waiting [INSL' TF3] facts 0 want A2N (k)
+   14166 678.0 names {SOME N1} waiting [SOME' TF2 JUNK] facts 0 want DIFF (take)
+   10543 3828.3 names {TF1 INSD OUTSD} waiting [K INSL' RT TF3] facts 7 want DIFF (finder)
+    6915 774.3 names {C1 TF1 INSD N1} waiting [SOME' RT JUNK] facts 8 want RT (take)
+    6505 298.4 names {TF1 TF2} waiting [TF3 TF2 TF2 TF2] facts 0 want TF8 *
+    6288 148.7 names {INSD REDD} waiting [JUNK SF0 RT] facts 1 want N (pop)
+    5985 115.7 names {TF1} waiting [TF2 JUNK JUNK TF2 TF2] facts 0 want TF2 *
+    5771 367.2 names {TF1 INSD} waiting [SOME' RT] facts 1 want NI (take)
+    5746 537.5 names {INSD REDD} waiting [RT JUNK] facts 1 want SOME *
+    4546 139.9 names {INSD INFO IF0} waiting [SOME JUNK] facts 0 want SF0 (pop)
+    4076 125.3 names {C1 INSD IF0} waiting [JUNK SF0] facts 0 want N (pop)
+    3966 236.2 names {C1 TF1 TF2 INSD} waiting [RT IF0] facts 1 want PSOME *
+    3772 737.0 names {C1 TF1 TF3 INSD} waiting [C2 TF3] facts 0 want A2SOME *
+    3569 165.2 names {INSD INFO} waiting [IF0] facts 0 want SOME *
+    3251 1878.6 names {C1 TF1 INSD N1} waiting [JUNK C2 TF2 JUNK] facts 9 want UNIT (pop)
+    3245 857.9 names {INSD} waiting [] facts 0 want NI
+    3105 697.5 names {C1 TF1 TF2 TF3} waiting [TF3] facts 1 want IF1 *
+    2584 57.8 names {T} waiting [JUNK TF1 TF1 TF0] facts 0 want TF1 (pop)
+    2468 270.7 names {REDD} waiting [JUNK JUNK K JUNK] facts 0 want RT *
+    2362 196.3 names {C1 REDD} waiting [RT C2 JUNK] facts 1 want PINFO *
+    2316 374.8 names {C1 REDD} waiting [RT RT] facts 1 want A2INFO *
+exit 0
+Thu 31 Dec 2026 04:15:34 GMT
+finished

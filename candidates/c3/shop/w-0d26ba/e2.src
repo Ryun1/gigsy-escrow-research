@@ -1,0 +1,5 @@
+(let (o (\ k x (case (case [#unConstrData x] #dropList) [k k])))
+ [o (\ _ [o (\ _ _ t ri (case [#tailList [#unMapData [#headList (case [#tailList t] (case [#tailList ri]
+   [o (\ _ [o (\ _ [o (\ _ seller rest _ _ _ outs
+     (case [#unListData outs] [o (\ self addr val r (case (case [#equalsData addr seller] false [#lessThanEqualsInteger [#unIData [#headList rest]] [#lookupCoin $ $ [#unValueData [#headList val]]]])
+             (case r [o self]) [#dropList 6]))]))])]))]]] error unit))])])

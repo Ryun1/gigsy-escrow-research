@@ -1,0 +1,60 @@
+id: Q158
+track: research
+title: 'C3 H14 (shop, swap): Datum and output opened in step by one routine, first fields compared, rests
+  handed on'
+status: refuted
+created: '2026-12-30T22:29:04+00:00'
+updated: '2026-12-30T22:56:01+00:00'
+hypothesis: Datum and output opened in step by one routine, first fields compared, rests handed on
+prediction: 'An exact program cheaper than the best for: shop, swap'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-pay
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/pay/memo.md
+  at: '2026-12-30T22:56:01+00:00'
+  session: x398-H14
+  summary: 'Eight exact builds each for shop and swap: best 6,087.5 (808 bits) and 6,382.0 (865), against
+    5,934.7 and 6,229.2. case always leaves a list between the two addresses, so both keep names; opening
+    the datum later costs about 20 bits.'
+  closure_kind: slope
+  reopen_condition: An equality that takes its two values with a list between them, or an opener that
+    hands over only the first field at no extra cost
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-pay
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:04+00:00'
+  kind: queued->in-progress
+  who: x398-H14
+  detail: 'C3 H14 (shop, swap): Datum and output opened in step by one routine, first fields compared,
+    rests handed on'
+  snapshot: {}
+- at: '2026-12-30T22:56:01+00:00'
+  kind: in-progress->refuted
+  who: x398-H14
+  detail: ''
+  snapshot: {}

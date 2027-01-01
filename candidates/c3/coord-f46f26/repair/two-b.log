@@ -1,0 +1,6 @@
+v6-end-w1: base price 4801.583 bits 653 steps 118.3 wrong Some(Ok(10)) in 320.75µs repair: the start is wrong on 1297, to beat 5000.38  42 regions tried, 42 complete, 73.358956875s
+   open: 0 
+v6-end-k1: base price 4801.583 bits 653 steps 118.3 wrong Some(Ok(10)) in 519.459µs repair: the start is wrong on 1297, to beat 5000.38  38 regions tried, 35 complete, 285.571945084s
+   open: 3 stopped before region 38
+v6-end-k2: base price 4801.583 bits 653 steps 118.3 wrong Some(Ok(10)) in 365.208µs repair: the start is wrong on 1297, to beat 5000.38  32 regions tried, 28 complete, 261.943449375s
+   open: 4 stopped before region 32

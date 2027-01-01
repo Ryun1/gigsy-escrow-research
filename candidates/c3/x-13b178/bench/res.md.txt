@@ -1,0 +1,46 @@
+No program under a live price. Two tools built: one fails its controls, the other passes only the control I had already looked at.
+
+## What was run
+
+**`ties`** (`flip/src/bin/ties.rs`, run with `t.sh`). First change: one convention, applied at every place that shares it (all uses of a name, their parents or grandparents, or all places with a child of the same shape; also with one place left out). Second change: any single or tied change at a place the failing run passed through. `--single` also allows a first change at one place, which gives pairs of distant single changes. It covers only its own list of changes, so "complete" means complete for that list.
+
+Controls:
+
+| Start | Target | Result |
+|---|---|---|
+| shop 5,946 | 5,934.685 | found in 1 s, all 1,072 first changes done. **Tuned**: I had read the difference between the two programs before designing the tool |
+| secret 2,277 | 2,233.333 | found in 8 s with `--single`. I had seen both files |
+| counter 7,937, 7,905, 7,859, 7,775, 7,756, 7,734 | anything cheaper | **all six fail**, 40 s each, cut off after 63 to 71% of first changes |
+| time-lock 5,168 | anything cheaper | **fails**, complete |
+| two-of-three 5,116 | anything cheaper | nothing, but it ran with the step-cap fault below, so it doesn't count |
+
+So `ties` has no pass on an unseen control. I did not check whether each held-out improvement is two changes away; some may be new layouts, which it can't reach.
+
+Live programs, all without a find ("first changes" done of total):
+
+| Contract | tied, then any | any pair of single or tied (`--single`) |
+|---|---|---|
+| secret 2,233.333 | complete | complete |
+| owner 3,306.508 | complete | complete |
+| time-lock 4,995.644 | complete | 4,197 of 4,519 |
+| shop 5,934.685 | complete | 2,988 of 6,365 |
+| swap 6,229.178 | complete | 3,117 of 7,319 |
+| two-of-three 5,000.375 | 1,096 of 1,316 (90 s, fixed build) | 2,984 of 4,527 |
+| counter 7,720.389 | 1,432 of 1,647 | 993 of 7,823 |
+| escrow 10,288.569 (old start) | 658 of 3,401 | not run |
+
+The "complete" runs of owner, time-lock, shop and swap in the first column used the faulty step cap. It was above their longest test, but it could have dropped a program that is slower on a rarely used path. For two-of-three it threw away every right program, so that run is replaced by the one above.
+
+`--third` (a third change on the near misses) chose its near misses from refusal tests that all exercise one check. I fixed that, but only a secret run cut off before that stage used the fix. Treat the third change as untested.
+
+**`flip`** (`flip/src/main.rs`, run with `f.sh`). Blind edits plus a walk over a pool of right programs. **Fails both controls**, 50 s each: shop 5,946 (2.9 M edits, 35 new right programs, none cheaper) and counter 7,734 (1.7 M, 141, none cheaper). Every right program it found was one edit away.
+
+**Fault fixed:** both tools set their step cap from the scored runs, while two-of-three tests run to 1,572 steps against 464 on a scored run. The cap now comes from the longest test.
+
+**From near misses** (25 s each, all cut off, looking only below the live price): two-of-three g668-5002, g698-5002, two-g1, two-of-three-651 and n651; swap d-swap-6822 and in-two-amt-false-last. Nothing.
+
+**Dropped unrun, at the coordinator's request:** the walk on time-lock 5,168 and two-of-three 5,089 (swap 6,321 was stopped part-way); `ties` with the fixed cap on two-of-three 5,116, 5,089, 5,087, owner 3,350 and 3,370, swap 6,321 and counter 7,734; both escrow 10,205 jobs; and 127 of the 135 near misses (one more was stopped part-way). Earlier I stopped the first control batch before two-of-three 5,089 and 5,087, swap 6,822 and 6,321, escrow 10,318 and 10,301 and owner.
+
+## Near misses and what would have to change
+
+No new program came within 10 lovelace of a live price. `ties` needs one unseen control passed before more time goes on it. Useful next steps: work out how many changes apart each pair of old and new bests is, then run it only on pairs that are two apart; and finish the cut-off `--single` runs, which are the open "two distant places" gap.

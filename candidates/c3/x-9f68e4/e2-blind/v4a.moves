@@ -1,0 +1,17 @@
+start 10754.1 1545 bits, smooth 10627.6, 0 wrong of 14046
+level 1: opened 1 of 1, 176 priced, kept 28 right [4, 8, 8, 8] and 8 not yet, left 84; best 10754.1, smooth 10627.6; 1 s
+level 2: opened 36 of 36, 9880 priced, kept 28 right [4, 8, 8, 8] and 19 not yet, left 2367; best 10754.1, smooth 10627.6; 34 s
+level 3: opened 47 of 47, 11852 priced, kept 28 right [4, 8, 8, 8] and 22 not yet, left 2688; best 10754.1, smooth 10627.6; 67 s
+round 2 from 1 programs, width 60
+level 4: opened 1 of 1, 176 priced, kept 39 right [4, 12, 11, 12] and 10 not yet, left 71; best 10754.1, smooth 10627.6; 68 s
+level 5: opened 49 of 49, 11378 priced, kept 40 right [4, 12, 12, 12] and 20 not yet, left 3170; best 10754.1, smooth 10627.6; 113 s
+level 6: opened 60 of 60, 13515 priced, kept 40 right [4, 12, 12, 12] and 24 not yet, left 3544; best 10754.1, smooth 10627.6; 159 s
+round 3 from 1 programs, width 90
+level 7: opened 1 of 1, 176 priced, kept 47 right [4, 18, 11, 14] and 10 not yet, left 63; best 10754.1, smooth 10627.6; 160 s
+level 8: opened 44 of 57, 5867 priced, kept 58 right [4, 18, 18, 18] and 24 not yet, left 3377; best 10754.1, smooth 10627.6; 201 s
+level 9: opened 29 of 82, 4152 priced, kept 58 right [4, 18, 18, 18] and 18 not yet, left 2434; best 10754.1, smooth 10627.6; 224 s
+round 4 from 1 programs, width 135
+level 10: opened 1 of 1, 178 priced, kept 49 right [4, 19, 12, 14] and 11 not yet, left 62; best 10754.1, smooth 10627.6; 225 s
+level 11: opened 14 of 60, 2098 priced, kept 85 right [4, 27, 27, 27] and 18 not yet, left 1160; best 10754.1, smooth 10627.6; 237 s
+end (time): made 3709774, repeats 1919021, priced 59448, tested 40428, right 500; 10754.1 -> 10754.1; moves that helped {}
+$D/slot.sh lab/c3/moves.sh escrow $D/e2-blind/v4a.src 250 40 --slack 110  235.70s user 1.63s system 16% cpu 23:37.88 total

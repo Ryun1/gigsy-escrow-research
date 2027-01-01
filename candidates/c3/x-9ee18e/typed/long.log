@@ -1,0 +1,34 @@
+== ksy-1-PSR-L under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+18:38 5 threads | round 0: CUT OFF | 3629875841 nodes, 0 dups, 600.0s, cpu 2897s, parts 3168/4810 done, 0 right, 0 wrong on more cases
+18:40 5 threads | round 0: FINISHED | 4362070504 nodes, 0 dups, 110.3s, cpu 3430s, parts 4810/4810 done, 0 right, 0 wrong on more cases
+== sky-g-PSR-L under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+== ksy-3-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+20:45 5 threads | round 0: FINISHED | 178666329 nodes, 0 dups, 28.0s, cpu 133s, parts 4442/4442 done, 0 right, 0 wrong on more cases
+== sky-3-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+21:09 5 threads | round 0: FINISHED | 177329140 nodes, 0 dups, 28.9s, cpu 139s, parts 4325/4325 done, 0 right, 0 wrong on more cases
+== kys-3-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+21:30 5 threads | round 0: FINISHED | 143068768 nodes, 0 dups, 23.5s, cpu 114s, parts 4460/4460 done, 0 right, 0 wrong on more cases
+== yks-3-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+21:40 5 threads | round 0: FINISHED | 117949617 nodes, 0 dups, 17.9s, cpu 88s, parts 4347/4347 done, 0 right, 0 wrong on more cases
+== syk-3-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+21:40 5 threads | round 0: FINISHED | 115061227 nodes, 0 dups, 21.5s, cpu 103s, parts 4229/4229 done, 0 right, 0 wrong on more cases
+== ysk-3-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+21:56 5 threads | round 0: FINISHED | 127802988 nodes, 0 dups, 22.2s, cpu 107s, parts 4229/4229 done, 0 right, 0 wrong on more cases
+== ksy-1-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+21:58 5 threads | round 0: FINISHED | 704944891 nodes, 0 dups, 130.2s, cpu 637s, parts 4298/4298 done, 0 right, 0 wrong on more cases
+== sky-1-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+22:15 5 threads | round 0: FINISHED | 322326863 nodes, 0 dups, 70.4s, cpu 282s, parts 4098/4098 done, 0 right, 0 wrong on more cases
+== kys-1-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+22:15 5 threads | round 0: FINISHED | 113985743 nodes, 0 dups, 22.2s, cpu 103s, parts 4286/4286 done, 0 right, 0 wrong on more cases
+== yks-1-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+22:15 5 threads | round 0: FINISHED | 32513524 nodes, 0 dups, 5.6s, cpu 28s, parts 4117/4117 done, 0 right, 0 wrong on more cases
+== syk-1-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+22:15 5 threads | round 0: FINISHED | 31102638 nodes, 0 dups, 5.4s, cpu 26s, parts 19792/19792 done, 0 right, 0 wrong on more cases
+== ysk-1-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+22:15 5 threads | round 0: FINISHED | 31155236 nodes, 0 dups, 5.5s, cpu 26s, parts 19790/19790 done, 0 right, 0 wrong on more cases
+== ksy-g-PSRH-1s under 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager
+04:15 5 threads | round 0: CUT OFF | 3272784776 nodes, 0 dups, 600.0s, cpu 2811s, parts 3408/13973 done, 0 right, 0 wrong on more cases
+10:35 1 threads | round 0: CUT OFF | 3733713037 nodes, 0 dups, 600.0s, cpu 3401s, parts 3552/13973 done, 0 right, 0 wrong on more cases
+14:26 1 threads | round 0: CUT OFF | 4609926076 nodes, 0 dups, 600.0s, cpu 3996s, parts 3707/13973 done, 0 right, 0 wrong on more cases
+01-14:57 ksy-g-PSRH-1s 1 threads | round 0: CUT OFF | 5026637978 nodes, 0 dups, 4.0s, cpu 4000s, parts 3760/13973 done, 0 right, 0 wrong on more cases
+== ksy-g-PSRH-1s 5000.375 --cmin 12 --glue 10 --first 10 --kind n=L --eager

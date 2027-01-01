@@ -1,0 +1,147 @@
+== owner in/owner-f1.src
+start: 3391.9 490 bits, 0 wrong of 10002
+read in: 57 values
+the goal is wrong on 0 transactions
+round 0: 92 values, 132 forms, 0 wrong; 0 s
+round 1: 94 values, 147 forms, 0 wrong; 0 s
+round 2: 94 values, 147 forms, 0 wrong; 0 s
+round 0: 145 values, 240 forms, 0 wrong; 0 s
+round 1: 145 values, 240 forms, 0 wrong; 0 s
+  no way for (case (case [#unConstrData (case v1 (\ v2 #headList))] #dropList) (\ v3 v4 [(\ v5 (case [#unListData [#headList (case [#unConstrData v6] (\ v7 [#dropList 8]))]] as [] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [head
+  no way for (\ v1 (case (case [#unConstrData (case v1 (\ v2 #headList))] #dropList) (\ v3 v4 [(\ v5 (case [#unListData [#headList (case [#unConstrData v6] (\ v7 [#dropList  as [11] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [he
+  no way for (\ v1 v2 (case (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) (\ v4 v5 [(\ v6 (case [#unListData [#headList (case [#unConstrData v1] (\ v7 [#dropLi as [9, 11] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] 
+  no way for (case v1 (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v2] (\ v8 as [] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [head
+  no way for (\ v1 (case v1 (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v2] as [7] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [hea
+  no way for (\ v1 v2 (case v2 (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ v8 (case [#unListData [#headList (case [#unConstrData  as [0, 7] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [
+  no way for (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ v9 (case [#unListData [#headL as [] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [head
+  no way for (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ v9 (case [#unListData [ as [2] (LC [[dropList [fstPair [unConstrData [#8 #12]]]] [sndPair [unConstrData [headList [#10 #11]]]]] [[[(FN [29, 30, 31] #44) (FN [29, 30, 31] #44)] [hea
+3406.4  goal 0 helper 0 loops 0 (at least 1404): 3668.1 532 bits, 0 wrong of 10002
+pass 2.5,0.05,0.002,2: 1 with a program, best 3406.4 (was 1000000000.0); 0 s
+BEST 3406.4: 3668.1 532 bits, 0 wrong of 10002
+== escrow in/escrow-10301.src
+start: 10300.6 1471 bits, 0 wrong of 14046
+kept: #3 = (\ v1 v2 (case [#unListData v2] [(\ v3 [v3 v3]) (\ v4 v5 v6 (case [v1 v5] (case v6 [v4 v4]) #headList))]))
+kept: #4 = (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))
+read in: 166 values
+the goal is wrong on 17 transactions
+round 0: 197 values, 237 forms, 1 wrong; 0 s
+round 1: 197 values, 237 forms, 1 wrong; 0 s
+round 0: 225 values, 286 forms, 0 wrong; 1 s
+round 1: 225 values, 286 forms, 0 wrong; 1 s
+  no way for (case [(case [#unMapData (case v1 [v2 [#equalsData v3]])] (\ v4 (case [#unConstrData v5] (\ v6 v7 (case v7 [v8 (\ v9 v10 (case [#equalsData v3 (case [#unConstrD as [] (LC [unMapData [[[s2 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #86] [#10 #34]] s14] [[s3 (FN [90, 14
+  no way for (\ v1 (case [(case [#unMapData (case v1 [v2 [#equalsData v3]])] (\ v4 (case [#unConstrData v5] (\ v6 v7 (case v7 [v8 (\ v9 v10 (case [#equalsData v3 (case [#unC as [25] (LC [unMapData [[[s2 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #86] [#10 #34]] s14] [[s3 (FN [90, 
+  no way for (\ v1 v2 (case [(case [#unMapData (case v2 [v3 [#equalsData v4]])] (\ v5 (case [#unConstrData v6] (\ v7 v8 (case v8 [v9 (\ v10 v11 (case [#equalsData v4 (case [ as [0, 25] (LC [unMapData [[[s2 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #86] [#10 #34]] s14] [[s3 (FN [9
+  no way for (\ v1 v2 v3 (case [(case [#unMapData (case v3 [v4 [#equalsData v5]])] (\ v6 (case [#unConstrData v7] (\ v8 v9 (case v9 [v10 (\ v11 v12 (case [#equalsData v5 (ca as [23, 0, 25] (LC [unMapData [[[s2 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #86] [#10 #34]] s14] [[s3 (F
+  no way for (\ v1 v2 v3 v4 (case [(case [#unMapData (case v4 [v5 [#equalsData v6]])] (\ v7 (case [#unConstrData v8] (\ v9 v10 (case v10 [v11 (\ v12 v13 (case [#equalsData v as [22, 23, 0, 25] (LC [unMapData [[[s2 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #86] [#10 #34]] s14] [[s
+  no way for (\ v1 v2 v3 v4 (case [(case [#unMapData (case v4 [v5 [#equalsData v6]])] (\ v7 (case [#unConstrData v8] (\ v9 v10 (case v10 [v11 (\ v12 v13 (case [#equalsData v as [] (FN [22, 23, 24, 25] #106)
+  no way for [v1 (\ v2 v3 v4 v5 (case [(case [#unMapData (case v5 [v6 [#equalsData v7]])] (\ v8 (case [#unConstrData v9] (\ v10 v11 (case v11 [v1 (\ v12 v13 (case [#equalsDa as [] [s3 (FN [22, 23, 24, 25] #106)]
+  no way for [v1 [v1 (\ v2 v3 v4 v5 (case [(case [#unMapData (case v5 [v6 [#equalsData v7]])] (\ v8 (case [#unConstrData v9] (\ v10 v11 (case v11 [v1 (\ v12 v13 (case [#equa as [110, 111] [[[s3 [s3 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (case [#dropList 6 v1] [v2 [v2 (\ v3 v4 v5 v6 (case [(case [#unMapData (case v6 [v7 [#equalsData v8]])] (\ v9 (case [#unConstrData v10] (\ v11 v12 (case v12 [v2 as [] [[[s3 [s3 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 (case [#dropList 6 v2] [v3 [v3 (\ v4 v5 v6 v7 (case [(case [#unMapData (case v7 [v8 [#equalsData v9]])] (\ v10 (case [#unConstrData v11] (\ v12 v13 (case  as [0] [[[s3 [s3 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 (case [#dropList 6 v3] [v4 [v4 (\ v5 v6 v7 v8 (case [(case [#unMapData (case v8 [v9 [#equalsData v10]])] (\ v11 (case [#unConstrData v12] (\ v13 v14 (c as [17, 0] [[[s3 [s3 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 v3 (case [#dropList 6 v4] [v5 [v5 (\ v6 v7 v8 v9 (case [(case [#unMapData (case v9 [v10 [#equalsData v11]])] (\ v12 (case [#unConstrData v13] (\ v14 v1 as [16, 17, 0] [[[s3 [s3 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 v3 v4 (case [#dropList 6 v5] [v6 [v6 (\ v7 v8 v9 v10 (case [(case [#unMapData (case v10 [v11 [#equalsData v1]])] (\ v12 (case [#unConstrData v13] (\ v1 as [15, 16, 17, 0] [[[s3 [s3 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 v3 v4 (case [#dropList 6 v5] [v6 [v6 (\ v7 v8 v9 v10 (case [(case [#unMapData (case v10 [v11 [#equalsData v1]])] (\ v12 (case [#unConstrData v13] (\ v1 as [] (FN [15, 16, 17, 14] #113)
+  no way for [v1 (\ v2 v3 v4 v5 (case [#dropList 6 v6] [v1 [v1 (\ v7 v8 v9 v10 (case [(case [#unMapData (case v10 [v11 [#equalsData v2]])] (\ v12 (case [#unConstrData v13] ( as [] [s3 (FN [15, 16, 17, 14] #113)]
+== escrow in/escrow-l7.src
+start: 10340.6 1472 bits, 0 wrong of 14046
+kept: #3 = (\ v1 v2 (case [#unConstrData v2] (\ v3 v4 (case v4 v1))))
+kept: #4 = (\ v1 v2 (case [#unListData v2] [(\ v3 [v3 v3]) (\ v4 v5 v6 (case [v1 v5] (case v6 [v4 v4]) #headList))]))
+read in: 166 values
+the goal is wrong on 17 transactions
+round 0: 197 values, 237 forms, 1 wrong; 0 s
+round 1: 197 values, 237 forms, 1 wrong; 0 s
+round 0: 225 values, 286 forms, 0 wrong; 1 s
+round 1: 225 values, 286 forms, 0 wrong; 1 s
+  no way for (case [(case [#unMapData (case v1 [v2 [#equalsData v3]])] (\ v4 (case [#unConstrData v5] (\ v6 v7 (case v7 (\ v8 [v9 (\ v10 v11 (case [#equalsData v3 (case [#un as [] (LC [unMapData [[[s3 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #43] [#10 #34]] s14] [[s2 (FN [90, 14
+  no way for (\ v1 (case [(case [#unMapData (case v1 [v2 [#equalsData v3]])] (\ v4 (case [#unConstrData v5] (\ v6 v7 (case v7 (\ v8 [v9 (\ v10 v11 (case [#equalsData v3 (cas as [25] (LC [unMapData [[[s3 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #43] [#10 #34]] s14] [[s2 (FN [90, 
+  no way for (\ v1 v2 (case [(case [#unMapData (case v2 [v3 [#equalsData v4]])] (\ v5 (case [#unConstrData v6] (\ v7 v8 (case v8 (\ v9 [v10 (\ v11 v12 (case [#equalsData v4  as [0, 25] (LC [unMapData [[[s3 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #43] [#10 #34]] s14] [[s2 (FN [9
+  no way for (\ v1 v2 v3 (case [(case [#unMapData (case v3 [v4 [#equalsData v5]])] (\ v6 (case [#unConstrData v7] (\ v8 v9 (case v9 (\ v10 [v11 (\ v12 v13 (case [#equalsData as [23, 0, 25] (LC [unMapData [[[s3 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #43] [#10 #34]] s14] [[s2 (F
+  no way for (\ v1 v2 v3 v4 (case [(case [#unMapData (case v4 [v5 [#equalsData v6]])] (\ v7 (case [#unConstrData v8] (\ v9 v10 (case v10 (\ v11 [v12 (\ v13 v14 (case [#equal as [22, 23, 0, 25] (LC [unMapData [[[s3 [#27 #15]] [headList s17]] [tailList s17]]] (If (LC [sndPair [unConstrData [#8 #7]]] [[[#87 #43] [#10 #34]] s14] [[s
+  no way for (\ v1 v2 v3 v4 (case [(case [#unMapData (case v4 [v5 [#equalsData v6]])] (\ v7 (case [#unConstrData v8] (\ v9 v10 (case v10 (\ v11 [v12 (\ v13 v14 (case [#equal as [] (FN [22, 23, 24, 25] #106)
+  no way for [v1 (\ v2 v3 v4 v5 (case [(case [#unMapData (case v5 [v6 [#equalsData v7]])] (\ v8 (case [#unConstrData v9] (\ v10 v11 (case v11 (\ v12 [v1 (\ v13 v14 (case [#e as [] [s2 (FN [22, 23, 24, 25] #106)]
+  no way for [v1 [v1 (\ v2 v3 v4 v5 (case [(case [#unMapData (case v5 [v6 [#equalsData v7]])] (\ v8 (case [#unConstrData v9] (\ v10 v11 (case v11 (\ v12 [v1 (\ v13 v14 (case as [110, 111] [[[s2 [s2 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (case [#dropList 6 v1] [v2 [v2 (\ v3 v4 v5 v6 (case [(case [#unMapData (case v6 [v7 [#equalsData v8]])] (\ v9 (case [#unConstrData v10] (\ v11 v12 (case v12 (\  as [] [[[s2 [s2 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 (case [#dropList 6 v2] [v3 [v3 (\ v4 v5 v6 v7 (case [(case [#unMapData (case v7 [v8 [#equalsData v9]])] (\ v10 (case [#unConstrData v11] (\ v12 v13 (case  as [0] [[[s2 [s2 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 (case [#dropList 6 v3] [v4 [v4 (\ v5 v6 v7 v8 (case [(case [#unMapData (case v8 [v9 [#equalsData v10]])] (\ v11 (case [#unConstrData v12] (\ v13 v14 (c as [17, 0] [[[s2 [s2 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 v3 (case [#dropList 6 v4] [v5 [v5 (\ v6 v7 v8 v9 (case [(case [#unMapData (case v9 [v10 [#equalsData v11]])] (\ v12 (case [#unConstrData v13] (\ v14 v1 as [16, 17, 0] [[[s2 [s2 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 v3 v4 (case [#dropList 6 v5] [v6 [v6 (\ v7 v8 v9 v10 (case [(case [#unMapData (case v10 [v11 [#equalsData v1]])] (\ v12 (case [#unConstrData v13] (\ v1 as [15, 16, 17, 0] [[[s2 [s2 (FN [22, 23, 24, 25] #106)]] [headList [[dropList 6] s5]]] [tailList [[dropList 6] s5]]]
+  no way for (\ v1 v2 v3 v4 (case [#dropList 6 v5] [v6 [v6 (\ v7 v8 v9 v10 (case [(case [#unMapData (case v10 [v11 [#equalsData v1]])] (\ v12 (case [#unConstrData v13] (\ v1 as [] (FN [15, 16, 17, 14] #113)
+  no way for [v1 (\ v2 v3 v4 v5 (case [#dropList 6 v6] [v1 [v1 (\ v7 v8 v9 v10 (case [(case [#unMapData (case v10 [v11 [#equalsData v2]])] (\ v12 (case [#unConstrData v13] ( as [] [s2 (FN [15, 16, 17, 14] #113)]
+== shop in/shop.src
+start: 6600.8 927 bits, 0 wrong of 10002
+kept: #24 = (\ v1 [#unConstrData (case v1 (\ v2 #headList))])
+read in: 89 values
+the goal is wrong on 63 transactions
+round 0: 136 values, 193 forms, 0 wrong; 0 s
+round 1: 138 values, 207 forms, 1 wrong; 0 s
+round 2: 138 values, 208 forms, 0 wrong; 0 s
+round 3: 138 values, 207 forms, 1 wrong; 0 s
+round 0: 203 values, 324 forms, 0 wrong; 0 s
+round 1: 203 values, 323 forms, 1 wrong; 1 s
+  no way for [(\ v1 (case [#sndPair [v1 (case [v1 v2] (\ v3 v1))]] (\ v4 v5 (case [#tailList [#unMapData [#headList [#dropList 6 v6]]]] error [(\ v7 [v7 v7 [#unListData v8]] as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (FN [37,
+  no way for (\ v1 [(\ v2 (case [#sndPair [v2 (case [v2 v3] (\ v4 v2))]] (\ v5 v6 (case [#tailList [#unMapData [#headList [#dropList 6 v1]]]] error [(\ v7 [v7 v7 [#unListDat as [21] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (FN [3
+  no way for (\ v1 v2 [(\ v3 (case [#sndPair [v3 (case [v3 v4] (\ v5 v3))]] (\ v6 v7 (case [#tailList [#unMapData [#headList [#dropList 6 v2]]]] error [(\ v8 [v8 v8 [#unList as [20, 21] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (F
+  no way for (case (case [#unConstrData v1] (\ v2 [#dropList 2])) (\ v3 v4 [(\ v5 (case [#sndPair [v5 (case [v5 v6] (\ v7 v5))]] (\ v8 v9 (case [#tailList [#unMapData [#head as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (FN [37,
+  no way for (\ v1 (case (case [#unConstrData v2] (\ v3 [#dropList 2])) (\ v4 v5 [(\ v6 (case [#sndPair [v6 (case [v6 v1] (\ v7 v6))]] (\ v8 v9 (case [#tailList [#unMapData  as [14] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (FN [3
+  no way for (\ v1 v2 (case (case [#unConstrData v1] (\ v3 [#dropList 2])) (\ v4 v5 [(\ v6 (case [#sndPair [v6 (case [v6 v2] (\ v7 v6))]] (\ v8 v9 (case [#tailList [#unMapDa as [12, 14] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (F
+  no way for (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 2])) (\ v5 v6 [(\ v7 (case [#sndPair [v7 (case [v7 v3] (\ v8  as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (FN [37,
+  no way for (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 2])) (\ v5 v6 [(\ v7 (case [#sndPair [v7 (case [v7 v3]  as [2] (If [s2 [tailList [sndPair [unConstrData s1]]]] (LC [sndPair [s2 (FN [24] #22)]] (LC [tailList [unMapData [#11 #33]]] ERR [[(FN [37, 38] #67) (FN [37
+kept functions are 373 on top
+pass 2.5,0.05,0.002,2: 0 with a program, best 0.0 (was 1000000000.0); 1 s
+== swap in/swap.src
+start: 6821.3 974 bits, 0 wrong of 10002
+kept: #3 = (\ v1 [#unConstrData (case v1 (\ v2 #headList))])
+read in: 100 values
+the goal is wrong on 67 transactions
+round 0: 169 values, 232 forms, 0 wrong; 0 s
+round 1: 171 values, 253 forms, 0 wrong; 0 s
+round 2: 171 values, 253 forms, 0 wrong; 0 s
+round 0: 220 values, 348 forms, 0 wrong; 0 s
+round 1: 220 values, 348 forms, 0 wrong; 0 s
+  no way for (case (case [v1 (case [v1 v2] (\ v3 v1))] (\ v4 v5 v5)) (\ v6 v7 (case v7 (\ v8 v9 (case v9 (\ v10 v11 (case (case [#unConstrData v12] (\ v13 [#dropList 2])) (\ as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #85) ERR) ERR) ERR)
+  no way for (\ v1 (case (case [v2 (case [v2 v1] (\ v3 v2))] (\ v4 v5 v5)) (\ v6 v7 (case v7 (\ v8 v9 (case v9 (\ v10 v11 (case (case [#unConstrData v12] (\ v13 [#dropList 2 as [15] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #85) ERR) ERR) ERR)
+  no way for (\ v1 v2 (case (case [v3 (case [v3 v2] (\ v4 v3))] (\ v5 v6 v6)) (\ v7 v8 (case v8 (\ v9 v10 (case v10 (\ v11 v12 (case (case [#unConstrData v1] (\ v13 [#dropLi as [13, 15] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #85) ERR) ERR) ERR)
+  no way for (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [v4 (case [v4 v3] (\ v5 v4))] (\ v6 v7 v7)) (\ v8 v9 (case v9 (\ v10 v11 (case v11 (\ v12 v13 (ca as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #85) ERR) ERR) ERR)
+  no way for (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [v4 (case [v4 v3] (\ v5 v4))] (\ v6 v7 v7)) (\ v8 v9 (case v9 (\ v10 v11 (case v11 (\ v12 v as [2] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #85) ERR) ERR) ERR)
+  no way for (case (case [v1 (case [v1 v2] (\ v3 v1))] (\ v4 v5 v5)) (\ v6 v7 (case v7 (\ v8 v9 (case v9 (\ v10 v11 (case (case [#unConstrData v12] (\ v13 [#dropList 2])) (\ as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #64) ERR) ERR) ERR)
+  no way for (\ v1 (case (case [v2 (case [v2 v1] (\ v3 v2))] (\ v4 v5 v5)) (\ v6 v7 (case v7 (\ v8 v9 (case v9 (\ v10 v11 (case (case [#unConstrData v12] (\ v13 [#dropList 2 as [15] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #64) ERR) ERR) ERR)
+  no way for (\ v1 v2 (case (case [v3 (case [v3 v2] (\ v4 v3))] (\ v5 v6 v6)) (\ v7 v8 (case v8 (\ v9 v10 (case v10 (\ v11 v12 (case (case [#unConstrData v1] (\ v13 [#dropLi as [13, 15] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #64) ERR) ERR) ERR)
+  no way for (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [v4 (case [v4 v3] (\ v5 v4))] (\ v6 v7 v7)) (\ v8 v9 (case v9 (\ v10 v11 (case v11 (\ v12 v13 (ca as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #64) ERR) ERR) ERR)
+  no way for (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [v4 (case [v4 v3] (\ v5 v4))] (\ v6 v7 v7)) (\ v8 v9 (case v9 (\ v10 v11 (case v11 (\ v12 v as [2] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #64) ERR) ERR) ERR)
+kept functions are 373 on top
+pass 2.5,0.05,0.002,2: 0 with a program, best 0.0 (was 1000000000.0); 1 s
+== time-lock in/time-lock.src
+start: 5167.5 726 bits, 0 wrong of 10002
+kept: #3 = (\ v1 [#unConstrData (case v1 (\ v2 #headList))])
+read in: 75 values
+the goal is wrong on 73 transactions
+round 0: 128 values, 178 forms, 0 wrong; 0 s
+round 1: 130 values, 189 forms, 0 wrong; 0 s
+round 2: 130 values, 189 forms, 0 wrong; 0 s
+round 0: 168 values, 264 forms, 0 wrong; 0 s
+round 1: 168 values, 264 forms, 0 wrong; 0 s
+  no way for [(\ v1 (case (case [#unConstrData v2] #dropList) (\ v3 v4 (case (case [v1 (case [v1 v4] (\ v5 v1))] (\ v6 v7 v7)) (\ v8 v9 (case (case [#unConstrData v3] (\ v10 as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #62) ERR) ERR) ERR)
+  no way for (\ v1 [(\ v2 (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [v2 (case [v2 v4] (\ v5 v2))] (\ v6 v7 v7)) (\ v8 v9 (case (case [#unConstrData v3]  as [2] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #62) ERR) ERR) ERR)
+  no way for [(\ v1 (case (case [#unConstrData v2] #dropList) (\ v3 v4 (case (case [v1 (case [v1 v4] (\ v5 v1))] (\ v6 v7 v7)) (\ v8 v9 (case (case [#unConstrData v3] (\ v10 as [] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #53) ERR) ERR) ERR)
+  no way for (\ v1 [(\ v2 (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [v2 (case [v2 v4] (\ v5 v2))] (\ v6 v7 v7)) (\ v8 v9 (case (case [#unConstrData v3]  as [2] (If [s2 [tailList [sndPair [unConstrData s1]]]] (If [s2 (FN [17] #3)] (If (FN [20, 21] #21) (FN [23, 24] #53) ERR) ERR) ERR)
+kept functions are 373 on top
+pass 2.5,0.05,0.002,2: 0 with a program, best 0.0 (was 1000000000.0); 1 s
+== two-of-three in/two-of-three.src
+start: 5445.3 758 bits, 0 wrong of 10003
+read in: 70 values
+the goal is wrong on 0 transactions
+round 0: 160 values, 228 forms, 3 wrong; 0 s
+round 1: 228 values, 332 forms, 3 wrong; 0 s
+round 2: 228 values, 332 forms, 3 wrong; 1 s
+round 0: 307 values, 466 forms, 0 wrong; 1 s
+round 1: 307 values, 466 forms, 0 wrong; 1 s
+  no way for (case (case [#unConstrData (case v1 (\ v2 #headList))] #dropList) (\ v3 v4 (case [#unListData (case [#unConstrData v3] (\ v5 #headList))] (\ v6 v7 (case v7 (\ v as [] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48
+  no way for (\ v1 (case (case [#unConstrData (case v1 (\ v2 #headList))] #dropList) (\ v3 v4 (case [#unListData (case [#unConstrData v3] (\ v5 #headList))] (\ v6 v7 (case v as [11] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32] #
+  no way for (\ v1 v2 (case (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) (\ v4 v5 (case [#unListData (case [#unConstrData v4] (\ v6 #headList))] (\ v7 v8 (cas as [9, 11] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32
+  no way for (case v1 (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 (case [#unListData (case [#unConstrData v5] (\ v7 #headList))] (\ v as [] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48
+  no way for (\ v1 (case v1 (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 (case [#unListData (case [#unConstrData v5] (\ v7 #headList)) as [7] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32] #4
+  no way for (\ v1 v2 (case v2 (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 (case [#unListData (case [#unConstrData v6] (\ v8 #headLis as [0, 7] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32]
+  no way for (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 (case [#unListData (case [#unCons as [] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48
+  no way for (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 (case [#unListData (case [# as [2] (LC [tailList [unListData [headList [sndPair [#3 #20]]]]] [[[(FN [30, 31, 32] #48) (FN [30, 31, 32] #48)] [[(FN [30, 31, 32] #48) (FN [30, 31, 32] #4
+pass 2.5,0.05,0.002,2: 0 with a program, best 0.0 (was 1000000000.0); 1 s

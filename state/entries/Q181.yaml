@@ -1,0 +1,59 @@
+id: Q181
+track: research
+title: 'C3 S5 (all): how others enumerate short lambda terms with sharing'
+status: refuted
+created: '2026-12-31T13:09:49+00:00'
+updated: '2026-12-31T14:00:28+00:00'
+hypothesis: A published enumeration method re-finds known programs of ours from held-out starts
+prediction: The method passes two controls it was not tuned on
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- term-enumeration
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/papers/memo.md
+  at: '2026-12-31T14:00:27+00:00'
+  session: x13b-papers
+  summary: 'lazy opens several places of a program at once and fills them on demand under a lower bound.
+    It failed its first control: 9 of 32 jobs finished in 230 s and the job expected to hold the answer
+    never started. Changing two distant places stays open. No published method found that reaches 700
+    bits with helpers and loops; blam''s letopt is the best untried idea.'
+  closure_kind: cell
+  reopen_condition: lazy passing C1 (shop 5,946) with shorter turns in rounds, then an unseen control
+    (two-of-three 5,116, counter 7,734)
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - term-enumeration
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:49+00:00'
+  kind: queued->in-progress
+  who: x13b-papers
+  detail: 'C3 S5 (all): how others enumerate short lambda terms with sharing'
+  snapshot: {}
+- at: '2026-12-31T14:00:28+00:00'
+  kind: in-progress->refuted
+  who: x13b-papers
+  detail: ''
+  snapshot: {}

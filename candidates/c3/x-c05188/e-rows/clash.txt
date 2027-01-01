@@ -1,0 +1,42 @@
+sum of the best help for each pair of parts -1810.3
+help
+ -364.844  bound=shut  +  names=FN
+ -364.844  bound=shut  +  names=F
+ -286.000  opener=all  +  bound=shut
+ -286.000  opener=all  +  bound=shut-const
+ -243.229  bound=shut-const  +  names=FN
+ -243.229  bound=shut-const  +  names=F
+ -143.000  opener=all  +  bound=const
+ -143.000  opener=all  +  bound=drop
+ -143.000  opener=all  +  bound=each
+ -143.000  opener=all  +  bound=list
+ -143.000  opener=all  +  bound=pair
+ -143.000  opener=all  +  bound=snd
+ -143.000  opener=all  +  ctx=drop
+ -143.000  opener=all  +  ctx=list
+ -143.000  opener=all  +  ctx=pair
+ -143.000  opener=all  +  ctx=snd
+ -143.000  opener=all  +  elem=drop
+ -143.000  opener=all  +  elem=pair
+ -143.000  opener=all  +  elem=snd
+ -143.000  opener=all  +  elem=twice
+ -143.000  opener=all  +  range=drop
+ -143.000  opener=all  +  range=list
+ -143.000  opener=all  +  range=pair
+ -143.000  opener=all  +  range=snd
+ -143.000  opener=all  +  tx=drop
+hurt
+  121.615  winner=o, cname=yes  +  names=F
+  143.000  refund=record  +  opener=all
+  143.000  refund=record, dl=case  +  opener=all
+  143.000  start=o  +  opener=all
+  143.000  start=o, dl=case  +  opener=all
+  143.000  winner=fs  +  opener=all
+  143.000  winner=fs, cname=yes  +  opener=all
+  143.000  winner=fs, cred=drop  +  opener=all
+  143.000  winner=fs, cred=fields  +  opener=all
+  143.000  winner=o  +  opener=all
+  143.000  winner=o, cname=yes  +  opener=all
+  143.000  winner=o, cred=drop  +  opener=all
+exclude {('datum', 'pairs'): 2, ('opener', 'value'): 1, ('opener', 'pairs'): 2, ('tx', 'outs'): 2, ('range', 'bound'): 9, ('range', 'pairs'): 4, ('bound', 'pairs'): 8, ('elem', 'value'): 1, ('mkname', 'pairs'): 1, ('pairs', 'names'): 5}
+pairs 2144 of which add up exactly 1914

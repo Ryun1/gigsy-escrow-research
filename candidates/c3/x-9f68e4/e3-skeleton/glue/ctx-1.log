@@ -1,0 +1,1 @@
+../../slot.sh: line 10: 88548 Alarm clock: 14         nice -n 10 "$@"

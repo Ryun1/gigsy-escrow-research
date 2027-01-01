@@ -1,0 +1,57 @@
+id: Q172
+track: research
+title: 'C3 P2 (shop, swap): blind design round values, not fields'
+status: refuted
+created: '2026-12-30T23:39:59+00:00'
+updated: '2026-12-31T09:37:35+00:00'
+hypothesis: A blind designer told to treat the payment as one value test finds another structure
+prediction: An exact shop below 5,934.7 or swap below 6,229.1
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-pay-layout
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/p2-blind/memo.md
+  at: '2026-12-31T09:37:35+00:00'
+  session: x9f6-P2
+  summary: Blind designs reached 6,320.40 on swap (best 6,229.18) and 6,000.13 on shop (best 5,934.71);
+    quick check only
+  closure_kind: cell
+  reopen_condition: 'Band: blind hand designs of shop and swap to 31 December 2026. Reopen if the annealer
+    takes g-a under 6,229.18 or h-align under 5,934.71'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-pay-layout
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:39:59+00:00'
+  kind: queued->in-progress
+  who: x9f6-P2
+  detail: 'C3 P2 (shop, swap): blind design round values, not fields'
+  snapshot: {}
+- at: '2026-12-31T09:37:35+00:00'
+  kind: in-progress->refuted
+  who: x9f6-P2
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,95 @@
+opener   pair         +0    +0.000 |  7720.389  975  2264.389  as now
+opener   drop          not alone     | none from this start
+opener   snd          -3   +96.672 |  7798.702  974  2342.702  opener=snd; pick=state, work=hit
+opener   all        +103   +41.542 | none from this start
+opener   none          not alone     | none from this start
+ctx      o            +0    +0.000 |  7720.389  975  2264.389  as now
+ctx      pair        +47   -20.771 |  7955.777 1023  2235.777  ctx=pair; pick=end-number, work=number
+ctx      drop        +42   -19.049 |  7946.981 1019  2226.981  ctx=drop; pick=state, work=hit
+ctx      snd         +44    -8.687 |  7957.343 1021  2237.343  ctx=snd; pick=state, work=hit
+ctx      list        +82   +15.959 |  8201.989 1059  2261.989  ctx=list; pick=state, work=hit
+ctx      again       +63   +60.202 |  8124.749 1039  2316.749  ctx=again; pick=end-number, work=number
+tx       o            +0    +0.000 |  7720.389  975  2264.389  as now
+tx       pair        +47   -20.771 |  7955.777 1023  2235.777  tx=pair; pick=end-number, work=number
+tx       drop        +42   -19.049 |  7946.981 1019  2226.981  tx=drop; pick=state, work=hit
+tx       snd         +44    -8.687 |  7957.343 1021  2237.343  tx=snd; pick=state, work=hit
+tx       list        +75   +16.910 |  8158.941 1052  2262.941  tx=list; pick=state, work=hit
+tx       late          not alone     | none from this start
+tx       each        +97   +44.920 |  8318.950 1074  2290.950  tx=each; pick=state, work=hit
+who      o+o         +16   +20.771 |  7829.160  991  2285.160  who=o+o
+who      o+pair      +63    +0.000 | none from this start
+who      o+drop      +58    +1.722 | none from this start
+who      o+snd       +60   +12.084 | none from this start
+who      pair+o      +63    +0.000 | none from this start
+who      pair+pair  +110   -20.771 | none from this start
+who      pair+drop  +105   -19.049 | none from this start
+who      snd+o       +60   +12.084 | none from this start
+who      snd+snd    +104    +3.397 | none from this start
+who      snd+drop   +102    -6.965 | none from this start
+who      fields+o   +115   +70.965 | none from this start
+who      fields+drop+157   +51.916 | none from this start
+who      each+o     +112   +68.713 | none from this start
+who      each+drop  +154   +49.664 | none from this start
+who      W:o          +0    +0.000 |  7720.389  975  2264.389  as now
+who      W:pair      +47   -20.771 | none from this start
+who      W:snd       +44    +3.397 | none from this start
+ilist    tail         +0    +0.000 |  7720.389  975  2264.389  as now
+ilist    case         +7    -0.811 |  7755.737  983  2255.737  ilist=case; pick=end-number, work=number
+ilist    head        +17   +21.796 |  7841.979  999  2253.979  ilist=head; pick=state, work=hit; hname=yes
+elem     o            +0    +0.000 |  7720.389  975  2264.389  as now
+elem     pair        +47   -62.312 |  7914.235 1023  2194.235  elem=pair; pick=end-number, work=number
+elem     drop        +42   -57.146 |  7908.884 1019  2188.884  elem=drop; pick=state, work=hit
+elem     snd         +44   -26.060 |  7939.970 1021  2219.970  elem=snd; pick=state, work=hit
+elem     list        +75   +38.993 |  8181.023 1052  2285.023  elem=list; pick=state, work=hit
+elem     twice       +76   +25.461 |  8167.491 1053  2271.491  elem=twice; pick=state, work=hit
+elem     twice-J     +76  +148.464 |  8290.494 1053  2394.494  elem=twice-J; pick=state, work=hit
+elem     rest-open     not alone     | none from this start
+option   o            +0    +0.000 |  7720.389  975  2264.389  as now
+option   pair        +47   -20.771 | none from this start
+option   drop        +42   -19.049 | none from this start
+option   snd         +44    -8.687 | none from this start
+option   late        +20   -40.624 |  7793.406  997  2205.406  pick=state, work=hit, option=late
+option   late-drop   +35   -18.131 | none from this start
+option   late-J      +20   +20.771 |  7822.236  989  2278.236  pick=n, work=hit, option=late-J
+option   list        +40   -19.853 | none from this start
+datum    first        +0    +0.000 |  7720.389  975  2264.389  as now
+datum    J            +0   +61.394 |  7751.631  965  2339.631  pick=datum, datum=J, V=opened
+datum    head-snd    +17   +32.855 |  7866.885  994  2278.885  pick=state, datum=head-snd, work=hit
+datum    pair        +27   +19.853 |  7865.318  996  2277.318  pick=datum, datum=pair, work=hit
+datum    snd         +24   +31.937 |  7854.173  989  2310.173  pick=datum, datum=snd, V=opened
+pick     value        +0    +0.000 |  7720.389  975  2264.389  as now
+pick     datum         not alone     |  7751.631  965  2339.631  pick=datum, datum=J, V=opened
+pick     n             not alone     |  7822.236  989  2278.236  pick=n, work=hit, option=late-J
+pick     outs        +13   +21.582 |  7822.129  989  2278.129  pick=outs, work=hit
+pick     error       +14   +11.064 |  7811.612  990  2267.612  pick=error, work=hit
+pick     ours          not alone     | none from this start
+pick     info          not alone     | none from this start
+pick     field       +20   +20.771 |  7873.160  995  2285.160  pick=field
+pick     state         not alone     |  7746.030  977  2246.030  pick=state, work=hit
+pick     end-number    not alone     |  7755.630  983  2255.630  pick=end-number, work=number; map=case8
+pick     list          not alone     |  7755.630  983  2255.630  pick=list, work=list; map=case8
+map      d8           +0    +0.000 |  7720.389  975  2264.389  as now
+map      case8        +7    -0.918 |  7755.630  983  2255.630  map=case8; pick=end-number, work=number
+map      tail7       +19   +28.364 |  7862.394  996  2274.394  map=tail7; pick=state, work=hit
+map      case7        +6    +6.783 |  7752.813  983  2252.813  map=case7; pick=state, work=hit
+outs     case         +0    +0.000 |  7720.389  975  2264.389  as now
+outs     head-tail   +13   +21.582 |  7811.612  990  2267.612  outs=head-tail; pick=state, work=hit
+outs     case-case   +27   +19.853 |  7897.883 1004  2265.883  outs=case-case; pick=state, work=hit
+work     end          +0    +0.000 |  7720.389  975  2264.389  as now
+work     hit           not alone     |  7746.030  977  2246.030  pick=state, work=hit
+work     number        not alone     |  7755.630  983  2255.630  pick=end-number, work=number; map=case8
+work     list          not alone     |  7755.630  983  2255.630  pick=list, work=list; map=case8
+V        list         +0    +0.000 |  7720.389  975  2264.389  as now
+V        opened        not alone     |  7751.631  965  2339.631  pick=datum, datum=J, V=opened
+search   named        +0    +0.000 |  7720.389  975  2264.389  as now
+search   twice        -2   +79.779 |  7781.809  975  2325.809  search=twice; pick=state, work=hit
+search   karg        +16   -20.771 |  7787.618  991  2243.618  search=karg
+place    in           +0    +0.000 |  7720.389  975  2264.389  as now
+place    out           not alone     |  7746.030  977  2246.030  pick=state, work=hit, place=out
+eq       ka           +0    +0.000 |  7720.389  975  2264.389  as now
+eq       ak           +0    +0.000 |  7720.389  975  2264.389  eq=ak
+hname    no           +0    +0.000 |  7720.389  975  2264.389  as now
+hname    yes         +11    +0.000 |  7790.030  988  2246.030  hname=yes; pick=state, work=hit
+hname    second      +13   +20.771 |  7810.801  990  2266.801  hname=second; pick=state, work=hit
+hname    both        +27   +20.771 |  7898.801 1004  2266.801  hname=both; pick=state, work=hit
+hname    first       +40   +41.542 |  7943.719 1013  2267.719  hname=first; pick=state, work=hit, option=late

@@ -1,0 +1,36 @@
+xleast: start 10173.781; red 3, refund 11, datum 4, sign 1, pay 15 within 130, 61 others, 1 fail alone (opener=drop); 2579 programs priced; 324 sets that could come within 60 of 10,173.78 (0 don't build), 35998 nodes; guess off by -0.00 to 0.00; 0.1 + 1.7 + 2.2 s
+  1459 bits: least run 2151.224, 10291.224 | names=N; opener=snd
+  1460 bits: least run 2130.453, 10270.453 | opener=snd
+  1462 bits: least run 2054.552, 10194.552 | names=N
+  1463 bits: least run 2033.781, 10173.781 | as now
+  1464 bits: least run 2154.686, 10338.686 | cname=yes; names=N; opener=snd
+  1465 bits: least run 2126.992, 10310.992 | names=H; opener=snd
+  1466 bits: least run 2150.765, 10334.765 | dl=case; names=N; opener=snd
+  1467 bits: least run 2058.014, 10242.014 | cname=yes; names=N
+  1468 bits: least run 2030.319, 10214.319 | names=H
+  1469 bits: least run 2054.093, 10238.093 | dl=case; names=N
+  1470 bits: least run 2033.322, 10217.322 | value=inside
+  1471 bits: least run 2064.478, 10248.478 | start=o; names=H
+  1472 bits: least run 2068.399, 10296.399 | winner=fs, cname=yes; names=H
+  1473 bits: least run 2033.781, 10261.781 | cname=yes; names=H
+ 0 10173.781 1463 2033.781 as now
+ 1 10194.552 1462 2054.552 names=N
+ 2 10204.478 1463 2064.478 start=o  (3 alike)
+ 3 10208.399 1462 2068.399 winner=fs
+ 4 10214.319 1468 2030.319 names=H
+ 5 10217.322 1470 2033.322 value=inside  (2 alike)
+ 6 10221.243 1468 2037.243 cname=yes
+ 7 10231.628 1468 2047.628 eqname=yes
+ 8 10235.176 1463 2095.176 winner=o; start=o  (2 alike)
+ 9 10238.093 1469 2054.093 dl=case; names=N
+10 10239.096 1462 2099.096 winner=fs; start=o  (2 alike)
+11 10242.014 1467 2058.014 cname=yes; names=N
+12 10248.019 1470 2064.019 start=o, dl=case  (6 alike)
+13 10248.478 1471 2064.478 start=o; names=H  (3 alike)
+14 10248.937 1467 2064.937 winner=fs; names=H
+15 10251.940 1468 2067.940 winner=o, cname=yes  (3 alike)
+16 10251.940 1469 2067.940 winner=fs; value=inside  (2 alike)
+17 10252.399 1467 2068.399 names=N; eqname=yes
+18 10255.861 1467 2071.861 winner=fs, cname=yes
+19 10261.781 1473 2033.781 cname=yes; names=H
+nothing at 10,173.78 or less

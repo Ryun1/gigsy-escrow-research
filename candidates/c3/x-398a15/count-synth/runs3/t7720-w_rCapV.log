@@ -1,0 +1,7 @@
+== t7720-w_rCapV: --w w_rV --beat 7720.3 --show 12
+Thu 31 Dec 2026 04:15:14 GMT
+form w_rV: 360 bits fixed, bound for the rest 5564.86, lower bound at the start 5605.61
+bound 5564.9: 0 states, 0 solved, 0 answers, 0.0s
+exit 0
+Thu 31 Dec 2026 04:15:14 GMT
+finished

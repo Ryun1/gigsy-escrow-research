@@ -1,0 +1,57 @@
+base price 5002.515 bits 668 steps 118.0 wrong None in 15.958167ms
+1675 mutants, 1 exact, 0 cheaper; 7 sharp cases (4 allowed) in 44.662417ms
+53 regions
+#0 region 10 bits, searched to 18 COMPLETE BACK 0.0s tests 55 tabs 1 sols 1 sharp 7 | unit | keep 
+#1 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 95 tabs 2 sols 1 sharp 7 | #unConstrData | keep 
+#2 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 108 tabs 2 sols 1 sharp 7 | #unListData | keep 
+#3 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 107 tabs 2 sols 1 sharp 7 | #unConstrData | keep 
+#4 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 130 tabs 3 sols 1 sharp 7 | #equalsData | keep 
+#5 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 105 tabs 2 sols 1 sharp 7 | #unListData | keep 
+#6 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 105 tabs 2 sols 1 sharp 7 | #unConstrData | keep 
+#7 region 11 bits, searched to 19 COMPLETE BACK 0.0s tests 105 tabs 2 sols 1 sharp 7 | #unConstrData | keep 
+#8 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 66 tabs 1 sols 1 sharp 7 | v0 | keep 
+#9 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 78 tabs 1 sols 1 sharp 7 | v1 | keep 
+#10 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 292 tabs 6 sols 1 sharp 9 | v4 | keep 
+#11 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 146 tabs 3 sols 1 sharp 9 | v4 | keep 
+#12 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 141 tabs 4 sols 1 sharp 9 | v3 | keep 
+#13 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 87 tabs 1 sols 1 sharp 9 | v7 | keep 
+#14 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 87 tabs 1 sols 1 sharp 9 | v5 | keep 
+#15 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 87 tabs 1 sols 1 sharp 9 | v6 | keep 
+#16 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 162 tabs 5 sols 1 sharp 9 | v4 | keep 
+#17 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 165 tabs 5 sols 1 sharp 9 | v4 | keep 
+#18 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 90 tabs 1 sols 1 sharp 9 | v9 | keep 
+#19 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 168 tabs 4 sols 1 sharp 9 | v3 | keep 
+#20 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 171 tabs 5 sols 1 sharp 9 | v4 | keep 
+#21 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 87 tabs 1 sols 1 sharp 9 | v7 | keep 
+#22 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 87 tabs 1 sols 1 sharp 9 | v8 | keep 
+#23 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 75 tabs 1 sols 1 sharp 9 | v2 | keep 
+#24 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 138 tabs 5 sols 1 sharp 9 | v3 | keep 
+#25 region 12 bits, searched to 20 COMPLETE BACK 0.0s tests 141 tabs 5 sols 1 sharp 9 | v3 | keep 
+#26 region 14 bits, searched to 22 COMPLETE BACK 0.0s tests 134 tabs 2 sols 2 sharp 9 | (\ v5 unit) | keep 
+#27 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 187 tabs 3 sols 4 sharp 9 | #dropList | keep 
+#28 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 173 tabs 2 sols 1 sharp 9 | #headList | keep 
+#29 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 215 tabs 3 sols 1 sharp 9 | #dropList | keep 
+#30 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 168 tabs 2 sols 1 sharp 9 | #headList | keep 
+#31 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 173 tabs 2 sols 1 sharp 9 | #headList | keep 
+#32 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 206 tabs 3 sols 3 sharp 9 | #dropList | keep 
+#33 region 15 bits, searched to 23 COMPLETE BACK 0.0s tests 171 tabs 2 sols 1 sharp 9 | #headList | keep 
+#34 region 16 bits, searched to 24 COMPLETE BACK 0.0s tests 205 tabs 2 sols 2 sharp 9 | (\ v8 v8) | keep 
+#35 region 18 bits, searched to 26 COMPLETE BACK 0.0s tests 249 tabs 1 sols 1 sharp 9 | 8 | keep 
+#36 region 19 bits, searched to 27 COMPLETE BACK 0.0s tests 519 tabs 3 sols 2 sharp 9 | (\ v4 #headList) | keep 
+#37 region 19 bits, searched to 27 COMPLETE BACK 0.0s tests 517 tabs 3 sols 2 sharp 9 | (\ v4 #headList) | keep 
+#38 region 27 bits, searched to 35 COMPLETE BACK 0.0s tests 2013 tabs 1 sols 1 sharp 9 | [#unConstrData v0] | keep 
+#39 region 27 bits, searched to 35 COMPLETE BACK 0.0s tests 2809 tabs 1 sols 1 sharp 9 | [#unConstrData v1] | keep 
+#40 region 27 bits, searched to 35 COMPLETE BACK 0.0s tests 4748 tabs 2 sols 1 sharp 9 | [#equalsData v7] | keep 
+#41 region 28 bits, searched to 36 COMPLETE BACK 0.0s tests 6075 tabs 5 sols 1 sharp 9 | [v4 v4] | keep 
+#42 region 28 bits, searched to 36 COMPLETE BACK 0.0s tests 6172 tabs 3 sols 1 sharp 9 | [v3 v4] | keep 
+#43 region 28 bits, searched to 36 COMPLETE BACK 0.0s tests 4598 tabs 5 sols 1 sharp 9 | [v3 v3] | keep 
+#44 region 37 bits, searched to 45 COMPLETE BACK 0.0s tests 34601 tabs 2 sols 1 sharp 9 | [#dropList 8] | keep 
+#45 region 37 bits, searched to 45 COMPLETE BACK 0.0s tests 23214 tabs 1 sols 2 sharp 9 | (case v2 (\ v4 #headList)) | keep 
+#46 region 41 bits, searched to 49 COMPLETE BACK 0.0s tests 106696 tabs 3 sols 1 sharp 9 | (\ v5 [#dropList 8]) | keep 
+#47 region 43 bits, searched to 51 COMPLETE BACK 0.0s tests 163388 tabs 6 sols 2 sharp 9 | [#equalsData v7 v5] | keep 
+#48 region 46 bits, searched to 54 COMPLETE BACK 0.1s tests 407187 tabs 10 sols 2 sharp 9 | (case v9 [v3 v4]) | keep 
+#49 region 48 bits, searched to 56 COMPLETE BACK 0.1s tests 278387 tabs 1 sols 2 sharp 9 | (case [#unConstrData v0] #dropList) | keep 
+#50 region 50 bits, searched to 58 COMPLETE BACK 0.2s tests 1429016 tabs 21 sols 2 sharp 9 | (\ v9 (case v9 [v3 v4])) | keep 
+#51 region 52 bits, searched to 60 COMPLETE BACK 0.3s tests 1083089 tabs 6 sols 2 sharp 9 | [#unConstrData (case v2 (\ v4 #headList))] | keep 
+#52 region 54 bits, searched to 62 COMPLETE BACK 0.9s tests 4161790 tabs 41 sols 2 sharp 9 | (\ v8 v9 (case v9 [v3 v4])) | keep 
+53 regions tried, 53 complete, 1.729536959s

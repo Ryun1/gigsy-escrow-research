@@ -1,0 +1,8 @@
+the front (bits, run cost, price):
+  real 1458 pad 0 run 2069.74 price 10209.74 kept 80
+  real 1459 pad 0 run 2069.74 price 10209.74 kept 32
+  real 1462 pad 0 run 2069.74 price 10209.74 kept 64
+  real 1463 pad 0 run 2073.20 price 10213.20 kept 64
+  real 1464 pad 0 run 2069.74 price 10253.74 kept 80
+  real 1465 pad 0 run 2069.28 price 10253.28 kept 64
+end: opened 16, priced 11750, right 409; 10209.738 -> 10209.738

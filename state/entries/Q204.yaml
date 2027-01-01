@@ -1,0 +1,60 @@
+id: Q204
+track: research
+title: 'Two-of-three: several places at once, searched by the kind of every value'
+status: refuted
+created: '2027-01-01T15:01:43+00:00'
+updated: '2027-01-01T15:01:43+00:00'
+hypothesis: A right two-of-three under 5,000.375 differs from g668, u1, u3 or n1 in several places at
+  once
+prediction: a right program under 5,000.375
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- joint-search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/typed/memo.md
+  at: '2027-01-01T15:01:43+00:00'
+  session: x9ee-typed
+  summary: 'No right program under 5,000.375 in the finished groups: step, start, round and hit open on
+    g668, u1 and u3 in six name orders, n1 with hit and others, ksy-1 without least sizes, and s as any
+    function on u1 and u3; eight long runs unfinished or not started'
+  closure_kind: cell
+  reopen_condition: 'Only within typed/memo.md''s limits (one comparison site, 12 comparisons or more,
+    least sizes except in -L runs). Open: six g668 groups with s as any function, ksy-3-PSR-L, sky-g-PSR-L,
+    main with step and start; ./all.sh long2.txt carries on'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - joint-search
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2027-01-01T15:01:43+00:00'
+  kind: queued->in-progress
+  who: x9ee-typed
+  detail: 'Two-of-three: several places at once, searched by the kind of every value'
+  snapshot: {}
+- at: '2027-01-01T15:01:43+00:00'
+  kind: in-progress->refuted
+  who: x9ee-typed
+  detail: ''
+  snapshot: {}

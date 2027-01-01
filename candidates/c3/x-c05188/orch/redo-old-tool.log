@@ -1,0 +1,44 @@
+CONTROL shop-live amt b2
+c051-shop-live-amt-b2
+   2 FOUND 5934.685 788 bits
+CONTROL swap-live amt b2
+c051-swap-live-amt-b2
+to beat 6230  31 regions tried, 30 complete, 25.628354333s
+CONTROL swap-live amt b1
+c051-swap-live-amt-b1
+to beat 6230  55 regions tried, 54 complete, 13.228722292s
+CONTROL swap-live amt bw
+c051-swap-live-amt-bw
+to beat 6230  30 regions tried, 30 complete, 360.246459ms
+CONTROL swap-live amt b3
+c051-swap-live-amt-b3
+to beat 6230  5 regions tried, 1 complete, 57.157683125s
+FAILED swap amt
+REAL
+c051-shop-live-amt-bw
+to beat 5934.6  29 regions tried, 29 complete, 2.232302792s
+REAL
+c051-shop-value-amt-bw
+to beat 5934.6  29 regions tried, 29 complete, 2.269726292s
+REAL
+c051-shop-live-amt-b1
+to beat 5934.6  59 regions tried, 59 complete, 6.216225s
+REAL
+c051-shop-value-amt-b1
+to beat 5934.6  62 regions tried, 62 complete, 7.910206125s
+REAL
+c051-shop-live-amt-b2
+to beat 5934.6  22 regions tried, 21 complete, 23.446674625s
+REAL
+c051-shop-value-amt-b2
+to beat 5934.6  17 regions tried, 16 complete, 17.612840459s
+REAL
+c051-shop-live-amt-b3
+to beat 5934.6  6 regions tried, 3 complete, 68.041633917s
+REAL
+c051-shop-value-amt-b3
+to beat 5934.6  4 regions tried, 3 complete, 41.725993458s
+CONTROL shop-live addr b2
+c051-shop-live-addr-b2
+   2 FOUND 5934.685 788 bits
+CONTROL swap-live addr b2

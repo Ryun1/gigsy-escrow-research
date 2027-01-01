@@ -1,0 +1,14 @@
+(let (
+ O (\ k x (case [#unConstrData x] (\ _ f (case f k))))
+ L (\ s k l key (case l
+     (\ h t [O (\ a r [s s (case [#equalsData a key] k (case r k)) t key]) h])
+     k))
+ N [O (\ d _ [#unIData d])])
+ [O [O (\ ins r f1
+   (case [#tailList f1]
+     [O [L L
+       [O [L L
+          (\ val q v _ s _ (case [#equalsData [#headList v] val] error
+              (case [#subtractInteger [N [#headList q]] [N [#headList s]]] error unit)))
+          [#unListData (case [#tailList r] (case [#unMapData [#headList [#dropList 8 r]]] (\ _ #chooseList)))]]]
+       [#unListData ins]]]))]])

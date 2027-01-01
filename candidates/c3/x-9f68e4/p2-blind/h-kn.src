@@ -1,0 +1,8 @@
+; KN: self-k and the waiting function together: the loop has no name and no let at all
+(let (E (\ k h [(case (case [#unConstrData h] #dropList) k) k]))
+[E [E (\ x v k1 r k2
+   (case [#unListData (case v (\ u #headList))] [E 
+   (case [#tailList r] [E [E [E (\ m d y1 z1 y2 z2 y3 z3 a w k t
+   (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList d]] [#lookupCoin $ $ [#unValueData [#headList w]]]])
+     (case t [E k])
+     (case [#tailList [#unMapData [#headList [#dropList 8 v]]]] error unit)))]]])]))]])

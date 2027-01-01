@@ -1,0 +1,1 @@
+GS-sxny-h10-miss | [(\ w [(\ f ?) (\ s x n y (case (D x y) ?83:n,w ?12))]) (\ q (case KEYS [q q]))] | --glue 11 --hglue 4 --kinds s:1,n:2 --self s --outer 3 --extra 0 --first 9 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0

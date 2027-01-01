@@ -1,0 +1,19 @@
+1243 parts of its own, 720 from others
+1 recipients, 10 donors, 1963 parts; best 5989.882, smooth 5857.88; target 5945.2; 0 s
+1: opened 5857.88 smooth, 799 bits, gen 0 [h0.src]: 35 new right, 101 new parts, pool 36, 1 s
+2: opened 5857.88 smooth, 800 bits, gen 1 [h0.src/local]: 20 new right, 28 new parts, pool 56, 2 s
+3: opened 5349.54 smooth, 710 bits, gen 1 [h0.src/frame@62]: 23 new right, 0 new parts, pool 79, 4 s
+4: opened 5857.88 smooth, 799 bits, gen 1 [h0.src/compare@55]: 8 new right, 105 new parts, pool 87, 4 s
+5: opened 5857.88 smooth, 800 bits, gen 2 [h0.src/local/compare@55]: 7 new right, 16 new parts, pool 94, 5 s
+6: opened 5178.85 smooth, 684 bits, gen 2 [h0.src/frame@62/part@66]: 28 new right, 0 new parts, pool 122, 7 s
+7: opened 5857.88 smooth, 799 bits, gen 1 [h0.src/wait]: 4 new right, 50 new parts, pool 126, 8 s
+8: opened 5857.88 smooth, 800 bits, gen 2 [h0.src/local/hoist]: 4 new right, 15 new parts, pool 130, 9 s
+9: opened 5384.95 smooth, 710 bits, gen 1 [h0.src/frame@62]: 4 new right, 0 new parts, pool 134, 10 s
+10: opened 5857.88 smooth, 799 bits, gen 1 [h0.src/local]: 0 new right, 0 new parts, pool 134, 11 s
+11: opened 5895.46 smooth, 807 bits, gen 1 [h0.src/head@15]: 2 new right, 33 new parts, pool 136, 12 s
+12: opened 5279.49 smooth, 779 bits, gen 1 [h0.src/frame@48]: 16 new right, 0 new parts, pool 152, 46 s
+12 opened, made 1734551, past the first transaction 349447, new right 56; 5989.882 -> 5989.882; from {"compare": 2, "constr": 6, "drop": 6, "frame": 3, "head": 6, "hoist": 1, "idiom": 3, "lam": 1, "leaf": 10, "local": 2, "part": 2, "pass": 1, "tail": 6, "wait": 7}
+  799 bits, run 1501.882, price 5989.882 (+44.682), 0 over [h0.src]
+  806 bits, run 1500.964, price 6032.964 (+87.764), 7 over [h0.src/head@73]
+  814 bits, run 1494.959, price 6070.959 (+125.759), 7 over [h0.src/constr@65]
+crate/bin/breed-ekt breed $W/shop.cases lib/cs-rec.tsv lib/cs-don.tsv 5945.2   41.51s user 0.20s system 89% cpu 46.609 total

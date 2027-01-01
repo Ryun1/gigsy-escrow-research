@@ -1,0 +1,60 @@
+id: Q176
+track: research
+title: 'C3 R3 (all): what the UPLC world does, benchmarks, compilers and golf entries'
+status: refuted
+created: '2026-12-30T23:40:01+00:00'
+updated: '2026-12-31T01:18:08+00:00'
+hypothesis: Public UPLC work (CAPE, Plutarch, Plinth, Scalus, Aiken passes, improvement proposals) has
+  a trick we don't use
+prediction: One contract below its best
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-literature
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/r3-uplc/memo.md
+  at: '2026-12-31T01:18:08+00:00'
+  session: x9f6-R3
+  summary: 'No public UPLC trick beats a best: 15 variants built, all 0 wrong on --check, all dearer.
+    Call by case-of-constr pays only from 6 arguments. Nearest misses were already known (shop 786 bits
+    at 5,934.79, two-of-three 681 bits at 5,088.46)'
+  closure_kind: cell
+  reopen_condition: 'Band: public UPLC sources read up to 31 December 2026, 15 variants built on the eight
+    best layouts at protocol 11. Reopen if protocol 12 (case on Data) applies, a new layout calls something
+    with six or more arguments, or a new public source appears'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-literature
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:40:01+00:00'
+  kind: queued->in-progress
+  who: x9f6-R3
+  detail: 'C3 R3 (all): what the UPLC world does, benchmarks, compilers and golf entries'
+  snapshot: {}
+- at: '2026-12-31T01:18:08+00:00'
+  kind: in-progress->refuted
+  who: x9f6-R3
+  detail: ''
+  snapshot: {}

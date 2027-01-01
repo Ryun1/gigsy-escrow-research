@@ -1,0 +1,4 @@
+./sweep.sh: line 4: 64899 Terminated: 15          ./wide.sh $l run/$n.src --kept $k --lo $lo --hi $hi --secs $s --total $t > run/$n-k$k-$hi.log 2>&1
+secret k1 12-60: 0 complete, 
+./sweep.sh: line 4: 88538 Terminated: 15          ./wide.sh $l run/$n.src --kept $k --lo $lo --hi $hi --secs $s --total $t > run/$n-k$k-$hi.log 2>&1
+owner k1 12-60: 0 complete, 

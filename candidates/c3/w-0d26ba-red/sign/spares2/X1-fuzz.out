@@ -1,0 +1,12 @@
+X1 starts from 1280 allowed transactions
+19748 different transactions, 9799 allowed by theirs, differences {}, 0 changes not made; dearer than theirs in 0, worst ratio mem 0.59 cpu 0.56; 68s
+371 one-node changes: 338 open none of 40 allowed transactions, 26 caught, 7 not told apart; 85s
+  same? branch copied into a second 8)] v3]]] [[[v1 (case  =>  8)] v3]]] [[[v1 (case v4 (lam v5 (force (builtin headList))))] [v0 (lam v5 (lam v6 (lam v7 (lam v8 (lam v9 (lam v10 [(lam v11 [[v11 (lam v12 (lam v13 (lam v14 (lam v15 (case [[(builtin equalsData) v14] v12] (error) (case v15 [v0 (lam v16 (lam v17 (lam v18 (case [[(builtin subtractInteger) [(builtin unIData) v16]] [(builtin unIData) v5]] (error) [v11 (lam v19 [v11 (con unit ())])]))))]))))))] [(builtin unListData) (case v3 (lam v12 (force (builtin headList))))]]) [v1 v8]]))))))]] [(builtin unListData) v2]] [[[v1 (case
+  same? branch copied into a second (case v4 (lam v5  =>  (case v4 (lam v5 (force (builtin headList))) (lam v5
+  same? branch copied into a second (con unit ())])]))))]))))))] [(builtin  =>  (con unit ())])]))))] [v0 (lam v16 (lam v17 (lam v18 (case [[(builtin subtractInteger) [(builtin unIData) v16]] [(builtin unIData) v5]] (error) [v11 (lam v19 [v11 (con unit ())])]))))]))))))] [(builtin
+  same? branch copied into a second (force (builtin headList))))]]) [v1  =>  (force (builtin headList))) (lam v12 (force (builtin headList))))]]) [v1
+  same? branch copied into a second (case v2 v3)))))] v3)))])))]])  =>  (case v2 v3) (case v2 v3)))))] v3)))])))]])
+  same? branch copied into a second (case v2 v3)))))] v3)))])))]])  =>  (case v2 v3 v3)))))] v3)))])))]])
+  same? branch copied into a second (case v3 v0))))))]  =>  (case v3 v0 v0))))))]
+X1 12000 on scalus, allowed 6002 | theirs and ours differ 0 | engine differs 0
+{}

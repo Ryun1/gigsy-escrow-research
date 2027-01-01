@@ -1,0 +1,57 @@
+id: Q196
+track: research
+title: 'Counter and two-of-three: a wrong kind of value instead of a test'
+status: refuted
+created: '2026-12-31T14:02:53+00:00'
+updated: '2026-12-31T14:02:54+00:00'
+hypothesis: The escrow's fail-by-type choice also removes tests from the counter and the two-of-three
+prediction: a program under 7,720.39 or 5,000.38 with no test left at the place changed
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- fail-by-type
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/bytype/memo.md
+  at: '2026-12-31T14:02:53+00:00'
+  session: x9ee-bytype
+  summary: 'Twelve programs, none under the live price: nearest t-stack 5,213.13 and c-gate 7,826.86.
+    Neither contract tests a fact twice, so at most 5 bits are in it'
+  closure_kind: slope
+  reopen_condition: a layout where one fact is tested on two paths, or a comparison whose last value arrives
+    later anyway
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - fail-by-type
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T14:02:53+00:00'
+  kind: queued->in-progress
+  who: x9ee-bytype
+  detail: 'Counter and two-of-three: a wrong kind of value instead of a test'
+  snapshot: {}
+- at: '2026-12-31T14:02:54+00:00'
+  kind: in-progress->refuted
+  who: x9ee-bytype
+  detail: ''
+  snapshot: {}

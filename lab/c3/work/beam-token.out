@@ -1,0 +1,9 @@
+round 1: 2 programs, 197 of 200 parts finished, 16 new; cheapest 5030.1, smooth 4925.6  [7s]
+round 2: 10 programs, 974 of 987 parts finished, 34 new; cheapest 5030.1, smooth 4925.6  [33s]
+round 3: 10 programs, 322 of 326 parts finished, 0 new; cheapest 5030.1, smooth 4925.6  [40s]
+stopped: out of time
+(\ v0 (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case v4 (\ v5 v6 (case [#unConstrData [#headList v6]] (\ v7 v8 (case [#unConstrData (case v8 (\ v9 #headList))] (\ v9 v10 [(\ v11 [v11 v11 [#unListData [#headList (case [#unConstrData v3] (\ v12 [#dropList 2]))]]]) (\ v11 v12 (case v12 (\ v13 v14 (case [#lessThanEqualsInteger 1 [#lookupCoin [#unBData [#headList v10]] (bytes 746f6b656e) [#unValueData [#headList (case [#unConstrData v13] (\ v15 #tailList))]]]] [v11 v11 v14] unit))))])))))))))))
+end0.hex: 5031  96 bytes (749 bits, 3 spare)  9722 mem  3399751 cpu  92.0 steps
+end0.hex: other uses all refused, of 3120
+{"file":"/tmp/c3climb.d16vfqi6/end0.hex","ok":true,"mem":9722,"cpu":3399751,"bytes":96,"cost":5031,"par":21581,"checks":20002,"extra":60000,"allowed":51065}
+kept as candidates/c3/p-token/best-5031.src

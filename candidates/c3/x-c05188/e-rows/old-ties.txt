@@ -1,0 +1,14 @@
+old: start 10194.552; red 9, refund 8, sign 1, pay 13 within 130, 74 others, 1 fail alone (opener=drop); 3177 programs priced; 672 sets that could come within 45 of 10,173.78 (0 don't build), 457922 nodes; guess off by 0.00 to 0.00; 0.1 + 2.7 + 8.3 s
+  1462 bits: least run 2054.552, 10194.552 | as now
+  1463 bits: least run 2033.781, 10173.781 | names=no
+  1468 bits: least run 2030.319, 10214.319 | names=H
+  1470 bits: least run 2033.322, 10217.322 | value=inside; names=no
+ 0 10173.781 1463 2033.781 names=no  (56 alike)
+ 1 10194.552 1462 2054.552 as now  (56 alike)
+ 2 10204.478 1463 2064.478 start=o; names=no  (168 alike)
+ 3 10208.399 1462 2068.399 winner=fs; names=no  (56 alike)
+ 4 10214.319 1468 2030.319 names=H  (56 alike)
+ 5 10217.322 1470 2033.322 value=inside; names=no  (112 alike)
+ 6 10221.243 1468 2037.243 cname=yes; names=no  (28 alike)
+ 7 10231.628 1468 2047.628 names=no; eqname=yes  (64 alike)
+nothing at 10,173.78 or less

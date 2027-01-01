@@ -1,0 +1,60 @@
+id: Q168
+track: research
+title: 'C3 E4 (escrow): constants, records and branches shared between award and refund'
+status: refuted
+created: '2026-12-30T23:39:57+00:00'
+updated: '2026-12-31T08:29:17+00:00'
+hypothesis: Refund's redeemer is the same Data as no script; one value serves both paths, and the paths
+  join later
+prediction: An exact escrow below 10,288.57
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-escrow-sharing
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/e4-sharing/memo.md
+  at: '2026-12-31T08:29:17+00:00'
+  session: x9f6-E4
+  summary: 'Nearest is s8-named at 10,305.90 (1,493 bits) against 10,288.57: the last record opened by
+    hand on both paths and headList named. pick3 has 1,487 real bits but lacks only its padding; 10,395
+    combinations of measured rewrites don''t fix it'
+  closure_kind: cell
+  reopen_condition: 'Band: best-10289, early-w and s8 forms sharing more between award and refund, to
+    31 December 2026. Reopen if s8-named loses 17.4 of run at 1,495 bits or less, or if a free move of
+    3 mod 4 bits crosses pick3''s constant'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-escrow-sharing
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:39:57+00:00'
+  kind: queued->in-progress
+  who: x9f6-E4
+  detail: 'C3 E4 (escrow): constants, records and branches shared between award and refund'
+  snapshot: {}
+- at: '2026-12-31T08:29:17+00:00'
+  kind: in-progress->refuted
+  who: x9f6-E4
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,11 @@
+start 6320.1 862 bits, smooth 6221.1, 0 wrong of 10002
+level 1: opened 1 of 1, 87 priced, kept 28 right [4, 8, 8, 8] and 6 not yet, left 41; best 6320.1, smooth 6221.1; 1 s
+level 2: opened 34 of 34, 3038 priced, kept 28 right [4, 8, 8, 8] and 12 not yet, left 1010; best 6320.1, smooth 6221.1; 15 s
+level 3: opened 40 of 40, 2493 priced, kept 28 right [4, 8, 8, 8] and 14 not yet, left 1046; best 6320.1, smooth 6221.1; 27 s
+round 2 from 1 programs, width 60
+level 4: opened 1 of 1, 88 priced, kept 37 right [4, 10, 12, 11] and 6 not yet, left 32; best 6320.1, smooth 6221.1; 28 s
+level 5: opened 26 of 43, 1299 priced, kept 40 right [4, 12, 12, 12] and 14 not yet, left 928; best 6320.1, smooth 6221.1; 37 s
+level 6: opened 14 of 54, 771 priced, kept 40 right [4, 12, 12, 12] and 14 not yet, left 509; best 6320.1, smooth 6221.1; 41 s
+round 3 from 1 programs, width 90
+level 7: opened 1 of 1, 87 priced, kept 37 right [4, 10, 12, 11] and 7 not yet, left 30; best 6320.1, smooth 6221.1; 42 s
+end (time): made 266300, repeats 151796, priced 7863, tested 4267, right 238; 6320.1 -> 6320.1; moves that helped {}

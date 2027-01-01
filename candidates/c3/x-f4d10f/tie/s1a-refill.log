@@ -1,0 +1,8 @@
+base price 6320.011 bits 862 steps 158.0 wrong None in 69.381542ms
+3243 mutants, 16 exact, 0 cheaper; 7 sharp cases (4 allowed) in 1.892860917s
+7 regions
+#0 region 61 bits, searched to 0 2.4s tests 5565037 tabs 20 sols 1 sharp 7 | (case [#unListData v4] [v5 v5]) | keep 
+#1 region 61 bits, searched to 0 6.6s tests 9621573 tabs 50 sols 1 sharp 7 | [#lessThanEqualsInteger [#unIData [#headList v17]]] | keep 
+#2 region 65 bits, searched to 0 8.7s tests 16472239 tabs 38 sols 1 sharp 7 | (\ v5 (case [#unListData v4] [v5 v5])) | keep 
+stopped before region 3
+3 regions tried, 0 complete, 60.403665709s

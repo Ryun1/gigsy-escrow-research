@@ -1,0 +1,38 @@
+== near-w_vr: --w w_vr --beat 7765 --show 20
+Thu 31 Dec 2026 05:28:08 GMT
+form w_vr: 346 bits fixed, bound for the rest 5686.56, lower bound at the start 5440.22
+bound 5686.6: 1659178 states, 4448798 solved, 6 answers, 32.1s
+7720.39 975 bits linear 5641.95 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo (case [[#subtractInteger [[fo (\ val _ {fo nf1 [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData (case of1 (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList)))] vv] error #headList)))] (\ _ #headList))]})] [#unListData (case tf1 (\ _ #headList))]]] [#unIData n]] error unit)) (case r1 W)])]] [#unListData insd]])]]
+7746.03 977 bits linear 5634.59 [J [J (\ insd tf1 c1 (case [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ (case [[#subtractInteger [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))] (\ _ #headList))]] [#unIData n]] error {fo rt rt}))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]] error unit))]]
+7756.55 976 bits linear 5639.61 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo (case [[#subtractInteger [[fo (\ val _ nf1 (case nf1 (\ vv (case [[#equalsData vv] val] error {fo nf2 [#unIData (case [#unConstrData (case nf2 (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList)))] (\ _ #headList))]}))))] [#unListData (case tf1 (\ _ #headList))]]] [#unIData n]] error unit)) (case r1 W)])]] [#unListData insd]])]]
+7774.86 969 bits linear 5663.42 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [[#subtractInteger [#unIData [[J (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList))] (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))]]] [#unIData n]] error [{fo unit unit} unit]))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]])]]
+7782.70 968 bits linear 5665.76 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo (case [[#subtractInteger [[fo (\ val _ {fo nf1 [#unIData [[J (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList))] (case nf1 (\ vv (case [[#equalsData vv] [#headList of1]] error #headList)))]]})] [#unListData (case tf1 (\ _ #headList))]]] [#unIData n]] error unit)) (case r1 W)])]] [#unListData insd]])]]
+7789.11 984 bits linear 5672.18 [J [J (\ insd tf1 c1 (case (case [[#dropList 8] tf1] (\ redd _ [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [#unMapData redd] (\ _ (case [[#subtractInteger [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))] (\ _ #headList))]] [#unIData n]] error {fo rt rt}))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]])) error unit))]]
+  490476 2847.8 names {C1 TF1 INSD RT} waiting [INSL' JUNK] facts 7 want DF0 (k)
+  406128 1740.5 names {TF1 INSD N1} waiting [TF3] facts 1 want DIFF *
+  386906 3770.2 names {TF1 INSD REDD} waiting [K INSL' TF2 RT JUNK] facts 7 want DIFF (finder)
+  253458 136.7 names {INSD RT} waiting [A2OUT' TF2] facts 1 want A2OUT (take)
+  251913 462.5 names {RT VAL VV DAT} waiting [JUNK] facts 5 want DF0 *
+  251293 737.0 names {TF1 INSD} waiting [K INSL' TF2 TF3 TF3] facts 0 want A2OUT (finder)
+  197557 635.0 names {TF1 OUTSD OUT NF1} waiting [NF2 T2 TF3 RT JUNK] facts 3 want DF0 *
+  100895 1319.2 names {INSD REDD N1} waiting [JUNK RT TF3 C1] facts 9 want UNIT *
+   76172 168.8 names {RT NF2} waiting [A6DAT' JUNK] facts 1 want DF0 (take)
+   69986 1134.0 names {C1 TF1 INSD N1} waiting [JUNK RT TF2 C2 JUNK] facts 8 want RT (pop)
+   63050 706.9 names {C1 INSD N1} waiting [SOME JUNK IF0 JUNK] facts 0 want DIFF (pop)
+   58606 611.6 names {OUTSD OUT NF2} waiting [K T2] facts 2 want DF0 *
+   54095 606.3 names {TF1 INSD} waiting [INSL' TF2 TF3] facts 1 want SF0 (k)
+   50612 148.7 names {TF1 OUT} waiting [JUNK RT DF0] facts 1 want N1 *
+   49190 4077.5 names {TF1 INSD} waiting [K INSL' TF2 RT C1] facts 15 want UNIT (finder)
+   44128 355.7 names {TF1 OUT} waiting [JUNK RT DF0] facts 1 want N1I *
+   43820 980.0 names {R1 VAL NF1 T2} waiting [OUT JUNK NF1' T2'] facts 6 want DF0 (take)
+   43572 496.9 names {VAL NF1 VV} waiting [VV NF2 NF2 OF0] facts 4 want DF0 (pop)
+   41314 3843.1 names {INSD OUTSD RT} waiting [K OUTSL' TF3 JUNK] facts 14 want RT (finder)
+   40561 781.0 names {TF1 INSD} waiting [K INSL'] facts 0 want A2N (finder)
+   39854 1312.5 names {TF1 N FO NF1} waiting [T2 JUNK RT] facts 3 want DIFF *
+   34679 90.8 names {TF1 TF2} waiting [A2OUT' TF3 JUNK] facts 1 want UNIT (take)
+   33039 1876.8 names {TF1 N R1 VAL} waiting [OUT JUNK NF1 T2 RT] facts 11 want EQ (pop)
+   31010 2507.5 names {TF1 OUTSD OUT} waiting [OUT' JUNK K OUTSL' TF3 JUNK] facts 3 want A6N1 (take)
+   30627 290.9 names {TF1 RT R1} waiting [JUNK TF2 DF0] facts 0 want A2N1 (pop)
+exit 0
+Thu 31 Dec 2026 05:28:40 GMT
+finished

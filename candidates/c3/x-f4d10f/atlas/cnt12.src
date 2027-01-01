@@ -1,0 +1,7 @@
+(let (op (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+[op [op (\ ins tr cr [op (\ own so (case so [op (\ old _ _
+  [(\ s [(case [#unListData ins] s) s]) [op (\ ref out t s (case [#equalsData ref own] [(case t s) s] (case out [op (\ addr vals _
+    [(\ s [(case [#unListData (case tr (\ _ #headList))] s) s]) [op (\ a f t s [(\ R
+        (case [#equalsData a addr] R (case f (\ v g (case g [op (\ n _ _
+        (case [#subtractInteger [#unIData n] [#unIData old]] error (case [#equalsData v [#headList vals]] error (case R error unit))))])))))
+          [(case t s [#mkCons [#tailList [#unMapData [#headList [#dropList 8 tr]]]] ]) s]])]])])))]])])) (case cr (\ _ #headList))])]])

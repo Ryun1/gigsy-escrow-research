@@ -1,0 +1,7 @@
+start 6264.419, 855 bits, 0 free, 0 wrong of 10002; target 6229
+5896 micro changes, 1314 whole moves
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/x-f4d10f/slot.sh: line 7: 57482 Terminated: 15          nice -n 10 "$@"
+start 6264.419, 855 bits, 0 free, 0 wrong of 10002; target 6229
+5896 micro changes, 1314 whole moves
+94 of 657 first changes opened
+made 542702, cheap enough and allowed 2026, right 0; OUT OF TIME in 56 s

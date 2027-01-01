@@ -1,0 +1,21 @@
+xsecond: start 10390.588; red 3, refund 6, datum 27, sign 1, pay 9 within 150, 60 others, 2 fail alone (opener=drop; pairs=eat); 3224 programs priced; 16 sets that could come within 60 of 10,173.78 (0 don't build), 97759 nodes; guess off by -0.00 to 0.00; 0.1 + 2.4 + 6.2 s
+  1462 bits: least run 2054.552, 10194.552 | datum=o, eqname=no
+  1463 bits: least run 2033.781, 10173.781 | datum=o, eqname=no; names=no
+  1467 bits: least run 2058.014, 10242.014 | datum=o, eqname=no; cname=yes
+  1468 bits: least run 2030.319, 10214.319 | datum=o, eqname=no; names=H
+  1470 bits: least run 2033.322, 10217.322 | datum=o, eqname=no; names=no; value=inside
+  1473 bits: least run 2033.781, 10261.781 | datum=o, eqname=no; cname=yes; names=H
+ 0 10173.781 1463 2033.781 datum=o, eqname=no; names=no
+ 1 10194.552 1462 2054.552 datum=o, eqname=no
+ 2 10204.478 1463 2064.478 datum=o, eqname=no; start=o; names=no  (3 alike)
+ 3 10208.399 1462 2068.399 datum=o, eqname=no; winner=fs; names=no
+ 4 10214.319 1468 2030.319 datum=o, eqname=no; names=H
+ 5 10217.322 1470 2033.322 datum=o, eqname=no; names=no; value=inside
+ 6 10221.243 1468 2037.243 datum=o, eqname=no; cname=yes; names=no
+ 7 10231.628 1468 2047.628 datum=o; names=no
+ 8 10239.096 1462 2099.096 datum=o, eqname=no; winner=fs; start=o; names=no  (2 alike)
+ 9 10242.014 1467 2058.014 datum=o, eqname=no; cname=yes
+10 10248.937 1467 2064.937 datum=o, eqname=no; winner=fs; names=H
+11 10252.399 1467 2068.399 datum=o
+12 10261.781 1473 2033.781 datum=o, eqname=no; cname=yes; names=H
+nothing at 10,173.78 or less

@@ -1,0 +1,3 @@
+; r5 with the redeemer checked first and the fields tested by nullList
+(\ c [(\ g (case [#unConstrData c] (\ _ f (case (case [g (case (case f (\ _ g)) (\ _ g))] #dropList) (\ owner r9 [(\ s [(case [#unListData (case (case [#unConstrData [#headList f]] (\ _ [#dropList 7])) (\ range (case [#lessThanEqualsInteger [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))] [#unIData [#headList r9]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s]
+ (case (case [g f] (\ t (case t error #nullList))) error unit)))]))))) (\ p [#unConstrData (case p (\ _ #headList))])])

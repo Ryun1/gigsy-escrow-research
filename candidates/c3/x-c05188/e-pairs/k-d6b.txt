@@ -1,0 +1,1 @@
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d6b.c05188-d6bk.1501: 144 regions tried, 141 complete, 19.644641042s

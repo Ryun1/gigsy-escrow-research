@@ -1,0 +1,59 @@
+id: Q193
+track: research
+title: 'C3 N10 (counter): designs around the join of inputs and outputs'
+status: refuted
+created: '2026-12-31T13:16:23+00:00'
+updated: '2026-12-31T13:39:18+00:00'
+hypothesis: 'A layout that isn''t input search, output search, compare: joins, walks that leave uniqueness
+  on the stack and stop early'
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- join
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/count/memo.md
+  at: '2026-12-31T13:39:17+00:00'
+  session: x9ee-count
+  summary: Eight new counter designs, 0 wrong on check.sh except one marked unsafe, nearest 7,919.79 against
+    7,720.39. k2 and s1 lose even with a free early stop. Without the one-redeemer check the frame is
+    873 bits, 7,062.79
+  closure_kind: slope
+  reopen_condition: A one-redeemer check for UNSAFE-p1 that adds at most 7 bits and 76 of run, or 15 bits
+    and 32, beyond the 87-bit route to the redeemers
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - join
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:23+00:00'
+  kind: queued->in-progress
+  who: x9ee-count
+  detail: 'C3 N10 (counter): designs around the join of inputs and outputs'
+  snapshot: {}
+- at: '2026-12-31T13:39:18+00:00'
+  kind: in-progress->refuted
+  who: x9ee-count
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,56 @@
+id: Q199
+track: research
+title: Drafts that lack one check, for the machine repair
+status: refuted
+created: '2026-12-31T14:44:11+00:00'
+updated: '2026-12-31T14:44:12+00:00'
+hypothesis: A program without one fact can be repaired more cheaply than the live one proves it
+prediction: a right program under a live price
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- one-hole
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/holes/memo.md
+  at: '2026-12-31T14:44:12+00:00'
+  session: x9ee-holes
+  summary: Drafts with room on the two-of-three (nostr-once 4,585.74, room 70 bits), none worth it on
+    the escrow; one-place repairs finished without a find. Found and mended a fault in the repair tool
+  closure_kind: slope
+  reopen_condition: two places changed at once, or a longer part than the runs listed
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - one-hole
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T14:44:11+00:00'
+  kind: queued->in-progress
+  who: x9ee-holes
+  detail: Drafts that lack one check, for the machine repair
+  snapshot: {}
+- at: '2026-12-31T14:44:12+00:00'
+  kind: in-progress->refuted
+  who: x9ee-holes
+  detail: ''
+  snapshot: {}

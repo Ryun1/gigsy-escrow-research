@@ -1,0 +1,3 @@
+; refund: best-10289's opener, time-lock's loop
+(let (O (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+[O [O (\ _ tx cr (case cr (\ red i (case i [O (\ _ opt _ (case opt [O [O (\ cre dl _ _ (case [#dropList 6 tx] (\ rg u [O [O [O (\ s _ _ _ (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dl]]] [(\ s [(case [#unListData [#headList u]] s) s]) (\ x r s (case [#equalsData x cre] [(case r s) s] (case [#unConstrData red] (\ t n (case t error (case n error unit))))))]))]] rg])))]]))]))))]])

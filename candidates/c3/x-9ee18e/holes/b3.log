@@ -1,0 +1,1 @@
+../../x-398a15/slot.sh: line 11: 58262 Terminated: 15          nice -n 10 "$@"

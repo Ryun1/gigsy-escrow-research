@@ -1,0 +1,2 @@
+(\ c (case (case [#unConstrData c] #dropList) (\ tx r (case (case [#unConstrData (case r (\ _ #headList))] #dropList) (\ some _
+ [(\ go [go go [go go (\ _ unit)] [#unListData [#headList (case [#unConstrData tx] (\ _ [#dropList 8]))]]]) (\ self next l (case l (\ x [(\ h [h h [#unListData (case [#unConstrData some] (\ _ #headList))]]) (\ h k (case k (\ y (case [#equalsData x y] [h h] (\ _ next))) [self self next]))])))])))))

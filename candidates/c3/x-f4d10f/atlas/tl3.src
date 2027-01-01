@@ -1,0 +1,5 @@
+(let (op (\ k x (case (case [#unConstrData x] #dropList) k)))
+[op [op (\ _ t r (case [#dropList 6 t] (\ val u [op [op (\ ow ds _
+  [op [op (\ bound _ _ (case [#lessThanInteger [#unIData (case [#unConstrData bound] (\ _ #headList))] [#unIData [#headList ds]]]
+     (case [#unListData [#headList u]] [(\ s [s s]) (\ s x t (case [#equalsData x ow] (case t [s s]) unit))])))] val])]
+  [#headList (case [#unConstrData (case r (\ _ #headList))] #dropList)]])))]])

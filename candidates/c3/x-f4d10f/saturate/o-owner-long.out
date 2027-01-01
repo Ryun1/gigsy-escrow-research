@@ -1,0 +1,17 @@
+start: 3349.6 485 bits, 0 wrong of 10002
+read in: 59 values
+the goal is wrong on 0 transactions
+round 0: 93 values, 134 forms, 0 wrong; 0 s
+round 1: 95 values, 149 forms, 0 wrong; 0 s
+round 2: 95 values, 149 forms, 0 wrong; 0 s
+1 goals
+round 0: 146 values, 242 forms, 0 wrong; 0 s
+round 1: 146 values, 242 forms, 0 wrong; 0 s
+goal 0 loops 0: the program we began with is a way through it, at 3084.8
+1 searches; 0 s so far
+  polish: 48 of 48 parts searched to the end (at rho 1)
+3084.8  goal 0 helper 0 loops 0 (at least 1335): 3349.6 485 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v2] (\ v8 [#dropList 8]))]] [v7 v7])) (\ v9 v10 v11 (case [#equalsData v10 (case [#unConstrData v5] (\ v12 #headList))] (case v11 [v9 v9]) unit))])))))
+pass 1,40,18,1: 1 with a program, best 3084.8 (was 1000000000.0); 16 s
+BEST 3084.8: 3349.6 485 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v2] (\ v8 [#dropList 8]))]] [v7 v7])) (\ v9 v10 v11 (case [#equalsData v10 (case [#unConstrData v5] (\ v12 #headList))] (case v11 [v9 v9]) unit))])))))

@@ -59,12 +59,17 @@ def others(rows):
             tx, red, info = uncbor(bytes.fromhex(c)).v[1]; f = tx.v[1]; ref = info.v[1][0]; datum = info.v[1][1] if len(info.v[1]) > 1 else none
             reds = {x.key: x for x in [red, datum, ref, *(datum.v[1] if datum.k == "C" else []), none, I(0), I(1), I(100000000000), cred, voter, addr, L(), B(b""), M()]}.values()
             def put(i, v, info, rd): g = list(f); g[i] = v; g[9] = M((info, rd)); return C(0, D("C", (0, g)), rd, info)
-            for rd in reds:
+            # and transactions an attacker would build to match: signed by the keys named, paying our own address and theirs plenty, with every datum
+            k1, k2 = B(b"\1" * 28), B(b"\2" * 28); rich = M((B(b""), M((B(b""), I(10**12)))), *[(B(x), M((B(b"token"), I(10**6)))) for x in (bytes(28), b"\1" * 28)])
+            outs = [C(0, a, rich, dt, none) for a in (addr, C(0, C(0, k1), none), C(0, C(0, k2), none)) for dt in (none, C(2, datum), C(2, cred), C(2, k1))]
+            g = list(f); g[2] = L(*outs, *g[2].v); g[8] = L(k1, k2, *g[8].v); plain = f
+            for f in (plain, g):
+              for rd in ({**{x.key: x for x in reds}, k1.key: k1, k2.key: k2}).values():
                 yield "mint", put(4, M((B(bytes(28)), M((B(b""), I(1))))), C(0, B(bytes(28))), rd)
                 yield "withdraw", put(6, M((cred, I(0))), C(2, cred), rd)
-                for x in certs: yield "certificate", put(5, L(x), C(3, I(0), x), rd)
-                yield "vote", put(11, M((voter, M((gov, C(1))))), C(4, voter), rd)
-                for x in props: yield "proposal", put(12, L(x), C(5, I(0), x), rd)
+                for x in certs + [C(9, cred, C(1, k2)), C(3, cred, C(1, C(0, k1))), C(2, cred, C(1, C(0, k1)))]: yield "certificate", put(5, L(x), C(3, I(0), x), rd)
+                yield "vote", put(12, M((voter, M((gov, C(1))))), C(4, voter), rd)
+                for x in props: yield "proposal", put(13, L(x), C(5, I(0), x), rd)
 def main(a):
     if len(a) < 2: sys.exit(__doc__)
     if a[0] == "src":

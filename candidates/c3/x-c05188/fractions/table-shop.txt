@@ -1,0 +1,97 @@
+| opener+purpose | purpose=hand | +42 | -20.771 | 829 bits, 6133.943 | 0 of 10002 wrong |
+| opener+purpose | purpose=value | only with another row | | | |
+| opener+purpose | opener=pair, purpose=skip | +31 | +16.360 | 818 bits, 6127.073 | 0 of 10002 wrong |
+| opener+purpose | opener=pair, purpose=value | only with another row | | | |
+| info+check+leftovers | nils=end | +0 | +0.000 | 792 bits, 5978.713 | 0 of 10002 wrong |
+| info+check+leftovers | guard=name | only with another row | | | |
+| info+check+leftovers | guard=name, nils=end | only with another row | | | |
+| info+check+leftovers | guard=policy | only with another row | | | |
+| info+check+leftovers | guard=policy, nils=end | only with another row | | | |
+| info+check+leftovers | guard=amount | +0 | +0.000 | 789 bits, 5934.713 | 0 of 10002 wrong |
+| info+check+leftovers | guard=amount, nils=end | +0 | +0.000 | 785 bits, 5934.713 | 0 of 10002 wrong |
+| info+check+leftovers | guard=outs | +13 | +21.582 | 805 bits, 6044.295 | 0 of 10002 wrong |
+| info+check+leftovers | guard=outs, nils=end | +13 | +21.582 | 801 bits, 6044.295 | 0 of 10002 wrong |
+| info+check+leftovers | guard=error | +14 | +11.064 | 806 bits, 6033.778 | 0 of 10002 wrong |
+| info+check+leftovers | guard=error, nils=end | +14 | +11.064 | 802 bits, 6033.778 | 0 of 10002 wrong |
+| info+check+leftovers | guard=end | +14 | +11.064 | 802 bits, 6033.778 | 0 of 10002 wrong |
+| info+check+leftovers | guard=end, nils=end | +14 | +11.064 | 806 bits, 6033.778 | 0 of 10002 wrong |
+| info+check+leftovers | guard=choose, nils=end | +13 | +21.689 | 805 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=case | +7 | -0.811 | 797 bits, 5977.903 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, nils=end | +7 | -0.811 | 793 bits, 5977.903 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=name | only with another row | | | |
+| info+check+leftovers | info=case, guard=name, nils=end | only with another row | | | |
+| info+check+leftovers | info=case, guard=policy | only with another row | | | |
+| info+check+leftovers | info=case, guard=policy, nils=end | only with another row | | | |
+| info+check+leftovers | info=case, guard=amount | +7 | -0.811 | 798 bits, 5977.903 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=amount, nils=end | +7 | -0.811 | 794 bits, 5977.903 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=outs | +20 | +20.771 | 806 bits, 6043.484 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=outs, nils=end | +20 | +20.771 | 810 bits, 6087.484 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=error | +21 | +10.253 | 807 bits, 6032.967 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=error, nils=end | +21 | +10.253 | 811 bits, 6076.967 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=end | +21 | +10.253 | 811 bits, 6076.967 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=end, nils=end | +21 | +10.253 | 807 bits, 6032.967 | 0 of 10002 wrong |
+| info+check+leftovers | info=case, guard=choose, nils=end | +20 | +20.878 | 806 bits, 6043.591 | 0 of 10002 wrong |
+| info+check+leftovers | info=head | +0 | +0.107 | 792 bits, 5978.821 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, nils=end | +0 | +0.107 | 792 bits, 5978.821 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=name | only with another row | | | |
+| info+check+leftovers | info=head, guard=name, nils=end | only with another row | | | |
+| info+check+leftovers | info=head, guard=policy | only with another row | | | |
+| info+check+leftovers | info=head, guard=policy, nils=end | only with another row | | | |
+| info+check+leftovers | info=head, guard=amount | +0 | +0.107 | 785 bits, 5934.821 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=amount, nils=end | +0 | +0.107 | 785 bits, 5934.821 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=outs | +13 | +21.689 | 801 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=outs, nils=end | +13 | +21.689 | 801 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=info | +13 | +21.689 | 805 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=info, nils=end | +13 | +21.689 | 805 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=error | +14 | +11.171 | 802 bits, 6033.885 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=error, nils=end | +14 | +11.171 | 802 bits, 6033.885 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=end | +14 | +11.171 | 806 bits, 6033.885 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=end, nils=end | +14 | +11.171 | 806 bits, 6033.885 | 0 of 10002 wrong |
+| info+check+leftovers | info=head, guard=choose, nils=end | +13 | +21.796 | 805 bits, 6044.509 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head | +13 | +21.689 | 805 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, nils=end | +13 | +21.689 | 805 bits, 6044.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=name | only with another row | | | |
+| info+check+leftovers | info=tail-head, guard=name, nils=end | only with another row | | | |
+| info+check+leftovers | info=tail-head, guard=policy | only with another row | | | |
+| info+check+leftovers | info=tail-head, guard=policy, nils=end | only with another row | | | |
+| info+check+leftovers | info=tail-head, guard=amount | +13 | +21.689 | 798 bits, 6000.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=amount, nils=end | +13 | +21.689 | 798 bits, 6000.402 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=outs | +26 | +43.270 | 814 bits, 6109.984 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=outs, nils=end | +26 | +43.270 | 814 bits, 6109.984 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=error | +27 | +32.753 | 815 bits, 6099.466 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=error, nils=end | +27 | +32.753 | 815 bits, 6099.466 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=end | +27 | +32.753 | 819 bits, 6143.466 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=end, nils=end | +27 | +32.753 | 819 bits, 6143.466 | 0 of 10002 wrong |
+| info+check+leftovers | info=tail-head, guard=choose, nils=end | +26 | +43.377 | 818 bits, 6154.091 | 0 of 10002 wrong |
+| ctx | ctx=tx-last | +20 | +20.771 | 808 bits, 6087.484 | 0 of 10002 wrong |
+| option | option=field | +40 | -21.575 | 832 bits, 6177.139 | 0 of 10002 wrong |
+| place | place=inside | +0 | +171.192 | 788 bits, 6105.906 | 0 of 10002 wrong |
+| loop | loop=B | +0 | +10.385 | 788 bits, 5945.099 | 0 of 10002 wrong |
+| loop | loop=A | +18 | +41.542 | 803 bits, 6064.255 | 0 of 10002 wrong |
+| loop | loop=T | +2 | +31.156 | 791 bits, 5965.870 | 0 of 10002 wrong |
+| test | test=amount-first | +0 | +87.136 | 788 bits, 6021.850 | 0 of 10002 wrong |
+| test | test=maker | +1 | +168.764 | 790 bits, 6103.478 | 0 of 10002 wrong |
+| test | test=maker-p | only with another row | | | |
+| test | test=two-misses | +35 | -6.924 | 820 bits, 6103.790 | 0 of 10002 wrong |
+| test | test=lt | +0 | +0.105 | 786 bits, 5934.818 | 0 of 10002 wrong |
+| walk | walk=2 | only with another row | | | |
+| walk | walk=out1 | only with another row | | | |
+| walk | walk=out2 | only with another row | | | |
+| walk | walk=drop2 | only with another row | | | |
+| map | map=case8 | +7 | -0.918 | 795 bits, 5977.795 | 0 of 10002 wrong |
+| map | map=tail7 | +19 | +28.364 | 807 bits, 6051.077 | 0 of 10002 wrong |
+| map | map=case7 | +6 | +6.783 | 794 bits, 5985.496 | 0 of 10002 wrong |
+| map | map=from9 | +6 | +6.783 | 794 bits, 5985.496 | 0 of 10002 wrong |
+| outs | outs=head-tail | +13 | +21.582 | 804 bits, 6044.295 | 0 of 10002 wrong |
+| outs | outs=case-case | +27 | +19.853 | 812 bits, 6086.566 | 0 of 10002 wrong |
+| outs | outs=r7 | +20 | +20.630 | 805 bits, 6043.343 | 0 of 10002 wrong |
+| outs | outs=r6 | +27 | +19.571 | 814 bits, 6086.284 | 0 of 10002 wrong |
+| head | head=case | +7 | -0.918 | 796 bits, 5977.795 | 0 of 10002 wrong |
+| second | second=case | only with another row | | | |
+| lookup | lookup=constr | +10 | -6.924 | 795 bits, 5971.790 | 0 of 10002 wrong |
+| coin | coin=walk | +55 | +31.521 | 833 bits, 6230.234 | 0 of 10002 wrong |
+| hname | hname=yes | +14 | +6.924 | 800 bits, 6029.637 | 0 of 10002 wrong |
+| hname | hname=second | +20 | +20.771 | 807 bits, 6043.484 | 0 of 10002 wrong |
+| hname | hname=both | +34 | +27.694 | 824 bits, 6182.408 | 0 of 10002 wrong |
+| output | output=hand | +42 | -20.771 | 829 bits, 6133.943 | 0 of 10002 wrong |
+| output | output=pair | +47 | -23.354 | 838 bits, 6175.360 | 0 of 10002 wrong |

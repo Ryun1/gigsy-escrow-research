@@ -1,0 +1,5 @@
+leaves
+probe hit 0 40 1 keys:hm [(\ g (case L [g g])) (\ s x r (case [T x] (case r [s s]) H))]
+probe hit 0 60 1 keys:mhm [(\ g (case L [g g])) (\ s x r (case [T x] (case r [s s]) H))]
+probe hit 0 80 1 keys:mmhm [(\ g (case L [g g])) (\ s x r (case [T x] (case r [s s]) H))]
+probe end 1 30 0 keys: [(\ g (case L [g g])) (\ s x r (case [T x] (case r [s s]) H))]

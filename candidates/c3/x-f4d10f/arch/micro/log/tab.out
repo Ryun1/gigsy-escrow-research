@@ -1,0 +1,167 @@
+counter 0 305 of 305 first changes opened;
+swap 0 263 of 263 first changes opened;
+escrow 0 128 of 128 first changes opened;128 of 128 first changes opened;128 of 128 first changes opened;130 of 131 first changes opened;
+time-lock 0 215 of 215 first changes opened;
+two-of-three 0 219 of 219 first changes opened;
+shop 0 257 of 257 first changes opened;
+owner 0 154 of 154 first changes opened;
+secret 0 83 of 83 first changes opened;
+== counter start 7774.860, 969 bits, 6 free, 0 wrong of 10002; target 7774
+0
+89 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  969: run 2318.860, price 7774.860 (+0.860)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 v
+  973: run 2318.860, price 7774.860 (+0.860)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 v
+  975: run 2318.860, price 7774.860 (+0.860)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 v
+  976: run 2317.942, price 7817.942 (+43.942)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 
+  977: run 2318.860, price 7818.860 (+44.860)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 
+  979: run 2318.860, price 7818.860 (+44.860)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 
+  980: run 2317.942, price 7817.942 (+43.942)  [(\ v1 [(\ v2 [v1 [v1 (\ v3 
+made 644631, cheap enough and allowed 6765, right 88; complete in 10 s
+== swap start 6229.178, 847 bits, 0 free, 0 wrong of 10002; target 6229
+0
+356 programs opened, 20 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  847: run 1477.178, price 6229.178 (+0.178)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (c
+  848: run 1469.337, price 6265.337 (+36.337)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  851: run 1477.178, price 6273.178 (+44.178)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  852: run 1469.337, price 6265.337 (+36.337)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  853: run 1469.337, price 6265.337 (+36.337)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  854: run 1476.119, price 6272.119 (+43.119)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  855: run 1468.419, price 6264.419 (+35.419)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  856: run 1469.337, price 6309.337 (+80.337)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  857: run 1469.337, price 6309.337 (+80.337)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  858: run 1462.413, price 6302.413 (+73.413)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  859: run 1468.419, price 6308.419 (+79.419)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  860: run 1468.419, price 6308.419 (+79.419)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  861: run 1469.337, price 6309.337 (+80.337)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  862: run 1462.413, price 6302.413 (+73.413)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  863: run 1462.413, price 6302.413 (+73.413)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  864: run 1456.407, price 6340.407 (+111.407)  [(\ c1 [(\ v2 [v2 [v2 (\ v3
+  865: run 1448.566, price 6332.566 (+103.566)  [(\ c1 [(\ v2 [v2 [v2 (\ v3
+made 2503006, cheap enough and allowed 136366, right 376; OUT OF TIME in 55
+== escrow start 10288.569, 1471 bits, 0 free, 0 wrong of 14046; target 10288
+0
+81 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  1471: run 2104.569, price 10288.569 (+0.569)  [(\ v1 [(\ v2 [v2 [v2 (\ v3
+  1474: run 2118.416, price 10346.416 (+58.416)  [(\ v1 [(\ v2 [v2 [v2 (\ v
+  1475: run 2104.569, price 10332.569 (+44.569)  [(\ v1 [(\ v2 [v2 [v2 (\ v
+  1477: run 2104.569, price 10332.569 (+44.569)  [(\ v1 [(\ v2 [v2 [v2 (\ v
+  1478: run 2104.110, price 10332.110 (+44.110)  [(\ v1 [(\ v2 [v2 [v2 (\ v
+  1479: run 2104.110, price 10332.110 (+44.110)  [(\ v1 [(\ v2 [v2 [v2 (\ v
+made 1071021, cheap enough and allowed 24458, right 80; complete in 33 s
+== time-lock start 4995.644, 699 bits, 4 free, 0 wrong of 10002; target 4995
+0
+441 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  699: run 1035.644, price 4995.644 (+0.644)  (\ v1 [(\ v2 (case (case [#un
+  701: run 1046.006, price 5006.006 (+11.006)  (\ v1 [(\ v2 (case [#sndPair
+  703: run 1035.644, price 4995.644 (+0.644)  (\ v1 [(\ v2 (case (case [#un
+  704: run 1033.922, price 5037.922 (+42.922)  (\ v1 [(\ v2 (case [#unConst
+  705: run 1046.006, price 5050.006 (+55.006)  (\ v1 [(\ v2 (case [#sndPair
+  706: run 1034.727, price 5038.727 (+43.727)  (\ v1 [(\ v2 (case (case [#u
+  707: run 1035.644, price 5039.644 (+44.644)  (\ v1 [(\ v2 (case (case [#u
+  708: run 1033.922, price 5037.922 (+42.922)  (\ v1 [(\ v2 (case [#unConst
+  709: run 1032.200, price 5036.200 (+41.200)  (\ v1 [(\ v2 (case [#unConst
+  710: run 1007.950, price 5011.950 (+16.950)  [(\ c1 v2 [(\ v3 (case (case
+  711: run 1033.004, price 5037.004 (+42.004)  (\ v1 [(\ v2 (case [#unConst
+  712: run 1018.312, price 5066.312 (+71.312)  [(\ c1 v2 [(\ v3 (case [#snd
+  713: run 1014.874, price 5062.874 (+67.874)  [(\ c1 v2 [(\ v3 (case (case
+  714: run 1007.950, price 5055.950 (+60.950)  [(\ c1 v2 [(\ v3 (case (case
+  715: run 1006.228, price 5054.228 (+59.228)  [(\ c1 v2 [(\ v3 (case [#unC
+  716: run 1018.312, price 5066.312 (+71.312)  [(\ c1 v2 [(\ v3 (case [#snd
+  717: run 1014.874, price 5062.874 (+67.874)  (\ v1 [(\ c2 [(\ v3 (case (c
+  718: run 1007.950, price 5055.950 (+60.950)  [(\ c1 v2 [(\ v3 (case (case
+made 2099420, cheap enough and allowed 129440, right 440; complete in 26 s
+== shop start 5934.713, 788 bits, 3 free, 0 wrong of 10002; target 5934
+0
+352 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  788: run 1490.713, price 5934.713 (+0.713)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (c
+  792: run 1532.255, price 6020.255 (+86.255)  [(\ v1 [v1 [v1 (\ v2 v3 [(\ 
+  793: run 1489.796, price 5977.796 (+43.796)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  794: run 1497.496, price 5985.496 (+51.496)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  795: run 1483.790, price 5971.790 (+37.790)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  796: run 1489.796, price 5977.796 (+43.796)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  797: run 1489.796, price 5977.796 (+43.796)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  798: run 1489.796, price 5977.796 (+43.796)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  799: run 1490.713, price 5978.713 (+44.713)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  800: run 1483.790, price 6015.790 (+81.790)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  801: run 1488.878, price 6020.878 (+86.878)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  802: run 1482.872, price 6014.872 (+80.872)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  803: run 1482.872, price 6014.872 (+80.872)  [(\ v1 [v1 [v1 (\ v2 v3 v4 (
+  805: run 1466.481, price 5998.481 (+64.481)  [(\ c1 [(\ v2 [v2 [v2 (\ v3 
+made 2146760, cheap enough and allowed 31787, right 351; complete in 42 s
+== owner start 3306.508, 478 bits, 1 free, 0 wrong of 10002; target 3306
+0
+182 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  478: run 578.508, price 3306.508 (+0.508)  (\ v1 (case (case [#unConstrDa
+  480: run 588.870, price 3360.870 (+54.870)  (\ v1 (case [#sndPair [#unCon
+  482: run 578.508, price 3350.508 (+44.508)  (\ v1 (case (case [#unConstrD
+  483: run 576.786, price 3348.786 (+42.786)  (\ v1 (case [#unConstrData v1
+  484: run 588.870, price 3360.870 (+54.870)  (\ v1 (case [#sndPair [#unCon
+  485: run 577.590, price 3349.590 (+43.590)  (\ v1 (case (case [#unConstrD
+  486: run 578.508, price 3350.508 (+44.508)  (\ v1 (case (case [#unConstrD
+  487: run 576.786, price 3348.786 (+42.786)  (\ v1 (case [#unConstrData v1
+  488: run 576.786, price 3392.786 (+86.786)  (\ v1 (case (case [#unConstrD
+  489: run 577.590, price 3393.590 (+87.590)  (\ v1 (case (case [#unConstrD
+  490: run 575.868, price 3391.868 (+85.868)  (\ v1 (case [#unConstrData v1
+  491: run 576.786, price 3392.786 (+86.786)  (\ v1 (case [#unConstrData v1
+  492: run 576.672, price 3392.672 (+86.672)  (\ v1 (case (case [#unConstrD
+made 540461, cheap enough and allowed 44818, right 181; complete in 6 s
+== two-of-three start 5086.734, 686 bits, 1 free, 0 wrong of 10003; target 5086
+0
+325 programs opened, 307 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  651: run 1407.556, price 5103.556 (+17.556)  (\ v1 (case (case [#unConstr
+  653: run 1417.918, price 5113.918 (+27.918)  (\ v1 (case [#sndPair [#unCo
+  655: run 1407.556, price 5103.556 (+17.556)  (\ v1 (case (case [#unConstr
+  656: run 1405.834, price 5145.834 (+59.834)  (\ v1 (case (case [#unConstr
+  657: run 1417.918, price 5157.918 (+71.918)  (\ v1 (case [#sndPair [#unCo
+  658: run 1406.638, price 5146.638 (+60.638)  (\ v1 (case (case [#unConstr
+  659: run 1407.556, price 5147.556 (+61.556)  (\ v1 (case (case [#unConstr
+  660: run 1405.834, price 5145.834 (+59.834)  (\ v1 (case (case [#unConstr
+  661: run 1405.834, price 5145.834 (+59.834)  (\ v1 (case (case [#unConstr
+  662: run 1406.638, price 5146.638 (+60.638)  (\ v1 (case (case [#unConstr
+  663: run 1404.916, price 5144.916 (+58.916)  (\ v1 (case (case [#unConstr
+  664: run 1405.834, price 5189.834 (+103.834)  (\ v1 (case [#unConstrData 
+  665: run 1405.834, price 5189.834 (+103.834)  (\ v1 (case (case [#unConst
+  681: run 1216.456, price 5088.456 (+2.456)  (\ v1 (case (case [#unConstrD
+  683: run 1226.818, price 5098.818 (+12.818)  (\ v1 (case [#sndPair [#unCo
+  685: run 1216.456, price 5088.456 (+2.456)  (\ v1 (case (case [#unConstrD
+  686: run 1214.734, price 5086.734 (+0.734)  (\ v1 (case (case [#unConstrD
+  687: run 1226.818, price 5098.818 (+12.818)  (\ v1 (case [#sndPair [#unCo
+  688: run 1215.538, price 5131.538 (+45.538)  (\ v1 (case (case [#unConstr
+  689: run 1216.456, price 5132.456 (+46.456)  (\ v1 (case (case [#unConstr
+  690: run 1214.734, price 5130.734 (+44.734)  (\ v1 (case (case [#unConstr
+  691: run 1214.734, price 5130.734 (+44.734)  (\ v1 (case (case [#unConstr
+  692: run 1215.538, price 5131.538 (+45.538)  (\ v1 (case (case [#unConstr
+  693: run 1213.816, price 5129.816 (+43.816)  (\ v1 (case (case [#unConstr
+  694: run 1214.734, price 5130.734 (+44.734)  (\ v1 (case [#unConstrData v
+  695: run 1214.734, price 5130.734 (+44.734)  (\ v1 (case (case [#unConstr
+  696: run 1215.538, price 5175.538 (+89.538)  (\ v1 (case (case [#unConstr
+  697: run 1213.816, price 5173.816 (+87.816)  (\ v1 (case (case [#unConstr
+  698: run 1213.816, price 5173.816 (+87.816)  (\ v1 (case (case [#unConstr
+  699: run 1214.734, price 5174.734 (+88.734)  (\ v1 (case (case [#unConstr
+  700: run 1215.538, price 5175.538 (+89.538)  (\ v1 (case (case [#unConstr
+made 1521080, cheap enough and allowed 39924, right 632; OUT OF TIME in 55 
+== secret start 2233.333, 317 bits, 2 free, 0 wrong of 10002; target 2233
+0
+166 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  317: run 385.333, price 2233.333 (+0.333)  (\ v1 (case (case (case [#unCo
+  321: run 385.333, price 2277.333 (+44.333)  (\ v1 (case (case (case [#unC
+  322: run 385.333, price 2277.333 (+44.333)  (\ v1 (case (case (case [#unC
+  324: run 384.415, price 2276.415 (+43.415)  (\ v1 (case (case (case [#unC
+  325: run 385.333, price 2277.333 (+44.333)  (\ v1 (case (case (case [#unC
+  326: run 385.333, price 2277.333 (+44.333)  (\ v1 (case (case (case [#unC
+  327: run 385.333, price 2277.333 (+44.333)  (\ v1 (case (case (case [#unC
+  328: run 384.415, price 2320.415 (+87.415)  (\ v1 (case (case (case [#unC
+  329: run 384.415, price 2320.415 (+87.415)  (\ v1 (case (case (case [#unC
+  330: run 385.333, price 2321.333 (+88.333)  (\ v1 (case (case (case [#unC
+  331: run 383.497, price 2319.497 (+86.497)  (\ v1 (case (case (case [#unC
+  332: run 384.415, price 2320.415 (+87.415)  (\ v1 (case (case (case [#unC
+  333: run 384.415, price 2320.415 (+87.415)  (\ v1 (case (case (case [#unC
+made 293371, cheap enough and allowed 1694, right 165; complete in 3 s

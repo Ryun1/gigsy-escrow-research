@@ -1,0 +1,888 @@
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1020 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 (case (case [#unConstrData v2] (\ v3 [#dropList 8])) (\ v4 v5 v6 [(\ v7 unit) (case (case [#unConstrData (case v6 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v4] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1051 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 (case (case [#unConstrData v2] (\ v3 [#dropList 8])) (\ v4 v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 [(\ v12 unit) (case (case [#unListData v4] h11) h11)]) [h10 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1050 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 [(\ v6 v7 unit) (case (case [#unConstrData (case v3 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v5] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2040 sets, 4 programs made, 4 priced, 4 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 (case (case [#unConstrData (case v3 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ h9 [(\ h10 [(\ v11 v12 unit) (case (case [#unListData v5] h10) h10)]) [h9 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h9) v15 v16] (\ v17 v17))) v8 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v7] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1081 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 (case (case [#unConstrData v2] (\ v9 [#dropList 8])) (\ v10 [(\ v11 v12 unit) (case (case [#unListData v10] h8) h8)]))) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2123 sets, 4 programs made, 4 priced, 4 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 v6 (case (case [#unConstrData (case v3 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 [(\ v12 unit) (case (case [#unListData v5] h11) h11)]) [h10 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2100 sets, 4 programs made, 4 priced, 4 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 (case (case [#unConstrData v2] (\ v9 [#dropList 8])) (\ v10 v11 [(\ v12 unit) (case (case [#unListData v10] h8) h8)]))) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1058 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 [#unListData v11])) h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1058 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 [#unListData v11])) h8) h8)]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1067 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case [#unListData v11] h9))) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1060 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case [#unListData v11] h8))) h8)]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2043 sets, 4 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData v2] (\ v5 [#dropList 8])) (\ v6 v7 (case (case [#unConstrData (case v3 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v6] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))))])))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2012 sets, 4 programs made, 3 priced, 3 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case (case [#unListData v11] h9) h9)))) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1060 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case (case [#unListData v11] h8) h8)))]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1172 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 v11))] h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1172 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 v11))] h8) h8)]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1025 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 (case (case [#unConstrData v3] (\ v4 [#dropList 8])) (\ v5 v6 v7 (case (case [#unConstrData (case v7 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v5] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))))))])
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2094 sets, 4 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData v3] (\ v5 [#dropList 8])) (\ v6 v7 (case (case [#unConstrData (case v4 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v6] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))))))])
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  2 cores, 2035 sets, 4 programs made, 3 priced, 3 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 (case (case [#unListData v11] h9) h9)))) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1056 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 [#unListData v11])) h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1061 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 (case [#unListData v11] h9))) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1204 bits, smooth 8047.7, right true
+  1 cores, 1166 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 696 bits run 1272.1 [2 names, kept 0, est 4900] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 v11))] h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 985 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 (case (case [#unConstrData v2] (\ v3 [#dropList 8])) (\ v4 v5 v6 [(\ v7 unit) (case (case [#unConstrData (case v6 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v4] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1016 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 (case (case [#unConstrData v2] (\ v3 [#dropList 8])) (\ v4 v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 [(\ v12 unit) (case (case [#unListData v4] h11) h11)]) [h10 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1013 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 [(\ v6 v7 unit) (case (case [#unConstrData (case v3 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v5] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 1970 sets, 4 programs made, 4 priced, 4 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 (case (case [#unConstrData (case v3 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ h9 [(\ h10 [(\ v11 v12 unit) (case (case [#unListData v5] h10) h10)]) [h9 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h9) v15 v16] (\ v17 v17))) v8 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v7] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1040 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 (case (case [#unConstrData v2] (\ v9 [#dropList 8])) (\ v10 [(\ v11 v12 unit) (case (case [#unListData v10] h8) h8)]))) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 2051 sets, 4 programs made, 4 priced, 4 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 v6 (case (case [#unConstrData (case v3 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 [(\ v12 unit) (case (case [#unListData v5] h11) h11)]) [h10 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 2020 sets, 4 programs made, 4 priced, 4 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 (case (case [#unConstrData v2] (\ v9 [#dropList 8])) (\ v10 v11 [(\ v12 unit) (case (case [#unListData v10] h8) h8)]))) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1021 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 [#unListData v11])) h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1021 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 [#unListData v11])) h8) h8)]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1028 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case [#unListData v11] h9))) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1022 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case [#unListData v11] h8))) h8)]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 1971 sets, 4 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData v2] (\ v5 [#dropList 8])) (\ v6 v7 (case (case [#unConstrData (case v3 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v6] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))))])))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 1937 sets, 4 programs made, 3 priced, 3 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case (case [#unListData v11] h9) h9)))) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1022 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 (case (case [#unListData v11] h8) h8)))]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1130 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 v11))] h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1130 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData (case (case [#unConstrData v2] (\ v10 [#dropList 8])) (\ v11 v12 v11))] h8) h8)]) [h7 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h7) v15 v16] (\ v17 v17))) v6 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v5] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 990 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 (case (case [#unConstrData v3] (\ v4 [#dropList 8])) (\ v5 v6 v7 (case (case [#unConstrData (case v7 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v5] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))))))])
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 2025 sets, 4 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData v3] (\ v5 [#dropList 8])) (\ v6 v7 (case (case [#unConstrData (case v4 (\ v8 #headList))] #dropList) (\ v9 v10 [(\ h11 [(\ h12 (case (case [#unListData v6] h12) h12)) [h11 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h11) v15 v16] (\ v17 v17))) v10 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v9] (\ v21 #headList))] v18) v18]))]))))))])
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  2 cores, 1960 sets, 4 programs made, 3 priced, 3 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 (case (case [#unListData v11] h9) h9)))) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1020 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 [#unListData v11])) h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1023 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 (case [#unListData v11] h9))) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8157.72 1206 bits, smooth 8058.7, right true
+  1 cores, 1125 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.07 697 bits run 1272.1 [2 names, kept 0, est 4906] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData (case (case [#unConstrData v3] (\ v10 [#dropList 8])) (\ v11 v12 v11))] h9) h9)) [h8 (\ v13 v14 v15 v16 (case [#equalsData v13 v16] [(case v14 v15 h8) v15 v16] (\ v17 v17))) v7 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v6] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8160.08 1238 bits, smooth 8061.1, right true
+  1 cores, 234 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8160.08 1238 bits, smooth 8061.1, right true
+  1 cores, 234 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8160.08 1238 bits, smooth 8061.1, right true
+  1 cores, 234 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8164.51 1201 bits, smooth 8038.0, right true
+  1 cores, 942 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5194.86 693 bits run 1278.9 [2 names, kept 0, est 4891] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsData v12 v15] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 unit]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))])))
+== join/two-of-three-ok.tok 8164.51 1201 bits, smooth 8038.0, right true
+  1 cores, 942 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5194.86 693 bits run 1278.9 [2 names, kept 0, est 4891] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] (\ v5 #tailList)) (\ v6 v7 [(\ h8 [(\ h9 [(\ v10 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h9) h9)]) [h8 (\ v12 v13 v14 v15 (case [#equalsData v12 v15] [(case v13 v14 h8) v14 v15] (\ v16 v16))) v7 unit]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v6] (\ v20 #headList))] v17) v17]))])))))
+== join/two-of-three-ok.tok 8164.51 1201 bits, smooth 8038.0, right true
+  1 cores, 935 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5194.86 693 bits run 1278.9 [2 names, kept 0, est 4891] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsData v12 v15] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 unit]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))))])
+== join/two-of-three-ok.tok 8164.51 1203 bits, smooth 8049.0, right true
+  1 cores, 917 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5194.86 694 bits run 1278.9 [2 names, kept 0, est 4896] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsData v12 v15] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 false]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))])))
+== join/two-of-three-ok.tok 8164.51 1203 bits, smooth 8049.0, right true
+  1 cores, 917 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5194.86 694 bits run 1278.9 [2 names, kept 0, est 4896] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] (\ v5 #tailList)) (\ v6 v7 [(\ h8 [(\ h9 [(\ v10 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h9) h9)]) [h8 (\ v12 v13 v14 v15 (case [#equalsData v12 v15] [(case v13 v14 h8) v14 v15] (\ v16 v16))) v7 false]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v6] (\ v20 #headList))] v17) v17]))])))))
+== join/two-of-three-ok.tok 8164.51 1203 bits, smooth 8049.0, right true
+  1 cores, 912 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5194.86 694 bits run 1278.9 [2 names, kept 0, est 4896] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsData v12 v15] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 false]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))))])
+== join/two-of-three-ok.tok 8165.60 1225 bits, smooth 8039.1, right true
+  2 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8165.60 1225 bits, smooth 8039.1, right true
+  2 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8165.60 1225 bits, smooth 8039.1, right true
+  2 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8165.60 1225 bits, smooth 8039.1, right true
+  2 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8169.00 1201 bits, smooth 8042.5, right true
+  1 cores, 822 sets, 2 programs made, 1 priced, 1 right, 0.0 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5199.35 692 bits run 1283.3 [2 names, kept 0, est 4890] (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsData v11 v14] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))])))
+== join/two-of-three-ok.tok 8169.00 1201 bits, smooth 8042.5, right true
+  1 cores, 822 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5199.35 692 bits run 1283.3 [2 names, kept 0, est 4890] (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h8) h8)]) [h7 (\ v11 v12 v13 v14 (case [#equalsData v11 v14] [(case v12 v13 h7) v13 v14] (\ v15 v15))) v6 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v5] (\ v19 #headList))] v16) v16]))])))))
+== join/two-of-three-ok.tok 8169.00 1201 bits, smooth 8042.5, right true
+  1 cores, 822 sets, 2 programs made, 1 priced, 1 right, 0.0 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5199.35 692 bits run 1283.3 [2 names, kept 0, est 4890] (\ v1 [(\ v2 unit) (case [#sndPair [#unConstrData v1]] (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsData v11 v14] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))))])
+== join/two-of-three-ok.tok 8171.54 1238 bits, smooth 8072.5, right true
+  1 cores, 587 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8171.54 1238 bits, smooth 8072.5, right true
+  1 cores, 545 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8171.54 1238 bits, smooth 8072.5, right true
+  1 cores, 538 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8202.64 1213 bits, smooth 8098.1, right true
+  1 cores, 945 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.99 697 bits run 1273.0 [2 names, kept 0, est 4907] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsData v11 v14] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 0]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))])))
+== join/two-of-three-ok.tok 8202.64 1213 bits, smooth 8098.1, right true
+  1 cores, 945 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.99 697 bits run 1273.0 [2 names, kept 0, est 4907] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h8) h8)]) [h7 (\ v11 v12 v13 v14 (case [#equalsData v11 v14] [(case v12 v13 h7) v13 v14] (\ v15 v15))) v6 0]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v5] (\ v19 #headList))] v16) v16]))])))))
+== join/two-of-three-ok.tok 8202.64 1213 bits, smooth 8098.1, right true
+  1 cores, 947 sets, 2 programs made, 1 priced, 1 right, 0.0 s; estimate under the truth by up to 199.7, over by -0.0
+  BETTER 5232.99 697 bits run 1273.0 [2 names, kept 0, est 4907] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsData v11 v14] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 0]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))))])
+== join/two-of-three-ok.tok 8213.20 1137 bits, smooth 8086.7, right true
+  1 cores, 124 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8213.20 1137 bits, smooth 8086.7, right true
+  2 cores, 248 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8213.20 1137 bits, smooth 8086.7, right true
+  1 cores, 124 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8214.44 1240 bits, smooth 8082.4, right true
+  1 cores, 194 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8214.44 1240 bits, smooth 8082.4, right true
+  1 cores, 194 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8214.44 1240 bits, smooth 8082.4, right true
+  1 cores, 194 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8225.90 1240 bits, smooth 8093.9, right true
+  1 cores, 427 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8225.90 1240 bits, smooth 8093.9, right true
+  1 cores, 433 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8225.90 1240 bits, smooth 8093.9, right true
+  1 cores, 433 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8258.78 1224 bits, smooth 8126.8, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8258.78 1224 bits, smooth 8126.8, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8259.82 1254 bits, smooth 8160.8, right true
+  1 cores, 547 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8259.82 1254 bits, smooth 8160.8, right true
+  1 cores, 577 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8259.82 1254 bits, smooth 8160.8, right true
+  1 cores, 559 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8264.42 1211 bits, smooth 8148.9, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8264.42 1211 bits, smooth 8148.9, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8264.42 1211 bits, smooth 8148.9, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8264.42 1211 bits, smooth 8148.9, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8274.79 1213 bits, smooth 8170.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8274.79 1213 bits, smooth 8170.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8274.79 1213 bits, smooth 8170.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8274.79 1213 bits, smooth 8170.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8285.19 1211 bits, smooth 8169.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8285.19 1211 bits, smooth 8169.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8285.19 1211 bits, smooth 8169.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8285.19 1211 bits, smooth 8169.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 890 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 [(\ v6 unit) (case (case [#unConstrData (case v5 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 890 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ h9 [(\ h10 [(\ v11 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h10) h10)]) [h9 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h9) v15 v16] (\ v17 v17))) v8 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v7] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 844 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 [(\ v6 unit) (case (case [#unConstrData (case v5 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))])))))
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 878 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ h9 [(\ h10 [(\ v11 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h10) h10)]) [h9 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h9) v15 v16] (\ v17 v17))) v8 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v7] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 788 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 (case [#unConstrData v1] (\ v2 v3 [(\ v4 unit) (case v3 (\ v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))))])))
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 886 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] (\ v3 v4 v4)) (\ v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8288.50 1262 bits, smooth 8189.5, right true
+  1 cores, 873 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 724 bits run 1094.8 [2 names, kept 0, est 4936] (\ v1 [(\ v2 unit) (case [#unConstrData v1] (\ v3 v4 (case v4 (\ v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 unit]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))))))])
+== join/two-of-three-ok.tok 8290.22 1257 bits, smooth 8163.7, right true
+  1 cores, 1080 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5144.57 719 bits run 1096.6 [2 names, kept 0, est 4910] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 unit]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))])))
+== join/two-of-three-ok.tok 8290.22 1257 bits, smooth 8163.7, right true
+  1 cores, 1080 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5144.57 719 bits run 1096.6 [2 names, kept 0, est 4910] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h8) h8)]) [h7 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h7) v13 v14] (\ v15 v15))) v6 unit]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v5] (\ v19 #headList))] v16) v16]))])))))
+== join/two-of-three-ok.tok 8290.22 1257 bits, smooth 8163.7, right true
+  1 cores, 1076 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5144.57 719 bits run 1096.6 [2 names, kept 0, est 4910] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 unit]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))))])
+== join/two-of-three-ok.tok 8290.22 1259 bits, smooth 8174.7, right true
+  1 cores, 1050 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5188.57 720 bits run 1096.6 [2 names, kept 0, est 4916] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))])))
+== join/two-of-three-ok.tok 8290.22 1259 bits, smooth 8174.7, right true
+  1 cores, 1050 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5188.57 720 bits run 1096.6 [2 names, kept 0, est 4916] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h8) h8)]) [h7 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h7) v13 v14] (\ v15 v15))) v6 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v5] (\ v19 #headList))] v16) v16]))])))))
+== join/two-of-three-ok.tok 8290.22 1259 bits, smooth 8174.7, right true
+  1 cores, 1048 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5188.57 720 bits run 1096.6 [2 names, kept 0, est 4916] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))))])
+== join/two-of-three-ok.tok 8295.56 1213 bits, smooth 8191.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8295.56 1213 bits, smooth 8191.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8295.56 1213 bits, smooth 8191.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8295.56 1213 bits, smooth 8191.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8296.09 1261 bits, smooth 8191.6, right true
+  1 cores, 878 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5194.44 723 bits run 1102.4 [2 names, kept 0, est 4938] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 unit]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))])))
+== join/two-of-three-ok.tok 8296.09 1261 bits, smooth 8191.6, right true
+  1 cores, 878 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5194.44 723 bits run 1102.4 [2 names, kept 0, est 4938] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] (\ v5 #tailList)) (\ v6 v7 [(\ h8 [(\ h9 [(\ v10 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h9) h9)]) [h8 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 h8) v14 v15] (\ v16 v16))) v7 unit]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v6] (\ v20 #headList))] v17) v17]))])))))
+== join/two-of-three-ok.tok 8296.09 1261 bits, smooth 8191.6, right true
+  1 cores, 874 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5194.44 723 bits run 1102.4 [2 names, kept 0, est 4938] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 unit]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))))])
+== join/two-of-three-ok.tok 8296.09 1263 bits, smooth 8202.6, right true
+  1 cores, 848 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5194.44 724 bits run 1102.4 [2 names, kept 0, est 4944] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 false]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))])))
+== join/two-of-three-ok.tok 8296.09 1263 bits, smooth 8202.6, right true
+  1 cores, 848 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5194.44 724 bits run 1102.4 [2 names, kept 0, est 4944] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] (\ v5 #tailList)) (\ v6 v7 [(\ h8 [(\ h9 [(\ v10 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v11 [#dropList 8]))]] h9) h9)]) [h8 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 h8) v14 v15] (\ v16 v16))) v7 false]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v6] (\ v20 #headList))] v17) v17]))])))))
+== join/two-of-three-ok.tok 8296.09 1263 bits, smooth 8202.6, right true
+  1 cores, 843 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5194.44 724 bits run 1102.4 [2 names, kept 0, est 4944] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] (\ v6 #tailList)) (\ v7 v8 [(\ h9 [(\ h10 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v11 [#dropList 8]))]] h10) h10)) [h9 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 h9) v14 v15] (\ v16 v16))) v8 false]]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v7] (\ v20 #headList))] v17) v17]))]))))])
+== join/two-of-three-ok.tok 8300.58 1259 bits, smooth 8185.1, right true
+  1 cores, 794 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5198.93 721 bits run 1106.9 [2 names, kept 0, est 4932] (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 unit]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))])))
+== join/two-of-three-ok.tok 8300.58 1259 bits, smooth 8185.1, right true
+  1 cores, 794 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5198.93 721 bits run 1106.9 [2 names, kept 0, est 4932] (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h8) h8)]) [h7 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h7) v13 v14] (\ v15 v15))) v6 unit]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v5] (\ v19 #headList))] v16) v16]))])))))
+== join/two-of-three-ok.tok 8300.58 1259 bits, smooth 8185.1, right true
+  1 cores, 794 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5198.93 721 bits run 1106.9 [2 names, kept 0, est 4932] (\ v1 [(\ v2 unit) (case [#sndPair [#unConstrData v1]] (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 unit]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))))])
+== join/two-of-three-ok.tok 8300.58 1261 bits, smooth 8196.1, right true
+  1 cores, 761 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5198.93 722 bits run 1106.9 [2 names, kept 0, est 4937] (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 [(\ v4 unit) (case (case [#unConstrData (case v3 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))])))
+== join/two-of-three-ok.tok 8300.58 1261 bits, smooth 8196.1, right true
+  1 cores, 761 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5198.93 722 bits run 1106.9 [2 names, kept 0, est 4937] (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ h7 [(\ h8 [(\ v9 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v10 [#dropList 8]))]] h8) h8)]) [h7 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h7) v13 v14] (\ v15 v15))) v6 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v5] (\ v19 #headList))] v16) v16]))])))))
+== join/two-of-three-ok.tok 8300.58 1261 bits, smooth 8196.1, right true
+  1 cores, 761 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5198.93 722 bits run 1106.9 [2 names, kept 0, est 4937] (\ v1 [(\ v2 unit) (case [#sndPair [#unConstrData v1]] (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v6 v7 [(\ h8 [(\ h9 (case (case [#unListData [#headList (case [#unConstrData v3] (\ v10 [#dropList 8]))]] h9) h9)) [h8 (\ v11 v12 v13 v14 (case [#equalsByteString [#unBData v11] [#unBData v14]] [(case v12 v13 h8) v13 v14] (\ v15 v15))) v7 false]]) (\ v16 v17 v18 (case v18 [(case [#unListData (case [#unConstrData v6] (\ v19 #headList))] v16) v16]))]))))])
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 488 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 525 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 504 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 551 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 530 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 508 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8302.10 1259 bits, smooth 8186.6, right true
+  1 cores, 529 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.45 1263 bits, smooth 8213.0, right true
+  1 cores, 647 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.45 1263 bits, smooth 8213.0, right true
+  1 cores, 647 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.45 1263 bits, smooth 8213.0, right true
+  1 cores, 647 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8306.70 1216 bits, smooth 8174.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8307.51 1218 bits, smooth 8186.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8314.18 1256 bits, smooth 8182.2, right true
+  1 cores, 480 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8314.18 1256 bits, smooth 8182.2, right true
+  1 cores, 513 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8314.18 1256 bits, smooth 8182.2, right true
+  1 cores, 496 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8320.17 1219 bits, smooth 8204.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8320.17 1219 bits, smooth 8204.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8320.17 1219 bits, smooth 8204.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8320.17 1219 bits, smooth 8204.7, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8327.47 1216 bits, smooth 8195.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8328.28 1218 bits, smooth 8207.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8331.93 1226 bits, smooth 8210.9, right true
+  1 cores, 472 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8331.93 1226 bits, smooth 8210.9, right true
+  1 cores, 486 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8331.93 1226 bits, smooth 8210.9, right true
+  1 cores, 486 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8331.93 1228 bits, smooth 8221.9, right true
+  1 cores, 467 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8331.93 1228 bits, smooth 8221.9, right true
+  1 cores, 481 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8331.93 1228 bits, smooth 8221.9, right true
+  1 cores, 481 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 415 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 425 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 417 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 434 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 419 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 415 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.32 1231 bits, smooth 8238.8, right true
+  1 cores, 428 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 855 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 [(\ v6 unit) (case (case [#unConstrData (case v5 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))])))
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 855 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ h9 [(\ h10 [(\ v11 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h10) h10)]) [h9 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h9) v15 v16] (\ v17 v17))) v8 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v7] (\ v21 #headList))] v18) v18]))])))))
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 808 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 [(\ v6 unit) (case (case [#unConstrData (case v5 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))])))))
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 838 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 (case [#unConstrData v1] (\ v2 v3 (case v3 (\ v4 v5 (case (case [#unConstrData (case v5 (\ v6 #headList))] #dropList) (\ v7 v8 [(\ h9 [(\ h10 [(\ v11 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v12 [#dropList 8]))]] h10) h10)]) [h9 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h9) v15 v16] (\ v17 v17))) v8 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v7] (\ v21 #headList))] v18) v18]))])))))))
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 753 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 (case [#unConstrData v1] (\ v2 v3 [(\ v4 unit) (case v3 (\ v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))))])))
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 850 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] (\ v3 v4 v4)) (\ v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))))])
+== join/two-of-three-ok.tok 8332.50 1264 bits, smooth 8200.5, right true
+  1 cores, 835 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 140.9, over by -0.0
+  BETTER 5186.85 725 bits run 1094.8 [2 names, kept 0, est 4941] (\ v1 [(\ v2 unit) (case [#unConstrData v1] (\ v3 v4 (case v4 (\ v5 v6 (case (case [#unConstrData (case v6 (\ v7 #headList))] #dropList) (\ v8 v9 [(\ h10 [(\ h11 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v12 [#dropList 8]))]] h11) h11)) [h10 (\ v13 v14 v15 v16 (case [#equalsByteString [#unBData v13] [#unBData v16]] [(case v14 v15 h10) v15 v16] (\ v17 v17))) v9 false]]) (\ v18 v19 v20 (case v20 [(case [#unListData (case [#unConstrData v8] (\ v21 #headList))] v18) v18]))]))))))])
+== join/two-of-three-ok.tok 8332.50 1266 bits, smooth 8211.5, right true
+  1 cores, 813 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.50 1266 bits, smooth 8211.5, right true
+  1 cores, 843 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.50 1266 bits, smooth 8211.5, right true
+  1 cores, 769 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8332.50 1266 bits, smooth 8211.5, right true
+  1 cores, 866 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 933 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 960 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 969 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1874 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 989 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1949 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1926 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 974 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 974 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 981 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 976 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1879 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1850 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 976 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 1071 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 1071 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 935 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1918 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  2 cores, 1860 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 965 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 971 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1264 bits, smooth 8201.3, right true
+  1 cores, 1061 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 897 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 924 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 934 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1803 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 951 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1875 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1849 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 936 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 936 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 943 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 938 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1806 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1778 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 938 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 1032 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 1032 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 902 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1843 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  2 cores, 1779 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 927 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 932 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8333.30 1266 bits, smooth 8212.3, right true
+  1 cores, 1021 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8334.04 1226 bits, smooth 8213.0, right true
+  1 cores, 435 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8334.04 1226 bits, smooth 8213.0, right true
+  1 cores, 449 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8334.04 1226 bits, smooth 8213.0, right true
+  1 cores, 437 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 847 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 847 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 696 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 723 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 642 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 812 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1266 bits, smooth 8217.4, right true
+  1 cores, 722 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 818 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 818 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 673 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 698 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 620 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 788 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8338.37 1268 bits, smooth 8228.4, right true
+  1 cores, 700 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8340.94 1219 bits, smooth 8225.4, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8340.94 1219 bits, smooth 8225.4, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8340.94 1219 bits, smooth 8225.4, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8340.94 1219 bits, smooth 8225.4, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 708 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 736 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 669 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1338 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 684 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 698 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1400 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1368 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 699 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 699 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 703 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 698 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1335 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1335 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 698 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 787 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 787 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 736 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1406 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  2 cores, 1368 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 699 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 703 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.66 1266 bits, smooth 8222.7, right true
+  1 cores, 787 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 659 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 690 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 627 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 790 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 633 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 673 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8343.78 1231 bits, smooth 8250.3, right true
+  1 cores, 766 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8344.40 1228 bits, smooth 8234.4, right true
+  1 cores, 396 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8344.40 1228 bits, smooth 8234.4, right true
+  1 cores, 406 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8344.40 1228 bits, smooth 8234.4, right true
+  1 cores, 396 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8345.50 1226 bits, smooth 8224.5, right true
+  1 cores, 770 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8345.50 1226 bits, smooth 8224.5, right true
+  1 cores, 804 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8345.50 1226 bits, smooth 8224.5, right true
+  1 cores, 781 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8350.45 1265 bits, smooth 8224.0, right true
+  1 cores, 625 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8350.45 1265 bits, smooth 8224.0, right true
+  1 cores, 625 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8350.45 1265 bits, smooth 8224.0, right true
+  1 cores, 625 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8355.86 1228 bits, smooth 8245.9, right true
+  1 cores, 623 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8355.86 1228 bits, smooth 8245.9, right true
+  1 cores, 654 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8355.86 1228 bits, smooth 8245.9, right true
+  1 cores, 634 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 329 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 352 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 385 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 393 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 372 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 381 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 366 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 716 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 375 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 728 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 752 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 678 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 725 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 361 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 329 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 325 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 351 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 670 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  2 cores, 694 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 319 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 319 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8377.12 1233 bits, smooth 8250.6, right true
+  1 cores, 364 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8378.22 1273 bits, smooth 8251.7, right true
+  1 cores, 863 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8378.22 1273 bits, smooth 8251.7, right true
+  1 cores, 863 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8378.22 1273 bits, smooth 8251.7, right true
+  1 cores, 863 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 532 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 579 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 592 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 662 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 563 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 677 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 559 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1230 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 636 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1260 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1327 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1118 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1158 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 590 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 533 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 543 sets, 0 programs made, 0 priced, 0 right, 0.0 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 600 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1110 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  2 cores, 1171 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 532 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 532 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8388.58 1233 bits, smooth 8262.1, right true
+  1 cores, 593 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8396.01 1271 bits, smooth 8302.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8396.01 1271 bits, smooth 8302.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8396.01 1271 bits, smooth 8302.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8396.01 1271 bits, smooth 8302.5, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8401.24 1234 bits, smooth 8280.2, right true
+  1 cores, 690 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8401.24 1234 bits, smooth 8280.2, right true
+  1 cores, 721 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8401.24 1234 bits, smooth 8280.2, right true
+  1 cores, 704 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8416.78 1271 bits, smooth 8323.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8416.78 1271 bits, smooth 8323.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8416.78 1271 bits, smooth 8323.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8416.78 1271 bits, smooth 8323.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8438.28 1276 bits, smooth 8328.3, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8439.09 1278 bits, smooth 8340.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8439.09 1278 bits, smooth 8340.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/two-of-three-ok.tok 8439.09 1278 bits, smooth 8340.1, right true
+  1 cores, 0 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0

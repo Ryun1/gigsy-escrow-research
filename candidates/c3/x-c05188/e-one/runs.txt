@@ -1,0 +1,14 @@
+le0-45: complete: 907826 terms, 16808707 tried, 40.0 s,        0 programs
+le0-45b: complete: 1253180 terms, 24390829 tried, 55.6 s,        1 programs
+lt0-47: complete: 1696604 terms, 34662150 tried, 80.5 s,        1 programs
+le1-pick: complete: 2087952 terms, 83823105 tried, 172.2 s,        0 programs
+le0-h: complete: 433381 terms, 7474831 tried, 27.4 s,        0 programs
+le1-pick2: complete: 217510 terms, 3748148 tried, 8.9 s,        0 programs
+lt1-pick2: complete: 286337 terms, 5114820 tried, 11.7 s,        0 programs
+lt0-h: complete: 426717 terms, 7424162 tried, 23.4 s,        1 programs
+le1-pick-h: complete: 152488 terms, 2462712 tried, 6.1 s,        0 programs
+le1-pick3: complete: 385621 terms, 7120141 tried, 15.1 s,        0 programs
+q-le1-pick: complete: 984963 terms, 19647253 tried, 38.5 s,        1 programs
+q-lt1-pick: complete: 977002 terms, 19658519 tried, 30.8 s,        0 programs
+q-le0-bnd: STOPPED on time: 4571172 terms, 84597940 tried, 67.0 s,        0 programs
+q-le0-47t: complete: 3021019 terms, 61322894 tried, 146.4 s,        2 programs

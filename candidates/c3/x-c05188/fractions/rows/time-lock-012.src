@@ -1,0 +1,2 @@
+; g=branch
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r (case (case (case (case (case r g) (\ _ y (case y g))) g) #dropList) (\ owner q [(\ s [(case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanInteger [#unIData (case (case (case [#unConstrData range] g) g) (\ _ #headList))] [#unIData [#headList q]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s] unit))]))))) (\ _ y [#unConstrData [#headList y]])])

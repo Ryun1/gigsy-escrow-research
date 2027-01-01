@@ -1,0 +1,22 @@
+base price 4694.515 bits 613 steps 118.0 wrong Some(Ok(10)) in 86.125µs
+1471 mutants, 0 exact, 0 cheaper; 5 sharp cases (4 allowed) in 18.336667ms
+repair: the start is wrong on 1297, to beat 5000.375
+47 regions
+#0 region 10 bits, searched to 60 COMPLETE 0.4s tests 1144320 tabs 7 sols 1118 sharp 18 | unit | keep 
+#1 region 11 bits, searched to 61 COMPLETE 1.1s tests 1456956 tabs 3 sols 0 sharp 18 | #unConstrData | keep 
+#2 region 11 bits, searched to 61 COMPLETE 1.9s tests 2092271 tabs 17 sols 511 sharp 18 | #unListData | keep 
+#3 region 11 bits, searched to 61 COMPLETE 1.7s tests 2055199 tabs 17 sols 0 sharp 18 | #unConstrData | keep 
+#4 region 11 bits, searched to 61 COMPLETE 3.3s tests 2995607 tabs 39 sols 1629 sharp 18 | #equalsData | keep 
+#5 region 11 bits, searched to 61 COMPLETE 2.3s tests 2091853 tabs 10 sols 0 sharp 18 | #unListData | keep 
+#6 region 11 bits, searched to 61 COMPLETE 2.0s tests 2091853 tabs 10 sols 0 sharp 18 | #unConstrData | keep 
+#7 region 11 bits, searched to 61 COMPLETE 1.8s tests 2091965 tabs 10 sols 0 sharp 18 | #unConstrData | keep 
+#8 region 12 bits, searched to 62 COMPLETE 1.3s tests 1283605 tabs 1 sols 0 sharp 18 | v0 | keep 
+#9 region 12 bits, searched to 62 COMPLETE 2.0s tests 1920466 tabs 7 sols 0 sharp 18 | v1 | keep 
+#10 region 12 bits, searched to 62 COMPLETE 2.8s tests 2985844 tabs 34 sols 3035 sharp 18 | v4 | keep 
+#11 region 12 bits, searched to 62 COMPLETE 3.1s tests 2212955 tabs 32 sols 58651 sharp 18 | v4 | keep 
+#12 region 12 bits, searched to 62 COMPLETE 6.1s tests 6096914 tabs 82 sols 133 sharp 19 | v3 | keep 
+#13 region 12 bits, searched to 62 COMPLETE 3.6s tests 2697460 tabs 10 sols 1514 sharp 19 | v7 | keep 
+#14 region 12 bits, searched to 62 COMPLETE 3.6s tests 2697934 tabs 10 sols 1393 sharp 19 | v5 | keep 
+#15 region 12 bits, searched to 62 COMPLETE 5.1s tests 2720700 tabs 10 sols 8 sharp 19 | v6 | keep 
+stopped before region 16
+16 regions tried, 16 complete, 56.383672458s

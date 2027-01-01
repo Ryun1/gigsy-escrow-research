@@ -1,0 +1,24 @@
+8674 parts of its own, 719 from others
+132 recipients, 132 donors, 9393 parts; best 5989.882, smooth 5857.49; target 5945.2; 5 s
+1: opened 5857.49 smooth, 800 bits, gen 0 [near-5990.src]: 35 new right, 125 new parts, pool 167, 6 s
+2: opened 5857.88 smooth, 799 bits, gen 0 [h0.src]: 25 new right, 67 new parts, pool 192, 7 s
+3: opened 5851.99 smooth, 799 bits, gen 1 [near-5990.src/leaf@85]: 11 new right, 0 new parts, pool 203, 8 s
+4: opened 5857.88 smooth, 800 bits, gen 1 [h0.src/local]: 19 new right, 23 new parts, pool 222, 10 s
+5: opened 5867.77 smooth, 799 bits, gen 0 [g0.src]: 23 new right, 36 new parts, pool 245, 11 s
+6: opened 5657.69 smooth, 772 bits, gen 1 [near-5990.src/part@73]: 18 new right, 0 new parts, pool 263, 14 s
+7: opened 5867.77 smooth, 802 bits, gen 0 [d2.src]: 23 new right, 38 new parts, pool 286, 15 s
+8: opened 5867.77 smooth, 803 bits, gen 0 [out-shop:left.txt]: 17 new right, 35 new parts, pool 303, 16 s
+9: opened 5800.69 smooth, 798 bits, gen 2 [near-5990.src/part@73/frame@81]: 9 new right, 0 new parts, pool 312, 18 s
+10: opened 5867.77 smooth, 806 bits, gen 0 [d5.src]: 17 new right, 67 new parts, pool 329, 19 s
+11: opened 5867.88 smooth, 800 bits, gen 0 [d1.src]: 18 new right, 37 new parts, pool 347, 21 s
+12: opened 5800.59 smooth, 798 bits, gen 3 [near-5990.src/part@73/frame@81/leaf@61]: 2 new right, 0 new parts, pool 349, 23 s
+20: opened 5867.88 smooth, 803 bits, gen 1 [g0.src/frame@14]: 12 new right, 12 new parts, pool 476, 45 s
+40: opened 5879.49 smooth, 804 bits, gen 1 [near-5990.src/lam@86]: 11 new right, 82 new parts, pool 686, 111 s
+60: opened 5795.22 smooth, 838 bits, gen 4 [near-5990.src/leaf@85/leaf@58/frame@45/head@14]: 0 new right, 0 new parts, pool 768, 152 s
+80: opened 5873.01 smooth, 801 bits, gen 3 [out-shop:left.txt/frame@21/frame@9/compare@46]: 3 new right, 2 new parts, pool 902, 199 s
+81 opened, made 19210546, past the first transaction 3704259, new right 509; 5989.882 -> 5989.882; from {"compare": 25, "constr": 45, "drop": 12, "frame": 41, "head": 66, "hoist": 3, "idiom": 40, "lam": 14, "leaf": 132, "local": 16, "part": 8, "pass": 4, "tail": 89, "wait": 14}
+  799 bits, run 1501.882, price 5989.882 (+44.682), 0 over [h0.src]
+  800 bits, run 1501.493, price 6033.493 (+88.293), 1 over [near-5990.src]
+  806 bits, run 1500.575, price 6032.575 (+87.375), 7 over [near-5990.src/head@14]
+  811 bits, run 1494.677, price 6070.677 (+125.477), 4 over [near-5990.src/local/frame@14/constr@58]
+  815 bits, run 1494.569, price 6070.569 (+125.369), 0 over [near-5990.src/constr@62]

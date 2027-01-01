@@ -1,0 +1,12 @@
+## main+start: 3H with main open holds u1 and u3 both
+== 3H under 5036.23, 55 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+26427904 choices, 55.0s, CUT OFF: 1 right, 1 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)] unit]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y1
+wrong 4948.73 core 367 bits strangers 0/0.00M 8593/5.08M 0/0.00M run 598.747 vk 3 vs 3 t 7/3 : [(\ y1 [(\ y2 [(\ y3 [(\ u unit) (case y3 [(case y3 y2) (\ y15 error)])]) [[[y1 y2] (\ y6 error)] SIGNERS]]) (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))]) (\ y12 (\ y13 (\ y14 (case y
+== 3H under 5000.005, 55 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+27773440 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+## step+start, END=p
+== 1H under 5000.005, 55 s,  STEP=?22 START=?28:b,p END=p 
+28026368 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 55 s,  STEP=?22 START=?28:b,p END=p 
+

@@ -1,0 +1,17 @@
+(let (O (\ k d (case [#sndPair [#unConstrData d]] k))
+      E (\ x [(\ s [s s]) (\ s l (case l (\ h (case [#equalsData x h] [s s] (\ z unit)))))]))
+ [O [O (\ ins t c
+  (case [#dropList 6 t] (\ range a (case a (\ sigs r (case c (\ red c2 (case c2 [O (\ ref c3 (case c3 [O [O (\ creator dl z1 z2 z3
+   (case (case [#unConstrData red] (\ tag args (case args (\ w n
+      (case [#tailList [#unMapData [#headList r]]] error
+       [O (\ cred q (case [#unConstrData cred] (\ ct hs (case ct (case [#equalsData creator [#headList hs]]
+         [(\ s [s s]) (\ s l (case l [O (\ r1 t2 (case [#equalsData ref r1] [s s] (\ y
+            (case t2 [O (\ a1 t3 z
+              [E [#constrData tag [#mkCons w [#mkCons [#headList t3] [#mkCons [#constrData tag n] [#unListData (data 81D87A80)]]]]]
+                 [#unListData [#headList [#tailList t]]]])])
+         )))])) [#unListData ins]]
+       ))))) w])
+      ) (case tag error
+      [O [O [O (\ s y1 y2 y3 [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dl]]])]] range]))))
+    [E creator [#unListData sigs]])
+  )]]))]))))))))]])

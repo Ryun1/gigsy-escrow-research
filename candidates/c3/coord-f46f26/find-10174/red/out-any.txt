@@ -1,0 +1,8 @@
+reference.hex: 24511  443 bytes (3514 bits, 6 spare)  58708 mem  22628080 cpu  546.0 steps
+t.hex: 10174  185 bytes (1463 bits, 1 spare)  24495 mem  8604988 cpu  238.0 steps
+reference.hex: other uses all refused, of 7638
+t.hex: other uses all refused, of 7638
+{"file":"/private/tmp/claude-501/s/478238474800/scratchpad/red-10174/copy/t.hex","ok":true,"mem":24495,"cpu":8604988,"bytes":185,"cost":10174,"par":24511,"checks":20002,"hard":20000,"extra":60000,"allowed":31471}
+Round 2: === /private/tmp/claude-501/s/478238474800/scratchpad/red-10174/copy/t.src
+Round 2:   ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+EXTRA=3 lab/c3/any.sh escrow $T/copy/t.src  56.14s user 0.88s system 90% cpu 1:03.31 total

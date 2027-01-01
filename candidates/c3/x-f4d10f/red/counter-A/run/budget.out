@@ -1,0 +1,57 @@
+388 outputs, another script, ours first               16192 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, another script, ours middle              16192 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, another script, ours last                16192 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, a wallet, ours first                     16192 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, a wallet, ours middle                    16192 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, a wallet, ours last                      16192 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, our script, no staking part, ours first  16220 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, our script, no staking part, ours middle  16220 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+388 outputs, our script, no staking part, ours last   16220 bytes  reference  17.3%  14.0%  ours   7.5%   7.4% 
+230 outputs, the same length, staked, ours first      16182 bytes  reference  10.4%   9.4%  ours   4.5%   5.4% 
+230 outputs, the same length, staked, ours middle     16182 bytes  reference  10.4%   9.4%  ours   4.5%   5.4% 
+230 outputs, the same length, staked, ours last       16182 bytes  reference  10.4%   9.4%  ours   4.5%   5.4% 
+230 outputs, a key like our hash, staked, ours first  16182 bytes  reference  10.4%   9.4%  ours   4.5%   5.4% 
+230 outputs, a key like our hash, staked, ours middle  16182 bytes  reference  10.4%   9.4%  ours   4.5%   5.4% 
+230 outputs, a key like our hash, staked, ours last   16182 bytes  reference  10.4%   9.4%  ours   4.5%   5.4% 
+430 other inputs, ours last                           15728 bytes  reference  12.3%  11.3%  ours   8.3%   7.8% 
+430 other inputs, ours first                          15728 bytes  reference   0.3%   0.2%  ours   0.2%   0.1% 
+430 other inputs of the same transaction              15728 bytes  reference   0.3%   0.2%  ours   0.2%   0.1% 
+430 other inputs of our script's other addresses      15728 bytes  reference  12.3%  11.3%  ours   8.3%   7.8% 
+100 inputs and 300 outputs                            16148 bytes  reference  16.2%  13.5%  ours   7.7%   7.5% 
+200 inputs and 200 outputs                            15648 bytes  reference  14.6%  12.5%  ours   7.7%   7.5% 
+300 inputs and 100 outputs                            15148 bytes  reference  13.0%  11.5%  ours   7.7%   7.4% 
+our value, 1 names                                      317 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+our value, 10 names                                     344 bytes  reference   0.4%   0.3%  ours   0.2%   0.1% 
+our value, 100 names                                    616 bytes  reference   0.4%   0.5%  ours   0.2%   0.4% 
+our value, 1000 names                                  4060 bytes  reference   0.4%   3.0%  ours   0.2%   2.8% 
+our value, 1240 names                                  5020 bytes  reference   0.4%   3.6%  ours   0.2%   3.5% 
+our value, 1 policies                                   316 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+our value, 10 policies                                  604 bytes  reference   0.4%   0.3%  ours   0.2%   0.2% 
+our value, 100 policies                                3484 bytes  reference   0.4%   0.8%  ours   0.2%   0.7% 
+our value, 145 policies                                4924 bytes  reference   0.4%   1.1%  ours   0.2%   1.0% 
+our value of 1000 names, 280 outputs too              15540 bytes  reference  12.6%  12.9%  ours   5.4%   8.1% 
+our value of 1000 names, 280 inputs too               14104 bytes  reference   8.1%  10.2%  ours   5.4%   7.9% 
+our value and two others of 600 names                  6930 bytes  reference   0.5%   2.0%  ours   0.2%   1.8% 
+a count of 64 bits                                      294 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+minus a count of 64 bits                                292 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+a count of 1000 bits                                    416 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+minus a count of 1000 bits                              415 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+a count of 8000 bits                                   1319 bytes  reference   0.4%   0.3%  ours   0.2%   0.1% 
+minus a count of 8000 bits                             1318 bytes  reference   0.4%   0.3%  ours   0.2%   0.1% 
+a count of 60000 bits                                  8022 bytes  reference   0.4%   0.5%  ours   0.2%   0.1% 
+minus a count of 60000 bits                            8021 bytes  reference   0.4%   0.5%  ours   0.2%   0.1% 
+a count of 120000 bits                                15757 bytes  reference   0.4%   0.8%  ours   0.2%   0.1% 
+minus a count of 120000 bits                          15756 bytes  reference   0.4%   0.8%  ours   0.2%   0.1% 
+a count of 40000 bits, 200 outputs, 90 inputs         16848 bytes  reference  11.6%   9.8%  ours   5.6%   5.5% too large for the ledger
+redeemer: bytes                                       15755 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+redeemer: a list                                      15285 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+redeemer: nested records                               6284 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+redeemer: a map                                       16006 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+others hold a large datum                             13773 bytes  reference   0.4%   0.3%  ours   0.2%   0.1% 
+300 coins with a large datum come in                  11048 bytes  reference   8.7%   7.9%  ours   5.8%   5.5% 
+420 reference inputs                                  15404 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+mint of 1200 names                                     4861 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+400 withdrawals                                       14286 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+400 signers                                           12284 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+300 certificates                                      12585 bytes  reference   0.4%   0.2%  ours   0.2%   0.1% 
+562 transactions, 0 dearer or refused; most within the ledger's size, of 14M mem and 10G cpu: reference 17.3% 14.0%, ours 8.3% 8.1%

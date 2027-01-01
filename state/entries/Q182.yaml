@@ -1,0 +1,59 @@
+id: Q182
+track: research
+title: 'C3 S6 (all): methods of other autoresearch and optimisation contests'
+status: refuted
+created: '2026-12-31T13:09:49+00:00'
+updated: '2026-12-31T13:53:11+00:00'
+hypothesis: A method that won elsewhere gives a saving here
+prediction: A program that passes keep.sh at a lower unrounded price than the live one
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- contest-methods
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/bench/memo.md
+  at: '2026-12-31T13:53:11+00:00'
+  session: x13b-bench
+  summary: 'Two methods from other contests built. flip (blind edits plus a pool walk) fails both controls.
+    ties (one change at every place sharing it, then one more) is unproven: it finds shop 5,934.685, but
+    was designed with that in view, and fails seven unseen controls. Nothing under a live price; several
+    runs cut off.'
+  closure_kind: cell
+  reopen_condition: an unseen control for ties, on an old and new best known to be two changes apart,
+    that passes
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - contest-methods
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:49+00:00'
+  kind: queued->in-progress
+  who: x13b-bench
+  detail: 'C3 S6 (all): methods of other autoresearch and optimisation contests'
+  snapshot: {}
+- at: '2026-12-31T13:53:11+00:00'
+  kind: in-progress->refuted
+  who: x13b-bench
+  detail: ''
+  snapshot: {}

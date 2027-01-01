@@ -1,0 +1,6 @@
+(let (open (\ k x (case (case [#unConstrData x] #dropList) k)))
+ [open (\ tx ri [open [open [open (\ owner rest
+   (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range more
+    (case [#lessThanInteger [#unIData [open [open (\ kind _ _ (case [#unConstrData kind] (\ _ #headList)))] range]] [#unIData [#headList rest]]]
+    (let (s (\ s x (case [#equalsData x owner] (\ r (case r [s s])) (\ _ _ _ unit))))
+      (case [#unListData [#headList more]] [s s]))))))]] (case ri (\ _ #headList))])])

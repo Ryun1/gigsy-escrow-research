@@ -1,0 +1,11 @@
+start 10309.9 1472 bits, smooth 10177.9, 0 wrong of 14046
+level 1: opened 1 of 1, 237 priced, kept 30 right [6, 8, 8, 8] and 9 not yet, left 48; best 10309.9, smooth 10177.9; 2 s
+level 2: opened 39 of 39, 11363 priced, kept 32 right [8, 8, 8, 8] and 17 not yet, left 2962; best 10309.9, smooth 10177.9; 49 s
+level 3: opened 37 of 49, 7477 priced, kept 32 right [8, 8, 8, 8] and 22 not yet, left 2219; best 10309.9, smooth 10177.9; 83 s
+round 2 from 1 programs, width 60
+  FOUND 10309.5 1479 bits: [(\ v1 [(\ v2 [v1 [v1 (\ v3 v4 v5 (case v5 (\ v6 v7 (case v7 [v1 (\ v8 v9 v10 (case v9 [v1 [v1 (\ v11 v12 v13 v14 (case [#dropList 6 v4] [v1 [v1 (\ v15 v16 v17 v18 (case [(case [#unMapData (case v18 [v2 [#equalsData v11]])] (\ v19 (case [#unConstrData v6] (\ v20 v21 (case v21 (\ v22 (case [#equalsData v11 (case [#unConstrData (case [#unConstrData v22] (\ v23 #headList))] (\ v24 [v2 [#equalsData [#constrData v24 [#mkCons v22 [#mkCons [v2 [v1 (\ v25 v26 (case [#equalsData v25 v8] false (case v26 [v1 (\ v27 v28 v29 (constr 1 v28))])))] v3] [#mkCons [#constrData v20 v13] v16]]]]] (case v4 (\ v30 #headList))]))] #chooseList)) (\ v31 [v1 (\ v32 v33 (case [#lessThanEqualsInteger [#unIData v32] [#unIData [#headList v12]]] v20))])))))) v15] error unit))]]))]]))]))))]]) (\ v34 v35 (case [#unListData v35] [(\ v36 [v36 v36]) (\ v37 v38 v39 (case [v34 v38] (case v39 [v37 v37]) #headList))]))]) (\ v40 v41 (case [#unConstrData v41] (\ v42 v43 (case v43 v40))))]
+    level 4, 86 s, by (round 2) entry in
+level 4: opened 1 of 1, 236 priced, kept 42 right [6, 12, 12, 12] and 9 not yet, left 35; best 10309.5, smooth 10177.9; 86 s
+level 5: opened 9 of 51, 2033 priced, kept 44 right [8, 12, 12, 12] and 12 not yet, left 653; best 10309.5, smooth 10177.9; 103 s
+level 6: opened 8 of 56, 1767 priced, kept 44 right [8, 12, 12, 12] and 6 not yet, left 564; best 10309.5, smooth 10177.9; 112 s
+end (time): made 1049022, repeats 549740, priced 23113, tested 16632, right 224; 10309.9 -> 10309.5; moves that helped {"entry": 1, "in": 1}

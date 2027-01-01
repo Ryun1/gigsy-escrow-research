@@ -1,0 +1,13 @@
+  FOUND 10310.628 1479 bits: [(\ v1 [(\ v2 [v2 [v2 (\ v3 v4 v5 (case v5 (\ v6 (case [#unConstrData v6] (\ v7 v8 v9 (case v9 [v2 (\ v10 v11 v12 (case v11 [v2 [v2 (\ v13 v14 v15 v16 (case (case [#dropList 6 v4] (\ v17 v18 [v2 [v2 (case v8 (\ v19 v20 v21 v22 v23 [#equalsData (case [#unConstrData (case [#unConstrData v19] (\ v24 #headList))] (\ v25 [v1 [#equalsData [#constrData v25 [#mkCons v19 [#mkCons [v1 [v2 (\ v26 v27 (case [#equalsData v26 v10] false (case v27 [v2 (\ v28 v29 v30 (constr 1 v29))])))] v3] [#mkCons [#constrData v25 v20] v22]]]]] (case v4 (\ v31 #headList))]))]) [v2 (\ v32 v33 v34 v35 [#lessThanEqualsInteger [#unIData v32]])])] v17 (case [(case v7 #tailList (\ v36 v14)) [#unMapData (case v18 [v1 [#equalsData v13]])]] (\ v37 v38 [#unIData v37]) v13)])) unit))]]))]))))))]]) (\ v39 v40 (case [#unConstrData v40] (\ v41 v42 (case v42 v39))))]) (\ v43 v44 (case [#unListData v44] [(\ v45 [v45 v45]) (\ v46 v47 v48 (case [v43 v47] (case v48 [v46 v46]) #headList))]))]
+    12 s, by entry in
+the front (bits, run cost, price):
+  real 1472 pad 0 run 2083.09 price 10311.09 kept 60
+  real 1473 pad 0 run 2083.09 price 10311.09 kept 6
+  real 1476 pad 0 run 2083.09 price 10311.09 kept 3
+  real 1477 pad 0 run 2086.55 price 10314.55 kept 12
+  real 1478 pad 0 run 2083.09 price 10311.09 kept 21
+  real 1479 pad 0 run 2082.63 price 10310.63 kept 9
+  real 1483 pad 0 run 2083.09 price 10355.09 kept 3
+  real 1484 pad 0 run 2083.09 price 10355.09 kept 6
+  real 1485 pad 0 run 2083.09 price 10355.09 kept 3
+end: opened 3, priced 312, right 133; 10311.087 -> 10310.628

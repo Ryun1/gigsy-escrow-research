@@ -1,0 +1,80 @@
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 13, in <module>
+    SAME = bare(uplc.parse(SRC)) == bare(uplc.parse(M5)); assert SAME and bare(uplc.parse(old)) != bare(uplc.parse(M5)) and A.tohex.tohex(SRC) == A.tohex.tohex(M5); print('m5087 = 5089 with the context opened by (\\ a b b) in place of dropList, nothing else: same parsed program, same bytes')
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                                                                 ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                                                                 ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <genexpr>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                           ^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/k5/attack5.py", line 11, in <lambda>
+    bare = lambda t: tuple(bare(x) if isinstance(x, tuple) else [bare(y) for y in x] if isinstance(x, list) else x for x in ((t[0], t[1]) if t[0] == 'var' else t[:2] if t[0] == 'lam' else t))
+                                                                                                                                             ~^^^
+IndexError: tuple index out of range

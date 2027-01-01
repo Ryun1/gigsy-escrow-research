@@ -1,0 +1,43 @@
+| opener | snd |  | -3 | +96.672 | +80.2 | 10270.45 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| ctx | pair |  | +47 | -20.771 | +237.7 | 10417.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| ctx | snd |  | +44 | -8.687 | +233.3 | 10429.09 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| tx | pair |  | +47 | -20.771 | +237.7 | 10417.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| tx | snd |  | +44 | -8.687 | +233.3 | 10429.09 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| info | pair |  | +47 | -20.771 | +237.7 | 10417.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| info | list |  | +59 | -5.654 | +318.8 | 10520.13 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| info | second | somev=value | +53 | +48.190 | +339.7 | 10529.97 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| some | pair |  | +47 | -20.771 | +237.7 | 10417.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| some | snd |  | +44 | -8.687 | +233.3 | 10429.09 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| datum | pair |  | +47 | -20.771 | +237.7 | 10417.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| datum | snd |  | +44 | -8.687 | +233.3 | 10429.09 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| datum | named |  | +80 | +32.690 | +472.7 | 10646.47 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| range | drop |  | +42 | -19.049 | +212.0 | 10418.73 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| range | list |  | +80 | +21.689 | +461.7 | 10635.47 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| bound | drop |  | +42 | -19.049 | +212.0 | 10418.73 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| bound | list |  | +59 | -19.907 | +304.6 | 10505.87 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| bound | const |  | +83 | -58.343 | +398.2 | 10599.44 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| bound | shut-const |  | +107 | -125.468 | +463.0 | 10664.31 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| elem | drop |  | +42 | -9.524 | +221.5 | 10428.26 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| elem | twice |  | +60 | +6.136 | +336.1 | 10531.92 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| red | datum |  | +0 | +0.000 | +0.0 | 10173.78 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| red | inner |  | +0 | +0.000 | +0.0 | 10173.78 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| order | range-datum |  | +0 | +0.000 | +0.0 | 10173.78 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| refund | record |  | +0 | +30.697 | +30.7 | 10204.48 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| refund | swapped |  | +20 | +10.385 | +120.4 | 10316.17 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| start | drop0 | {} | excluded |
+| dl | case |  | +7 | -0.459 | +38.0 | 10217.32 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| winner | o |  | +0 | +30.697 | +30.7 | 10204.48 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| cred | drop |  | +15 | +11.246 | +93.7 | 10273.03 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| outs | head-tail |  | +13 | +10.791 | +82.3 | 10272.57 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| value | inside |  | +7 | -0.459 | +38.0 | 10217.32 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| value | pair |  | +27 | -20.771 | +127.7 | 10329.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| own | own-r |  | +0 | +0.000 | +0.0 | 10173.78 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| loop | old |  | +18 | +41.542 | +140.5 | 10347.32 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| signers | inline |  | +153 | -20.771 | +820.7 | 11033.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| inputs | inline |  | +133 | -20.771 | +710.7 | 10901.01 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| cname | yes |  | +5 | +3.462 | +31.0 | 10221.24 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| raw | out | g=values | +82 | +70.965 | +522.0 | 10728.75 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| pairs | eat |  | +40 | +103.854 | +323.9 | 10497.64 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| names | N |  | -1 | +20.771 | +15.3 | 10194.55 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| names | NH |  | +13 | +17.309 | +88.8 | 10279.09 | 0 of 14046 wrong: lets out 0, refuses 0 |
+| names | FN |  | +22 | +62.312 | +183.3 | 10368.09 | 0 of 14046 wrong: lets out 0, refuses 0 |

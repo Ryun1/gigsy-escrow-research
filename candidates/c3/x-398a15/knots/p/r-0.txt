@@ -1,0 +1,10 @@
+loops
+leaves L T H
+bi #headList #tailList #dropList #unConstrData
+probe hit 0 60 1 recs:hm ?P
+probe hit 0 99 0 recs:mhm ?P
+probe hit 0 120 0 recs:mmhm ?P
+probe hit 0 60 0 recs:hh ?P
+probe end 1 60 0 recs: ?P
+probe end 1 90 0 recs:m ?P
+probe end 1 120 0 recs:mm ?P

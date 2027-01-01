@@ -1,0 +1,101 @@
+== 1H under 5036.23, 10 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[p b] 
+33 choices, 0.0s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y6 (\ y7 (\ y8 (\ y9 (case [#equalsData y6 y9] [[(case y7 y8 y1) y8] y9] (\ y10 y10))))))] (\ y5 error)] unit]]) (\ y11 (\ y12 (\ y13 (case y13 [(case KEYS y11) y11]))))]
+== 1H under 5036.23, 10 s,  STEP=(\ h j m (case m [(case KEYS h) h])) END=p 
+
+thread 'main' (123015063) panicked at src/main.rs:63:122:
+internal error: entered unreachable code
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+== 1H under 5036.23, 10 s,  STEP=?22 START=[p b] END=p 
+2858496 choices, 10.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5074.18, 10 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[p b] 
+47 choices, 0.0s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5074.17 core 315 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 910.701 vk 6 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y6 (\ y7 (\ y8 (\ y9 (case [#equalsData y6 y9] [[(case y7 y8 y1) y8] y9] (\ y10 y10))))))] (\ y5 error)]]) (\ y11 (\ y12 (\ y13 (case y13 [(case KEYS y11) y11]))))]
+== 3H under 5074.18, 10 s,  STEP=(\ h j m (case m [(case KEYS h) h])) END=p 
+
+thread 'main' (123019969) panicked at src/main.rs:63:122:
+internal error: entered unreachable code
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+== 3H under 5074.18, 10 s,  STEP=?22 START=[p b] END=p 
+2394112 choices, 10.0s, CUT OFF: 0 right, 1 that open too much, 0 too dear for strangers
+wrong 4889.42 core 357 bits strangers 0/0.00M 0/0.00M 0/0.00M run 583.437 vk 3 vs 3 t 6/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y6 (\ y7 (\ y8 (\ y9 (case [#equalsData y6 y9] [[(case y7 y8 y1) y8] y9] (\ y10 y10))))))] (\ y5 error)]]) (case KEYS (\ y11 [(\ y12 y12) (\ y13 (\ y14 (\ y15 (\ y16 (case y16 [(case y16 y14) (\ y17 error)])))))]))]   OPENS [1, 4]
+== 1H under 5036.23, 5 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[[p b] a] unit] END=p 
+0 choices, 0.0s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)] unit]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+== 3H under 5074.18, 5 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[p b] a] END=p 
+0 choices, 0.0s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5074.17 core 315 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 910.701 vk 6 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+== 1H under 5036.23, 10 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+1003836 choices, 4.4s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)] unit]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+== 3H under 5074.18, 10 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+2417408 choices, 10.0s, CUT OFF: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5074.17 core 315 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 910.701 vk 6 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+== 1H under 5000.005, 15 s,  STEP=?22 START=[[[p b] a] unit] END=p 
+3763446 choices, 13.1s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 15 s,  STEP=?22 START=[[p b] a] END=p 
+4866816 choices, 15.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5000.005, 15 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[[p b] a] unit] 
+18 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 15 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[p b] a] 
+12 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5000.005, 25 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=?12 
+2459188 choices, 6.4s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 25 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=?12 
+3935575 choices, 9.2s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5000.005, 25 s,  STEP=?22 START=[[[p b] a] unit] END=?12 
+4214099 choices, 10.5s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 25 s,  STEP=?22 START=[[p b] a] END=?12 
+11747072 choices, 25.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5000.005, 15 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=[[[p b] a] unit] END=p 
+3053 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 15 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=[[p b] a] END=p 
+72759 choices, 0.2s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5036.23, 20 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=[[[p b] a] unit] END=p 
+6877 choices, 0.0s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)] unit]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+== 3H under 5074.18, 20 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=[[p b] a] END=p 
+328768 choices, 0.7s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5074.17 core 315 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 910.701 vk 6 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+== 1HR under 5000.005, 25 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[[p b] a] unit] ROUND=?40
+13999616 choices, 25.0s, CUT OFF: 0 right, 3047 that open too much, 0 too dear for strangers
+== 3HR under 5000.005, 25 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[p b] a] ROUND=?40
+12003840 choices, 25.0s, CUT OFF: 0 right, 1433 that open too much, 0 too dear for strangers
+== 1HR under 5036.23, 30 s,  STEP=(\ h j m (case m [(case KEYS h) h])) START=[[[p b] a] unit] ROUND=?40
+
+== 3H under 5036.23, 55 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+26427904 choices, 55.0s, CUT OFF: 1 right, 1 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)] unit]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+wrong 4948.73 core 367 bits strangers 0/0.00M 8593/5.08M 0/0.00M run 598.747 vk 3 vs 3 t 7/3 : [(\ y1 [(\ y2 [(\ y3 [(\ u unit) (case y3 [(case y3 y2) (\ y15 error)])]) [[[y1 y2] (\ y6 error)] SIGNERS]]) (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]   OPENS [1, 4]
+== 3H under 5000.005, 55 s,  MAIN=?16 STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+27773440 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5000.005, 55 s,  STEP=?22 START=?28:b,p END=p 
+28026368 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 55 s,  STEP=?22 START=?28:b,p END=p 
+
+== 3H under 5036.23, 50 s,  MAIN=?32:w,w STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+26146816 choices, 50.0s, CUT OFF: 1 right, 1 that open too much, 0 too dear for strangers
+FOUND 5036.22 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))] (\ y6 error)] unit]]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]
+wrong 4948.73 core 367 bits strangers 0/0.00M 8593/5.08M 0/0.00M run 598.747 vk 3 vs 3 t 7/3 : [(\ y1 [(\ y2 [(\ y3 [(\ u unit) (case y3 [(case y3 y2) (\ y15 error)])]) [[[y1 y2] (\ y6 error)] SIGNERS]]) (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))]) (\ y12 (\ y13 (\ y14 (case y14 [(case KEYS y12) y12]))))]   OPENS [1, 4]
+== 3H under 5000.005, 55 s,  MAIN=?32:w,w STEP=(\ h j m (case m [(case KEYS h) h])) START=?28:b,p END=p 
+21788928 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 1H under 5036.23, 50 s,  STEP=?60 START=?28:b,p END=p 
+16108288 choices, 50.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5074.18, 50 s,  STEP=?60 START=?28:b,p END=p 
+16321024 choices, 50.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4359.41 core 275 bits strangers 0/0.00M 0/0.00M 0/0.00M run 493.430 vk 3 vs 3 t 6/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) (\ y12 (case y12 [(case y12 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))) (\ y6 error)]))]) KEYS]   OPENS [1, 4]
+== 1H under 5000.005, 55 s,  STEP=?60 START=?28:b,p END=p 
+20372736 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3H under 5000.005, 55 s,  STEP=?60 START=?28:b,p END=p 
+18530560 choices, 55.0s, CUT OFF: 0 right, 34 that open too much, 0 too dear for strangers
+wrong 4359.41 core 275 bits strangers 0/0.00M 0/0.00M 0/0.00M run 493.430 vk 3 vs 3 t 6/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) (\ y12 (case y12 [(case y12 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] [[(case y8 y9 y1) y9] y10] (\ y11 y11))))))) (\ y6 error)]))]) KEYS]   OPENS [1, 4]
+== 1HR under 5036.23, 50 s,  STEP=?38 START=[[[p b] a] unit] ROUND=?75:n,y,h,h,p
+23686912 choices, 50.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3HR under 5074.18, 50 s,  STEP=?60 START=[[p b] a] ROUND=?75:n,y,h,h,p
+27704576 choices, 50.0s, CUT OFF: 0 right, 302 that open too much, 0 too dear for strangers
+wrong 4493.42 core 286 bits strangers 0/0.00M 0/0.00M 0/0.00M run 583.437 vk 3 vs 3 t 6/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] error (\ y11 y11))))))] (\ y6 error)]]) (case KEYS (\ y12 [(\ y13 y13) (\ y14 (\ y15 (\ y16 (\ y17 (case y17 [(case y17 y15) (\ y18 error)])))))]))]   OPENS [1, 4]
+== 1HR under 5000.005, 55 s,  STEP=?38 START=[[[p b] a] unit] ROUND=?75:n,y,h,h,p
+22671616 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== 3HR under 5000.005, 55 s,  STEP=?60 START=[[p b] a] ROUND=?75:n,y,h,h,p
+27965952 choices, 55.0s, CUT OFF: 0 right, 13 that open too much, 0 too dear for strangers
+wrong 4295.52 core 244 bits strangers 0/0.00M 0/0.00M 0/0.00M run 528.048 vk 6 vs 3 t 6/3 : [(\ y1 [(\ y3 [(\ u unit) [y3 [y3 SIGNERS]]]) [[y1 (\ y7 (\ y8 (\ y9 (\ y10 (case [#equalsData y7 y10] error (\ y11 y11))))))] (\ y6 error)]]) (\ y12 (\ y13 (\ y14 (case y14 [(case y14 y12) KEYS]))))]   OPENS [1, 4]

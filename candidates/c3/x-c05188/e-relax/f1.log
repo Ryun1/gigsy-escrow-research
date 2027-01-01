@@ -1,0 +1,26 @@
+ctl                          10173.78 1463 bits run 2033.8
+ctl.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+UNSAFE-sign-a                9788.89 1431 bits run 1824.9
+UNSAFE-sign-a.src: 9788.9 1431 bits; lets out 587 {'signed': 587}; refuses 0 good ones
+UNSAFE-sign-b                9783.91 1435 bits run 1775.9
+UNSAFE-sign-b.src: 9783.9 1435 bits; lets out 587 {'signed': 587}; refuses 0 good ones
+UNSAFE-sign-bN               9760.69 1427 bits run 1796.7
+UNSAFE-sign-bN.src: 9760.7 1427 bits; lets out 587 {'signed': 587}; refuses 0 good ones
+fc4                          10272.11 1479 bits run 2044.1
+fc4.src: 10272.1 1479 bits; lets out 0 {}; refuses 0 good ones
+UNSAFE-alone-cut             10173.47 1458 bits run 2033.5
+UNSAFE-alone-cut.src: 10173.5 1458 bits; lets out 492 {'alone': 492}; refuses 0 good ones
+UNSAFE-alone-a               9934.20 1422 bits run 2014.2
+UNSAFE-alone-a.src: 9934.2 1422 bits; lets out 492 {'alone': 492}; refuses 0 good ones
+UNSAFE-tag-a                 10124.67 1448 bits run 2028.7
+UNSAFE-tag-a.src: 10124.7 1448 bits; lets out 265 {'tag': 253, 'tag/nofield': 12}; refuses 0 good ones
+UNSAFE-tag-b                 10124.67 1448 bits run 2028.7
+UNSAFE-tag-b.src: 10124.7 1448 bits; lets out 197 {'tag': 195, 'several': 1, 'nofield': 1}; refuses 0 good ones
+UNSAFE-tag-c                 10082.46 1443 bits run 2030.5
+UNSAFE-tag-c.src: 10082.5 1443 bits; lets out 795 {'nofield': 224, 'tag': 211, 'several': 348, 'tag/nofield': 12}; refuses 0 good ones
+UNSAFE-dl-a                  9582.63 1363 bits run 1970.6
+UNSAFE-dl-a.src: 9582.7 1363 bits; lets out 362 {'start': 204, 'after/strict': 73, 'after': 84, 'several': 1}; refuses 0 good ones
+UNSAFE-dl-b                  9575.71 1366 bits run 1963.7
+UNSAFE-dl-b.src: 9575.7 1366 bits; lets out 362 {'start': 204, 'after/strict': 73, 'after': 84, 'several': 1}; refuses 0 good ones
+UNSAFE-poster-a              9991.09 1434 bits run 1983.1
+UNSAFE-poster-a.src: 9991.1 1434 bits; lets out 102 {'notposter': 102}; refuses 0 good ones

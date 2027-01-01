@@ -1,0 +1,2 @@
+[(\ g [(\ u unit) [(case [(case KEYS g) g] g) g]]) (\ x m z [(\ h ?) (\ y n h (case (T x y) ? ?))])] --ts 13 --vs 8 --glue 5 --first 14 --under 5087 --ucase --eqd 0
+5386240 choices, 8.0s, CUT OFF, so no find says nothing: 0 right, 87 that open too much

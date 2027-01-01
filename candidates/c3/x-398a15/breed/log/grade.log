@@ -1,0 +1,15 @@
+{'files': 12926, 'bad': 473, 'progs': 36403} 27088 Counter({'escrow': 25641, 'swap': 292, 'secret': 283, 'shop': 273, 'counter': 235, 'time-lock': 128, 'owner': 127, 'two-of-three': 109})
+secret: 108 of 1447 accept every scored transaction
+owner: 120 of 1447 accept every scored transaction
+time-lock: 124 of 1447 accept every scored transaction
+two-of-three: 105 of 1447 accept every scored transaction
+shop: 261 of 1447 accept every scored transaction
+swap: 270 of 1447 accept every scored transaction
+counter: 216 of 1447 accept every scored transaction
+escrow: 
+thread '<unnamed>' (120364027) panicked at src/term.rs:127:117:
+token open565
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+candidates/c3/x-398a15/breed/grade.sh: line 6: 68753 Abort trap: 6           $B/crate/target/release/breed grade lab/c3/work/$n.cases $T/$i.in $T/$n.un --limit $l --cap 400
+sort: No such file or directory
+$B/../slot.sh $B/grade.sh  37.57s user 2.36s system 25% cpu 2:38.39 total

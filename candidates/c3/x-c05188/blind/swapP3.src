@@ -1,0 +1,10 @@
+[(\ P N [P [P (\ x f r
+   [P [P [P (\ maker d x x
+   [(\ s (case [#unListData [N f]] [s s]))
+    (\ s [P (\ a v t
+      (case (case [#equalsData a maker] false [#lessThanEqualsInteger [#unIData [N [#tailList d]]] [#lookupCoin [#unBData [#headList d]] [#unBData [N d]] [#unValueData [#headList v]]]])
+        (case t [s s])
+        (case [#tailList [#unMapData [#headList [#dropList 8 f]]]] error unit)))])]
+   )]] [N r]])]])
+ (\ k h (case (case [#unConstrData h] #dropList) k))
+ (\ l (case l (\ x #headList)))]

@@ -1,0 +1,3 @@
+; the same, redeemer named
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r4 (case r4 (\ red i (case (case [g (case [#unConstrData [#headList i]] (\ _ g))] #dropList) (\ owner r9 [(\ s [(case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanEqualsInteger [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))] [#unIData [#headList r9]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s]
+ (case [#unConstrData red] (\ t f (case t error (case f error unit))))))]))))))) (\ p [#unConstrData (case p (\ _ #headList))])])

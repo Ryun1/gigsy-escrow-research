@@ -1,0 +1,1 @@
+[(\ o [o [o (\ _ t r [[o (\ _ l (case l [o [o (\ owner q _ _ [(\ s (case [#unListData (case [#dropList 6 t] [o [o [o (\ time _ _ _ (case [#lessThanInteger [#unIData time] [#unIData [#headList q]]] #headList))]]])] [s s])) (\ s x r (case [#equalsData x owner] (case r [s s]) unit))])]]))] (case r (\ _ #headList))])]]) (\ k x (case (case [#unConstrData x] (\ _ l l)) k))]

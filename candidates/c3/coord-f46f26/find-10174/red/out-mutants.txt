@@ -1,0 +1,64 @@
+21370 contexts {'award': 26392, 'random': 35923, 'leftover payment': 21594, "refund's end": 19758, 'redeemer': 33975, 'refund': 2706, 'own input': 243, 'several locks': 3456, 'certificate': 312, 'proposal': 48, 'mint': 6, 'vote': 18, 'withdrawal': 6, 'signers': 24, 'no datum': 6, 'other purpose': 1}
+by hand: a script can win (both tags from the redeemer) | plain award, refund: [True, True] | CAUGHT {('award', 'theirs refuses'): 160, ('random', 'theirs refuses'): 31, ('own input', 'theirs refuses'): 11, ('redeemer', 'theirs refuses'): 1}
+by hand: leftover redeemer fields not checked on an award | plain award, refund: [True, True] | CAUGHT {('leftover payment', 'theirs refuses'): 2, ('redeemer', 'theirs refuses'): 38}
+by hand: award with other redeemers in the transaction | plain award, refund: [True, True] | CAUGHT {('award', 'theirs refuses'): 405, ('several locks', 'theirs refuses'): 970, ('random', 'theirs refuses'): 57, ('own input', 'theirs refuses'): 16, ("refund's end", 'theirs refuses'): 1}
+by hand: award allowed with at most two redeemers | plain award, refund: [True, True] | CAUGHT {('award', 'theirs refuses'): 296, ('random', 'theirs refuses'): 30, ('own input', 'theirs refuses'): 16, ('several locks', 'theirs refuses'): 35, ("refund's end", 'theirs refuses'): 1}
+by hand: the poster can win | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 22, ('award', 'theirs refuses'): 49, ("refund's end", 'theirs refuses'): 2, ('redeemer', 'theirs refuses'): 1, ('own input', 'theirs refuses'): 11}
+by hand: any winner key passes, the poster's own only is refused by the whole credential | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 22, ('award', 'theirs refuses'): 49, ("refund's end", 'theirs refuses'): 2, ('redeemer', 'theirs refuses'): 1, ('own input', 'theirs refuses'): 11}
+by hand: the first input's value is taken for ours | plain award, refund: [False, True] | CAUGHT {('award', 'theirs accepts'): 118, ('refund', 'theirs accepts'): 385, ('random', 'theirs accepts'): 29, ('random', 'theirs refuses'): 9, ('own input', 'theirs refuses'): 4, ('own input', 'theirs accepts'): 4, ('leftover payment', 'theirs accepts'): 1, ('redeemer', 'theirs accepts'): 1, ('signers', 'theirs accepts'): 5}
+by hand: anyone can sign | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 290, ('award', 'theirs refuses'): 67, ('several locks', 'theirs refuses'): 172, ('signers', 'theirs refuses'): 12}
+by hand: nobody need sign an award | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 69, ('award', 'theirs refuses'): 67, ('signers', 'theirs refuses'): 6}
+by hand: nobody need sign a refund | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 221, ('several locks', 'theirs refuses'): 172, ('signers', 'theirs refuses'): 6}
+by hand: only the first signer is looked at | plain award, refund: [True, True] | MISSED {('random', 'theirs accepts'): 316, ('several locks', 'theirs accepts'): 315, ('award', 'theirs accepts'): 48, ('signers', 'theirs accepts'): 8}
+by hand: refund at the deadline itself | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 146, ('refund', 'theirs refuses'): 216, ('several locks', 'theirs refuses'): 130}
+by hand: tag 2 also refunds | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 3}
+by hand: a refund with leftover fields | plain award, refund: [True, True] | CAUGHT {('leftover payment', 'theirs refuses'): 826, ("refund's end", 'theirs refuses'): 1104, ('redeemer', 'theirs refuses'): 368, ('random', 'theirs refuses'): 10}
+by hand: refund before the deadline | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 293, ('random', 'theirs accepts'): 31, ('refund', 'theirs accepts'): 90, ('several locks', 'theirs refuses'): 475, ('refund', 'theirs refuses'): 738}
+by hand: refund with no start time | plain award, refund: [True, True] | MISSED {}
+by hand: award without the payment | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 204, ('leftover payment', 'theirs refuses'): 496, ('award', 'theirs refuses'): 291, ("refund's end", 'theirs refuses'): 37, ('redeemer', 'theirs refuses'): 124, ('own input', 'theirs refuses'): 55, ('other purpose', 'theirs refuses'): 1}
+by hand: the payment's value is not compared (taken from the first output) | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 20, ('award', 'theirs refuses'): 25, ('own input', 'theirs refuses'): 22, ('award', 'theirs accepts'): 5, ('random', 'theirs accepts'): 15}
+SURVIVES: branch copied into a second |  14
+SURVIVES: branch copied into a second |  31
+SURVIVES: branch copied into a second |  53
+SURVIVES: branch copied into a second |  100
+caught: variable 9 -> 1 in branch 0 by random theirs False
+caught: variable 9 -> 5 in branch 0 by random theirs False
+caught: variable 9 -> 12 in branch 0 by random theirs False
+caught: variable 9 -> 16 in branch 0 by random theirs False
+caught: variable 9 -> 19 in branch 0 by random theirs False
+caught: variable 1 -> 16 in branch 0 by random theirs False
+SURVIVES: variable 0 -> 16 in branch 0 |  257
+SURVIVES: variable 0 -> 16 in branch 0 |  500
+caught: variable 1 -> 7 in branch 0 by leftover payment theirs False
+caught: variable 1 -> 8 in branch 0 by leftover payment theirs False
+caught: variable 1 -> 11 in branch 0 by leftover payment theirs False
+SURVIVES: branch copied into a second |  573
+caught: branch copied into a second by random theirs False
+SURVIVES: branch copied into a second |  675
+SURVIVES: branch copied into a second |  729
+caught: branch copied into a second by random theirs False
+caught: branch copied into a second by random theirs False
+caught: variable 2 -> 0 in branch 0 by random theirs True
+caught: variable 2 -> 1 in branch 0 by random theirs True
+caught: variable 2 -> 3 in branch 0 by random theirs True
+caught: variable 2 -> 4 in branch 0 by random theirs True
+772 mutants: 747 already refuse a plain award or refund, 16 caught, 9 survive 343s; caught by {'random': 13, 'leftover payment': 3}
+the target: [(\v0 [(\v1 [v1 [v1 (\v2 (\v3 (\v4 (case v4 (\v5 (case [#unConstrData v5] (\v6 (\v7 (\v8 (case v8 [v1 (\v9 (\v10 (\v11 (case v10 [v1 [v1 (\v12 (\v13 (\v14 (\v15 (case [[#dropList 6] v3] [v1 [v1 (\v16 (\v17 (\v18 (\v19 (case [(case v7 (\v20 (\v21 (case [[#equalsData v12] (case [#unConstrData (case [#unConstrData v20] (\v22 #headList))] (\v22 [[v0 [#equalsData [[#constrData v22] [[#mkCons v20] [[#mkCons [[v1 (\v23 #headList)] [[v0 [v1 (\v23 (\v24 (case [[#equalsData v23] v9] False (constr 1 v24))))]] v2]]] [[#mkCons [[#constrData v22] v21]] v17]]]]]] (case v3 (\v23 #headList))]))] #tailList))) [#lessThanInteger [#unIData [#headList v13]]]) [(case v6 #unMapData (\v20 [#unIData (case [#unConstrData v16] (\v21 #headList))])) (case v19 [v0 [#equalsData v12]])]] error ())))))]])))))]]))))]))))))))))]]) (\v1 (\v2 (case [#unConstrData v2] (\v3 (\v4 (case v4 v1))))))]) (\v0 (\v1 (case [#unListData v1] [(\v2 [v2 v2]) (\v2 (\v3 (\v4 (case [v0 v3] (case v4 [v2 v2]) #headList))))])))]
+--- branch copied into a second
+     insert (\v4 (case v4 (\v5 (case  =>  (\v4 (case v4 (\v5 (case [#unConstrData v5] (\v6 (\v7 (\v8 (case v8 [v1 (\v9 (\v10 (\v11 (case v10 [v1 [v1 (\v12 (\v13 (\v14 (\v15 (case [ [#dropList 6] v3] [v1 [v1 (\v16 (\v17 (\v18 (\v19 (case [ (case v7 (\v20 (\v21 (case [ [#equalsData v12] (case [#unConstrData (case [#unConstrData v20] (\v22 #headList))] (\v22 [ [v0 [#equalsData [ [#constrData v22] [ [#mkCons v20] [ [#mkCons [ [v1 (\v23 #headList)] [ [v0 [v1 (\v23 (\v24 (case [ [#equalsData v23] v9] False (constr 1 v24))))]] v2]]] [ [#mkCons [ [#constrData v22] v21]] v17]]]]]] (case v3 (\v23 #headList))]))] #tailList))) [#lessThanInteger [#unIData [#headList v13]]]) [ (case v6 #unMapData (\v20 [#unIData (case [#unConstrData v16] (\v21 #headList))])) (case v19 [v0 [#equalsData v12]])]] error ())))))]])))))]]))))])))))) (\v5 (case
+--- branch copied into a second
+     insert (\v8 (case v8 [v1 (\v9  =>  (\v8 (case v8 [v1 (\v9 (\v10 (\v11 (case v10 [v1 [v1 (\v12 (\v13 (\v14 (\v15 (case [ [#dropList 6] v3] [v1 [v1 (\v16 (\v17 (\v18 (\v19 (case [ (case v7 (\v20 (\v21 (case [ [#equalsData v12] (case [#unConstrData (case [#unConstrData v20] (\v22 #headList))] (\v22 [ [v0 [#equalsData [ [#constrData v22] [ [#mkCons v20] [ [#mkCons [ [v1 (\v23 #headList)] [ [v0 [v1 (\v23 (\v24 (case [ [#equalsData v23] v9] False (constr 1 v24))))]] v2]]] [ [#mkCons [ [#constrData v22] v21]] v17]]]]]] (case v3 (\v23 #headList))]))] #tailList))) [#lessThanInteger [#unIData [#headList v13]]]) [ (case v6 #unMapData (\v20 [#unIData (case [#unConstrData v16] (\v21 #headList))])) (case v19 [v0 [#equalsData v12]])]] error ())))))]])))))]]))))] [v1 (\v9
+--- branch copied into a second
+     insert (\v11 (case v10 [v1 [v1  =>  (\v11 (case v10 [v1 [v1 (\v12 (\v13 (\v14 (\v15 (case [ [#dropList 6] v3] [v1 [v1 (\v16 (\v17 (\v18 (\v19 (case [ (case v7 (\v20 (\v21 (case [ [#equalsData v12] (case [#unConstrData (case [#unConstrData v20] (\v22 #headList))] (\v22 [ [v0 [#equalsData [ [#constrData v22] [ [#mkCons v20] [ [#mkCons [ [v1 (\v23 #headList)] [ [v0 [v1 (\v23 (\v24 (case [ [#equalsData v23] v9] False (constr 1 v24))))]] v2]]] [ [#mkCons [ [#constrData v22] v21]] v17]]]]]] (case v3 (\v23 #headList))]))] #tailList))) [#lessThanInteger [#unIData [#headList v13]]]) [ (case v6 #unMapData (\v20 [#unIData (case [#unConstrData v16] (\v21 #headList))])) (case v19 [v0 [#equalsData v12]])]] error ())))))]])))))]] [v1 [v1
+--- branch copied into a second
+     insert [#equalsData v12]])]] error ())))))]])))))]]))))]))))))))))]]) (\v1  =>  [#equalsData v12]])]] error ())))))]] [v1 [v1 (\v16 (\v17 (\v18 (\v19 (case [ (case v7 (\v20 (\v21 (case [ [#equalsData v12] (case [#unConstrData (case [#unConstrData v20] (\v22 #headList))] (\v22 [ [v0 [#equalsData [ [#constrData v22] [ [#mkCons v20] [ [#mkCons [ [v1 (\v23 #headList)] [ [v0 [v1 (\v23 (\v24 (case [ [#equalsData v23] v9] False (constr 1 v24))))]] v2]]] [ [#mkCons [ [#constrData v22] v21]] v17]]]]]] (case v3 (\v23 #headList))]))] #tailList))) [#lessThanInteger [#unIData [#headList v13]]]) [ (case v6 #unMapData (\v20 [#unIData (case [#unConstrData v16] (\v21 #headList))])) (case v19 [v0 [#equalsData v12]])]] error ())))))]])))))]]))))]))))))))))]]) (\v1
+--- variable 0 -> 16 in branch 0
+     replace [#equalsData [ [#constrData v22] [ [#mkCons  =>  [#equalsData [ [#constrData v6] [ [#mkCons
+--- variable 0 -> 16 in branch 0
+     replace [#mkCons [ [#constrData v22] v21]] v17]]]]]]  =>  [#mkCons [ [#constrData v6] v21]] v17]]]]]]
+--- branch copied into a second
+     insert (case v3 (\v23 #headList))]))] #tailList)))  =>  (case v3 (\v23 #headList) (\v23 #headList))]))] #tailList)))
+--- branch copied into a second
+     insert v19 [v0 [#equalsData v12]])]] error  =>  v19 [v0 [#equalsData v12]] [v0 [#equalsData v12]])]] error
+--- branch copied into a second
+     insert (\v4 (case v4 v1))))))]) (\v0  =>  (\v4 (case v4 v1 v1))))))]) (\v0

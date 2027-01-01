@@ -1,0 +1,12 @@
+[(\ P [P [P (\ x t r
+   (case r (\ x i
+   (case i [P [P [P (\ seller p x x x
+   (case t (\ x t
+   (case t (\ outs f
+   [(\ s (case [#unListData outs] [s s]))
+    (\ s [P (\ a v t
+      (case (case [#equalsData a seller] false [#lessThanEqualsInteger [#unIData [#headList p]] [#lookupCoin $ $ [#unValueData [#headList v]]]])
+        (case t [s s])
+        (case [#tailList [#unMapData [#headList [#dropList 6 f]]]] error unit)))])]
+   )))))]]]))))]])
+ (\ k h (case (case [#unConstrData h] #dropList) k))]

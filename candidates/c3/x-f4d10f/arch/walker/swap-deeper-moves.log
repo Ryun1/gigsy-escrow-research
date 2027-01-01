@@ -1,0 +1,16 @@
+start 6381.5 844 bits, smooth 6271.5, 0 wrong of 10002
+  FOUND 6373.66 845 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 v5 (case [#tailList v5] [v1 (\ v6 v7 v8 (case v7 (\ v9 v10 (case [#unListData (case v3 (\ v11 #headList))] [v1 (\ v12 (case v10 (\ v13 v14 v15 v16 v17 (case (case [#equalsData v12 v6] false [#lessThanEqualsInteger [#unIData [#headList v14]] [#lookupCoin [#unBData v9] [#unBData v13] [#unValueData (case v15 (case [#unMapData [#headList [#dropList 8 v3]]] (\ v18 #chooseList)))]]]) (case v17 [v1 v16]) (\ v19 v20 unit)))))])) [v1 v8 v6]))]))]]) (\ v21 v22 [(case (case [#unConstrData v22] #dropList) v21) v21])]
+    level 1, 0 s, by merge
+level 1: opened 1 of 1, 93 priced, kept 24 right [4, 8, 4, 8] and 7 not yet, left 47; best 6373.7, smooth 6269.2; 0 s
+level 2: opened 31 of 31, 3760 priced, kept 27 right [3, 8, 8, 8] and 12 not yet, left 557; best 6373.7, smooth 6269.2; 6 s
+level 3: opened 39 of 39, 1973 priced, kept 24 right [0, 8, 8, 8] and 14 not yet, left 670; best 6373.7, smooth 6269.2; 11 s
+level 4: opened 38 of 38, 3172 priced, kept 22 right [0, 6, 8, 8] and 15 not yet, left 723; best 6373.7, smooth 6269.2; 17 s
+round 2 from 2 programs, width 60
+level 5: opened 2 of 2, 177 priced, kept 35 right [4, 12, 7, 12] and 8 not yet, left 95; best 6373.7, smooth 6269.2; 17 s
+level 6: opened 43 of 43, 6143 priced, kept 36 right [0, 12, 12, 12] and 12 not yet, left 1485; best 6373.7, smooth 6269.2; 26 s
+level 7: opened 48 of 48, 5433 priced, kept 32 right [0, 8, 12, 12] and 12 not yet, left 1555; best 6373.7, smooth 6269.2; 35 s
+round 3 from 2 programs, width 90
+level 8: opened 2 of 2, 176 priced, kept 43 right [4, 14, 7, 18] and 8 not yet, left 86; best 6373.7, smooth 6269.2; 35 s
+level 9: opened 25 of 51, 1098 priced, kept 54 right [0, 18, 18, 18] and 17 not yet, left 606; best 6373.7, smooth 6269.2; 40 s
+level 10: opened 12 of 71, 510 priced, kept 44 right [0, 8, 18, 18] and 20 not yet, left 190; best 6373.7, smooth 6269.2; 43 s
+end (time): made 577486, repeats 323193, priced 22535, tested 16521, right 341; 6381.5 -> 6373.7; moves that helped {"merge": 1}

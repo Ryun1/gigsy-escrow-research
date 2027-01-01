@@ -1,0 +1,14 @@
+; l6 with case V k
+(\ ctx
+ (let (H #headList I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [H [#dropList 8 T]]]] error
+    (let (W (\ key V [(\ z [z z]) (\ z k l (case l (\ h (case [I h] (\ a r [z z (case [#equalsData a key] k (case r (case V k)))]))) k))]))
+     [(case [I [H [#tailList q]]] W)
+       (\ opt _ o _ [(case [I o] W)
+          (\ val _ v D
+            (case [#equalsData v val] error
+             (case [#subtractInteger [#unIData [H [I [H D]]]] [#unIData [H [I opt]]]] error unit)))
+          [#unListData [H [#tailList T]]]])
+       [#unListData ins]]))))))))

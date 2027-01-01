@@ -1,0 +1,7 @@
+2-owner https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230301823
+3-time-lock https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230303295
+4-two-of-three https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230304748
+5-shop https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230306124
+6-swap https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230307352
+7-counter https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230309289
+8-escrow https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8230310934

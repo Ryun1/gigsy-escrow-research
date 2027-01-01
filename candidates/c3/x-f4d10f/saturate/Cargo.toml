@@ -1,0 +1,14 @@
+[package]
+name = "saturate"
+version = "0.1.0"
+edition = "2021"
+[profile.release]
+opt-level = 2
+debug = 0
+
+
+[profile.dev]
+opt-level = 1
+debug = 0
+incremental = true
+overflow-checks = false

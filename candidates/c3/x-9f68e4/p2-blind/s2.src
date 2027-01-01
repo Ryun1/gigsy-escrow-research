@@ -1,0 +1,11 @@
+; S2: opener with a waiting function; what's behind the opened record is left on the stack; openers nest without a name between them
+(\ ctx (let (E (\ k h o [(case (case [#unConstrData h] #dropList) k) o]))
+[E [E (\ x v r z
+ (case [#tailList v] (\ outs q
+ (let (f (\ f [E (\ a w t
+   (case [#tailList r] [E [E [E (\ m d z1 z2 z3
+   (case d (\ p e (case e (\ n g
+   (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList g]] [#lookupCoin [#unBData p] [#unBData n] [#unValueData [#headList w]]]])
+     (case t [f f])
+     (case [#tailList [#unMapData [#headList [#dropList 6 q]]]] error unit))))))) ]]]))]))
+  (case [#unListData outs] [f f])))))] ctx ctx]))

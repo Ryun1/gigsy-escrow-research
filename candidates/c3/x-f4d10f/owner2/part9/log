@@ -1,0 +1,4 @@
+base price 3349.6 bits 485 steps 62.0 wrong None in 142.20575ms
+1193 mutants, 0 exact, 0 cheaper; 6 sharp cases (4 allowed) in 221.526ms
+4 regions
+#0 region 73 bits, searched to 0 63.7s tests 71684542 tabs 1494 sols 1 sharp 6 | (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) | keep 

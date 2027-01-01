@@ -1,0 +1,10 @@
+(\ c [(\ F
+ (case [F c] (\ tx r
+ (case [F [#headList [F [#headList [F (case r (\ x #headList))]]]]] (\ seller p
+ (case [#dropList 2 [F tx]] (\ outs f
+ (case [#tailList [#unMapData [#headList [#dropList 6 f]]]] error
+  [(\ s (case [#unListData outs] [s s]))
+   (\ s o l (case [F o] (\ a v
+      (case (case [#equalsData a seller] false [#lessThanEqualsInteger [#unIData [#headList p]] [#lookupCoin $ $ [#unValueData [#headList v]]] ])
+        (case l [s s]) unit))))]))))))))
+ (\ x (case [#unConstrData x] #dropList))])

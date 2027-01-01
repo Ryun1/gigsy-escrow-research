@@ -1,0 +1,34 @@
+source and .hex are the same bytes: True 62 | sha256 of the hex text without newline 45e07a6eb63401550d2811ab872ab51b0032f5e8b4dd0377141155763771b4f4 | of the file as it is d6f28b6d9ea33f212b97164f1c4fce5698b08c0d915c07d4a2e4f48030288be8 | of the bytes c2419ecbd0853912730eed02a841caf259c2023df8f9ad7b3b18888de67929b6
+theirs: one lock (19027, 6048007) and a stranger before the owner (3130, 903053)
+== 3307c: one lock (6401, 2901111), a stranger (3265, 2029674); dearer than theirs from this many strangers (mem, cpu): [94, 3]; each part at most 104.3% of their mem, 224.8% of their cpu
+   owner locks alone, mem: a batch that just fits theirs takes at most 102.2% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 656136, 406806237)
+   owner locks alone, cpu: a batch that just fits theirs takes at most 104.6% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 656136, 406806237)
+9298 contexts, all on scalus, 7107 possible, 408 of those opened by theirs
+== 3307c: HOLES 0, notes 62, engine against scalus 0 different; possible [contexts, theirs opens, ours opens]: {'spend': [1022, 408, 408], 'spend without a datum': [77, 0, 0], 'mint': [70, 0, 0], 'withdraw': [64, 0, 0], 'vote': [132, 0, 0], 'certificate': [4020, 0, 0], 'proposal': [1722, 0, 0]}
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+== 3307c
+   caught: only the first signer counts: 293 possible, 46 notes, opens wrongly on 0
+   caught: nobody signing opens: 1146 possible, 442 notes, opens wrongly on 1146
+   caught: the end of the signers opens: 404 possible, 151 notes, opens wrongly on 404
+   caught: the first signer is skipped: 115 possible, 46 notes, opens wrongly on 0
+   caught: answers swapped: 486 possible, 135 notes, opens wrongly on 404
+   caught: the redeemer read as the info: 396 possible, 54 notes, opens wrongly on 4
+   caught: first field, whatever the purpose: 432 possible, 110 notes, opens wrongly on 24
+   caught: last field, whatever the purpose: 24 possible, 154 notes, opens wrongly on 24
+   caught: a missing datum opens: 57 possible, 62 notes, opens wrongly on 57
+   caught: not a spend opens: 5038 possible, 1630 notes, opens wrongly on 5038
+   caught: compares with the whole Option: 444 possible, 40 notes, opens wrongly on 36
+   caught: compares with the redeemer: 588 possible, 86 notes, opens wrongly on 186
+   12 of 12
+== batches
+3307: one lock (6401, 2901111), a stranger (3265, 2029674); 472 pairs of locks and signers can fail. (locks, signers, strangers before the owners in all, bytes, our mem, our cpu): fewest locks (47, 105, 4888, 16273, 16260167, 10057398729), fewest signers (72, 68, 4824, 12726, 16211232, 10000027368), smallest (72, 68, 4824, 12726, 16211232, 10000027368); most locks 73
+   one lock, 123 signers, the owner last: [404731, 250521339], 2.5% of mem and 2.5% of cpu; locks with the owner last of 123 that fit: 39
+3307c: one lock (6401, 2901111), a stranger (3265, 2029674); 472 pairs of locks and signers can fail. (locks, signers, strangers before the owners in all, bytes, our mem, our cpu): fewest locks (47, 105, 4888, 16273, 16260167, 10057398729), fewest signers (72, 68, 4824, 12726, 16211232, 10000027368), smallest (72, 68, 4824, 12726, 16211232, 10000027368); most locks 73
+   one lock, 123 signers, the owner last: [404731, 250521339], 2.5% of mem and 2.5% of cpu; locks with the owner last of 123 that fit: 39
+   the same pairs fail for both: True
+   the failing batch with fewest locks on scalus, 47 locks, 105 signers: theirs each lock opens True, mem 16193709, cpu 4698379393, fits
+   the failing batch with fewest locks on scalus, 47 locks, 105 signers: 3307 each lock opens True, mem 16260167, cpu 10057398729, DOES NOT FIT
+   the failing batch with fewest locks on scalus, 47 locks, 105 signers: 3307c each lock opens True, mem 16260167, cpu 10057398729, DOES NOT FIT

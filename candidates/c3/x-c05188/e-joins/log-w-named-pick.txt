@@ -1,0 +1,33 @@
+43 cases (8 good), 21 values, 5 pairs, joins up to 38, base 280, fixed 1129, least run 2566.7 1345.2
+cost 25: 50 terms, 2+0 open, 66 tried, 466 values, 0 s
+cost 50: 1190 terms, 337+0 open, 2779 tried, 4430 values, 0 s
+cost 75: 11281 terms, 956+0 open, 55972 tried, 56106 values, 0 s
+cost 100: 46684 terms, 2327+0 open, 287538 tried, 101062 values, 0 s
+cost 125: 91742 terms, 2327+0 open, 684820 tried, 107743 values, 1 s
+cost 150: 128069 terms, 2327+0 open, 977686 tried, 112851 values, 1 s
+cost 175: 161335 terms, 2327+0 open, 1214263 tried, 116715 values, 1 s
+cost 200: 204916 terms, 2327+0 open, 1533300 tried, 119294 values, 2 s
+cost 225: 235963 terms, 2327+0 open, 1740674 tried, 121615 values, 3 s
+cost 250: 248669 terms, 2327+0 open, 1823809 tried, 122112 values, 3 s
+cost 275: 258078 terms, 2327+0 open, 1888529 tried, 122248 values, 4 s
+cost 300: 262721 terms, 2327+0 open, 1931199 tried, 122311 values, 4 s
+looked at only 626, replaced 2937, dead 2697294, cut by price 58999, split on one path 154490, function on one path 319539, comparison that never varies 0, idle 43679, branches of two kinds 162732, constr 39114, thrown away 5013491, tag compared or start counted 123, choice always the same 27
+complete: 263955 terms, 122341 values, 1942824 tried, 4.5 s
+        4.55 real         4.51 user         0.03 sys
+           149651456  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                9316  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  93  involuntary context switches
+         58941501620  instructions retired
+         13868261013  cycles elapsed
+           149225976  peak memory footprint

@@ -1,0 +1,49 @@
+== without: eq,open
+start: 3957.7 575 bits, 0 wrong of 10002
+read in: 57 values
+the goal is wrong on 0 transactions
+round 0: 84 values, 125 forms, 0 wrong; 0 s
+round 1: 86 values, 139 forms, 0 wrong; 0 s
+round 2: 86 values, 139 forms, 0 wrong; 0 s
+1 goals
+round 0: 131 values, 226 forms, 0 wrong; 0 s
+round 1: 131 values, 226 forms, 0 wrong; 1 s
+goal 0 loops 0: the program we began with isn't a way through it
+1 searches; 1 s so far
+3377.2  goal 0 helper 0 loops 0 (at least 1426): 3638.8 524 bits, 0 wrong of 10002
+  (\ v1 [(\ v2 (case [#unConstrData v1] (\ v3 v4 (case v4 [(\ v5 v6 v7 [v5 v5 [#unListData [#headList (case [#unConstrData v6] (\ v8 [#dropList 8]))]]]) (\ v9 v10 (case v10 (\ v11 (case [#equalsData v11 (case [#unConstrData [#headList (case [#unConstrData (case [v2 v4] (\ v12 #headList))] #dropList)]] (\ v13 #headList))] [v9 v9] (\ v14 unit)))))])))) #tailList])
+pass 2.5,0.5,0.02,99: 1 with a program, best 3377.2 (was 1000000000.0); 1 s
+3058.7  goal 0 helper 0 loops 0 (at least 1426): 3371.3 480 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 [v4 v4 [#unListData [#headList (case [#unConstrData v2] (\ v5 [#dropList 8]))]]]) (\ v6 v7 (case v7 (\ v8 (case [#equalsData v8 (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v9 #headList))] #dropList)]] (\ v10 #headList))] [v6 v6] (\ v11 unit)))))])))
+pass 2,1,0.05,9: 1 with a program, best 3058.7 (was 3377.2); 1 s
+pass 1.7,3,0.1,4: 1 with a program, best 3058.7 (was 3058.7); 1 s
+pass 1.5,10,0.3,3: 1 with a program, best 3058.7 (was 3058.7); 2 s
+pass 1.4,20,0.5,2: 1 with a program, best 3058.7 (was 3058.7); 2 s
+BEST 3058.7: 3371.3 480 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 [v4 v4 [#unListData [#headList (case [#unConstrData v2] (\ v5 [#dropList 8]))]]]) (\ v6 v7 (case v7 (\ v8 (case [#equalsData v8 (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v9 #headList))] #dropList)]] (\ v10 #headList))] [v6 v6] (\ v11 unit)))))])))
+== without: eq
+start: 3957.7 575 bits, 0 wrong of 10002
+read in: 57 values
+the goal is wrong on 0 transactions
+round 0: 112 values, 157 forms, 0 wrong; 0 s
+round 1: 114 values, 171 forms, 0 wrong; 0 s
+round 2: 114 values, 171 forms, 0 wrong; 0 s
+1 goals
+round 0: 162 values, 262 forms, 0 wrong; 1 s
+round 1: 162 values, 262 forms, 0 wrong; 1 s
+goal 0 loops 0: the program we began with isn't a way through it
+goal 0 loops 1: the program we began with isn't a way through it
+2 searches; 1 s so far
+3377.2  goal 0 helper 0 loops 0 (at least 1426): 3638.8 524 bits, 0 wrong of 10002
+  (\ v1 [(\ v2 (case [#unConstrData v1] (\ v3 v4 (case v4 [(\ v5 v6 v7 [v5 v5 [#unListData [#headList (case [#unConstrData v6] (\ v8 [#dropList 8]))]]]) (\ v9 v10 (case v10 (\ v11 (case [#equalsData v11 (case [#unConstrData [#headList (case [#unConstrData (case [v2 v4] (\ v12 #headList))] #dropList)]] (\ v13 #headList))] [v9 v9] (\ v14 unit)))))])))) #tailList])
+pass 2.5,0.5,0.02,99: 1 with a program, best 3377.2 (was 1000000000.0); 1 s
+3058.7  goal 0 helper 0 loops 0 (at least 1426): 3371.3 480 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 [v4 v4 [#unListData [#headList (case [#unConstrData v2] (\ v5 [#dropList 8]))]]]) (\ v6 v7 (case v7 (\ v8 (case [#equalsData v8 (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v9 #headList))] #dropList)]] (\ v10 #headList))] [v6 v6] (\ v11 unit)))))])))
+pass 2,1,0.05,9: 1 with a program, best 3058.7 (was 3377.2); 1 s
+3027.0  goal 0 helper 0 loops 1 (at least 1335): 3306.5 478 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case [#unListData [#headList (case [#unConstrData v2] (\ v4 [#dropList 8]))]] [(\ v5 [v5 v5]) (\ v6 v7 v8 (case [#equalsData v7 (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v9 #headList))] #dropList)]] (\ v10 #headList))] (case v8 [v6 v6]) unit))]))))
+pass 1.7,3,0.1,4: 2 with a program, best 3027.0 (was 3058.7); 2 s
+pass 1.5,10,0.3,3: 2 with a program, best 3027.0 (was 3027.0); 4 s
+pass 1.4,20,0.5,2: 2 with a program, best 3027.0 (was 3027.0); 5 s
+BEST 3027.0: 3306.5 478 bits, 0 wrong of 10002
+  (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case [#unListData [#headList (case [#unConstrData v2] (\ v4 [#dropList 8]))]] [(\ v5 [v5 v5]) (\ v6 v7 v8 (case [#equalsData v7 (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v9 #headList))] #dropList)]] (\ v10 #headList))] (case v8 [v6 v6]) unit))]))))

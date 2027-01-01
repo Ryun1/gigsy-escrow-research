@@ -1,0 +1,3 @@
+; best-10289 with everything the refund doesn't need taken out
+(let (W (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) unit))])) O (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+[O [O (\ ins tx cr (case cr (\ red more (case more [O (\ own opt _ (case opt [O [O (\ cre dl _ _ (case [#dropList 6 tx] [O (\ low _ u (case (case [#unConstrData red] (\ tag f (case tag error (case f error (case u [W [#equalsData cre]]))))) unit))]))]]))]))))]])

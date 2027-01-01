@@ -1,0 +1,56 @@
+N-HN 5063.2 10 --cmin 8 --glue 10 --first 10
+N-HM 5063.2 20 --cmin 8 --glue 10 --first 10
+n1-ES 5063.2 60 --cmin 8 --glue 7 --first 8
+g668-PSE 5000.375 20 --cmin 12 --glue 10 --first 10
+u1-ES 5000.375 20 --cmin 12 --glue 10 --first 10
+u1-SM 5000.375 20 --cmin 12 --glue 10 --first 10
+u3-ES 5000.375 20 --cmin 12 --glue 10 --first 10
+N-HN 5000.375 10 --cmin 8 --glue 10 --first 10
+N-HM 5000.375 10 --cmin 8 --glue 10 --first 10
+--
+ksy-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+ksy-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+sky-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+sky-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+kys-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+kys-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+yks-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+yks-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+syk-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+syk-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+ysk-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+ysk-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+--
+sky-g-PSR 5002.6 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager --part 0/2
+--
+sky-g-PSR 5002.6 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager --part 1/2
+--
+N-HE 5000.375 100 --cmin 8 --glue 10 --first 10
+N-HNE 5000.375 100 --cmin 8 --glue 10 --first 10
+N-HR 5000.375 60 --cmin 8 --glue 10 --first 10
+--
+sky-g-PSR 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+--
+ksy-g-PSR 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+kys-g-PSR 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+yks-g-PSR 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+--
+syk-g-PSR 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+--
+ysk-g-PSR 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+--
+N-HES 5000.375 280 --cmin 8 --glue 10 --first 10
+--
+N-HE 5063.2 280 --cmin 8 --glue 10 --first 10
+--
+ksy-1-PSRH 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+ksy-3-PSRH 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+sky-1-PSRH 5000.375 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+--
+ksy-1-PSRM 5036.3 280 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager --part 0/20
+--

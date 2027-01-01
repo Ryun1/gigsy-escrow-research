@@ -1,0 +1,11 @@
+secret k0 12-56: 16 complete, 16 regions tried, 16 complete, 1.062431291s
+owner k0 12-56: 32 complete, 32 regions tried, 32 complete, 1.6896565s
+time-lock k0 12-56: 47 complete, 47 regions tried, 47 complete, 9.3849145s
+two-of-three k0 12-56: 43 complete, 43 regions tried, 43 complete, 3.417914333s
+  FOUND 5088.5 681 bits: (\ v0 (case (case [#unConstrData v0
+  FOUND 5088.5 681 bits: (\ v0 (case (case [#unConstrData v0
+  FOUND 5098.8 683 bits: (\ v0 (case [#sndPair [#unConstrDat
+shop k0 12-56: 46 complete, 46 regions tried, 46 complete, 3.260585708s
+swap k0 12-56: 53 complete, 53 regions tried, 53 complete, 7.415614583s
+counter k0 12-56: 64 complete, 64 regions tried, 64 complete, 14.503368334s
+escrow k0 12-56: 87 complete, 87 regions tried, 87 complete, 13.202759333s

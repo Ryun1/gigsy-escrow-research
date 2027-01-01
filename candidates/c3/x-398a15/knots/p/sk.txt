@@ -1,0 +1,13 @@
+loops
+scan
+leaves 
+bi #equalsData
+eqneed
+hneed 0
+nv 218
+nl 1274
+probe hit 0 140 1 cnt:hm [(\ o [[o (\ key V _ k [(\ z [z z]) (\ z l (case l [o (\ a (case [#equalsData key a] (\ _ [z z]) (case V k)))] [G k V]))])] X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 240 1 cnt:mhm [(\ o [[o (\ key V _ k [(\ z [z z]) (\ z l (case l [o (\ a (case [#equalsData key a] (\ _ [z z]) (case V k)))] [G k V]))])] X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 140 0 cnt:hh [(\ o [[o (\ key V _ k [(\ z [z z]) (\ z l (case l [o (\ a (case [#equalsData key a] (\ _ [z z]) (case V k)))] [G k V]))])] X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 120 0 cnt: [(\ o [[o (\ key V _ k [(\ z [z z]) (\ z l (case l [o (\ a (case [#equalsData key a] (\ _ [z z]) (case V k)))] [G k V]))])] X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 240 0 cnt:mm [(\ o [[o (\ key V _ k [(\ z [z z]) (\ z l (case l [o (\ a (case [#equalsData key a] (\ _ [z z]) (case V k)))] [G k V]))])] X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]

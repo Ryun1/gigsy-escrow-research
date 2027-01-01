@@ -1,0 +1,18 @@
+45 cases (8 good), 18 values, 5 pairs, joins up to 48, base 339, fixed 1060, least run 2612.8 1338.3
+cost 25: 39 terms, 2+0 open, 51 tried, 501 values, 0 s
+cost 50: 917 terms, 258+0 open, 1941 tried, 4332 values, 0 s
+cost 75: 11833 terms, 1426+0 open, 56603 tried, 60357 values, 0 s
+cost 100: 79980 terms, 7997+0 open, 506744 tried, 150479 values, 1 s
+cost 125: 197529 terms, 10967+0 open, 1413214 tried, 262587 values, 2 s
+cost 150: 317521 terms, 10967+0 open, 2193296 tried, 350053 values, 4 s
+cost 175: 447175 terms, 10967+0 open, 3034913 tried, 410675 values, 6 s
+cost 200: 665896 terms, 10967+0 open, 4738457 tried, 491837 values, 12 s
+cost 225: 939806 terms, 10967+0 open, 6601256 tried, 542664 values, 19 s
+cost 250: 1076614 terms, 10967+0 open, 7656336 tried, 564643 values, 27 s
+cost 275: 1234782 terms, 10967+0 open, 8972412 tried, 579986 values, 36 s
+cost 300: 1402301 terms, 10967+0 open, 10253849 tried, 588056 values, 44 s
+cost 325: 1475571 terms, 10967+0 open, 10718832 tried, 591757 values, 48 s
+cost 350: 1509593 terms, 10967+0 open, 10958718 tried, 593667 values, 53 s
+cost 375: 1562378 terms, 10967+0 open, 11289942 tried, 595925 values, 57 s
+looked at only 10245, replaced 19381, dead 17959346, cut by price 588, split on one path 1649649, function on one path 1181431, comparison that never varies 0, idle 256055, branches of two kinds 624351, constr 328910, thrown away 18806457, tag compared or start counted 389, choice always the same 11
+complete: 1566328 terms, 596222 values, 11324924 tried, 58.5 s

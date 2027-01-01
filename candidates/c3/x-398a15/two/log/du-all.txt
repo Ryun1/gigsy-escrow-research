@@ -1,0 +1,2 @@
+[(\ g ?) (\ x m z [(\ h [(case SIGNERS h) h]) (\ y n h (case (D x y) ? ?))])] --ts 13 --vs 8 --glue 7 --extra 7.5 --first 17 --under 5086.72 --dummy --ucase --eqd 1
+3612672 choices, 8.0s, CUT OFF, so no find says nothing: 0 right, 0 that open too much

@@ -1,0 +1,58 @@
+id: Q160
+track: research
+title: 'C3 H16 (shop, swap): The one-redeemer check is what ends the loop, not something picked inside
+  it'
+status: refuted
+created: '2026-12-30T22:29:06+00:00'
+updated: '2026-12-30T22:56:02+00:00'
+hypothesis: The one-redeemer check is what ends the loop, not something picked inside it
+prediction: 'An exact program cheaper than the best for: shop, swap'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-pay
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/pay/memo.md
+  at: '2026-12-30T22:56:02+00:00'
+  session: x398-H16
+  summary: 'Best exact: shop 6,033.8, swap 6,328.2, 13 bits or more over. The whole one-redeemer check
+    costs 103 bits and 14 steps, but only 6 bits of that lie beyond reaching the map and its tail.'
+  closure_kind: slope
+  reopen_condition: A way to the redeemers map without the constant 8 or without unMapData
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-pay
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:06+00:00'
+  kind: queued->in-progress
+  who: x398-H16
+  detail: 'C3 H16 (shop, swap): The one-redeemer check is what ends the loop, not something picked inside
+    it'
+  snapshot: {}
+- at: '2026-12-30T22:56:02+00:00'
+  kind: in-progress->refuted
+  who: x398-H16
+  detail: ''
+  snapshot: {}

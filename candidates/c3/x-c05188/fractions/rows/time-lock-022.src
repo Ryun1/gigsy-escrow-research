@@ -1,0 +1,2 @@
+; cmp=le
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r (case (case [g (case [g r] (\ _ g))] #dropList) (\ owner q [(\ s [(case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanEqualsInteger [#unIData [#headList q]] [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))]] error #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s] unit))]))))) (\ p [#unConstrData (case p (\ _ #headList))])])

@@ -1,0 +1,5 @@
+start 5945.070 788 bits, smooth 5780.07
+front, bits run together over the start:
+  778 1501.07 +0.00 real 788 5945.07
+  783 1501.07 +27.50 real 793 5989.07
+end 9 s: 939008 tries (104 k a second), 309115 run, 8926 pay, 6 right and new, 0 slipped past the hard tests, 21 walks, pool 7; edits [(1, 6)]; smooth 5780.07 -> 5780.07; 5945.070 -> 5945.070

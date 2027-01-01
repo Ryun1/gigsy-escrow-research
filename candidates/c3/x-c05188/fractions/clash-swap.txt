@@ -1,0 +1,63 @@
+swap | slots | pairs | exclude | change |
+| opener+purpose x info+check+leftovers | 244 | 62 | 0 |
+| opener+purpose x ctx | 4 | 2 | 0 |
+| opener+purpose x option | 4 | 2 | 1 |
+| opener+purpose x place | 4 | 2 | 0 |
+| opener+purpose x loop | 12 | 6 | 0 |
+| opener+purpose x test | 20 | 10 | 0 |
+| opener+purpose x walk | 16 | 8 | 0 |
+| opener+purpose x map | 16 | 8 | 0 |
+| opener+purpose x outs | 16 | 8 | 0 |
+| opener+purpose x head | 4 | 2 | 0 |
+| opener+purpose x second | 4 | 2 | 0 |
+| opener+purpose x lookup | 4 | 2 | 0 |
+| opener+purpose x coin | 4 | 4 | 0 |
+| opener+purpose x hname | 12 | 6 | 0 |
+| opener+purpose x output | 8 | 4 | 2 |
+| info+check+leftovers x ctx | 61 | 2 | 0 |
+| info+check+leftovers x place | 61 | 33 | 0 |
+| info+check+leftovers x walk | 244 | 16 | 40 |
+| info+check+leftovers x outs | 244 | 32 | 0 |
+| info+check+leftovers x head | 61 | 0 | 46 |
+| info+check+leftovers x second | 61 | 0 | 8 |
+| info+check+leftovers x coin | 61 | 61 | 0 |
+| info+check+leftovers x hname | 183 | 0 | 123 |
+| ctx x place | 1 | 1 | 0 |
+| ctx x coin | 1 | 1 | 0 |
+| option x coin | 1 | 1 | 0 |
+| option x hname | 3 | 0 | 3 |
+| place x coin | 1 | 1 | 0 |
+| loop x test | 15 | 0 | 2 |
+| loop x coin | 3 | 3 | 0 |
+| loop x output | 6 | 4 | 0 |
+| test x walk | 20 | 1 | 0 |
+| test x coin | 5 | 5 | 0 |
+| walk x head | 4 | 0 | 1 |
+| walk x second | 4 | 3 | 0 |
+| walk x coin | 4 | 4 | 0 |
+| walk x hname | 12 | 0 | 8 |
+| map x outs | 16 | 6 | 0 |
+| map x coin | 4 | 4 | 0 |
+| map x hname | 12 | 0 | 4 |
+| outs x coin | 4 | 4 | 0 |
+| outs x hname | 12 | 0 | 10 |
+| head x coin | 1 | 1 | 0 |
+| head x hname | 3 | 0 | 2 |
+| second x coin | 1 | 1 | 0 |
+| second x hname | 3 | 0 | 3 |
+| lookup x coin | 1 | 1 | 0 |
+| coin x hname | 3 | 3 | 0 |
+| coin x output | 2 | 2 | 0 |
+cheapest together, among pairs that help each other (bits and run saved by meeting, then the pair's total 5.5 x bits + run):
+  -13 -21.582  total -2.342  guard=amount WITH walk=2
+  -13 -21.582  total -2.342  guard=amount WITH walk=out2
+  -13 -21.582  total -2.342  guard=amount, nils=end WITH walk=2
+  -13 -21.582  total -2.342  guard=amount, nils=end WITH walk=out2
+  -13 -21.582  total -2.234  info=head, guard=amount WITH walk=2
+  -13 -21.582  total -2.234  info=head, guard=amount WITH walk=out2
+  -13 -21.582  total -2.234  info=head, guard=amount, nils=end WITH walk=2
+  -13 -21.582  total -2.234  info=head, guard=amount, nils=end WITH walk=out2
+  -13 -21.582  total +35.348  info=case, guard=amount WITH walk=2
+  -13 -21.582  total +35.348  info=case, guard=amount WITH walk=out2
+  -13 -21.582  total +35.348  info=case, guard=amount, nils=end WITH walk=2
+  -13 -21.582  total +35.348  info=case, guard=amount, nils=end WITH walk=out2

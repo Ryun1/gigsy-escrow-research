@@ -1,0 +1,2 @@
+; loop=B
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r (case (case [g (case [g r] (\ _ g))] #dropList) (\ owner q [(\ s (case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanInteger [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))] [#unIData [#headList q]]] #headList)))] [s s])) (\ s x r (case [#equalsData x owner] (case r [s s]) unit))]))))) (\ p [#unConstrData (case p (\ _ #headList))])])

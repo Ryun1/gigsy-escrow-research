@@ -1,0 +1,6 @@
+== key, with payment and its tag, allowed 3179
+bound at the root 2903.8
+budget 3179.0: None  states 1318462 memo 13976763  40.3s
+== whole award end, allowed 3404
+bound at the root 3103.0
+./slot.sh: line 10: 82518 Terminated: 15          nice -n 10 "$@"

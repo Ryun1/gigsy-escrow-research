@@ -1,0 +1,24 @@
+9341 parts of its own, 497 from others
+149 recipients, 149 donors, 9838 parts; best 5945.099, smooth 5780.10; target 5934.8; 4 s
+1: opened 5780.10 smooth, 788 bits, gen 0 [g00-v-as-let-le.src]: 38 new right, 42 new parts, pool 187, 5 s
+2: opened 5780.10 smooth, 789 bits, gen 0 [g02-v-as-case-le.src]: 14 new right, 89 new parts, pool 201, 6 s
+3: opened 5347.65 smooth, 731 bits, gen 1 [g00-v-as-let-le.src/branch@43]: 31 new right, 0 new parts, pool 232, 8 s
+4: opened 5780.10 smooth, 790 bits, gen 0 [g10-p-as-case-le.src]: 20 new right, 58 new parts, pool 252, 9 s
+5: opened 5780.20 smooth, 786 bits, gen 0 [g01-v-as-let-lt.src]: 16 new right, 18 new parts, pool 268, 11 s
+6: opened 4894.76 smooth, 711 bits, gen 2 [g00-v-as-let-le.src/branch@43/frame@8]: 16 new right, 0 new parts, pool 284, 22 s
+7: opened 5780.20 smooth, 787 bits, gen 0 [g03-v-as-case-lt.src]: 14 new right, 19 new parts, pool 298, 23 s
+8: opened 5780.21 smooth, 792 bits, gen 1 [g00-v-as-let-le.src/frame@9]: 10 new right, 22 new parts, pool 308, 24 s
+9: opened 5347.65 smooth, 724 bits, gen 1 [g02-v-as-case-le.src/branch@43]: 12 new right, 0 new parts, pool 320, 26 s
+10: opened 5780.21 smooth, 785 bits, gen 1 [g02-v-as-case-le.src/frame@9]: 5 new right, 38 new parts, pool 325, 27 s
+11: opened 5780.31 smooth, 790 bits, gen 1 [g01-v-as-let-lt.src/frame@9]: 11 new right, 23 new parts, pool 336, 28 s
+12: opened 5248.45 smooth, 747 bits, gen 2 [g00-v-as-let-le.src/branch@43/wrap@27]: 36 new right, 0 new parts, pool 372, 31 s
+20: opened 5780.20 smooth, 787 bits, gen 0 [g07-v-sa-case-lt.src]: 4 new right, 15 new parts, pool 434, 51 s
+40: opened 5780.21 smooth, 786 bits, gen 1 [g10-p-as-case-le.src/frame@9]: 3 new right, 0 new parts, pool 579, 92 s
+45 opened, made 10624042, past the first transaction 1162530, new right 179; 5945.099 -> 5945.099; from {"compare": 3, "constr": 26, "drop": 25, "frame": 22, "head": 25, "hoist": 6, "idiom": 14, "leaf": 30, "local": 2, "tail": 10, "wait": 16}
+  785 bits, run 1501.206, price 5945.206 (+10.406), 2 over [g02-v-as-case-le.src/frame@9]
+  786 bits, run 1501.204, price 5945.204 (+10.404), 3 over [g01-v-as-let-lt.src]
+  788 bits, run 1501.099, price 5945.099 (+10.299), 5 over [g00-v-as-let-le.src]
+  792 bits, run 1500.288, price 5988.288 (+53.488), 1 over [g00-v-as-let-le.src/frame@9/head@51]
+  793 bits, run 1500.286, price 5988.286 (+53.486), 2 over [g01-v-as-let-lt.src/head@66]
+  794 bits, run 1494.280, price 5982.280 (+47.480), 3 over [g03-v-as-case-lt.src/constr@53]
+  795 bits, run 1494.175, price 5982.175 (+47.375), 4 over [g00-v-as-let-le.src/constr@58]

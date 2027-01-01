@@ -1,0 +1,11 @@
+round 1: 5527.2 -> 5381.4 (37 of 37 parts finished)
+round 2: 5381.4 -> 5337.4 (36 of 36 parts finished)
+round 3: 5337.4 -> nothing cheaper (36 of 36 parts finished)
+(\ v0 (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case v4 (\ v5 v6 (case [#unConstrData [#headList v6]] (\ v7 v8 (case [#unConstrData [#headList [#tailList v8]]] (\ v9 v10 [(\ v11 [v11 v11 [#unListData [#headList [#dropList 2 [#sndPair [#unConstrData v3]]]]]]) (\ v11 v12 (case v12 (\ v13 v14 (case [#lessThanEqualsInteger v7 [#lookupCoin [#unBData [#headList v10]] (bytes 746f6b656e) [#unValueData [#headList [#tailList [#sndPair [#unConstrData v13]]]]]]] [v11 v11 v14] unit))))])))))))))))
+reference.hex: 21581  417 bytes (3309 bits, 3 spare)  40369 mem  12522029 cpu  383.0 steps
+2.hex: 5338  101 bytes (790 bits, 2 spare)  10618 mem  3893398 cpu  100.0 steps
+reference.hex: other uses all refused, of 3120
+2.hex: other uses all refused, of 3120
+Could not open contract 4 yet: ENOENT: no such file or directory, open '/Users/xxxx/auto-research/gigsy-escrow-research/lab/c3/practice/drafts/4.json'
+{"file":"/tmp/c3climb.r4fzc8/2.hex","ok":true,"mem":10618,"cpu":3893398,"bytes":101,"cost":5338,"par":21581,"checks":20002,"extra":60000,"allowed":50938}
+kept as candidates/c3/p-token/best-5337.src

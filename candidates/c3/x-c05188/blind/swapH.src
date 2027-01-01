@@ -1,0 +1,13 @@
+(\ c [(\ G K
+ (case [#unConstrData c] (\ x f
+ (case (case (case (case [K f] G) G) G) (\ maker r
+ (case r (\ pol r
+ (case r (\ name r
+ (case [K (case f G)] (\ outs f
+  [(\ s [s s [#unListData outs]])
+   (\ s l (case (case l G) (\ a v
+      (case (case [#equalsData a maker] l
+              (case [#lessThanEqualsInteger [#unIData [#headList r]] [#lookupCoin [#unBData pol] [#unBData name] [#unValueData [#headList v]]]]
+                 l [#tailList [#unMapData [#headList [#dropList 6 f]]]]))
+        (\ x [s s]) unit))))])))))))))))
+ (\ h t (case [#unConstrData h] #dropList)) [#dropList 2]])

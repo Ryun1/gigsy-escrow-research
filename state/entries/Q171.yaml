@@ -1,0 +1,38 @@
+id: Q171
+track: research
+title: 'C3 P1 (shop, swap): the amount read another way, a helper with a number, and the helper sets never
+  run'
+status: queued
+created: '2026-12-30T23:39:58+00:00'
+updated: '2026-12-31T12:59:21+00:00'
+hypothesis: One of the classes synth-pay left out holds a shop of 783 bits or a swap of 839
+prediction: An exact shop below 5,934.7 or swap below 6,229.1
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-pay-amount
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T23:39:59+00:00'
+  kind: queued->in-progress
+  who: x9f6-P1
+  detail: 'C3 P1 (shop, swap): the amount read another way, a helper with a number, and the helper sets
+    never run'
+  snapshot: {}
+- at: '2026-12-31T12:59:21+00:00'
+  kind: in-progress->queued
+  who: x9f6-P1
+  detail: Paused by Ryan 31 Dec 12:58 UTC, unfinished. Go on from candidates/c3/x-9f68e4/HANDOVER.md
+  snapshot: {}
+- at: '2026-12-31T12:59:21.630674+00:00'
+  kind: released
+  who: x9f6-P1
+  detail: Paused by Ryan 31 Dec 12:58 UTC, unfinished. Go on from candidates/c3/x-9f68e4/HANDOVER.md
+  snapshot: {}

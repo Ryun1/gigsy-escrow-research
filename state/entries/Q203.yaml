@@ -1,0 +1,46 @@
+id: Q203
+track: research
+title: 'C3 S10: share the 1,654 right two-of-three programs of the repair tool every other way'
+status: queued
+created: '2026-12-31T16:49:18+00:00'
+updated: '2027-01-01T15:03:04+00:00'
+hypothesis: The repair tool changes parts of a two-of-three but never shares again, so one of its programs
+  near 5,000.38 may get cheaper when its names are chosen afresh
+prediction: At least one of the 1,654 programs in coord-f46f26/repair/two/o3.tsv shares to under 5,000.375
+  with up to 3 new names
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- sharing
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-31T16:49:18+00:00'
+  kind: queued->in-progress
+  who: x13b-share23
+  detail: 'C3 S10: share the 1,654 right two-of-three programs of the repair tool every other way'
+  snapshot: {}
+- at: '2027-01-01T15:03:04+00:00'
+  kind: in-progress->queued
+  who: x13b-share23
+  detail: 'Work wrapped up at the coordinator''s request; not refuted. Two-of-three part finished, no
+    find (sharing 1,800 programs, joining 3,148 forms). Escrow part open: 1,050 of the 1,500 starts shared,
+    0 of the random 300, the count of starts with a right written-out form not done, and the planted control
+    inside the run failed (badly chosen plant; its twin comes back outside the run). Memo: candidates/c3/x-13b178/letopt/memo.md.
+    Carry on with candidates/c3/x-13b178/letopt/join/resume.sh.'
+  snapshot: {}
+- at: '2027-01-01T15:03:04.883696+00:00'
+  kind: released
+  who: x13b-share23
+  detail: 'Work wrapped up at the coordinator''s request; not refuted. Two-of-three part finished, no
+    find (sharing 1,800 programs, joining 3,148 forms). Escrow part open: 1,050 of the 1,500 starts shared,
+    0 of the random 300, the count of starts with a right written-out form not done, and the planted control
+    inside the run failed (badly chosen plant; its twin comes back outside the run). Memo: candidates/c3/x-13b178/letopt/memo.md.
+    Carry on with candidates/c3/x-13b178/letopt/join/resume.sh.'
+  snapshot: {}

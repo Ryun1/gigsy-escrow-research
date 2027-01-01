@@ -1,0 +1,2 @@
+start 3306.51 478 bits, 0 wrong of 10002
+13 single breaks

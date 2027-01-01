@@ -1,0 +1,15 @@
+inline after offset 0 least 6316.14 against early-w's 6316.1 states 261310 33.9 s
+inline nils3 offset 42.6 least 6316.14 against early-w's 6316.1 states 361648 37.6 s
+inline nils2 offset 71.5 least 6316.14 against early-w's 6316.1 states 342634 38.0 s
+inline nil1 offset 100.4 least 6316.14 against early-w's 6316.1 states 291941 36.7 s
+inline more offset 233.5 least over 6346.1 against early-w's 6316.1 states 69313 6.7 s
+inline dl offset 231.2 least over 6346.1 against early-w's 6316.1 states 50254 5.6 s
+2021 programs
+Counter({'right': 2021})
+right 10288.57 1471 smooth 10195.1 model 6334.7
+right 10300.55 1471 smooth 10207.1 model 6345.3
+right 10309.93 1472 smooth 10177.9 model 6316.1
+right 10314.46 1484 smooth 10204.5 model 6342.7
+right 10318.79 1481 smooth 10192.3 model 6326.2
+right 10321.84 1484 smooth 10211.8 model 6345.7
+right 10332.57 1475 smooth 10217.1 model 6334.7

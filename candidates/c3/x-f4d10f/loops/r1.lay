@@ -1,0 +1,5 @@
+main = [(\ J [J [J (\ ins T q (case @X error [(\ W [W (case q (\ _ #headList)) @K1 [#unListData ins]]) @W]))]]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+X = [#tailList [#unMapData [#headList [#dropList 8 T]]]]
+W = [J (\ key V k [(\ z [z z]) (\ z l (case l [J (\ a r (case [#equalsData a key] [z z] (case r (case V k))))] k))])]
+K1 = [J (\ n _ _ o _ _ [W o @K2 [#unListData (case T (\ _ #headList))]])]
+K2 = (\ val _ v D (case [#equalsData v val] error (case D [J (\ m _ _ (case [#subtractInteger [#unIData m] [#unIData n]] error [W o unit]))])))

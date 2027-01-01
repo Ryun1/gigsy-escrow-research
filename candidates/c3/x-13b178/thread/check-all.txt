@@ -1,0 +1,127 @@
+secret/302009-iamwilco-8233220390.src approx 2276.41 324 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302009-iamwilco-8233224074.src approx 2319.50 331 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302020-Ennyw-8233506324.src approx 2233.33 317 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302020-iamwilco-8233500491.src approx 2428.27 351 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302020-iamwilco-8233502118.src approx 2276.41 324 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302020-iamwilco-8233504074.src approx 2276.41 324 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302026-iamwilco-8233648557.src approx 2430.10 346 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302026-iamwilco-8233651838.src approx 2430.10 346 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302026-iamwilco-8233655011.src approx 2428.37 351 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302036-Ryun1-8233925015.src approx 2354.19 334 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302329-kenerik-8238013866.src approx 2276.41 324 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302342-angerman-8238325147.src approx 2311.08 317 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302343-angerman-8238339297.src approx 5899.09 890 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/302343-angerman-8238341136.src approx 3656.22 544 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310025-iamwilco-8239255596.src approx 2354.19 334 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310025-iamwilco-8239256646.src approx 2431.94 334 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310025-iamwilco-8239257666.src approx 2354.17 324 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310025-iamwilco-8239258732.src approx 2495.79 359 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310028-iamwilco-8239321293.src approx 2475.04 351 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310029-iamwilco-8239351260.src approx 2507.87 356 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310030-iamwilco-8239370558.src approx 2667.31 385 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310030-iamwilco-8239371542.src approx 2745.06 385 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310030-iamwilco-8239372606.src approx 2552.79 351 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310030-iamwilco-8239377136.src approx 2429.19 346 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310030-iamwilco-8239379380.src approx 2429.19 345 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310030-iamwilco-8239381795.src approx 3333.15 463 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310032-iamwilco-8239410155.src approx 2328.26 331 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310032-iamwilco-8239412410.src approx 2538.87 360 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310533-ramosn-8245392699.src approx 2276.41 324 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310705-angerman-8247164929.src approx 3765.00 564 bits | 0 of 10002 wrong: lets out 0, refuses 0
+secret/310952-angerman-8250608545.src 
+secret/310952-angerman-8250615485.src approx 3656.22 544 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302009-iamwilco-8233218543.src approx 3306.51 478 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302009-iamwilco-8233222336.src approx 3348.79 483 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302015-Ryun1-8233378063.src approx 3306.51 478 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302020-Ennyw-8233508729.src approx 3306.51 478 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302020-iamwilco-8233506042.src approx 3349.59 485 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302026-iamwilco-8233650385.src approx 3502.36 505 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302026-iamwilco-8233653327.src approx 3391.87 490 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302329-kenerik-8238016919.src approx 3306.51 478 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/302342-angerman-8238326790.src approx 3348.79 483 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/310100-angerman-8240000878.src approx 7334.42 1106 bits | 0 of 10002 wrong: lets out 0, refuses 0
+owner/310100-angerman-8240004858.src 
+owner/310705-angerman-8247166115.src 
+owner/310952-angerman-8250609880.src 
+time-lock/301958-quant-1-tom-8232933302.src approx 4995.64 699 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/302020-Ennyw-8233510969.src approx 4995.64 699 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/302158-iamwilco-8235915749.src approx 4995.64 699 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/302329-kenerik-8238020210.src approx 4995.64 699 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/302342-angerman-8238328723.src approx 5283.32 718 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/302343-angerman-8238343034.src 
+time-lock/302343-angerman-8238344727.src 
+time-lock/302343-angerman-8238346448.src 
+time-lock/302343-angerman-8238348191.src 
+time-lock/302343-angerman-8238350067.src 
+time-lock/302344-angerman-8238353808.src 
+time-lock/302344-angerman-8238355626.src 
+time-lock/302344-angerman-8238357409.src 
+time-lock/310100-angerman-8240002812.src approx 13762.37 2122 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/310227-angerman-8241818613.src approx 4995.64 699 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/310533-ramosn-8245389713.src approx 4995.64 699 bits | 0 of 10002 wrong: lets out 0, refuses 0
+time-lock/310952-angerman-8250611203.src 
+two-of-three/301953-iamwilco-8232811660.src approx 5115.33 710 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/302003-Ryun1-8233081679.src approx 5086.73 686 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/302008-Ennyw-8233186444.src approx 5073.57 691 bits | 880 of 10003 wrong: lets out 0, refuses 880
+two-of-three/302039-Ennyw-8234004818.src approx 5086.73 686 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/302041-quant-1-tom-8234035706.src approx 5086.73 686 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/302158-iamwilco-8235916539.src approx 5086.73 686 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/302330-kenerik-8238034222.src approx 5086.73 686 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/302343-angerman-8238330496.src approx 5526.58 743 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/310021-quant-1-tom-8239183806.src approx 5000.38 703 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/310227-angerman-8241819672.src approx 5190.30 701 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/310250-kenerik-8242275025.src approx 5000.38 703 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/310533-ramosn-8245390701.src approx 5012.46 700 bits | 0 of 10003 wrong: lets out 0, refuses 0
+two-of-three/310705-angerman-8247167424.src 
+two-of-three/311203-Ryun1-8253441837.src approx 5000.38 703 bits | 0 of 10003 wrong: lets out 0, refuses 0
+shop/301953-iamwilco-8232810061.src approx 6044.13 806 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/301958-quant-1-tom-8232933903.src approx 5989.85 799 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/302020-Ennyw-8233513256.src approx 5989.85 799 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/302024-Ryun1-8233598745.src approx 5934.68 788 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/302027-quant-1-tom-8233682797.src approx 5934.68 785 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/302158-iamwilco-8235917238.src approx 5934.68 789 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/302330-kenerik-8238037596.src approx 5934.68 785 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/302343-angerman-8238332295.src approx 6272.47 846 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/310227-angerman-8241820676.src approx 5934.90 790 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/310533-ramosn-8245393787.src approx 5934.79 786 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/310705-angerman-8247160407.src approx 15351.54 2207 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop/310705-angerman-8247168777.src approx 10565.96 1506 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/301958-quant-1-tom-8232932721.src approx 6320.40 862 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/302022-Ennyw-8233565927.src approx 6320.51 862 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/302024-Ryun1-8233598246.src approx 6229.18 847 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/302027-quant-1-tom-8233684338.src approx 6229.18 847 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/302158-iamwilco-8235917995.src approx 6229.18 847 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/302330-kenerik-8238040937.src approx 6229.18 847 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/302343-angerman-8238334123.src approx 8661.67 1163 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/310227-angerman-8241821670.src approx 6265.44 848 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/310533-ramosn-8245391696.src approx 6265.34 848 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/310705-angerman-8247163033.src approx 15606.89 2264 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap/310705-angerman-8247170027.src 
+counter/301958-quant-1-tom-8232932109.src approx 7936.97 995 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302022-Ennyw-8233568237.src approx 7936.97 995 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302024-Ryun1-8233599228.src approx 7858.21 982 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302029-quant-1-tom-8233726060.src approx 7858.21 982 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302059-Ryun1-8234488472.src approx 7774.86 969 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302117-quant-1-tom-8234944168.src approx 7774.86 969 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302158-iamwilco-8235918694.src approx 7774.86 969 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302223-quant-1-tom-8236518936.src approx 7756.55 976 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302228-quant-1-tom-8236634263.src approx 7755.74 983 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302235-Ryun1-8236801944.src approx 7755.63 983 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302242-ramosn-8236948446.src approx 7733.43 974 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302249-quant-1-tom-8237103714.src approx 7733.43 974 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302300-Ryun1-8237352157.src approx 7733.43 974 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302315-Ryun1-8237693261.src approx 7720.39 975 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302322-quant-1-tom-8237864917.src approx 7720.39 975 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302323-kenerik-8237876828.src approx 7720.39 975 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/302343-angerman-8238335903.src approx 9410.16 1174 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/310012-iamwilco-8238989821.src approx 7720.39 975 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/310227-angerman-8241822698.src approx 8736.51 1121 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter/310705-angerman-8247171170.src approx 23175.65 3389 bits | 0 of 10002 wrong: lets out 0, refuses 0
+escrow/301958-quant-1-tom-8232934577.src approx 10300.55 1471 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/302014-Ryun1-8233344246.src approx 10332.57 1479 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/302022-quant-1-tom-8233547869.src approx 10332.57 1479 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/302040-Ennyw-8234007316.src approx 10332.57 1479 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/302158-iamwilco-8235919482.src approx 10332.57 1479 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/302330-kenerik-8238052243.src approx 10332.57 1479 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/302343-angerman-8238337588.src approx 10315.32 1486 bits | 0 of 14046 wrong: lets out 0, refuses 0
+escrow/310532-ramosn-8245381108.src approx 10300.55 1471 bits | 0 of 14046 wrong: lets out 0, refuses 0

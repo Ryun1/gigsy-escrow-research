@@ -1,0 +1,12 @@
+; the redeemers' tail goes through the walker too: a pair can't be opened by J, so only an empty tail gives back k
+(let (J (\ k x (case [#unConstrData x] (\ _ f (case f k)))))
+ [J [J (\ ins T q
+    (let (W [J (\ key V k [(\ z [z z]) (\ z l (case l [J (\ a r (case [#equalsData a key] [z z] (case r (case V k))))] k))])])
+     [W [#headList [#tailList q]]
+       [J (\ n _ _ o _ _ (let (G [W o]) [G
+          (\ val _ v D
+            (case [#equalsData v val] error
+             (case D [J (\ m _ _ (case [#subtractInteger [#unIData m] [#unIData n]] error
+                (case [#unMapData [#headList [#dropList 8 T]]] (\ _ [G [G unit]]))))])))
+          [#unListData [#headList [#tailList T]]]]))]
+       [#unListData ins]]))]])

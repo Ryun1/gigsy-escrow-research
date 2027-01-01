@@ -1,0 +1,3 @@
+m5087 is 5089 with the context opened by (\ a b b) in place of dropList and nothing else: the same bytes
+== allend
+   1477 endless runs on scalus: opened by ours 0, by theirs 0; ours used at least 16500012 mem; 97 s

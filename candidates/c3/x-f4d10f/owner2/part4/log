@@ -1,0 +1,8 @@
+base price 3349.6 bits 485 steps 62.0 wrong None in 255.908792ms
+1193 mutants, 0 exact, 0 cheaper; 6 sharp cases (4 allowed) in 346.029625ms
+4 regions
+#0 region 46 bits, searched to 54 COMPLETE 0.1s tests 440466 tabs 7 sols 1 sharp 6 | (case v7 [v5 v5]) | keep 
+#1 region 48 bits, searched to 56 COMPLETE 0.1s tests 340904 tabs 1 sols 3 sharp 6 | (case [#unConstrData v0] #dropList) | keep 
+#2 region 52 bits, searched to 60 COMPLETE 0.5s tests 1107158 tabs 4 sols 1 sharp 6 | [#unConstrData (case v2 (\ v3 #headList))] | keep 
+#3 region 52 bits, searched to 60 COMPLETE 0.9s tests 1752487 tabs 15 sols 1 sharp 6 | (case [#unConstrData v3] (\ v8 #headList)) | keep 
+4 regions tried, 4 complete, 14.756372s

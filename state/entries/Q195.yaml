@@ -1,0 +1,44 @@
+id: Q195
+track: research
+title: 'C3 S9 (all): several places opened at once, with turns in rounds and a stronger bound'
+status: queued
+created: '2026-12-31T14:00:56+00:00'
+updated: '2026-12-31T21:56:07+00:00'
+hypothesis: With short rounds and a better bound the tool passes shop 5,946 and an unseen control
+prediction: C1 passes, then two-of-three 5,116 or counter 7,734 improves
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- multi-hole-search
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-31T14:00:56+00:00'
+  kind: queued->in-progress
+  who: x13b-lazy2
+  detail: 'C3 S9 (all): several places opened at once, with turns in rounds and a stronger bound'
+  snapshot: {}
+- at: '2026-12-31T21:56:07+00:00'
+  kind: in-progress->queued
+  who: x13b-lazy2
+  detail: 'Stopped undecided at turn 22 of 30, by agreement, to free the machine; not refuted. lazy-v9
+    passed the shop control (half tuned), FAILED the unseen two-of-three control (3 of 21 jobs finished,
+    18 cut off at 133 s), and the unseen counter control was cut short (13 of 89 jobs finished, nothing
+    right). No real contract was searched. Memo: candidates/c3/x-13b178/papers/memo.md, which has the
+    command for turns 23 to 30.'
+  snapshot: {}
+- at: '2026-12-31T21:56:07.350556+00:00'
+  kind: released
+  who: x13b-lazy2
+  detail: 'Stopped undecided at turn 22 of 30, by agreement, to free the machine; not refuted. lazy-v9
+    passed the shop control (half tuned), FAILED the unseen two-of-three control (3 of 21 jobs finished,
+    18 cut off at 133 s), and the unseen counter control was cut short (13 of 89 jobs finished, nothing
+    right). No real contract was searched. Memo: candidates/c3/x-13b178/papers/memo.md, which has the
+    command for turns 23 to 30.'
+  snapshot: {}

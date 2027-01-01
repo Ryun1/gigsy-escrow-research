@@ -1,0 +1,41 @@
+== ksy-3-PSRH-1s under 5063.95, 60 s --cmin 12 --glue 10 --first 10 --kind n=L --eager
+FOUND 5063.88 671 bits run 1279.9 10s [(\ v0 [v0 [v0 [#unListData [#headList FLD]]]]) (case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 (\ v20 [(\ v21 (\ v22 (case v22 v21))) [(case (KO v5) v18) v18]]))]))]
+FOUND 5063.88 671 bits run 1279.9 19s [(\ v0 [v0 [v0 [#unListData [#headList FLD]]]]) (case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 [(\ v20 (\ v21 (\ v23 (case v23 v20)))) [(case (KO v5) v18) v18]])]))]
+round 0: CUT OFF | 273459153 nodes, 0 dups, 60.0s, cpu 238s, parts 1503/4542 done, 2 right, 0 wrong on more cases, best 5063.88 671 bits [(\ v0 [v0 [v0 [#unListData [#headList FLD]]]]) (case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 (\ v20 [(\ v21 (\ v22 (case v22 v21))) [(case (KO v5) v18) v18]]))]))]
+== ksy-1-PSR-1s under 5036.3, 150 s --cmin 12 --glue 10 --first 10 --kind n=L --eager
+FOUND 5036.19 669 bits run 1252.2 2s [(\ v0 (case (case [#unListData [#headList FLD]] v0) v0)) [(case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v19 (\ v22 (\ v23 (case v23 [(case (KO v5) v19) v19]))))])) unit]]
+round 0: CUT OFF | 629845053 nodes, 0 dups, 150.0s, cpu 594s, parts 1871/4499 done, 1 right, 0 wrong on more cases, best 5036.19 669 bits [(\ v0 (case (case [#unListData [#headList FLD]] v0) v0)) [(case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v19 (\ v22 (\ v23 (case v23 [(case (KO v5) v19) v19]))))])) unit]]
+== fg-PSM under 5002.6, 40 s --cmin 12 --glue 10 --first 10
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 234983738 nodes, 0 dups, 40.0s, cpu 159s, parts 200/11546 done, 0 right, 0 wrong on more cases
+== fu-PSM under 5036.3, 40 s --cmin 12 --glue 10 --first 10
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 230869834 nodes, 0 dups, 40.0s, cpu 159s, parts 70/7302 done, 0 right, 0 wrong on more cases
+== fg-PSM under 5000.375, 20 s --cmin 12 --glue 10 --first 10
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 118667248 nodes, 0 dups, 20.0s, cpu 79s, parts 111/11546 done, 0 right, 0 wrong on more cases
+== fu-PSM under 5000.375, 20 s --cmin 12 --glue 10 --first 10
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 114857677 nodes, 0 dups, 20.0s, cpu 79s, parts 83/7282 done, 0 right, 0 wrong on more cases
+== fg-PSMH under 5000.375, 15 s --cmin 12 --glue 10 --first 10
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 88571323 nodes, 0 dups, 15.0s, cpu 60s, parts 89/11597 done, 0 right, 0 wrong on more cases
+== fu-PSMH under 5000.375, 15 s --cmin 12 --glue 10 --first 10
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 81913280 nodes, 0 dups, 15.0s, cpu 59s, parts 66/7295 done, 0 right, 0 wrong on more cases
+== ksy-3-PSRH-1s under 5000.375, 20 s --cmin 12 --glue 0 --first 10 --kind n=L --eager --eqs 2
+build 24, 2 comparison site(s)
+round 0: CUT OFF | 85513250 nodes, 0 dups, 20.0s, cpu 78s, parts 297/9507 done, 0 right, 0 wrong on more cases
+== ksy-1-PSRH-1s under 5000.375, 20 s --cmin 12 --glue 0 --first 10 --kind n=L --eager --eqs 2
+build 24, 2 comparison site(s)
+round 0: CUT OFF | 85524797 nodes, 0 dups, 20.0s, cpu 79s, parts 506/9538 done, 0 right, 0 wrong on more cases
+== ksy-g-PSRH-1s under 5000.375, 20 s --cmin 12 --glue 0 --first 10 --kind n=L --eager --eqs 2
+build 24, 2 comparison site(s)
+round 0: CUT OFF | 101976043 nodes, 0 dups, 20.0s, cpu 79s, parts 323/5968 done, 0 right, 0 wrong on more cases
+== ksy-g-PSRH-1s under 5033, 15 s --cmin 12 --glue 10 --first 10 --kind n=L --eager
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 66995394 nodes, 0 dups, 15.0s, cpu 60s, parts 593/14213 done, 0 right, 0 wrong on more cases
+== ksy-1-PSRH-1s under 5033, 15 s --cmin 12 --glue 10 --first 10 --kind n=L --eager
+build 24, 1 comparison site(s)
+round 0: CUT OFF | 65340179 nodes, 0 dups, 15.0s, cpu 60s, parts 632/4532 done, 0 right, 0 wrong on more cases
+== ksy-3-PSRH-1s under 5000.375, 45 s --cmin 12 --glue 10 --first 10 --kind n=L --eager

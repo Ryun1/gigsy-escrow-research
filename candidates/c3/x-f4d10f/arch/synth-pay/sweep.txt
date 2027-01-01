@@ -1,0 +1,56 @@
+shop --beat 5934.6
+swap --beat 6229.1
+shop --beat 5934.6 --bodies 0 --openers 2 --cap 7
+swap --beat 6229.1 --bodies 0 --openers 2 --cap 7
+shop --beat 5934.6 --bodies 0 --openers 2 --loose 30
+swap --beat 6229.1 --bodies 0 --openers 2 --cap 5 --loose 30
+shop --beat 5934.6 --bodies 0 --openers 3 --cross --part 0/4
+shop --beat 5934.6 --bodies 0 --openers 3 --cross --part 1/4
+shop --beat 5934.6 --bodies 0 --openers 3 --cross --part 2/4
+shop --beat 5934.6 --bodies 0 --openers 3 --cross --part 3/4
+shop --beat 5934.6 --bodies 2 --openers 2 --part 0/4
+shop --beat 5934.6 --bodies 2 --openers 2 --part 1/4
+shop --beat 5934.6 --bodies 2 --openers 2 --part 2/4
+shop --beat 5934.6 --bodies 2 --openers 2 --part 3/4
+shop --beat 5934.6 --bodies 2 --part 0/2
+shop --beat 5934.6 --bodies 2 --part 1/2
+swap --beat 6229.1 --bodies 0 --openers 3 --cross --part 0/4
+swap --beat 6229.1 --bodies 0 --openers 3 --cross --part 1/4
+swap --beat 6229.1 --bodies 0 --openers 3 --cross --part 2/4
+swap --beat 6229.1 --bodies 0 --openers 3 --cross --part 3/4
+swap --beat 6229.1 --bodies 2 --openers 2 --part 0/4
+swap --beat 6229.1 --bodies 2 --openers 2 --part 1/4
+swap --beat 6229.1 --bodies 2 --openers 2 --part 2/4
+swap --beat 6229.1 --bodies 2 --openers 2 --part 3/4
+swap --beat 6229.1 --bodies 2 --part 0/2
+swap --beat 6229.1 --bodies 2 --part 1/2
+shop --beat 5934.6 --forma
+shop --beat 5934.6 --forma --bodies 0 --openers 2
+shop --beat 5934.6 --forma --bodies 0 --openers 3 --cross --part 0/4
+shop --beat 5934.6 --forma --bodies 0 --openers 3 --cross --part 1/4
+shop --beat 5934.6 --forma --bodies 0 --openers 3 --cross --part 2/4
+shop --beat 5934.6 --forma --bodies 0 --openers 3 --cross --part 3/4
+shop --beat 5934.6 --forma --bodies 2 --openers 2 --part 0/4
+shop --beat 5934.6 --forma --bodies 2 --openers 2 --part 1/4
+shop --beat 5934.6 --forma --bodies 2 --openers 2 --part 2/4
+shop --beat 5934.6 --forma --bodies 2 --openers 2 --part 3/4
+swap --beat 6229.1 --forma
+swap --beat 6229.1 --forma --bodies 0 --openers 2
+swap --beat 6229.1 --forma --bodies 0 --openers 3 --cross --part 0/4
+swap --beat 6229.1 --forma --bodies 0 --openers 3 --cross --part 1/4
+swap --beat 6229.1 --forma --bodies 0 --openers 3 --cross --part 2/4
+swap --beat 6229.1 --forma --bodies 0 --openers 3 --cross --part 3/4
+swap --beat 6229.1 --forma --bodies 2 --openers 2 --part 0/4
+swap --beat 6229.1 --forma --bodies 2 --openers 2 --part 1/4
+swap --beat 6229.1 --forma --bodies 2 --openers 2 --part 2/4
+swap --beat 6229.1 --forma --bodies 2 --openers 2 --part 3/4
+shop --beat 5934.6 --bodies 3 --openers 2 --part 0/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 1/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 2/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 3/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 4/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 5/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 6/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 7/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 8/10
+shop --beat 5934.6 --bodies 3 --openers 2 --part 9/10

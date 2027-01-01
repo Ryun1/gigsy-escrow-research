@@ -1,0 +1,2 @@
+award to a script, its payment carrying a datum hash that the redeemer repeats: theirs False target False outer mutant True inner mutant False
+contexts 103132 differences: target 0 outer mutant 2 inner mutant 0

@@ -1,0 +1,31 @@
+**Second round (31 December, 01:38 to 03:08 UTC): nothing ran.** The Mac was asleep except for about a minute in every sixteen, and my one ticket in slot.sh never got a turn. So these three are ready but **not compiled, not run and not tested**:
+1. Control: loop, `o`, `J`, and the counter's present scanner put through the tool (`p/sk.txt`).
+2. Joint search: opener and loop as one term, in three conventions: k first (`p/j.txt`), the term applied to itself (`p/jj.txt`), the record first (`p/jx.txt`). The helper is held to 96 bits, both together to 214, against 217 apart. `j` has a control of its own: it has to find the walker's form at 197.
+3. The scanner of `counter/best-7721.src` (`p/s2.txt` with two uses of `J`, `p/s1.txt` with one).
+
+Loops with `J` in scope (`p/r-J.txt`) weren't run either.
+
+### The scanner of best-7721, by hand
+`[J (\ key V _ k [(\ z [z z]) (\ z l (case l [J (\ a (case [#equalsData key a] (\ _ [z z]) (case V k)))] END))])]`, called as rec, [], k, list. The search stands for END by `[G k V]`, G free.
+
+| Part | Count | Bits |
+|---|---|---|
+| names read | z 4, k 2, V 2, J 2, key, a, l | 156 |
+| lambdas | key V _ k z z l a _ | 36 |
+| `case` | 7 + 7 + 6 | 20 |
+| #equalsData | 1 | 11 |
+| applications | 9 | 36 |
+| **all** | | **259** |
+
+The next byte needs 251. By the count at the top, z 4, key, a, l and all nine lambdas are needed (if no name does two jobs). The only names read more often than that are k, V and J, once each. So 8 bits less most likely means losing one of those three reads:
+- **k or V:** the two reads are in the hit and in the end. One read for both means leaving the value on the stack through every miss, and a miss would have to put it back.
+- **J:** one opening for the key's record and for the rows.
+
+I found no way to do either by hand. That's an argument, not a search.
+
+What the search accepts: a hit that gives k, then V (whole, or head and tail), then the row's other fields and the rest of the list last; an end that gets k and V. The real END reads V under a lambda, so a find has to be put into the program and priced with moves.sh.
+
+## To go on
+With the Mac awake, from this folder: `../slot.sh ./j1.sh`. One turn, about 5 and a half minutes: it compiles, runs the four controls, then the scanner and the joint search. Results in `out/t-*.txt`, a summary in `out/turns.log`. Look at `out/t-c-*.txt` first: if a control fails, the rest means nothing. A second turn picks up what didn't fit.
+`real/` (the 76-bit opener in escrow and counter) is still unpriced: `../slot.sh ./price.sh`.
+

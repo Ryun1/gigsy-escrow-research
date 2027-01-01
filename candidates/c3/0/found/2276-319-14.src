@@ -1,0 +1,1 @@
+(\ v0 (case (case [#unConstrData v0] (\ v1 #tailList)) (\ v1 v2 (case [#unConstrData [#headList v2]] (\ v3 v4 (case v3 error (case [#equalsData v1 (case [#unConstrData [#headList [#tailList v4]]] (\ v5 #headList))] error unit)))))))

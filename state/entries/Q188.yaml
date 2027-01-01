@@ -1,0 +1,57 @@
+id: Q188
+track: research
+title: 'C3 N5 (two-of-three): blind design, size first, batch gap allowed'
+status: refuted
+created: '2026-12-31T13:16:21+00:00'
+updated: '2026-12-31T14:00:54+00:00'
+hypothesis: A designer who has seen nothing finds a layout we don't have
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- blind
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/blind1/memo.md
+  at: '2026-12-31T14:00:53+00:00'
+  session: x9ee-blind1
+  summary: 'Working blind from the smallest size it reached both live prices, 5,000.38 at 703 bits and
+    5,002.52 at 668, not under them. New: the tail that a one-lambda case leaves on the stack as counter
+    or dummy; r1d goes on from the next key exactly, 5,117.42'
+  closure_kind: slope
+  reopen_condition: 21 bits off r1d (go on from the next key, 708 bits at 1,113), or 160 of run off j3
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - blind
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:21+00:00'
+  kind: queued->in-progress
+  who: x9ee-blind1
+  detail: 'C3 N5 (two-of-three): blind design, size first, batch gap allowed'
+  snapshot: {}
+- at: '2026-12-31T14:00:54+00:00'
+  kind: in-progress->refuted
+  who: x9ee-blind1
+  detail: ''
+  snapshot: {}

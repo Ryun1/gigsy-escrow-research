@@ -1,0 +1,10 @@
+; H1, everything placed by the search: L the list, T the test, H the hit
+loops
+leaves L T H
+probe hit 0 40 1 keys:hm ?P
+probe hit 0 60 1 keys:mhm ?P
+probe hit 0 80 0 keys:mmhm ?P
+probe hit 0 40 0 keys:hh ?P
+probe end 1 30 0 keys: ?P
+probe end 1 50 0 keys:m ?P
+probe end 1 70 0 keys:mm ?P

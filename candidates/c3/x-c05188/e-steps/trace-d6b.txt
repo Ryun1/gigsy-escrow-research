@@ -1,0 +1,199 @@
+ 293st  2643.0 | 180st  1401.8 x1/1  1436b [(\ W [(\ O [O [O (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own o    / 
+ 234st  1930.5 | 159st  1172.1 x1/1  1247b   (\ W [(\ O [O [O (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own op    / 
+ 233st  1923.6 | 158st  1165.2 x1/1  1243b     [(\ O [O [O (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (    / 
+ 141st  1246.2 |  86st   641.4 x1/1  1160b       (\ O [O [O (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (c    / 
+ 140st  1239.3 |  85st   634.4 x1/1  1156b         [O [O (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case o    / 
+   1st     6.9 |   1st     6.9 x1/1    12b           O    / 
+ 138st  1225.4 |  83st   620.6 x1/1  1140b           [O (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt     / 
+   1st     6.9 |   1st     6.9 x1/1    12b             O    / 
+ 136st  1211.6 |  81st   606.7 x1/1  1124b             (\ ins tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt [O     / 
+ 135st  1204.6 |  80st   599.8 x1/1  1120b               (\ tx cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt [O [O (    / 
+ 134st  1197.7 |  79st   592.9 x1/1  1116b                 (\ cr (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt [O [O (\ c    / 
+ 133st  1190.8 |  78st   586.0 x1/1  1112b                   (case cr (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt [O [O (\ cre dl     / 
+   1st     6.9 |   1st     6.9 x1/1    12b                     cr    / 
+ 131st  1176.9 |  76st   572.1 x1/1  1094b                     (\ red (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (ca    / 
+ 130st  1170.0 |  75st   565.2 x1/1  1090b                       (case [#unConstrData red] (\ tag fs more (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#d    / 
+   3st    24.4 |   3st    24.4 x1/1    27b                         [#unConstrData red]   unConstrData:3.6 / unConstrData:3.6
+   1st     6.9 |   1st     6.9 x1/1    11b                           #unConstrData    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                           red    / 
+ 126st  1138.7 |  71st   533.9 x1/1  1057b                         (\ tag fs more (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bn    / 
+ 125st  1131.8 |  70st   527.0 x1/1  1053b                           (\ fs more (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd cl    / 
+ 124st  1124.9 |  69st   520.0 x1/1  1049b                             (\ more (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd close    / 
+ 123st  1117.9 |  68st   513.1 x1/1  1045b                               (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (c    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                 more    / 
+ 121st  1104.1 |  66st   499.3 x1/1  1027b                                 [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case     / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                   O    / 
+ 119st  1090.2 |  64st   485.4 x1/1  1011b                                   (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs     / 
+ 118st  1083.3 |  63st   478.5 x1/1  1007b                                     (\ opt _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w    / 
+ 117st  1076.4 |  62st   471.6 x1/1  1003b                                       (\ _ (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex     / 
+ 116st  1069.5 |  61st   464.7 x1/1   999b                                         (case opt [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equ    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                           opt    / 
+ 114st  1055.6 |  59st   450.8 x1/1   981b                                           [O [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (c    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                             O    / 
+ 112st  1041.8 |  57st   437.0 x1/1   965b                                             [O (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                               O    / 
+ 110st  1027.9 |  55st   423.1 x1/1   949b                                               (\ cre dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#    / 
+ 109st  1021.0 |  54st   416.2 x1/1   945b                                                 (\ dl nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unCo    / 
+ 108st  1014.1 |  53st   409.3 x1/1   941b                                                   (\ nil _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConst    / 
+ 107st  1007.2 |  52st   402.3 x1/1   937b                                                     (\ _ (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrDat    / 
+ 106st  1000.2 |  51st   395.4 x1/1   933b                                                       (case [[#dropList 6] tx] [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (ca    / 
+   6st    51.0 |   6st    51.0 x1/1    53b                                                         [[#dropList 6] tx]   dropList:9.5 / dropList:9.5
+   4st    27.7 |   4st    27.7 x1/1    37b                                                           [#dropList 6]    / 
+   2st    13.8 |   2st    13.8 x1/1    15b                                                             #dropList    / 
+   1st     6.9 |   1st     6.9 x1/1    18b                                                             6    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                           tx    / 
+  99st   942.3 |  44st   337.5 x1/1   874b                                                         [O [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                           O    / 
+  97st   928.4 |  42st   323.6 x1/1   858b                                                           [O (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #h    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                             O    / 
+  95st   914.6 |  40st   309.8 x1/1   842b                                                             (\ bnd closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #head    / 
+  94st   907.7 |  39st   302.8 x1/1   838b                                                               (\ closed _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList    / 
+  93st   900.7 |  38st   295.9 x1/1   834b                                                                 (\ _ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\     / 
+  92st   893.8 |  37st   289.0 x1/1   830b                                                                   (\ g (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt    / 
+  91st   886.9 |  36st   282.1 x1/1   826b                                                                     (case [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W     / 
+  89st   873.0 |  34st   268.2 x1/1   810b                                                                       [(case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W [#equa   equalsData:80.5 / lessThanEqualsInteger:3.2
+  72st   655.6 |  13st   104.8 x1/1   622b                                                                         (case fs (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W [#equal    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                                           fs    / 
+  70st   641.7 |   0st     0.0 x1/0   521b                                                                           (\ w ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W [#equalsData [[#    / 
+  69st   634.8 |   0st     0.0 x1/0   517b                                                                             (\ ex [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W [#equalsData [[#co    / 
+  68st   627.9 |   0st     0.0 x1/0   513b                                                                               [#equalsData (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W [#equalsData [[#constrDa    / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                 #equalsData    / 
+  66st   614.0 |   0st     0.0 x1/0   498b                                                                                 (case [#unConstrData (case [#unConstrData w] (\ _ #headList))] (\ kt [[W [#equalsData [[#constrData kt] [[#mkC   headList:7.8 / 
+   9st    77.4 |   0st     0.0 x1/0    67b                                                                                   [#unConstrData (case [#unConstrData w] (\ _ #headList))]   unConstrData:3.6 / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                     #unConstrData    / 
+   7st    59.9 |   0st     0.0 x1/0    52b                                                                                     (case [#unConstrData w] (\ _ #headList))   headList:7.8 / 
+   3st    24.4 |   0st     0.0 x1/0    27b                                                                                       [#unConstrData w]   unConstrData:3.6 / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                         #unConstrData    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                         w    / 
+   3st    20.8 |   0st     0.0 x1/0    19b                                                                                       (\ _ #headList)    / 
+  56st   521.9 |   0st     0.0 x1/0   425b                                                                                   (\ kt [[W [#equalsData [[#constrData kt] [[#mkCons w] [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#    / 
+  55st   515.0 |   0st     0.0 x1/0   421b                                                                                     [[W [#equalsData [[#constrData kt] [[#mkCons w] [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equals    / 
+  49st   465.6 |   0st     0.0 x1/0   380b                                                                                       [W [#equalsData [[#constrData kt] [[#mkCons w] [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsD    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                         W    / 
+  47st   451.7 |   0st     0.0 x1/0   364b                                                                                         [#equalsData [[#constrData kt] [[#mkCons w] [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsData    / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                           #equalsData    / 
+  45st   437.9 |   0st     0.0 x1/0   349b                                                                                           [[#constrData kt] [[#mkCons w] [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsData r] own] Fals   constrData:3.4 / 
+   3st    20.8 |   0st     0.0 x1/0    27b                                                                                             [#constrData kt]    / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                               #constrData    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                               kt    / 
+  41st   406.8 |   0st     0.0 x1/0   318b                                                                                             [[#mkCons w] [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))   mkCons:7.1 / 
+   4st    27.7 |   0st     0.0 x1/0    31b                                                                                               [#mkCons w]    / 
+   2st    13.8 |   0st     0.0 x1/0    15b                                                                                                 #mkCons    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                 w    / 
+  36st   365.1 |   0st     0.0 x1/0   283b                                                                                               [[#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))]] ins]]] [[#   mkCons:7.1 / 
+  25st   271.3 |   0st     0.0 x1/0   201b                                                                                                 [#mkCons [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))]] ins]]]    / 
+   2st    13.8 |   0st     0.0 x1/0    15b                                                                                                   #mkCons    / 
+  22st   250.6 |   0st     0.0 x1/0   182b                                                                                                   [[O (\ _ #headList)] [[W [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))]] ins]]    / 
+   5st    34.6 |   0st     0.0 x1/0    35b                                                                                                     [O (\ _ #headList)]    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                       O    / 
+   3st    20.8 |   0st     0.0 x1/0    19b                                                                                                       (\ _ #headList)    / 
+  16st   209.0 |   0st     0.0 x1/0   143b                                                                                                     [[W [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))]] ins]    / 
+  14st   195.2 |   0st     0.0 x1/0   127b                                                                                                       [W [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))]]    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                         W    / 
+  12st   181.3 |   0st     0.0 x1/0   111b                                                                                                         [O (\ r res (case [[#equalsData r] own] False (constr 1 res)))]    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                           O    / 
+  10st   167.5 |   0st     0.0 x1/0    95b                                                                                                           (\ r res (case [[#equalsData r] own] False (constr 1 res)))    / 
+   9st   160.6 |   0st     0.0 x1/0    91b                                                                                                             (\ res (case [[#equalsData r] own] False (constr 1 res)))    / 
+   8st   153.6 |   0st     0.0 x1/0    87b                                                                                                               (case [[#equalsData r] own] False (constr 1 res))    / 
+   5st   132.9 |   0st     0.0 x1/0    43b                                                                                                                 [[#equalsData r] own]   equalsData:98.3 / 
+   3st    20.8 |   0st     0.0 x1/0    27b                                                                                                                   [#equalsData r]    / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                                                     #equalsData    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                                     r    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                                   own    / 
+                                                                                                                                                            -- never: False
+   2st    13.8 |   0st     0.0 x1/0    26b                                                                                                                 (constr 1 res)    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                                   res    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                       ins    / 
+  10st    79.7 |   0st     0.0 x1/0    78b                                                                                                 [[#mkCons [[#constrData kt] ex]] closed]   mkCons:7.1 / 
+   8st    58.8 |   0st     0.0 x1/0    62b                                                                                                   [#mkCons [[#constrData kt] ex]]    / 
+   2st    13.8 |   0st     0.0 x1/0    15b                                                                                                     #mkCons    / 
+   5st    38.1 |   0st     0.0 x1/0    43b                                                                                                     [[#constrData kt] ex]   constrData:3.4 / 
+   3st    20.8 |   0st     0.0 x1/0    27b                                                                                                       [#constrData kt]    / 
+   1st     6.9 |   0st     0.0 x1/0    11b                                                                                                         #constrData    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                         kt    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                       ex    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                                   closed    / 
+   5st    42.5 |   0st     0.0 x1/0    37b                                                                                       (case tx (\ _ #headList))   headList:7.8 / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                                         tx    / 
+   3st    20.8 |   0st     0.0 x1/0    19b                                                                                         (\ _ #headList)    / 
+   0st     0.0 |  11st    91.0 x0/1    82b                                                                           [#lessThanEqualsInteger [#unIData (case [#unConstrData bnd] (\ _ #headList))]]    / 
+   0st     0.0 |   1st     6.9 x0/1    11b                                                                             #lessThanEqualsInteger    / 
+   0st     0.0 |   9st    77.1 x0/1    67b                                                                             [#unIData (case [#unConstrData bnd] (\ _ #headList))]    / unIData:3.3
+   0st     0.0 |   1st     6.9 x0/1    11b                                                                               #unIData    / 
+   0st     0.0 |   7st    59.9 x0/1    52b                                                                               (case [#unConstrData bnd] (\ _ #headList))    / headList:7.8
+   0st     0.0 |   3st    24.4 x0/1    27b                                                                                 [#unConstrData bnd]    / unConstrData:3.6
+   0st     0.0 |   1st     6.9 x0/1    11b                                                                                   #unConstrData    / 
+   0st     0.0 |   1st     6.9 x0/1    12b                                                                                   bnd    / 
+   0st     0.0 |   3st    20.8 x0/1    19b                                                                                 (\ _ #headList)    / 
+  16st   130.0 |  20st   153.3 x1/1   184b                                                                         (case [(case tag #tailList (\ _ dl)) [#unMapData (case g [W [#equalsData cre]])]] (\ d _ [#unIData d]) cre)    / 
+  14st   116.1 |  14st   108.4 x1/1   130b                                                                           [(case tag #tailList (\ _ dl)) [#unMapData (case g [W [#equalsData cre]])]]   tailList:7.7 / 
+   4st    27.7 |   4st    27.7 x1/1    50b                                                                             (case tag #tailList (\ _ dl))    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                                               tag    / 
+   2st    13.8 |   0st     0.0 x1/0    15b                                                                               #tailList    / 
+   0st     0.0 |   2st    13.8 x0/1    16b                                                                               (\ _ dl)    / 
+   9st    73.8 |   9st    73.8 x1/1    76b                                                                             [#unMapData (case g [W [#equalsData cre]])]   unMapData:3.6 / unMapData:3.6
+   1st     6.9 |   1st     6.9 x1/1    11b                                                                               #unMapData    / 
+   7st    56.3 |   7st    56.3 x1/1    61b                                                                               (case g [W [#equalsData cre]])   headList:7.8 / headList:7.8
+   1st     6.9 |   1st     6.9 x1/1    12b                                                                                 g    / 
+   5st    34.6 |   5st    34.6 x1/1    43b                                                                                 [W [#equalsData cre]]    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                                                   W    / 
+   3st    20.8 |   3st    20.8 x1/1    27b                                                                                   [#equalsData cre]    / 
+   1st     6.9 |   1st     6.9 x1/1    11b                                                                                     #equalsData    / 
+   1st     6.9 |   1st     6.9 x1/1    12b                                                                                     cre    / 
+   0st     0.0 |   5st    38.0 x0/1    35b                                                                           (\ d _ [#unIData d])    / 
+   0st     0.0 |   4st    31.0 x0/1    31b                                                                             (\ _ [#unIData d])    / 
+   0st     0.0 |   3st    24.1 x0/1    27b                                                                               [#unIData d]    / unIData:3.3
+   0st     0.0 |   1st     6.9 x0/1    11b                                                                                 #unIData    / 
+   0st     0.0 |   1st     6.9 x0/1    12b                                                                                 d    / 
+   1st     6.9 |   0st     0.0 x1/0    12b                                                                           cre    / 
+   1st     6.9 |   1st     6.9 x1/1    10b                                                                       ()    / 
+  91st   670.5 |  71st   516.9 x1/1    79b       (\ k x (case [#unConstrData x] (\ _ fs (case fs k))))    / 
+  90st   663.5 |  70st   510.0 x9/7    75b         (\ x (case [#unConstrData x] (\ _ fs (case fs k))))    / 
+  81st   601.2 |  63st   461.5 x9/7    71b           (case [#unConstrData x] (\ _ fs (case fs k)))    / 
+  27st   219.5 |  21st   170.7 x9/7    27b             [#unConstrData x]   unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 / unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6 unConstrData:3.6
+   9st    62.3 |   7st    48.5 x9/7    11b               #unConstrData    / 
+   9st    62.3 |   7st    48.5 x9/7    12b               x    / 
+  45st   319.4 |  35st   242.3 x9/7    38b             (\ _ fs (case fs k))    / 
+  36st   257.1 |  28st   193.9 x9/7    34b               (\ fs (case fs k))    / 
+  27st   194.8 |  21st   145.4 x9/7    30b                 (case fs k)   headList:7.8 / 
+   9st    62.3 |   7st    48.5 x9/7    12b                   fs    / 
+   9st    62.3 |   7st    48.5 x9/7    12b                   k    / 
+  58st   705.6 |  20st   222.7 x1/1   185b   (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))]))    / 
+  57st   698.6 |  19st   215.8 x3/1   181b     (\ raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))]))    / 
+  54st   677.9 |  18st   208.9 x3/1   177b       (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))])    / 
+   9st    73.5 |   3st    24.5 x3/1    27b         [#unListData raw]   unListData:3.7 unListData:3.7 unListData:3.7 / unListData:3.7
+   3st    20.8 |   1st     6.9 x3/1    11b           #unListData    / 
+   3st    20.8 |   1st     6.9 x3/1    12b           raw    / 
+  42st   583.6 |  14st   177.5 x3/1   144b         [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))]    / 
+  12st    83.1 |   4st    27.7 x3/1    32b           (\ p [p p])    / 
+   9st    62.3 |   3st    20.8 x3/1    28b             [p p]    / 
+   3st    20.8 |   1st     6.9 x3/1    12b               p    / 
+   3st    20.8 |   1st     6.9 x3/1    12b               p    / 
+  27st   479.8 |   9st   142.9 x3/1   108b           (\ s h t (case [test h] (case t [s s]) #headList))    / 
+  24st   459.0 |   8st   135.9 x3/1   104b             (\ h t (case [test h] (case t [s s]) #headList))    / 
+  21st   438.2 |   7st   129.0 x3/1   100b               (\ t (case [test h] (case t [s s]) #headList))    / 
+  18st   417.5 |   6st   122.1 x3/1    96b                 (case [test h] (case t [s s]) #headList)   headList:7.8 / 
+   9st   347.3 |   3st   101.3 x3/1    28b                   [test h]   equalsData:204.5 equalsData:80.5 / equalsData:80.5
+   3st    20.8 |   1st     6.9 x3/1    12b                     test    / 
+   3st    20.8 |   1st     6.9 x3/1    12b                     h    / 
+                                                              -- never: (case t [s s])
+   6st    41.5 |   2st    13.8 x3/1    15b                   #headList    / 
+path 0 steps 295 2042.4620000000002 builtins 614.359829 start 100/100 5.777209999999999 sum 2662.5918290000004
+    constrData 2 [3.4, 3.4]
+    dropList 1 [9.5]
+    equalsData 4 [98.2, 204.5, 80.5, 80.5]
+    headList 6 [7.8, 7.8, 7.8, 7.8, 7.8, 7.8]
+    mkCons 3 [7.1, 7.1, 7.1]
+    tailList 1 [7.7]
+    unConstrData 12 [3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6]
+    unListData 3 [3.7, 3.7, 3.7]
+    unMapData 1 [3.6]
+path 1 steps 182 1260.0952 builtins 155.5370626 start 100/100 5.777209999999999 sum 1421.4022626
+    dropList 1 [9.5]
+    equalsData 1 [80.5]
+    headList 2 [7.8, 7.8]
+    lessThanEqualsInteger 1 [3.2]
+    unConstrData 9 [3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6, 3.6]
+    unIData 2 [3.3, 3.3]
+    unListData 1 [3.7]
+    unMapData 1 [3.6]

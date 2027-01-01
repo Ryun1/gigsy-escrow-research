@@ -1,0 +1,4 @@
+escrow-1471-2105 smooth hits 0 25 programs opened, 0 waiting
+escrow-1471-2105 tab hits 0 256 of 523 first changes opened
+escrow-1471-2105 mix hits 0 152 of 2650 first changes opened
+./seedrun.sh: line 4: 57948 Terminated: 15          SRC=$R/seeds/$s.tok ./run.sh $n $m "$@" --show 3 >> log/seed-$s.$m 2>&1

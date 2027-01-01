@@ -1,0 +1,2 @@
+[(\ f ?) (\ x m f l (case l (\ y (case (D x y) ? ?)) ?))] --ts 13 --vs 8 --glue 12 --first 16 --under 5086.72 --eqd 1 --ucase --dummy
+199974912 choices, 120.0s, CUT OFF, so no find says nothing: 0 right, 233 that open too much

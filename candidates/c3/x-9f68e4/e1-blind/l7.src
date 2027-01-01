@@ -1,0 +1,13 @@
+(let (O (\ k d (case [#unConstrData d] (\ _ f (case f k))))
+      P [O (\ h _ h)]
+      S (\ d u f [(\ r (case [#unListData d] [r r])) (\ r h t (case [f h] (case t [r r]) h))]))
+[O [O (\ ins r1 r (case r (\ red i (case i [O (\ own s (case s [O [O (\ cr q _ _ _
+ (case [#dropList 6 r1] [O [O (\ ext n1 _ r2
+ (case [#equalsData [(case r2 S) [#equalsData cr]]
+   (case [#unConstrData red] (\ tag fs (case fs
+     (\ w t (case [#tailList [#unMapData [#headList [#tailList r2]]]] error
+        [#headList (case [#unConstrData [P [P [(case [#tailList r1] S) [#equalsData [#constrData tag [#mkCons w [#mkCons
+            [O (\ _ #headList) [O (\ _ #headList) [S ins ins (\ i [#equalsData own [P i]])]]]
+            [#mkCons [#constrData tag t] n1]]]]]]]]] #dropList)]))
+     (case tag error (case [#lessThanEqualsInteger [#unIData [P ext]] [#unIData [#headList q]]] red)))))]
+  unit))]]))]]))]))))]])

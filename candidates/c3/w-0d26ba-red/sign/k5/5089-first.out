@@ -1,0 +1,12 @@
+== loop
+   1 signers, k3 missing: endless after 3,000,000 steps; 152323 comparisons, 551 turns, true ones 0; as traced by hand: True
+   1 signers, k3 signs: endless after 3,000,000 steps; 152323 comparisons, 551 turns, true ones 0; as traced by hand: True
+   2 signers, k3 missing: endless after 3,000,000 steps; 152380 comparisons, 550 turns, true ones 0; as traced by hand: True
+   2 signers, k3 signs: endless after 3,000,000 steps; 152380 comparisons, 550 turns, true ones 0; as traced by hand: True
+   7 signers, k3 missing: endless after 3,000,000 steps; 152661 comparisons, 546 turns, true ones 0; as traced by hand: True
+   7 signers, k3 signs: endless after 3,000,000 steps; 152661 comparisons, 546 turns, true ones 0; as traced by hand: True
+   100 signers, k3 missing: endless after 3,000,000 steps; 157111 comparisons, 469 turns, true ones 0; as traced by hand: True
+   100 signers, k3 signs: endless after 3,000,000 steps; 157111 comparisons, 469 turns, true ones 0; as traced by hand: True
+== cost
+   24 orders and subsets, linear in the strangers of each of the 4 gaps. Parts where ours is dearer: mem 0, cpu 0. Largest ours/theirs: mem 56.4%, cpu 37.8%
+== purposes

@@ -1,0 +1,2 @@
+; loop=A
+[(\ o [o [o (\ inp t i (case [#tailList i] [o [o [o (\ m f _ _ _ [(\ s [s s [#unListData (case t (\ _ #headList))]]) (\ s l (case l [o (\ a v r (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList f]] [#lookupCoin $ $ [#unValueData (case v (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))]]]) [s s r] unit))]))])]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

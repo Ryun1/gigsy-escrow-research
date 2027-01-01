@@ -1,0 +1,9 @@
+start 5086.73 686 bits, smooth 4987.73, right
+1062 breaks, 40 looked at, 40 of them only accept more
+  BEST 5086.73 686 bits, smooth 4987.73, weight 15, 1 s: (\ v0 (case (case [#unConstrData v0] (\ v1 v2 v2)) (\ v1 v2 (case (case [#unConstrData v1] (\ v3 [#dropList 8])) (\ v3 v4 [(\ v5 [(\ v6 unit) [(case [(case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v6 #headList))] #dropList)]] (\ v6 #headList))] v5) v5] v5) v5]]) (\ v5 v6 v7 [(\ v8 [(case [#unListData v3] v8) v8]) (\ v8 v9 v10 (case [#equalsByteString [#unBData v5] [#unBData v8]] [(case v9 v10 (case v6 v7)) v10] v6))])])))))
+    broke: [(case [(case [#unListData (case [#unConstrData [#headList (case [#u.. -> unit
+    mended: [(\ v9 unit) unit] -> [(\ v9 unit) [(case [(case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v4 (\ v10 #headList))] #dropList)]] (\ v11 #headList))] v8) v8] v8) v8]]
+  find 5086.73 686 bits, smooth 4987.73, weight 6, 2 s: (\ v0 (case (case [#unConstrData v0] (\ v1 v2 v2)) (\ v1 v2 (case (case [#unConstrData v1] (\ v3 [#dropList 8])) (\ v3 v4 [(\ v5 [(\ v6 unit) [(case [(case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v6 #headList))] #dropList)]] (\ v6 #headList))] v5) v5] v5) v5]]) (\ v5 v6 v7 [(\ v8 [(case [#unListData v3] v8) v8]) (\ v8 v9 v10 (case [#equalsByteString [#unBData v5] [#unBData v8]] [(case v9 v10 (case v6 v7)) v10] v6))])])))))
+    broke: [(case [(case [#unListData (case [#unConstrData [#headList (case [#u.. -> unit
+    mended: unit -> [(case [(case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v4 (\ v10 #headList))] #dropList)]] (\ v11 #headList))] v8) v8] v8) v8]
+end: 40 of 40 breaks, 2311 pairs, 848 ruled out by angelic runs, 0 cut short, 85426083 terms, 60117 whole checks, 66 s; start 5086.73, best 5086.73

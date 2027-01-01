@@ -1,0 +1,13 @@
+  FOUND 5000.375 703 bits: (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 [(\ v6 [(\ v7 [(\ v8 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v9 [#dropList 8]))]] v7) v7)]) [v6 (\ v10 v11 v12 v13 (case [#equalsByteString [#unBData v13] [#unBData v11]] [(case v12 [v10 v10] (\ v14 v15 (case v15 [v6 v10]))) v13] (\ v16 v16)))]]) (\ v17 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v5 (\ v18 #headList))] #dropList)]] (\ v19 #headList))] [v17 v17]))])))
+    0 s, by inner tail
+the front (bits, run cost, price):
+  real 668 pad 0 run 1218.52 price 5002.52 kept 7
+  real 670 pad 0 run 1228.88 price 5012.88 kept 7
+  real 673 pad 0 run 1216.79 price 5044.79 kept 16
+  real 675 pad 0 run 1217.60 price 5045.60 kept 150
+  real 698 pad 0 run 1042.10 price 5002.10 kept 7
+  real 700 pad 0 run 1052.46 price 5012.46 kept 7
+  real 703 pad 0 run 1040.38 price 5000.38 kept 16
+  real 705 pad 0 run 1041.18 price 5045.18 kept 150
+  real 707 pad 0 run 1051.54 price 5055.54 kept 146
+end: opened 437, priced 25331, right 505; 5002.097 -> 5000.375

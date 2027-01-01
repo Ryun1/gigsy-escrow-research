@@ -1,0 +1,10 @@
+g-p1w: base price 7062.786 bits 873 steps 236.0 wrong Some(Ok(39)) in 180.625µs repair: the start is wrong on 370, to beat 7720.38  66 regions tried, 63 complete, 21.471474583s
+g-p1k: base price 7062.786 bits 873 steps 236.0 wrong Some(Ok(39)) in 254.209µs repair: the start is wrong on 370, to beat 7720.38  91 regions tried, 86 complete, 61.768474917s
+g-asc-k4: base price 4964.654 bits 686 steps 115.3 wrong Some(Ok(1)) in 40.416µs repair: the start is wrong on 1082, to beat 5000.38  28 regions tried, 26 complete, 20.126548416s
+g-asc-k16: base price 4964.654 bits 686 steps 115.3 wrong Some(Ok(1)) in 43.5µs repair: the start is wrong on 1082, to beat 5000.38  15 regions tried, 11 complete, 54.840224625s
+g-asc-k24: base price 4964.654 bits 686 steps 115.3 wrong Some(Ok(1)) in 32.625µs repair: the start is wrong on 1082, to beat 5000.38  4 regions tried, 0 complete, 35.217701875s
+g-asc-k32: base price 4964.654 bits 686 steps 115.3 wrong Some(Ok(1)) in 33.667µs repair: the start is wrong on 1082, to beat 5000.38  7 regions tried, 0 complete, 59.6209425s
+g-end-k4: base price 4911.272 bits 664 steps 120.3 wrong Some(Ok(10)) in 322.625µs repair: the start is wrong on 1297, to beat 5000.38  27 regions tried, 26 complete, 20.845345083s
+g-end-k16: base price 4911.272 bits 664 steps 120.3 wrong Some(Ok(10)) in 301.792µs repair: the start is wrong on 1297, to beat 5000.38  17 regions tried, 13 complete, 60.88625175s
+g-end-k24: base price 4911.272 bits 664 steps 120.3 wrong Some(Ok(10)) in 356.625µs repair: the start is wrong on 1297, to beat 5000.38  4 regions tried, 0 complete, 33.070105875s
+g-end-k32: base price 4911.272 bits 664 steps 120.3 wrong Some(Ok(10)) in 299.5µs repair: the start is wrong on 1297, to beat 5000.38  7 regions tried, 0 complete, 58.304883833s

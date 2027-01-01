@@ -1,0 +1,21 @@
+base price 2233.3 bits 317 steps 44.0 wrong None in 8.677583ms
+546 mutants, 9 exact, 0 cheaper; 3 sharp cases (2 allowed) in 487.689208ms
+17 regions
+#0 region 12 bits, searched to 13 COMPLETE 0.0s tests 19 tabs 1 sols 1 sharp 3 | v0 | keep 
+#1 region 12 bits, searched to 13 COMPLETE 0.0s tests 21 tabs 1 sols 1 sharp 3 | v1 | keep 
+#2 region 12 bits, searched to 13 COMPLETE 0.0s tests 21 tabs 1 sols 1 sharp 3 | v2 | keep 
+#3 region 15 bits, searched to 16 COMPLETE 0.0s tests 65 tabs 2 sols 1 sharp 3 | #tailList | keep 
+#4 region 15 bits, searched to 16 COMPLETE 0.0s tests 68 tabs 2 sols 1 sharp 3 | #headList | keep 
+#5 region 15 bits, searched to 16 COMPLETE 0.0s tests 67 tabs 2 sols 1 sharp 3 | #headList | keep 
+#6 region 15 bits, searched to 16 COMPLETE 0.0s tests 69 tabs 3 sols 1 sharp 3 | #dropList | keep 
+#7 region 15 bits, searched to 16 COMPLETE 0.0s tests 71 tabs 2 sols 1 sharp 3 | #headList | keep 
+#8 region 19 bits, searched to 20 COMPLETE 0.0s tests 117 tabs 3 sols 1 sharp 3 | (\ v1 #tailList) | keep 
+#9 region 19 bits, searched to 20 COMPLETE 0.0s tests 127 tabs 3 sols 1 sharp 3 | (\ v3 #headList) | keep 
+#10 region 27 bits, searched to 28 COMPLETE 0.0s tests 383 tabs 1 sols 1 sharp 3 | [#unConstrData v0] | keep 
+#11 region 27 bits, searched to 28 COMPLETE 0.0s tests 423 tabs 1 sols 1 sharp 3 | [#unBData v1] | keep 
+#12 region 31 bits, searched to 32 COMPLETE 0.0s tests 1360 tabs 1 sols 1 sharp 3 | [#headList v2] | keep 
+#13 region 42 bits, searched to 43 COMPLETE 0.0s tests 17368 tabs 1 sols 1 sharp 3 | [#sha2_256 [#unBData v1]] | keep 
+#14 region 46 bits, searched to 47 COMPLETE 0.0s tests 49046 tabs 1 sols 1 sharp 3 | [#unConstrData [#headList v2]] | keep 
+#15 region 52 bits, searched to 53 COMPLETE 0.0s tests 243968 tabs 1 sols 1 sharp 3 | (case [#unConstrData v0] (\ v1 #tailList)) | keep 
+#16 region 57 bits, searched to 58 COMPLETE 0.5s tests 1319961 tabs 10 sols 1132 sharp 3 | [#equalsByteString [#sha2_256 [#unBData v1]]] | keep 
+17 regions tried, 17 complete, 3.558073833s

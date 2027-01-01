@@ -1,0 +1,78 @@
+| opener | drop | who=pair+o | +58 | +12.054 | 8084.44 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| opener | snd |  | -3 | +96.672 | 7817.06 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| opener | all |  | +103 | +41.542 | 8333.93 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| opener | none | ctx=drop, tx=drop, who=W:pair, elem=drop, option=late | +106 | -177.409 | 8158.98 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ctx | pair |  | +47 | -20.771 | 7963.62 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ctx | drop |  | +42 | -19.049 | 7965.34 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ctx | snd |  | +44 | -8.687 | 7975.70 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ctx | list |  | +82 | +15.959 | 8220.35 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ctx | again |  | +63 | +60.202 | 8132.59 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| tx | pair |  | +47 | -20.771 | 7963.62 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| tx | drop |  | +42 | -19.049 | 7965.34 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| tx | snd |  | +44 | -8.687 | 7975.70 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| tx | list |  | +75 | +16.910 | 8177.30 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| tx | late | work=hit, pick=state, place=out | +62 | +55.414 | 8127.80 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| tx | each |  | +97 | +44.920 | 8337.31 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | o+o |  | +16 | +20.771 | 7829.16 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | o+pair |  | +63 | +0.000 | 8072.39 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | o+drop |  | +58 | +1.722 | 8074.11 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | o+snd |  | +60 | +12.084 | 8084.47 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | pair+o |  | +63 | +0.000 | 8072.39 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | pair+pair |  | +110 | -20.771 | 8315.62 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | pair+drop |  | +105 | -19.049 | 8317.34 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | snd+o |  | +60 | +12.084 | 8084.47 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | snd+snd |  | +104 | +3.397 | 8295.79 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | snd+drop |  | +102 | -6.965 | 8285.42 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | fields+o |  | +115 | +70.965 | 8451.35 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | fields+drop |  | +157 | +51.916 | 8652.30 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | each+o |  | +112 | +68.713 | 8405.10 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | each+drop |  | +154 | +49.664 | 8650.05 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | W:pair |  | +47 | -20.771 | 7963.62 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| who | W:snd |  | +44 | +3.397 | 7987.79 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ilist | case |  | +7 | -0.811 | 7763.58 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| ilist | head |  | +17 | +21.796 | 7874.18 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | pair |  | +47 | -62.312 | 7922.08 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | drop |  | +42 | -57.146 | 7927.24 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | snd |  | +44 | -26.060 | 7958.33 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | list |  | +75 | +38.993 | 8199.38 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | twice |  | +76 | +25.461 | 8185.85 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | twice-J |  | +76 | +148.464 | 8308.85 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| elem | rest-open | ilist=head, work=number, pick=end-number | -1 | +13.036 | 7733.43 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | pair |  | +47 | -20.771 | 7963.62 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | drop |  | +42 | -19.049 | 7965.34 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | snd |  | +44 | -8.687 | 7975.70 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | late |  | +20 | -40.624 | 7811.77 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | late-drop |  | +35 | -18.131 | 7922.26 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | late-J |  | +20 | +20.771 | 7873.16 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| option | list |  | +40 | -19.853 | 7920.54 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| datum | J |  | +0 | +61.394 | 7781.78 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| datum | head-snd |  | +17 | +32.855 | 7885.24 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| datum | pair |  | +27 | +19.853 | 7916.24 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| datum | snd |  | +24 | +31.937 | 7884.33 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | datum | datum=J | -7 | +62.312 | 7782.70 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | n | option=late-J | +13 | +21.689 | 7830.08 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | outs |  | +13 | +21.582 | 7829.97 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | error |  | +14 | +11.064 | 7819.45 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | ours | NOT BUILT |
+| pick | info | ilist=head | +30 | +43.377 | 7939.77 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | field |  | +20 | +20.771 | 7873.16 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | state | work=hit | +2 | -18.359 | 7746.03 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | end-number | work=number | +1 | -7.842 | 7756.55 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| pick | list | work=list | +1 | -7.842 | 7756.55 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| map | case8 |  | +7 | -0.918 | 7763.47 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| map | tail7 |  | +19 | +28.364 | 7880.75 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| map | case7 |  | +6 | +6.783 | 7771.17 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| outs | head-tail |  | +13 | +21.582 | 7829.97 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| outs | case-case |  | +27 | +19.853 | 7916.24 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| work | hit | pick=datum, datum=J | -6 | +54.471 | 7774.86 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| work | number | pick=end-number | +1 | -7.842 | 7756.55 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| work | list | pick=list | +1 | -7.842 | 7756.55 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| V | opened | pick=datum, datum=J | -10 | +75.242 | 7751.63 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| search | twice |  | -2 | +79.779 | 7800.17 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| search | karg |  | +16 | -20.771 | 7787.62 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| place | out | pick=datum, datum=J | -7 | +62.312 | 7782.70 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| eq | ak |  | +0 | +0.000 | 7720.39 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| hname | yes |  | +11 | +0.000 | 7808.39 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| hname | second |  | +13 | +20.771 | 7829.16 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| hname | both |  | +27 | +20.771 | 7917.16 | 0 of 10002 wrong: lets out 0, refuses 0 |
+| hname | first |  | +40 | +41.542 | 7981.93 | 0 of 10002 wrong: lets out 0, refuses 0 |

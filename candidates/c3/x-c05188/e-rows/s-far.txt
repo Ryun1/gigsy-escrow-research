@@ -1,0 +1,6 @@
+far: start 10757.714; red 13, refund 20, datum 18, sign 1, pay 18 within 250, 58 others, 4 fail alone (opener=drop; opener=all; elem=twice; pairs=eat); 5129 programs priced; 2 sets that could come within 60 of 10,173.78 (0 don't build), 5593 nodes; guess off by 0.00 to 0.00; 0.1 + 2.7 + 0.1 s
+  1463 bits: least run 2033.781, 10173.781 | refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no; value=o
+  1470 bits: least run 2033.322, 10217.322 | refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no
+ 0 10173.781 1463 2033.781 refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no; value=o
+ 1 10217.322 1470 2033.322 refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no
+nothing at 10,173.78 or less

@@ -1,0 +1,35 @@
+
+== owner: 87 arrangements that open. ours dearer in mem: 0, in cpu: 28
+   first dearer (name, theirs mem, cpu, ours mem, cpu): - ('6 before the owner of 7', 37807, 11466325, 18259, 12002669)
+   most: ('199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+   owner, mem: a batch that just fits theirs takes at most 61.9% of the limit with ours (weight 1.0 on their mem), worst run: ('owner', '199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+   owner, cpu: a batch that just fits theirs takes at most 78.9% of the limit with ours (weight 1.0 on their mem), worst run: ('owner', '199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+
+== time-lock: 522 arrangements that open. ours dearer in mem: 0, in cpu: 84
+   first dearer (name, theirs mem, cpu, ours mem, cpu): - ('18 before the owner of 20, opens 0', 84867, 26120304, 35940, 28181767)
+   most: ('199 before the owner of 200, opens 0', 651397, 189572897, 271421, 267894547)
+   time-lock, mem: a batch that just fits theirs takes at most 43.9% of the limit with ours (weight 1.0 on their mem), worst run: ('time-lock', '0 before the owner of 1, opens 0', 28527, 9865350, 12522, 4342927)
+   time-lock, cpu: a batch that just fits theirs takes at most 67.9% of the limit with ours (weight 1.0 on their mem), worst run: ('time-lock', '199 before the owner of 200, opens 0', 651397, 189572897, 271421, 267894547)
+
+== two-of-three: 1530 arrangements that open. ours dearer in mem: 60, in cpu: 0
+   first dearer (name, theirs mem, cpu, ours mem, cpu): ('keys at 0, 198, 199 of 200, datum order [0, 1, 2]', 1286427, 372513002, 1292742, 242630030) -
+   most: ('keys at 0, 199, missing of 200, datum order [1, 2, 0]', 1290719, 373705504, 1302767, 244528725)
+   two-of-three, mem: a batch that just fits theirs takes at most 100.9% of the limit with ours (weight 1.0 on their mem), worst run: ('two-of-three', 'keys at 0, 199, missing of 200, datum order [1, 2, 0]', 1290719, 373705504, 1302767, 244528725)
+   two-of-three, cpu: a batch that just fits theirs takes at most 31.3% of the limit with ours (weight 1.0 on their mem), worst run: ('two-of-three', 'keys at 0, 199, missing of 200, datum order [1, 2, 0]', 1290719, 373705504, 1302767, 244528725)
+
+== secret: 134 arrangements that open. ours dearer in mem: 0, in cpu: 0
+   secret, mem: a batch that just fits theirs takes at most 37.5% of the limit with ours (weight 1.0 on their mem), worst run: ('secret', 'word of 0', 12882, 4208087, 4833, 1439924)
+   secret, cpu: a batch that just fits theirs takes at most 94.4% of the limit with ours (weight 0.0 on their mem), worst run: ('secret', 'word of 16000', 12882, 49361499, 4833, 46593336)
+   any mix of these four, up to 124 signers, words up to 1,000 bytes (longer ones add at most 0.5% of the cpu, 16 kB in all), mem: a batch that just fits theirs takes at most 99.3% of the limit with ours (weight 1.0 on their mem), worst run: ('two-of-three', 'keys at 0, 123, missing of 124, datum order [1, 2, 0]', 814959, 236441448, 809147, 152111433)
+   any mix of these four, up to 124 signers, words up to 1,000 bytes (longer ones add at most 0.5% of the cpu, 16 kB in all), cpu: a batch that just fits theirs takes at most 77.9% of the limit with ours (weight 1.0 on their mem), worst run: ('owner', '123 before the owner of 124', 404017, 117123526, 248164, 190792475)
+
+== from how many strangers on one lock of ours is dearer
+   owner: mem from None, cpu from 6 (None: never up to 259); with 121 strangers theirs (397757, 115317420), ours (244234, 187736239)
+   the same on scalus: True
+   time-lock: mem from None, cpu from 14 (None: never up to 259); with 121 strangers theirs (407257, 119134763), ours (169943, 164592907)
+   the same on scalus: True
+   two-of-three: mem from 147, cpu from None (None: never up to 259); with 121 strangers theirs (808699, 234635342), ours (799122, 150212738)
+   the same on scalus: True
+   signers that fit in a transaction with one lock: 123
+   beside a foreign script: 39 owner locks, 96 signers, the last owns them all: theirs 12338703 mem 3581683638 cpu, ours 7532616 mem 5772201669 cpu; a foreign script using between 4227798331 and 6418316362 cpu and at most 4161297 mem fits beside theirs only. About 14774 bytes without it
+   beside a foreign script: 37 time-lock locks, 98 signers, the last owns them all: theirs 12289069 mem 3606075167 cpu, ours 5132603 mem 4913888119 cpu; a foreign script using between 5086111881 and 6393924833 cpu and at most 4210931 mem fits beside theirs only. About 14932 bytes without it

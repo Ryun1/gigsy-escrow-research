@@ -1,0 +1,13 @@
+two-a p2.two-a.c051-t3.32151: 21 regions tried, 21 complete, 2.633397834s
+two-a p2.two-a.c051-t4.32394: 29 regions tried, 29 complete, 22.778321333s
+two-a p2.two-a.c051-h1.34476: 88 regions tried, 88 complete, 1.21502025s
+two-a p2.two-a.c051-h2.34631: 22 regions tried, 22 complete, 3.054106458s
+two-b p2.two-b.c051-t3.34888: 22 regions tried, 22 complete, 4.720358291s
+two-b p2.two-b.c051-t4.35346: 30 regions tried, 30 complete, 26.823643667s
+two-b p2.two-b.c051-h1.37280: 84 regions tried, 84 complete, 939.295375ms
+two-b p2.two-b.c051-h2.37437: 23 regions tried, 23 complete, 2.244926125s
+two-t p2.two-t.c051-t3.37664: 19 regions tried, 19 complete, 2.73128825s
+two-t p2.two-t.c051-t4.37974: 31 regions tried, 31 complete, 18.241545584s
+two-t p2.two-t.c051-h1.39404: 87 regions tried, 87 complete, 1.362879417s
+two-t p2.two-t.c051-h2.39591: 19 regions tried, 19 complete, 3.228964042s
+DONE

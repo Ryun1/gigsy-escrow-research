@@ -1,0 +1,5 @@
+1816-Ryun1-8230301823.hex: 3370  63 bytes (485 bits, 3 spare)  6797 mem  2848400 cpu  65.0 steps
+1843-ramosn-8231032402.hex: 3349  63 bytes (487 bits, 1 spare)  6497 mem  2800400 cpu  62.0 steps
+1912-quant-1-tom-8231779991.hex: 3307  62 bytes (478 bits, 2 spare)  6401 mem  2901111 cpu  61.0 steps
+1913-Ennyw-8231800975.hex: 3328  62 bytes (478 bits, 2 spare)  6701 mem  2949111 cpu  64.0 steps
+1931-iamwilco-8232272201.hex: 3307  62 bytes (478 bits, 2 spare)  6401 mem  2901111 cpu  61.0 steps

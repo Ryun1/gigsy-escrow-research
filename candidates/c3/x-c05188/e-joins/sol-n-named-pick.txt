@@ -1,0 +1,1 @@
+10209.74 1458 2069.7 0{} 0 [(case tag [#equalsData cre] [#lessThanEqualsInteger START]) (case fs (\ w ex [KEYc [O (case [#unMapData m] (\ _ #chooseList)) w]]) [#unIData [#headList dl]])]

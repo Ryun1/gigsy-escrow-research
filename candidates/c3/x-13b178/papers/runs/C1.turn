@@ -1,0 +1,19 @@
+start 5945.07 788 bits, 0 wrong of 10002
+32 jobs
+job 15: up 1 down 0, the function at [1] held by {0}: 112 bits open, 4 holes, 4 pieces
+    (133 s in all, taken up at depth 18)
+    CUT OFF after 36.4 s, 104009728 fills, 0 whole programs, 0 right
+job 16: up 3 down 0, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 113 bits open, 3 holes, 3 pieces
+  BEST 5934.68 788 bits: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 v6 v7 v8 [(\ v9 [(case [#unListData (case v2 (\ v10 #headList))] v9) v9]) [v0 (\ v9 v10 v11 v12 (case (case [#equalsData v9 v4] false [#lessThanEqualsInteger [#unIData [#headList v5]] [#lookupCoin $ $ [#unValueData (case v10 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v13 #chooseList)))]]]) [(case v11 v12) v12] unit))]])]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    (85 s in all, taken up at depth 18)
+    finished after 41.7 s, 128181829 fills, 280 whole programs, 1 right
+    NEW 5934.68 788 bits [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 v6 v7 v8 [(\ v9 [(case [#unListData (case v2 (\ v10 #headList))] v9) v9]) [v0 (\ v9 v10 v11 v12 (case (case [#equalsData v9 v4] false [#lessThanEqualsInteger [#unIData [#headList v5]] [#lookupCoin $ $ [#unValueData (case v10 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v13 #chooseList)))]]]) [(case v11 v12) v12] unit))]])]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+job 17: up 2 down 1, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 122 bits open, 2 holes, 2 pieces
+    (133 s in all, taken up at depth 17)
+    CUT OFF after 90.0 s, 289981440 fills, 22417 whole programs, 0 right
+job 18: up 2 down 0, the function at [1] held by {0}: 122 bits open, 4 holes, 5 pieces
+    (99 s in all, taken up at depth 20)
+    CUT OFF after 56.3 s, 150792193 fills, 0 whole programs, 0 right
+turn over at job 19 of the round up to 133 s
+in all: 12 of 32 jobs finished, 6 have had every round, 0 never started
+best 5934.68; 1 jobs finished, 3 cut off, 0 of the finished ones lost the start

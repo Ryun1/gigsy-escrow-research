@@ -1,0 +1,58 @@
+id: Q178
+track: research
+title: 'C3 S2 (escrow, all): Round 1 and 2 entries and write-ups by others'
+status: refuted
+created: '2026-12-31T13:09:48+00:00'
+updated: '2026-12-31T13:30:27+00:00'
+hypothesis: Entries of the earlier rounds hold a part nobody carried over to Challenge 3
+prediction: A program that passes keep.sh at a lower unrounded price than the live one
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- rival-mining
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/rounds/memo.md
+  at: '2026-12-31T13:30:27+00:00'
+  session: x13b-rounds
+  summary: 'All 43 entries of Rounds 1 and 2 decoded and our refuted entries repriced: the new price turns
+    none round. Nearest right escrow 10,300.55 against 10,288.57. Three wrong escrows are under the live
+    price, each lacking one proof.'
+  closure_kind: cell
+  reopen_condition: a repair of UNSAFE-o1-trap for 5 bits and 69 run (or 13 and 25), of x18/UNSAFE-d1
+    for 9 and 56 (or 17 and 12), or of w16/UNSAFE-a1-miss for 4 and 38
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - rival-mining
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:48+00:00'
+  kind: queued->in-progress
+  who: x13b-rounds
+  detail: 'C3 S2 (escrow, all): Round 1 and 2 entries and write-ups by others'
+  snapshot: {}
+- at: '2026-12-31T13:30:27+00:00'
+  kind: in-progress->refuted
+  who: x13b-rounds
+  detail: ''
+  snapshot: {}

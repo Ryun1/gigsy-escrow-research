@@ -1,0 +1,64 @@
+id: Q127
+track: research
+title: 'Challenge 3 escrow: hand design, every field and data structure'
+status: refuted
+created: '2026-12-30T18:14:25+00:00'
+updated: '2026-12-30T19:10:19+00:00'
+hypothesis: An exact escrow contract cheaper than 10301 lovelace (organiser's average price) exists, reachable
+  by a layout or data trick the searches have not tried
+prediction: a .src in candidates/c3/escrow/w-0d26ba priced under 10301 that passes any.sh, with the purpose
+  argument written out
+bar: 'confirmed: any.sh exits 0 under 10301 and the exactness argument holds; refuted: no such file when
+  the agent has gone through every field and idea'
+confidence: 0.4
+impact: 0.02
+cost: 1.0
+mechanisms:
+- c3-hand-design
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/c3-handover.md
+result:
+  verdict: refuted
+  memo: inbox/Q127-c3-escrow.md
+  at: '2026-12-30T19:10:18+00:00'
+  session: c3-orch-0d26ba
+  summary: 'No exact escrow under 10,301 by hand: 5,126 Round 2 programs repriced under Challenge 3''s
+    formula, further layouts built or counted, none cheaper and exact. best-10301 passes verify.sh and
+    no refund batch with many cosigners misses the budget. No machine search was run.'
+  closure_kind: cell
+  reopen_condition: an exact escrow under 10,301 from a machine search on a1, v1, snap6 or a2, a tag proof
+    within 13 bits for UNSAFE-o1-trap, or a new layout
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-hand-design
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:30+00:00'
+  kind: queued->in-progress
+  who: c3-escrow-0d26ba
+  detail: hand design of Challenge 3 escrow, by a subagent of session 0d26ba
+  snapshot: {}
+- at: '2026-12-30T19:10:19+00:00'
+  kind: in-progress->refuted
+  who: c3-orch-0d26ba
+  detail: ''
+  snapshot: {}

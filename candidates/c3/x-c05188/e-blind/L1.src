@@ -1,0 +1,13 @@
+; L1: waiting function; openers nest; outputs search sits inside the input search's predicate
+(let (H (\ k x (case [#unConstrData x] (\ g f (case f k))))
+      S (\ s p l (case l (\ h t (case [p h] [s s p t] unit)))))
+ [H [H (\ ins txr r (case r (\ red i (case i [H (\ ref od z (case od [H [H (\ cr dlr z1 z2
+  (case [#dropList 6 txr] (\ range u (case u (\ sig v
+   (case [S S [#equalsData cr] [#unListData sig]]
+    (case [#unConstrData red] (\ tag fs (case fs
+      (\ w t (case [#tailList [#unMapData [#headList v]]] error
+        [H (\ ow z3 (case [#unConstrData ow] (\ tg hs (case tg (case [#equalsData cr [#headList hs]]
+          [S S [H (\ rf ot (case [#equalsData ref rf] false
+             (case ot [H (\ a vt z4 (case [S S [#equalsData [#constrData tag [#mkCons w [#mkCons [#headList vt] [#unListData (data 82d87980d87a80)]]]]] [#unListData [#headList [#tailList txr]]]] t))])))]
+           [#unListData ins]]))))) w]))
+      (case tag error [H [H [H (\ s z5 z6 z7 (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dlr]]] unit))]] range]))))))))))]]))]))))]])

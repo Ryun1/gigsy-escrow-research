@@ -1,0 +1,10 @@
+UNSAFE-dl-c                  9738.21 1416 bits run 1818.2
+UNSAFE-dl-c.src: 9738.2 1416 bits; lets out 362 {'start': 204, 'after/strict': 73, 'after': 84, 'several': 1}; refuses 0 good ones
+UNSAFE-dl-aN                 9647.40 1369 bits run 1991.4
+UNSAFE-dl-aN.src: 9647.4 1369 bits; lets out 362 {'start': 204, 'after/strict': 73, 'after': 84, 'several': 1}; refuses 0 good ones
+UNSAFE-alone-live            10169.91 1463 bits run 2029.9
+UNSAFE-alone-live.src: 10169.9 1463 bits; lets out 615 {'alone': 492, 'tag': 15, 'tag/nofield': 12, 'nofield': 44, 'several': 52}; refuses 0 good ones
+UNSAFE-poster-b              10476.85 1514 bits run 2028.9
+UNSAFE-poster-b.src: 10476.9 1514 bits; lets out 102 {'notposter': 102}; refuses 0 good ones
+UNSAFE-poster-c              10451.35 1514 bits run 2003.4
+UNSAFE-poster-c.src: 10451.4 1514 bits; lets out 102 {'notposter': 102}; refuses 0 good ones

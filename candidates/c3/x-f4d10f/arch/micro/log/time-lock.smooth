@@ -1,0 +1,7 @@
+start 4995.644, 699 bits, 4 free, 0 wrong of 10002; target 4995
+4270 micro changes, 344 whole moves
+97 programs opened, 0 waiting
+bits, run cost, and how far the rounded-up bytes leave it from the target:
+  699: run 1035.644, price 4995.644 (+0.644)  (\ v1 [(\ v2 (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [v2 (case [v2 v4] (\ v5 v2))] #dropList) (\ v6 v7 [(\ v8 [(case [#unListData (case (case [#unConstrData v3] (\ v9 [#dropList 7])) (\ v10 (case [#lessThanInteger [#unIData (case [v2 [v2 [#unConstrData v10]]] (\ v11 #headList))] [#unIData [#headList v7]]] #headList)))] v8) v8]) (\ v12 v13 v14 (case [#equalsData v12 v6] [(case v13 v14) v14] unit))]))))) (\ v15 [#unConstrData (case v15 (\ v16 #headList))])])
+  703: run 1035.644, price 4995.644 (+0.644)  (\ v1 [(\ v2 (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [v2 (case [v2 v4] (\ v5 v2))] #dropList) (\ v6 v7 [(\ v8 [(case [#unListData (case (case [#unConstrData v3] (\ v9 [#dropList 7])) (\ v10 (case [#lessThanInteger [#unIData (case [v2 [v2 [#unConstrData v10]]] (\ v11 #headList))] [#unIData [#headList v7]]] #headList)))] v8) v8]) (\ v12 v13 (case [#equalsData v12 v6] (\ v14 [(case v13 v14) v14]) (\ v15 unit)))]))))) (\ v16 [#unConstrData (case v16 (\ v17 #headList))])])
+made 442516, cheap enough and allowed 26212, right 96; complete in 13 s

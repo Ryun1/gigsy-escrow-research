@@ -1,0 +1,10 @@
+=== candidates/c3/w-0d26ba-mine/big/ennyw-10223.src
+  ok    price           award 11022  186 bytes (1469 bits, 3 spare)  31972 mem  13766249 cpu  310.8 steps  refund 9614
+  FAIL  fast.sh         WRONG        candidates/c3/w-0d26ba-mine/big/ennyw-10223.src: approx 11021.3 bits 1469 steps 310.8 | 11 of 143416 wrong (10637 allowed): lets out 11, 
+  FAIL  trap2           reference [0, 0, 0]; ennyw-10223.src [0, 0, 1]
+  ok    trap_refscript  reference [1, 0]; ennyw-10223.src [1, 0]
+  FAIL  witness         36 cases, 1 differ: script + hash                  reference 0  [('ennyw-10223.src', 1)]
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  FAIL  hostile tags    292 cases, 2 differ: ['script tag 0 lock first 0 extra 1, paid with datum slot 1', 'script tag 0 lock first 1 extra 1, pa
+  ==> FAILED: fast.sh, trap2, witness, hostile tags

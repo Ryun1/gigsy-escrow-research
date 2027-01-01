@@ -1,0 +1,59 @@
+id: Q156
+track: research
+title: 'C3 H12 (two-of-three): One loop over both lists: the end of the signers moves on to the next key'
+status: refuted
+created: '2026-12-30T22:29:02+00:00'
+updated: '2026-12-30T23:36:13+00:00'
+hypothesis: 'One loop over both lists: the end of the signers moves on to the next key'
+prediction: 'An exact program cheaper than the best for: two-of-three'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-two
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/two/memo.md
+  at: '2026-12-30T23:36:13+00:00'
+  session: x398-H12
+  summary: Five exact single-loop layouts, best o-inl 5,528.5 (767 bits) against 5,086.7. One loop saves
+    a 69-bit start, then pays about as much to hand on key and rest and more to begin twice. The older
+    o1 (5,333) is nearer but fails the batch check.
+  closure_kind: slope
+  reopen_condition: A way to begin one loop three times for under 9 bits a start, or to keep the outer
+    values without handing them on
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-two
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:02+00:00'
+  kind: queued->in-progress
+  who: x398-H12
+  detail: 'C3 H12 (two-of-three): One loop over both lists: the end of the signers moves on to the next
+    key'
+  snapshot: {}
+- at: '2026-12-30T23:36:13+00:00'
+  kind: in-progress->refuted
+  who: x398-H12
+  detail: ''
+  snapshot: {}

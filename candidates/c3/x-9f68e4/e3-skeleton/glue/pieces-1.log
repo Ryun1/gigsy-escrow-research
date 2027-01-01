@@ -1,0 +1,53 @@
+limit 7875.4 | STOPPED EARLY, list incomplete | opened 938329 | left in the queue 577248 | cut by the bound 635548 | parted early 645356 | frontier 25154 | 110.2 s
+the usual order's state is in it: False None
+piece 1 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "bnd", "cl", "ups", "g", "n3"], "B", []] 3.5 s
+piece 2 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "bnd", "cl", "ups", "g"], "B", []] 3.6 s
+piece 3 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "bnd", "cl", "ups", "g", "n3"], "B", ["FIN"]] 4.8 s
+piece 4 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "bnd", "cl", "ups", "g"], "B", ["FIN"]] 4.8 s
+piece 5 total 7875.28 | usual order [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3"], "B", []] 34.2 s
+piece 6 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3"], "B", ["FIN"]] 46.5 s
+piece 7 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "T", "fs", "n3"], "B", []] 46.6 s
+piece 8 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "T", "fs"], "B", []] 46.6 s
+piece 9 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "fs", "n3"], "B", []] 47.0 s
+piece 10 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "fs"], "B", []] 48.9 s
+piece 11 total 7875.27  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "T", "fs", "n3"], "B", ["FIN"]] 48.9 s
+piece 12 total 7875.27  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "T", "fs"], "B", ["FIN"]] 49.0 s
+piece 13 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "fs", "n3"], "B", ["FIN"]] 49.4 s
+piece 14 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "fs"], "B", ["FIN"]] 50.5 s
+piece 15 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "range", "g"], "B", []] 50.5 s
+piece 16 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "n3"], "B", []] 50.5 s
+piece 17 total 7875.27  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "range", "g"], "B", ["FIN"]] 50.5 s
+piece 18 total 7875.27  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "n3"], "B", ["FIN"]] 50.5 s
+piece 19 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "T", "fs", "n3", "range", "g"], "B", []] 50.5 s
+piece 20 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "T", "fs", "range", "g", "n3"], "B", []] 50.5 s
+piece 21 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "T", "fs", "range", "g"], "B", []] 50.5 s
+piece 22 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "range", "g", "T", "fs"], "B", []] 50.5 s
+piece 23 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "T", "fs", "n3"], "B", []] 50.5 s
+piece 24 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "n3", "T", "fs"], "B", []] 50.5 s
+piece 25 total 7875.27  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "fs", "n3", "range", "g"], "B", []] 50.5 s
+piece 26 total 7875.27  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "fs", "range", "g", "n3"], "B", []] 50.5 s
+piece 27 total 7875.27  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "fs", "range", "g"], "B", []] 50.5 s
+piece 28 total 7875.27  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "range", "g", "fs"], "B", []] 50.5 s
+piece 29 total 7875.27  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "fs", "n3"], "B", []] 50.5 s
+piece 30 total 7875.27  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "n3", "fs"], "B", []] 50.5 s
+piece 31 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "T", "fs", "n3", "range", "g"], "B", ["FIN"]] 50.5 s
+piece 32 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "T", "fs", "range", "g", "n3"], "B", ["FIN"]] 50.5 s
+piece 33 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "T", "fs", "range", "g"], "B", ["FIN"]] 50.5 s
+piece 34 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "range", "g", "T", "fs"], "B", ["FIN"]] 50.5 s
+piece 35 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "T", "fs", "n3"], "B", ["FIN"]] 50.5 s
+piece 36 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "n3", "T", "fs"], "B", ["FIN"]] 50.5 s
+piece 37 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "fs", "n3", "range", "g"], "B", ["FIN"]] 50.5 s
+piece 38 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "fs", "range", "g", "n3"], "B", ["FIN"]] 50.5 s
+piece 39 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "fs", "range", "g"], "B", ["FIN"]] 50.5 s
+piece 40 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "range", "g", "fs"], "B", ["FIN"]] 50.5 s
+piece 41 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "fs", "n3"], "B", ["FIN"]] 50.5 s
+piece 42 total 7875.28  [["C", "T", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "range", "g", "n3", "fs"], "B", ["FIN"]] 50.5 s
+piece 43 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "bnd", "cl", "ups", "g"], "B", []] 50.5 s
+piece 44 total 7875.28  [["C", "bnd", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "cl", "ups", "g", "n3"], "B", []] 50.5 s
+piece 45 total 7875.28  [["C", "bnd", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "cl", "ups", "g"], "B", []] 50.5 s
+piece 46 total 7875.27  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "bnd", "cl", "ups", "g"], "B", ["FIN"]] 50.5 s
+piece 47 total 7875.27  [["C", "bnd", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "cl", "ups", "g", "n3"], "B", ["FIN"]] 50.5 s
+piece 48 total 7875.27  [["C", "bnd", "ins", "own", "red", "txr"], ["dl", "n1", "n2", "n3", "cl", "ups", "g"], "B", ["FIN"]] 50.5 s
+piece 49 total 7875.28  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2"], "B", []] 57.3 s
+piece 50 total 7875.27  [["C", "ins", "own", "red", "txr"], ["dl", "n1", "n2"], "B", ["FIN"]] 70.0 s
+out of memory allowance | solved now 50 | solved in all 50 of 25154 | left 25104 | least 7875.27 | usual order 7875.28 | states 759403 | 70.1 s

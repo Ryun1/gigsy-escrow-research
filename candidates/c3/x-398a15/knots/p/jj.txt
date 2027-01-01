@@ -1,0 +1,15 @@
+joint
+loops
+leaves L T H
+hneed 1
+nl 56
+bi #headList #tailList #dropList #unConstrData
+probe open 2 90 0 rec:3 [(\ m [m m (\ a [K a]) X]) ?M]
+probe open 2 90 0 rec:2 [(\ m [m m (\ a [K a]) X]) ?M]
+probe hit 0 60 1 recs:hm [(\ o ?P) ?M]
+probe hit 0 99 0 recs:mhm [(\ o ?P) ?M]
+probe hit 0 120 0 recs:mmhm [(\ o ?P) ?M]
+probe hit 0 60 0 recs:hh [(\ o ?P) ?M]
+probe end 1 60 0 recs: [(\ o ?P) ?M]
+probe end 1 90 0 recs:m [(\ o ?P) ?M]
+probe end 1 120 0 recs:mm [(\ o ?P) ?M]

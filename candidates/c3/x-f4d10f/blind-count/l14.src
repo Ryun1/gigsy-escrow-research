@@ -1,0 +1,12 @@
+; l12 without the early exit: the state k turns into unit at the match and every walk runs to the end
+(let (J (\ k x (case [#unConstrData x] (\ _ f (case f k)))))
+ [J [J (\ ins T q
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W [J (\ key V [(\ z [z z]) (\ z k l (case l [J (\ a r [z z (case [#equalsData a key] k (case r (case V k)))])] k))])])
+     [W [#headList [#tailList q]]
+       [J (\ n _ _ o _ [W o
+          (\ val _ v D
+            (case [#equalsData v val] error
+             (case D [J (\ m _ _ (case [#subtractInteger [#unIData m] [#unIData n]] error unit))])))
+          [#unListData [#headList [#tailList T]]]])]
+       [#unListData ins]])))]])

@@ -1,0 +1,6 @@
+(let (open (\ k x (case (case [#unConstrData x] #dropList) k)))
+ [open [open (\ _ t ri (case [#tailList [#unMapData [#headList (case t (\ _ t (case t (\ outs
+   [open [open [open (\ maker rest (case rest (\ pol rest (case rest (\ name rest
+     (let (s (\ s l (case l [open (\ addr val (case (case [#equalsData addr maker] false [#lessThanEqualsInteger [#unIData [#headList rest]] [#lookupCoin [#unBData pol] [#unBData name] [#unValueData [#headList val]]]])
+             [s s] (\ _ _ _ [#dropList 6])))])))
+      [s s [#unListData outs]]))))))]] (case ri (\ _ #headList))]))))]]] error unit))]])

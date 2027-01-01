@@ -1,0 +1,6 @@
+base price 4585.744 bits 593 steps 115.0 wrong None in 10.918375ms
+1303 mutants, 1 exact, 0 cheaper; 6 sharp cases (3 allowed) in 32.994084ms
+repair: the start is wrong on 0, to beat 4934
+79 regions
+#51 region 50 bits, searched to 0 200.5s tests 187213228 tabs 2049 sols 85 sharp 6 | (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v3 #headList))] #dropList)]] (\ v3 #headList))] [(\ v3 [v3 v3]) (\.. | keep [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v3 #headList))] #dropList)]] (\ v3 #headList))] ~ (\ v3 v4 v5 v6 (case [#equalsData v6 v4] [(case v5 [v3 v3]) v6] (\ v7 v7)))
+1 regions tried, 0 complete, 208.39395475s

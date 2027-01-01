@@ -1,0 +1,5 @@
+ram t1 p2.ram.c05188-ram-t1.86442: 90 regions tried, 90 complete, 4.22576075s
+ram t2 p2.ram.c05188-ram-t2.86812: 20 regions tried, 20 complete, 4.084159083s
+ram t3 p2.ram.c05188-ram-t3.87007: 26 regions tried, 26 complete, 12.10908125s
+ram h1 p2.ram.c05188-ram-h1.88264: 86 regions tried, 86 complete, 5.741651417s
+DONE

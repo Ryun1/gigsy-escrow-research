@@ -1,0 +1,16 @@
+#!/bin/bash
+# keep.sh LEVEL FILE.src WHO "why nothing but a spend opens it, and what's new": hands a find to everybody. Runs the full check (any.sh, one at a time across all sessions), and if it passes
+# and is cheaper than what we have, saves it as candidates/c3/LEVEL/best-PRICE.src and adds a line to candidates/c3/finds.tsv. Never overwrites. keep.sh list: the table.
+cd "$(dirname "$0")/../.." || exit 1; F=candidates/c3/finds.tsv; N="secret owner time-lock two-of-three shop swap counter escrow"; unset ROUND3_DRAFTS
+low() { ls candidates/c3/$1/best-*.src 2>/dev/null | sed 's/.*best-\([0-9]*\)\.src/\1/' | sort -n | head -1; }
+if [ "$1" = list ]; then t=0; for l in $N; do b=$(low $l); p=$(grep -h "^$l	" candidates/c3/posted.tsv 2>/dev/null | tail -1 | cut -f2); t=$((t + b)); printf '%-14s best %6s   posted %6s\n' $l $b ${p:--}; done; echo "all eight $t"; tail -8 $F 2>/dev/null; exit; fi
+[ $# -lt 4 ] && { sed -n 2,3p "$0"; exit 1; }; L=$1; S=$2; case " $N " in *" $L "*) ;; *) echo "no contract $L"; exit 1;; esac; [ -f "$S" ] || { echo "no file $S"; exit 1; }
+# a second's look first: no full check for a program that's wrong, or no cheaper than what we have
+q=$(lab/c3/moves.sh "$L" "$S" --check 2>/dev/null | tail -1); w=$(echo "$q" | grep -o '| [0-9]* of' | grep -o '[0-9]*'); q=$(echo "$q" | grep -o 'approx [0-9]*' | grep -o '[0-9]*'); b=$(low $L)
+[ -n "$w" ] && [ "$w" -gt 0 ] && { echo "NOT KEPT: wrong on $w of the test transactions"; exit 1; }
+[ -n "$q" ] && [ -n "$b" ] && [ "$q" -ge "$b" ] && { echo "about $q and right on the quick tests, but we have $b: not kept"; exit 0; }
+K=/tmp/c3keep.lock; until mkdir $K 2>/dev/null; do p=$(cat $K/pid 2>/dev/null); if [ -n "$p" ] && ! kill -0 "$p" 2>/dev/null; then rm -f $K/pid; rmdir $K 2>/dev/null; fi; sleep 1; done; echo $$ > $K/pid; trap 'rm -f $K/pid; rmdir $K 2>/dev/null' EXIT
+T=$(mktemp -d /tmp/c3keep.XXXXXX); cp "$S" "$T/x.src"; if ! nice lab/c3/any.sh "$L" "$T/x.src" > "$T/out" 2>&1; then echo "NOT KEPT, the full check failed:"; grep -v ^reference "$T/out" | tail -5 | cut -c1-600; exit 1; fi
+c=$(grep -o '"cost":[0-9]*' "$T/out" | head -1 | cut -d: -f2); b=$(low $L); [ -n "$c" ] || { echo "no price found"; exit 1; }
+if [ -n "$b" ] && [ "$c" -ge "$b" ]; then echo "passes at $c, but we have $b: not kept"; exit 0; fi
+cp -n "$T/x.src" "candidates/c3/$L/best-$c.src"; printf '%s\t%s\t%s\t%s\t%s\t%s\n' "$(date -u +%Y-%m-%dT%H:%M)" "$L" "$c" "$3" "$S" "$4" >> $F; echo "KEPT: candidates/c3/$L/best-$c.src, $((b - c)) under the last best"

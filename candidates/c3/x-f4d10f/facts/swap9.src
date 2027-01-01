@@ -1,0 +1,5 @@
+(\ c (case (case [#unConstrData c] #dropList) (\ tx rest
+ (case (case [#unConstrData tx] (\ _ [#dropList 2])) (\ outs more
+ (case [#tailList [#unMapData [#headList [#dropList 6 more]]]] error
+ (let (O (\ l [#unConstrData (case l (\ _ #headList))])) (case (case [O (case [O rest] (\ _ O))] #dropList) (\ maker r1 (case r1 (\ pol r2
+ [(\ g (case [#unListData outs] [g g])) (\ s x r (case (case (case [#unConstrData x] #dropList) (\ a o (case [#equalsData a maker] false [#lessThanEqualsInteger [#unIData (case r2 (\ _ #headList))] [#lookupCoin [#unBData pol] [#unBData [#headList r2]] [#unValueData [#headList o]]]]))) (case r [s s]) unit))])))))))))))

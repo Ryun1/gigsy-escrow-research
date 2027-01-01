@@ -1,0 +1,23 @@
+14884 parts of its own, 0 from others
+11 recipients, 104 donors, 14884 parts; best 7720.389, smooth 7624.55; target 7720; 2 s
+1: opened 7624.55 smooth, 976 bits, gen 0 [7-quant-1-tom-2223.tok]: 40 new right, 42 new parts, pool 51, 6 s
+2: opened 7626.89 smooth, 975 bits, gen 0 [counter.u0.src]: 36 new right, 121 new parts, pool 87, 10 s
+3: opened 7138.37 smooth, 915 bits, gen 1 [counter.u0.src/frame@94]: 34 new right, 0 new parts, pool 121, 20 s
+4: opened 7634.43 smooth, 974 bits, gen 0 [r7734.src]: 25 new right, 92 new parts, pool 146, 24 s
+5: opened 7624.55 smooth, 976 bits, gen 1 [7-quant-1-tom-2223.tok/compare@46]: 6 new right, 27 new parts, pool 152, 28 s
+6: opened 7007.60 smooth, 895 bits, gen 2 [counter.u0.src/frame@94/part@85]: 23 new right, 0 new parts, pool 175, 40 s
+7: opened 7626.89 smooth, 975 bits, gen 1 [counter.u0.src/compare@79]: 7 new right, 64 new parts, pool 182, 44 s
+8: opened 7634.43 smooth, 974 bits, gen 0 [7-counter.src]: 5 new right, 5 new parts, pool 187, 47 s
+9: opened 6737.71 smooth, 854 bits, gen 3 [counter.u0.src/frame@94/part@85/part@97]: 26 new right, 0 new parts, pool 213, 63 s
+10: opened 7646.55 smooth, 980 bits, gen 1 [7-quant-1-tom-2223.tok/lam@52]: 6 new right, 13 new parts, pool 219, 67 s
+11: opened 7647.13 smooth, 965 bits, gen 0 [counter.t1.src]: 10 new right, 147 new parts, pool 229, 70 s
+12: opened 6807.86 smooth, 852 bits, gen 3 [counter.u0.src/frame@94/part@85/frame@72]: 31 new right, 0 new parts, pool 260, 90 s
+20: opened 7656.43 smooth, 978 bits, gen 1 [r7734.src/lam@51]: 1 new right, 0 new parts, pool 323, 147 s
+22 opened, made 24698713, past the first transaction 488798, new right 109; 7720.389 -> 7720.389; from {"compare": 10, "constr": 2, "drop": 8, "frame": 21, "head": 4, "idiom": 4, "lam": 12, "leaf": 27, "local": 6, "lower": 2, "part": 7, "tail": 5, "wait": 1}
+  965 bits, run 2339.631, price 7751.631 (+31.631), 6 over [counter.t1.src]
+  968 bits, run 2326.701, price 7782.701 (+62.701), 1 over [ch-t0.tok]
+  969 bits, run 2318.860, price 7774.860 (+54.860), 2 over [best-7775.src]
+  974 bits, run 2277.426, price 7733.426 (+13.426), 7 over [r7734.src]
+  975 bits, run 2264.389, price 7720.389 (+0.389), 0 over [counter.u0.src]
+  976 bits, run 2256.548, price 7756.548 (+36.548), 1 over [7-quant-1-tom-2223.tok]
+  983 bits, run 2255.630, price 7755.630 (+35.630), 0 over [7-quant-1-tom-2223.tok/head@63]

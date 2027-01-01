@@ -1,0 +1,61 @@
+id: Q145
+track: research
+title: 'C3 H1 (all with a loop): A machine search over closed terms finds a list-search loop below 117
+  bits or 11 steps'
+status: refuted
+created: '2026-12-30T22:28:53+00:00'
+updated: '2026-12-31T01:37:56+00:00'
+hypothesis: A machine search over closed terms finds a list-search loop below 117 bits or 11 steps
+prediction: 'An exact program cheaper than the best for: all with a loop'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-knots
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/knots/memo.md
+  at: '2026-12-31T01:37:56+00:00'
+  session: x398-H1
+  summary: 'Machine enumeration of search loops: 13 calling conventions with complete minimum sizes, and
+    the hand-made 123-bit loop (test included) is the smallest whose hit needs nothing. 2 bits less only
+    if the hit eats the rest of the list. Assumes no name does two jobs; without that, nothing up to 100
+    bits.'
+  closure_kind: slope
+  reopen_condition: A loop in which one name does two jobs, above 100 bits, or one with builtins inside;
+    or an end that hands back its own value
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-knots
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:28:54+00:00'
+  kind: queued->in-progress
+  who: x398-H1
+  detail: 'C3 H1 (all with a loop): A machine search over closed terms finds a list-search loop below
+    117 bits or 11 steps'
+  snapshot: {}
+- at: '2026-12-31T01:37:56+00:00'
+  kind: in-progress->refuted
+  who: x398-H1
+  detail: ''
+  snapshot: {}

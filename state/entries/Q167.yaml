@@ -1,0 +1,54 @@
+id: Q167
+track: research
+title: 'C3 E3 (escrow): skeleton search, all orders of openings and names priced with fixed parts'
+status: queued
+created: '2026-12-30T23:39:56+00:00'
+updated: '2026-12-31T12:59:21+00:00'
+hypothesis: A planner over whole skeletons finds an order of openings, names and waiting values that hand
+  work and part searches never tried
+prediction: An exact escrow below 10,288.57
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-escrow-skeleton
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T23:39:56+00:00'
+  kind: queued->in-progress
+  who: x9f6-E3
+  detail: 'C3 E3 (escrow): skeleton search, all orders of openings and names priced with fixed parts'
+  snapshot: {}
+- at: '2026-12-31T06:34:00+00:00'
+  kind: in-progress->queued
+  who: x9f6-E3
+  detail: 'Undecided: planner solved only 50 of at least 25,154 early states and did not re-find best-10289
+    from the context. Resume from candidates/c3/x-9f68e4/e3-skeleton/memo.md'
+  snapshot: {}
+- at: '2026-12-31T06:34:00.676379+00:00'
+  kind: released
+  who: x9f6-E3
+  detail: 'Undecided: planner solved only 50 of at least 25,154 early states and did not re-find best-10289
+    from the context. Resume from candidates/c3/x-9f68e4/e3-skeleton/memo.md'
+  snapshot: {}
+- at: '2026-12-31T09:23:55+00:00'
+  kind: queued->in-progress
+  who: x9f6-E5
+  detail: 'C3 E5 (escrow): port the counter''s path search (count-synth) to both escrow paths'
+  snapshot: {}
+- at: '2026-12-31T12:59:21+00:00'
+  kind: in-progress->queued
+  who: x9f6-E5
+  detail: Paused by Ryan 31 Dec 12:58 UTC, unfinished. Go on from candidates/c3/x-9f68e4/HANDOVER.md
+  snapshot: {}
+- at: '2026-12-31T12:59:21.031917+00:00'
+  kind: released
+  who: x9f6-E5
+  detail: Paused by Ryan 31 Dec 12:58 UTC, unfinished. Go on from candidates/c3/x-9f68e4/HANDOVER.md
+  snapshot: {}

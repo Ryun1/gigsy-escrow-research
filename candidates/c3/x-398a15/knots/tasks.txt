@@ -1,0 +1,11 @@
+c-loop|enum/knots3 p/h1-hit.txt 123 secs=10 show=2 PIPE cut -c1-200|15
+c-openers|enum/knots3 p/o1-KX.txt 80 secs=10 show=5 classes=9000 PIPE python3 cls.py fn,k,pair,rec,bool PIPE grep -E "max!f0 rest1"|15
+c-o|enum/knots3 p/o-XK.txt 80 secs=10 show=5 classes=9000 PIPE python3 cls.py fn,k,pair,rec,bool PIPE grep -E "max!f0 rest1"|15
+c-scan|enum/knots3 p/sk.txt 0|5
+s2-251|enum/knots3 p/s2.txt 251 secs=SECS PIPE cut -c1-420|50
+j198|enum/knots3 p/j.txt 198 mmax=92 secs=SECS PIPE cut -c1-420|50
+s2-259|enum/knots3 p/s2.txt 259 secs=SECS PIPE cut -c1-420|60
+jj214|enum/knots3 p/jj.txt 214 mmax=96 secs=SECS PIPE cut -c1-420|60
+j214|enum/knots3 p/j.txt 214 mmax=96 secs=SECS PIPE cut -c1-420|90
+jx214|enum/knots3 p/jx.txt 214 mmax=96 secs=SECS PIPE cut -c1-420|60
+s1-251|enum/knots3 p/s1.txt 251 secs=SECS PIPE cut -c1-420|90

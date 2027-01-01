@@ -1,0 +1,12 @@
+; S1b: S1 with the tag itself as the drop count (a spend's tag 1 drops its reference; every other purpose drops all it has)
+(\ ctx (let (X (\ l (case [#unConstrData [#headList l]] #dropList)))
+(case [#unConstrData ctx] (\ g fs
+(case [#dropList 2 [X fs]] (\ outs r
+(let (f (\ f h o
+  (case [X o] (\ a v
+  (case [X [X [X [#dropList 2 fs]]]] (\ m d
+  (case d (\ p e (case e (\ n g
+   (case (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList g]] [#lookupCoin [#unBData p] [#unBData n] [#unValueData [#headList v]]]])
+       o [#tailList [#unMapData [#headList [#dropList 6 r]]]])
+     [f f] unit)))))))))))
+ [f f f [#unListData outs]])))))))

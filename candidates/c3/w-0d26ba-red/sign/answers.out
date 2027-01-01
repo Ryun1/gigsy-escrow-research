@@ -1,0 +1,57 @@
+
+== owner owner/best-3350.src: 8791 contexts, 6960 the ledger allows (350 opened by theirs). HOLES: 0. Notes (impossible or odd datum) that differ: 22. engine.py against scalus: 0 different
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+  note theirs 0 ours 1 signers [#e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae47, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr0(Constr0(#e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48))
+  note theirs 0 ours 1 signers [#e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae47, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr2(0, 0, Constr0(#e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48))
+  mutant caught: only the first signer counts: 255 possible contexts, 6 notes; opens wrongly on 0
+  mutant caught: branches swapped: 418 possible contexts, 35 notes; opens wrongly on 344
+  mutant caught: nobody signing opens: 236 possible contexts, 36 notes; opens wrongly on 236
+  mutant caught: end of the signers opens: 344 possible contexts, 41 notes; opens wrongly on 344
+  mutant caught: the first signer is skipped: 95 possible contexts, 16 notes; opens wrongly on 0
+  mutant MISSED: purpose not checked (second field of anything): 0 possible contexts, 74 notes; opens wrongly on 0
+
+== time-lock time-lock/best-4996.src: 12928 contexts, 10376 the ledger allows (526 opened by theirs). HOLES: 0. Notes (impossible or odd datum) that differ: 11. engine.py against scalus: 0 different
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr3(0, Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr5(0, Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr0(0, Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+  note theirs 0 ours 1 signers [#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cb, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr0(0, Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+  note theirs 0 ours 1 signers [#04ffffffffffffffffffffffffffffffffffffffffffffffffffffff, #05000000000000000000000000000000000000000000000000000000, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr3(0, Constr0(Constr0(#05000000000000000000000000000000000000000000000000000000, 1800000000000)))
+  note theirs 0 ours 1 signers [#04ffffffffffffffffffffffffffffffffffffffffffffffffffffff, #05000000000000000000000000000000000000000000000000000000, #ffffffffffffffffffffffffffffffffffffffffffffffffffffffff] info Constr5(0, Constr0(Constr0(#05000000000000000000000000000000000000000000000000000000, 1800000000000)))
+  mutant caught: start must be later than opens: 206 possible contexts, 51 notes; opens wrongly on 0
+  mutant caught: time not checked: 552 possible contexts, 75 notes; opens wrongly on 552
+  mutant caught: the end instead of the start: 662 possible contexts, 115 notes; opens wrongly on 344
+  mutant caught: comparison the other way round: 872 possible contexts, 115 notes; opens wrongly on 552
+  mutant caught: only the first signer counts: 312 possible contexts, 47 notes; opens wrongly on 0
+  mutant caught: end of the signers opens: 526 possible contexts, 106 notes; opens wrongly on 526
+  mutant MISSED: no guard on the tag of what stands for the datum: 0 possible contexts, 8 notes; opens wrongly on 0
+
+== two-of-three two-of-three/best-5116.src: 7950 contexts, 7084 the ledger allows (2106 opened by theirs). HOLES: 0. Notes (impossible or odd datum) that differ: 13. engine.py against scalus: 0 different
+  note theirs 0 ours 1 signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc] info Constr0(Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]))
+  note theirs 0 ours 1 signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc] info Constr2(0, 0, Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]))
+  note theirs 0 ours 1 signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc] info Constr0(Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]))
+  note theirs 0 ours 1 signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc] info Constr2(0, 0, Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]))
+  note theirs 0 ours 1 signers [#05000000000000000000000000000000000000000000000000000000, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f] info Constr0(Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]))
+  note theirs 0 ours 1 signers [#05000000000000000000000000000000000000000000000000000000, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f] info Constr2(0, 0, Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]))
+  mutant caught: one is enough: 1598 possible contexts, 19 notes; opens wrongly on 1598
+  mutant caught: all three needed: 1596 possible contexts, 9 notes; opens wrongly on 0
+  mutant caught: only the first two signers count: 1752 possible contexts, 15 notes; opens wrongly on 0
+  mutant caught: only the first key counts: 2106 possible contexts, 10 notes; opens wrongly on 0
+  mutant caught: only the first two keys count: 1086 possible contexts, 8 notes; opens wrongly on 0
+  mutant caught: the end of the signers is a hit: 1104 possible contexts, 13 notes; opens wrongly on 1104
+  mutant caught: the second search starts anywhere, end included: 494 possible contexts, 19 notes; opens wrongly on 494
+
+== secret secret/w-0d26ba/f2-filled.src: 7641 contexts, 6330 the ledger allows (42 opened by theirs). HOLES: 0. Notes (impossible or odd datum) that differ: 8. engine.py against scalus: 0 different
+  note theirs 0 ours 1 signers [] info Constr0(Constr0(#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855))
+  note theirs 0 ours 1 signers [] info Constr2(0, 0, Constr0(#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855))
+  note theirs 0 ours 1 signers [] info Constr0(Constr0(#41ef4bb0b23661e66301aac36066912dac037827b4ae63a7b1165a5aa93ed4eb))
+  note theirs 0 ours 1 signers [] info Constr2(0, 0, Constr0(#41ef4bb0b23661e66301aac36066912dac037827b4ae63a7b1165a5aa93ed4eb))
+  note theirs 0 ours 1 signers [] info Constr0(Constr0(#303a5a134db4ffcf7f4c3138563cdcbd96cc4357efa906d2ee4820b429374264))
+  note theirs 0 ours 1 signers [] info Constr2(0, 0, Constr0(#303a5a134db4ffcf7f4c3138563cdcbd96cc4357efa906d2ee4820b429374264))
+  mutant caught: answers swapped: 903 possible contexts, 18 notes; opens wrongly on 861
+  mutant caught: the hash itself is the word: 251 possible contexts, 6 notes; opens wrongly on 209
+  mutant caught: anything but a spend opens: 2457 possible contexts, 1117 notes; opens wrongly on 2457
+  mutant caught: not the word opens when too big a hash: 342 possible contexts, 14 notes; opens wrongly on 342
+  mutant caught: purpose not checked (last field of anything): 4 possible contexts, 26 notes; opens wrongly on 4

@@ -1,0 +1,18 @@
+start 7936.97 995 bits, smooth 7821.47, right
+3319 breaks, 15 looked at, 15 of them only accept more
+ 184 bits saved, wrong on 0 allowed and 42 refused, 90 places, 0 finds: (case [#equalsData v15 v13] error (case v16 [v0 (\ v17 v18 v19 (case.. -> [v12 unit]
+ 171 bits saved, wrong on 0 allowed and 321 refused, 47 places, 0 finds: (case v26 [v0 (\ v27 v28 (case [#equalsData v27 v21] [v25 v25] (case.. -> unit
+ 130 bits saved, wrong on 0 allowed and 25 refused, 88 places, 0 finds: (case v16 [v0 (\ v17 v18 v19 (case [#subtractInteger [#unIData v17] .. -> [v12 unit]
+ 117 bits saved, wrong on 0 allowed and 21 refused, 86 places, 0 finds: (case [#tailList [#unMapData [#headList [#dropList 8 v3]]]] error [v.. -> [v1 (case v4 (\ v5 #headList)) [v0 (\ v6 v7 v8 v9 v10 v11 [(\ v12 [v..
+  84 bits saved, wrong on 0 allowed and 21 refused, 93 places, 0 finds: (case [#subtractInteger [#unIData v17] [#unIData v6]] error [v12 uni.. -> [v12 unit]
+  61 bits saved, wrong on 0 allowed and 21 refused, 95 places, 0 finds: [#subtractInteger [#unIData v17] [#unIData v6]] -> v7
+  61 bits saved, wrong on 0 allowed and 21 refused, 95 places, 0 finds: [#subtractInteger [#unIData v17] [#unIData v6]] -> v8
+  61 bits saved, wrong on 0 allowed and 21 refused, 95 places, 0 finds: [#subtractInteger [#unIData v17] [#unIData v6]] -> v10
+  61 bits saved, wrong on 0 allowed and 21 refused, 95 places, 0 finds: [#subtractInteger [#unIData v17] [#unIData v6]] -> v18
+  61 bits saved, wrong on 0 allowed and 410 refused, 6 places, 0 finds: (case [#unConstrData v30] (\ v31 v32 (case v32 v29))) -> unit
+  54 bits saved, wrong on 0 allowed and 12 refused, 97 places, 0 finds: (case [#equalsData v15 v13] error (case v16 [v0 (\ v17 v18 v19 (case.. -> (case v16 [v0 (\ v17 v18 v19 (case [#subtractInteger [#unIData v17] ..
+  31 bits saved, wrong on 0 allowed and 12 refused, 98 places, 0 finds: [#equalsData v15 v13] -> v7
+  31 bits saved, wrong on 0 allowed and 12 refused, 98 places, 0 finds: [#equalsData v15 v13] -> v8
+  31 bits saved, wrong on 0 allowed and 12 refused, 98 places, 0 finds: [#equalsData v15 v13] -> v10
+  20 bits saved, wrong on 0 allowed and 410 refused, 12 places, 0 finds: (case v32 v29) -> unit
+end: 15 of 15 breaks, 1433 pairs, 240 ruled out by angelic runs, 0 cut short, 42499231 terms, 11572 whole checks, 28 s; start 7936.97, best nothing

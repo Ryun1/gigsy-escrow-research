@@ -2,6 +2,8 @@
 
 **Challenge 3: see `inbox/c3-handover.md`.**
 
+**30 December, about 16:20 UTC: everything here is being made public** at github.com/Ryun1/gigsy-escrow-research, at the user's request ("publish it all, we will work with other participants"). It's one clean commit; the full history stays on this machine because its commits carry a work email. To update it: `lab/publish.sh DIR` into a clone of the public repo, check, commit there with the GitHub no-reply address, push when the user asks. Never push this repo's own branches.
+
 **30 December, 15:08 UTC: THE CLOSE MOVED TO TONIGHT.** Ennyw (comment 8225146964, and 8cb8cc2 in the code): entries close **30 December, 18:00 UTC**, not 4 January; robberies run until 31 December, 18:00 UTC. Challenge 3 (issue 78) opens at 18:00 UTC tonight. Checked in the bot's code (crown.mjs, bot.mjs), unchanged for Round 2 otherwise:
 - We hold the crown (11,124) until someone posts 11,012 or less before 18:00, or robs it. We have nothing that answers 11,012.
 - Robbed before 18:00: the thief gets an hour, even past the close, and must post less than the cheapest contract still standing (now our 11,038). If they don't, the crown goes to that contract.

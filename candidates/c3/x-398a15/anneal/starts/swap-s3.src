@@ -1,0 +1,11 @@
+; S3: S2 with a one-record opener: what's behind the record in its list just stays on the stack, and the program itself is an opener still waiting for the context
+(let (E (\ k h (case (case [#unConstrData h] #dropList) k)))
+[E [E (\ x v r
+ (case [#tailList v] (\ outs q
+ (let (f (\ f [E (\ a w t
+   (case [#tailList r] [E [E [E (\ m d z1 z2 z3
+   (case d (\ p e (case e (\ n g
+   (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList g]] [#lookupCoin [#unBData p] [#unBData n] [#unValueData [#headList w]]]])
+     (case t [f f])
+     (case [#tailList [#unMapData [#headList [#dropList 6 q]]]] error unit))))))) ]]]))]))
+  (case [#unListData outs] [f f])))))]])

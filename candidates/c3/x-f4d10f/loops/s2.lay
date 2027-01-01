@@ -1,0 +1,6 @@
+main = (\ c (case (case [#unConstrData c] #dropList) (\ tx rest (case (case [#unConstrData tx] (\ _ [#dropList 2])) (\ outs t [(\ g @dat) @g])))))
+g = (\ p [#unConstrData (case p (\ _ #headList))])
+dat = (case (case [g (case [g rest] (\ _ g))] #dropList) (\ seller pr (case [#tailList [#unMapData [#headList [#dropList 6 t]]]] error [(\ s (case [#unListData outs] [s s])) @loop])))
+loop = (\ s x xs (case @test (case xs [s s]) unit))
+test = (case (case [#unConstrData x] #dropList) (\ a r (case [#equalsData a seller] false [#lessThanEqualsInteger [#unIData [#headList pr]] @ada])))
+ada = (case [#headList (case [#headList [#unMapData [#headList r]]] (\ _ #unMapData))] (\ _ #unIData))

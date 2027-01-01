@@ -1,0 +1,67 @@
+0,0,1,1,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,0 | 803 bits, slack -16 | 1 of 1 regions complete | 0 finds
+0,0,1,1,0,0,0,0,0 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,0,1 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0 | 803 bits, slack -16 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0 | 803 bits, slack -16 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0 | 803 bits, slack -16 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0 | 803 bits, slack -16 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,1 | 803 bits, slack -16 | 1 of 1 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,1,0 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,1,1 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,1,1,0 | 803 bits, slack -16 | 5 of 5 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,1 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0 | 803 bits, slack -16 | 1 of 1 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0 | 803 bits, slack -16 | 4 of 4 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1 | 803 bits, slack -16 | 4 of 4 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,1 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,1 | 803 bits, slack -16 | WRONG there | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,0 | 803 bits, slack -16 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,0 | 804 bits, slack -17 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,0,0 | 803 bits, slack -16 | 1 of 1 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,0,0,0 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,0,0,1 | 803 bits, slack -16 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,0,1 | 796 bits, slack -9 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,1 | 800 bits, slack -13 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,1,0 | 800 bits, slack -13 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,1,1 | 800 bits, slack -13 | 1 of 1 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,1,1,0 | 800 bits, slack -13 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,0,1,1,1,1 | 800 bits, slack -13 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,1 | 800 bits, slack -13 | 0 of 0 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,1,0 | 800 bits, slack -13 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,1,1 | 800 bits, slack -13 | 1 of 1 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,1,1,0 | 800 bits, slack -13 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,2,1,1,1 | 800 bits, slack -13 | 3 of 3 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,1 | 800 bits, slack -13 | 2 of 2 regions complete | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,2 | 800 bits, slack -13 | WRONG there | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,2,0 | 800 bits, slack -13 | WRONG there | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,2,0,0 | 800 bits, slack -13 | WRONG there | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,2,0,1 | 800 bits, slack -13 | WRONG there | 0 finds
+0,0,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,1,0,0,0,0,2,1 | 800 bits, slack -13 | WRONG there | 0 finds

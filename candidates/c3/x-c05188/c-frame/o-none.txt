@@ -1,0 +1,36 @@
+only-none: start 8158.980; 4 frames and 28 ways of working within 100, 32 others, 6 fail alone (ctx=o; tx=o; tx=late; elem=o; elem=twice-J; elem=rest-open); 2316 programs priced; 160 sets that could come within 440 of 7,720.39 (0 don't build), 739 nodes; guess off by -0.00 to 0.00; 0.8 + 0.6 + 0.1 s
+  1078 bits: least run 2111.148, 8139.148 | who=W:snd
+  1079 bits: least run 2103.307, 8131.307 | pick=end-number, work=number; who=W:snd
+  1080 bits: least run 2092.789, 8164.789 | pick=state, work=hit; who=W:snd
+  1081 bits: least run 2086.980, 8158.980 | as now
+  1082 bits: least run 2079.139, 8151.139 | pick=end-number, work=number
+  1083 bits: least run 2068.621, 8140.621 | pick=state, work=hit
+  1084 bits: least run 2089.501, 8161.501 | pick=end-number, work=number; tx=snd
+  1085 bits: least run 2078.983, 8150.983 | pick=state, work=hit; tx=snd
+  1086 bits: least run 2081.814, 8153.814 | elem=pair
+  1087 bits: least run 2073.972, 8145.972 | pick=end-number, work=number; elem=pair
+  1088 bits: least run 2063.455, 8179.455 | pick=state, work=hit; elem=pair
+  1089 bits: least run 2075.404, 8191.404 | pick=state, work=hit; map=case7
+  1090 bits: least run 2067.703, 8183.703 | pick=state, work=hit; map=case8
+  1091 bits: least run 2061.698, 8177.698 | pick=state, work=hit; hname=yes
+ 0 8131.307 1079 2103.307 pick=end-number, work=number; who=W:snd  (6 alike)
+ 1 8139.148 1078 2111.148 who=W:snd  (2 alike)
+ 2 8140.621 1083 2068.621 pick=state, work=hit  (4 alike)
+ 3 8145.972 1087 2073.972 pick=end-number, work=number; elem=pair  (6 alike)
+ 4 8149.416 1087 2077.416 pick=end-number, work=number; tx=pair  (12 alike)
+ 5 8150.983 1085 2078.983 pick=state, work=hit; tx=snd  (8 alike)
+ 6 8151.139 1082 2079.139 pick=end-number, work=number  (6 alike)
+ 7 8153.814 1086 2081.814 elem=pair  (2 alike)
+ 8 8157.258 1086 2085.258 tx=pair  (4 alike)
+ 9 8158.980 1081 2086.980 as now  (2 alike)
+10 8159.623 1085 2087.623 pick=state, work=hit; elem=pair; who=W:snd  (4 alike)
+11 8161.501 1084 2089.501 pick=end-number, work=number; tx=snd  (12 alike)
+12 8163.067 1085 2091.067 pick=state, work=hit; tx=pair; who=W:snd  (8 alike)
+13 8164.789 1080 2092.789 pick=state, work=hit; who=W:snd  (4 alike)
+14 8169.342 1083 2097.342 tx=snd  (4 alike)
+15 8170.140 1084 2098.140 pick=end-number, work=number; elem=pair; who=W:snd  (6 alike)
+16 8173.585 1084 2101.585 pick=end-number, work=number; tx=pair; who=W:snd  (12 alike)
+17 8175.151 1082 2103.151 pick=state, work=hit; tx=snd; who=W:snd  (8 alike)
+18 8177.698 1091 2061.698 pick=state, work=hit; hname=yes  (4 alike)
+19 8177.982 1083 2105.982 elem=pair; who=W:snd  (2 alike)
+nothing at 7,720 or less

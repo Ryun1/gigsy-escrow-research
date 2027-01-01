@@ -1,0 +1,9 @@
+floor w1 under 10173.7: 99 regions tried, 99 complete, 7.811583833s 
+floor k1 under 10173.7: 109 regions tried, 109 complete, 18.129440459s 
+floor t1 under 10173.7: 61 regions tried, 60 complete, 42.42905525s 
+floor w2 under 10173.7: 4 regions tried, 4 complete, 16.533787209s 
+floor k2 under 10173.7: 3 regions tried, 2 complete, 67.722698959s 
+floor k3 under 10173.7: 4 regions tried, 2 complete, 82.162972292s 
+floor t2 under 10173.7: 14 regions tried, 14 complete, 15.637879083s 
+floor t3 under 10173.7: 6 regions tried, 4 complete, 60.095358208s 
+DONE

@@ -1,0 +1,13 @@
+## 14:50 left.src
+escrow candidates/c3/tools-b87ff1/out/escrow.left.81088.out finished:0
+the front (bits, run cost, price):;  1460 2130.45 10270.45;  1462 2054.55 10194.55;  1463 2033.78 10173.78;  1470 2033.32 10217.32;  1490 2013.01 10329.01;end: opened 13, priced 2087, right 491; 10173.781 -> 10173.781;
+## 14:52 selflast.src
+escrow candidates/c3/tools-b87ff1/out/escrow.selflast.88248.out finished:0
+the front (bits, run cost, price):;  1460 2130.45 10270.45;  1462 2054.55 10194.55;  1463 2033.78 10173.78;  1470 2033.32 10217.32;end: opened 10, priced 1626, right 395; 10173.781 -> 10173.781;
+## 14:56 f1.src
+escrow candidates/c3/tools-b87ff1/out/escrow.f1.2600.out finished:0
+the front (bits, run cost, price):;  1456 2224.70 10364.70;  1459 2115.95 10255.95;  1463 2095.18 10235.18;  1470 2094.72 10278.72;end: opened 10, priced 1606, right 563; 10255.946 -> 10235.176;
+## 15:01 n9.src
+escrow candidates/c3/tools-b87ff1/out/escrow.n9.32129.out finished:0
+the front (bits, run cost, price):;  1459 2151.22 10291.22;  1462 2054.55 10194.55;  1469 2054.09 10238.09;end: opened 10, priced 1379, right 364; 10194.552 -> 10194.552;
+DONE

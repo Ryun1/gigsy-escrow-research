@@ -1,0 +1,8 @@
+; self-k: the opener hands every waiting function to itself, so the loop needs no name
+(let (E (\ k h [(case (case [#unConstrData h] #dropList) k) k]))
+[E [E (\ x v k1 r k2
+   (case [#tailList r] [E [E [E (\ m d y1 z1 y2 z2 y3 z3
+     (case [#unListData (case v (\ u #headList))] [E (\ a w k t
+   (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList d]] [#lookupCoin $ $ [#unValueData [#headList w]]]])
+     (case t [E k])
+     (case [#tailList [#unMapData [#headList [#dropList 8 v]]]] error unit)))]))]]]))]])

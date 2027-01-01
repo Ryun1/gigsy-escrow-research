@@ -1,0 +1,156 @@
+
+## time-lock 4,996: bits at most +4, run at most -0.65: 23 tight trades
+  +3 bits   -6.92   +2 C1, +1 C2
+  +4 bits   -0.81   +2 C1, +1 H, -1 D
+  +3 bits   -0.81   +1 L, +1 C2, +1 H, -1 D
+  +4 bits   -0.92   +2 C1, +1 T, -1 D
+  +3 bits   -0.92   +1 L, +1 C2, +1 T, -1 D
+  +4 bits   -6.92   +1 L, +1 C1, +2 C2
+  +4 bits   -0.81   +1 V, +1 L, +1 C1, -1 C2, -1 T
+  +3 bits   -0.81   +1 V, +2 L, -1 C1, -1 T
+  +4 bits   -0.81   +2 V, -1 C1, -1 T, -1 E
+  +4 bits   -0.92   +1 V, +1 L, +1 C1, -1 C2, -1 H
+  +3 bits   -0.92   +1 V, +2 L, -1 C1, -1 H
+  +4 bits   -0.92   +2 V, -1 C1, -1 H, -1 E
+  +4 bits   -1.73   +1 V, +1 L, +1 C1, -1 C2, -1 D
+  +3 bits   -1.73   +1 V, +2 L, -1 C1, -1 D
+  +4 bits   -1.73   +2 V, -1 C1, -1 D, -1 E
+  +3 bits   -6.00   +2 C1, +1 C2, -1 T, +1 D
+  +3 bits   -6.11   +2 C1, +1 C2, -1 H, +1 D
+  +3 bits   -6.81   +2 C1, +1 C2, +1 H, -1 T
+  +3 bits   -6.92   +1 V, -1 L, +2 C2, -1 E
+  +3 bits   -7.03   +2 C1, +1 C2, -1 H, +1 T
+  +4 bits   -7.73   +1 V, +2 L, +1 C2, -1 T
+  +4 bits   -7.84   +1 V, +2 L, +1 C2, -1 H
+
+## time-lock tl-fA (693): bits at most +2, run at most -8.75: 10 tight trades
+  +2 bits  -13.85   +2 C1, +2 C2
+  +1 bits  -14.65   +1 V, +2 C1, -1 T
+  +1 bits  -14.76   +1 V, +2 C1, -1 H
+  +1 bits  -15.57   +1 V, +2 C1, -1 D
+  +1 bits   -8.76   +1 V, +1 L, -1 H, +1 T, -1 D
+  +1 bits   -9.46   +1 V, +1 L, +1 H, -2 D
+  +1 bits   -9.57   +1 V, +1 L, +1 T, -2 D
+  +2 bits  -14.65   +1 V, +1 L, +1 C1, +1 C2, -1 T
+  +2 bits  -14.76   +1 V, +1 L, +1 C1, +1 C2, -1 H
+  +2 bits  -15.57   +1 V, +1 L, +1 C1, +1 C2, -1 D
+
+## time-lock-704: bits at most -1, run at most +0.90: 74 tight trades
+  -2 bits   +0.00   -1 C1
+  -1 bits   -6.92   +1 C2
+  -2 bits   +0.81   -1 C1, -1 H, +1 D
+  -2 bits   +0.11   -1 C1, +1 H, -1 T
+  -1 bits   +0.00   -1 L, +1 C1, -1 C2
+  -2 bits   -0.11   -1 C1, -1 H, +1 T
+  -2 bits   -0.81   -1 C1, +1 H, -1 D
+  -2 bits   -0.92   -1 C1, +1 T, -1 D
+  -1 bits   -6.00   +1 C2, -1 T, +1 D
+  -1 bits   -6.11   +1 C2, -1 H, +1 D
+  -1 bits   -6.81   +1 C2, +1 H, -1 T
+  -1 bits   -7.03   +1 C2, -1 H, +1 T
+  -1 bits   -7.73   +1 C2, +1 H, -1 D
+  -1 bits   -7.84   +1 C2, +1 T, -1 D
+  -1 bits  -14.65   +1 V, +1 C1, -1 T
+  -1 bits  -14.76   +1 V, +1 C1, -1 H
+  -1 bits  -15.57   +1 V, +1 C1, -1 D
+  -2 bits   +0.81   -1 V, -1 L, +1 C2, +1 T
+  -1 bits   +0.00   +1 L, -2 C1, +1 C2
+  -2 bits   +0.00   +1 L, +1 C1, +1 C2, -1 E
+  -1 bits   -0.81   +1 V, -2 C2, -1 T
+  -1 bits   -0.92   +1 V, -2 C2, -1 H
+
+## swap 6,230: bits at most +0, run at most -0.19: 55 tight trades
+  -1 bits   -6.92   +1 C2
+  +0 bits   -0.81   +1 H, -1 D
+  +0 bits   -0.92   +1 T, -1 D
+  -1 bits   -6.00   +1 C2, -1 T, +1 D
+  -1 bits   -6.11   +1 C2, -1 H, +1 D
+  -1 bits   -6.81   +1 C2, +1 H, -1 T
+  +0 bits   -6.92   -1 L, +2 C1
+  -1 bits   -7.03   +1 C2, -1 H, +1 T
+  +0 bits  -13.85   +1 C1, +2 C2
+  +0 bits   -0.22   -2 H, +2 T
+  +0 bits   -0.70   +2 H, -1 T, -1 D
+  -1 bits   -0.81   +1 V, -2 C2, -1 T
+  -1 bits   -0.92   +1 V, -2 C2, -1 H
+  +0 bits   -1.03   -1 H, +2 T, -1 D
+  +0 bits   -1.62   +2 H, -2 D
+  -1 bits   -1.73   +1 V, -2 C2, -1 D
+  +0 bits   -1.73   +1 H, +1 T, -2 D
+  +0 bits   -1.84   +2 T, -2 D
+  +0 bits   -6.92   +1 L, -1 C1, +2 C2
+  +0 bits   -7.73   +1 V, +1 C1, -1 C2, -1 T
+  +0 bits   -7.84   +1 V, +1 C1, -1 C2, -1 H
+  +0 bits   -8.65   +1 V, +1 C1, -1 C2, -1 D
+
+## swap 6,230, a whole byte: bits at most -8, run at most +43.80: 82 tight trades
+  -8 bits   -6.92   +1 C2, -1 E
+  -8 bits  -13.85   -2 L
+  -8 bits   +6.92   -1 C1, -1 C2, -1 E
+  -8 bits   +0.00   -1 V, +2 L
+  -8 bits   -6.92   -1 L, -2 C1
+  -8 bits   +8.65   -1 V, -1 L, +1 D, -1 E
+  -8 bits   +7.84   -1 V, -1 L, +1 H, -1 E
+  -8 bits   +7.73   -1 V, -1 L, +1 T, -1 E
+  -8 bits   +6.92   +1 L, +1 C1, -2 E
+  -8 bits   +0.00   -1 L, +1 C1, -1 C2, -1 E
+  -8 bits   -6.00   +1 C2, -1 T, +1 D, -1 E
+  -8 bits   -6.11   +1 C2, -1 H, +1 D, -1 E
+  -8 bits   -6.81   +1 C2, +1 H, -1 T, -1 E
+  -8 bits   -6.92   -1 V, +1 L, +2 C1
+  -8 bits   -7.03   +1 C2, -1 H, +1 T, -1 E
+  -8 bits   -7.73   +1 C2, +1 H, -1 D, -1 E
+  -8 bits   -7.84   +1 C2, +1 T, -1 D, -1 E
+  -8 bits  -12.93   -2 L, -1 T, +1 D
+  -8 bits  -13.04   -2 L, -1 H, +1 D
+  -8 bits  -13.74   -2 L, +1 H, -1 T
+  -8 bits  -13.96   -2 L, -1 H, +1 T
+  -8 bits  -14.65   +1 V, +1 C1, -1 T, -1 E
+
+## shop, real bits, no byte: bits at most +3, run at most -0.69: 31 tight trades
+  +2 bits   -0.81   +1 C1, +1 H, -1 D
+  +2 bits   -0.92   +1 C1, +1 T, -1 D
+  +3 bits   -6.92   +2 C1, +1 C2
+  +2 bits   -6.92   +1 L, +2 C2
+  +2 bits   -0.81   +1 V, +1 L, -1 C2, -1 T
+  +3 bits   -0.81   +1 L, +1 C2, +1 H, -1 D
+  +2 bits   -0.92   +1 V, +1 L, -1 C2, -1 H
+  +3 bits   -0.92   +1 L, +1 C2, +1 T, -1 D
+  +2 bits   -1.73   +1 V, +1 L, -1 C2, -1 D
+  +3 bits   -7.73   +1 V, +1 L, +1 C1, -1 T
+  +3 bits   -7.84   +1 V, +1 L, +1 C1, -1 H
+  +3 bits   -8.65   +1 V, +1 L, +1 C1, -1 D
+  +2 bits   -0.70   +1 C1, +2 H, -1 T, -1 D
+  +3 bits   -0.81   +1 V, +2 L, -1 C1, -1 T
+  +3 bits   -0.92   +1 V, +2 L, -1 C1, -1 H
+  +2 bits   -1.03   +1 C1, -1 H, +2 T, -1 D
+  +2 bits   -1.62   +1 C1, +2 H, -2 D
+  +3 bits   -1.73   +1 V, +2 L, -1 C1, -1 D
+  +2 bits   -1.73   +1 C1, +1 H, +1 T, -2 D
+  +2 bits   -1.84   +1 C1, +2 T, -2 D
+  +3 bits   -6.00   +2 C1, +1 C2, -1 T, +1 D
+  +2 bits   -6.00   +1 L, +2 C2, -1 T, +1 D
+
+## shop, real bits, a byte (best filling): bits at most -2, run at most +43.30: 100 tight trades
+  -2 bits   +0.00   -1 C1
+  -2 bits   -6.92   -1 L, +1 C1
+  -2 bits  -13.85   +2 C2
+  -2 bits  +13.85   +1 L, -1 C2, -1 E
+  -2 bits   +6.92   -1 L, -2 C2
+  -2 bits   +0.92   -1 C1, -1 T, +1 D
+  -2 bits   +0.81   -1 C1, -1 H, +1 D
+  -2 bits   +0.11   -1 C1, +1 H, -1 T
+  -2 bits   -0.11   -1 C1, -1 H, +1 T
+  -2 bits   -0.81   -1 C1, +1 H, -1 D
+  -2 bits   -0.92   -1 C1, +1 T, -1 D
+  -2 bits   -7.73   +1 V, -1 C2, -1 T
+  -2 bits   -7.84   +1 V, -1 C2, -1 H
+  -2 bits   -8.65   +1 V, -1 C2, -1 D
+  -2 bits  +15.57   -1 V, +1 C1, +1 D, -1 E
+  -2 bits  +14.76   -1 V, +1 C1, +1 H, -1 E
+  -2 bits  +14.65   -1 V, +1 C1, +1 T, -1 E
+  -2 bits  +13.85   -2 C1, -2 C2
+  -2 bits   +6.92   +2 C1, -1 C2, -1 E
+  -2 bits   +6.92   +1 V, -1 L, -2 E
+  -2 bits   +1.73   -1 V, -1 L, +1 C2, +1 D
+  -2 bits   +0.92   -1 V, -1 L, +1 C2, +1 H

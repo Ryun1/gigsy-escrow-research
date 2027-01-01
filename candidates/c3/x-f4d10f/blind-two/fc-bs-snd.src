@@ -1,0 +1,5 @@
+(\ ctx (let (v (\ x f [#unConstrData [#headList [#tailList f]]]))
+ (case [#unConstrData ctx] (\ t a
+  (case (case (case a v) v) (\ t2 d (case d (\ kd e
+   (let (f (\ f c ss (case ss (\ s [(\ g (case [#unListData kd] [g g])) (\ g k kt (case [#equalsByteString [#unBData s] [#unBData k]] (case kt [g g] [f f c]) c))]))))
+   [f f [f f (\ z unit)] [#unListData [#headList [#dropList 8 [#sndPair [#unConstrData [#headList a]]]]]]])))))))))

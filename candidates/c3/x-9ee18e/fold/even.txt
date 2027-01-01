@@ -1,0 +1,18 @@
+miss 0
+1 written out: 298 1968 | calls, test handed over: 358 2360 | calls, key handed over: 358 2360 | stack, tests: 398 2629 | stack, keys: 398 2629 | Data list of demands: 525 3473
+2 written out: 543 3594 | calls, test handed over: 475 3324 | calls, key handed over: 460 3241 | stack, tests: 497 3500 | stack, keys: 482 3418 | Data list of demands: 647 4603
+3 written out: 788 5219 | calls, test handed over: 592 4287 | calls, key handed over: 562 4122 | stack, tests: 596 4371 | stack, keys: 566 4206 | Data list of demands: 769 5732
+4 written out: 1033 6845 | calls, test handed over: 709 5250 | calls, key handed over: 664 5002 | stack, tests: 695 5242 | stack, keys: 650 4995 | Data list of demands: 891 6861
+5 written out: 1278 8471 | calls, test handed over: 826 6213 | calls, key handed over: 766 5883 | stack, tests: 794 6113 | stack, keys: 734 5783 | Data list of demands: 1013 7991
+6 written out: 1523 10096 | calls, test handed over: 943 7176 | calls, key handed over: 868 6764 | stack, tests: 893 6984 | stack, keys: 818 6572 | Data list of demands: 1135 9120
+7 written out: 1768 11722 | calls, test handed over: 1060 8139 | calls, key handed over: 970 7644 | stack, tests: 992 7855 | stack, keys: 902 7360 | Data list of demands: 1257 10250
+8 written out: 2013 13348 | calls, test handed over: 1177 9103 | calls, key handed over: 1072 8525 | stack, tests: 1091 8727 | stack, keys: 986 8149 | Data list of demands: 1379 11379
+miss 1
+1 written out: 298 2139 | calls, test handed over: 358 2517 | calls, key handed over: 358 2531 | stack, tests: 398 2786 | stack, keys: 398 2799 | Data list of demands: 525 3644
+2 written out: 543 3935 | calls, test handed over: 475 3637 | calls, key handed over: 460 3582 | stack, tests: 497 3813 | stack, keys: 482 3759 | Data list of demands: 647 4944
+3 written out: 788 5731 | calls, test handed over: 592 4757 | calls, key handed over: 562 4633 | stack, tests: 596 4841 | stack, keys: 566 4718 | Data list of demands: 769 6244
+4 written out: 1033 7527 | calls, test handed over: 709 5877 | calls, key handed over: 664 5685 | stack, tests: 695 5869 | stack, keys: 650 5677 | Data list of demands: 891 7544
+5 written out: 1278 9323 | calls, test handed over: 826 6997 | calls, key handed over: 766 6736 | stack, tests: 794 6897 | stack, keys: 734 6636 | Data list of demands: 1013 8844
+6 written out: 1523 11120 | calls, test handed over: 943 8117 | calls, key handed over: 868 7787 | stack, tests: 893 7925 | stack, keys: 818 7595 | Data list of demands: 1135 10144
+7 written out: 1768 12916 | calls, test handed over: 1060 9236 | calls, key handed over: 970 8838 | stack, tests: 992 8952 | stack, keys: 902 8554 | Data list of demands: 1257 11444
+8 written out: 2013 14712 | calls, test handed over: 1177 10356 | calls, key handed over: 1072 9890 | stack, tests: 1091 9980 | stack, keys: 986 9514 | Data list of demands: 1379 12743

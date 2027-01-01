@@ -1,0 +1,22 @@
+base price 5003.735 bits 693 steps 125.0 wrong None in 28.573875ms
+1625 mutants, 1 exact, 0 cheaper; 6 sharp cases (3 allowed) in 69.007459ms
+18 regions
+#0 region 27 bits, searched to 27 COMPLETE 0.0s tests 296 tabs 1 sols 1 sharp 6 | [#unConstrData v0] | keep 
+#1 region 27 bits, searched to 27 COMPLETE 0.0s tests 350 tabs 1 sols 1 sharp 6 | [#unConstrData v0] | keep 
+#2 region 27 bits, searched to 27 COMPLETE 0.0s tests 363 tabs 1 sols 1 sharp 6 | [#unConstrData v5] | keep 
+#3 region 27 bits, searched to 27 COMPLETE 0.0s tests 457 tabs 2 sols 1 sharp 6 | [#equalsData v4] | keep 
+#4 region 30 bits, searched to 30 COMPLETE 0.0s tests 1111 tabs 2 sols 1 sharp 6 | (case v5 v6) | keep 
+#5 region 31 bits, searched to 31 COMPLETE 0.0s tests 1230 tabs 1 sols 1 sharp 6 | [#headList v3] | keep 
+#6 region 37 bits, searched to 37 COMPLETE 0.0s tests 5247 tabs 2 sols 1 sharp 6 | [#dropList 7] | keep 
+#7 region 37 bits, searched to 37 COMPLETE 0.0s tests 2800 tabs 1 sols 1 sharp 6 | (case v1 (\ v2 #headList)) | keep 
+#8 region 41 bits, searched to 41 COMPLETE 0.0s tests 13889 tabs 3 sols 1 sharp 6 | (\ v5 [#dropList 7]) | keep 
+#9 region 43 bits, searched to 43 COMPLETE 0.0s tests 15182 tabs 1 sols 1 sharp 6 | [v1 [#unConstrData v0]] | keep 
+#10 region 43 bits, searched to 43 COMPLETE 0.0s tests 16167 tabs 1 sols 1 sharp 6 | [v1 [#unConstrData v5]] | keep 
+#11 region 43 bits, searched to 43 COMPLETE 0.0s tests 17237 tabs 2 sols 2 sharp 6 | [#equalsData v4 v2] | keep 
+#12 region 46 bits, searched to 46 COMPLETE 0.0s tests 37885 tabs 1 sols 1 sharp 6 | [#unIData [#headList v3]] | keep 
+#13 region 46 bits, searched to 46 COMPLETE 0.0s tests 80992 tabs 2 sols 1 sharp 7 | [(case v5 v6) v6] | keep 
+#14 region 52 bits, searched to 52 COMPLETE 0.0s tests 109811 tabs 1 sols 1 sharp 7 | (case [#unConstrData v0] (\ v2 #tailList)) | keep 
+#15 region 52 bits, searched to 52 COMPLETE 0.0s tests 110258 tabs 1 sols 1 sharp 7 | [#unConstrData (case v1 (\ v2 #headList))] | keep 
+#16 region 56 bits, searched to 56 COMPLETE 0.1s tests 386468 tabs 3 sols 1 sharp 7 | (\ v1 [#unConstrData (case v1 (\ v2 #headList))]) | keep 
+#17 region 59 bits, searched to 59 COMPLETE 0.3s tests 1025867 tabs 4 sols 1 sharp 7 | [v1 [v1 [#unConstrData v5]]] | keep 
+18 regions tried, 18 complete, 590.40675ms

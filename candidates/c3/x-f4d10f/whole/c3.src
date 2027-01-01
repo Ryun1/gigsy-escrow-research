@@ -1,0 +1,8 @@
+(\ c (case (case [#unConstrData c] #dropList) (\ tx rest
+ (case (case [#unConstrData tx] #dropList) (\ ins more
+ (case [#tailList [#unMapData [#headList [#dropList 8 more]]]] error
+ (case [#unConstrData (case rest (\ _ #headList))] (\ _ own
+ (let (S (\ key [(\ s [s s]) (\ self h l (case l (\ x [self self (case (case [#unConstrData x] #dropList) (\ a (case [#equalsData a key] (\ _ h) h)))]) h))])
+       N (\ l [#unIData (case [#unConstrData (case l (\ _ #headList))] (\ _ #headList))]))
+  (case (case [#unConstrData [S [#headList own] #headList [#unListData ins]]] #dropList) (\ addr mine
+     [S addr (\ o (case [#equalsData [#headList o] [#headList mine]] error (case [#subtractInteger [N o] [N own]] error unit))) [#unListData (case more (\ _ #headList))]])))))))))))

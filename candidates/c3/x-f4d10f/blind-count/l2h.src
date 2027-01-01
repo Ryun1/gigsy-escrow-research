@@ -1,0 +1,14 @@
+; the walker is the branch of a case: it takes key and leftovers straight from a field list
+(\ ctx
+ (let (H #headList P (\ l (case [#unConstrData [H l]] (\ _ f f))))
+  (case [#unConstrData ctx] (\ _ F
+  (case [P F] (\ ins T
+   (case [#tailList [#unMapData [H [#dropList 8 T]]]] error
+    (let (W (\ key V [(\ z [z z]) (\ z k l (case l (\ h t (case [P l] (\ a r [z z (case [#equalsData a key] k [k V r]) t]))) k))]))
+     [(case [P [#tailList [#tailList F]]] W)
+       (\ S r [(case [P r] W)
+          (\ V r (case r (\ v D
+            (case [#equalsData v [H V]] error
+             (case [#subtractInteger [#unIData [H [P D]]] [#unIData [H [P S]]]] error unit)))))
+          [#unListData [H [#tailList T]]]])
+       [#unListData ins]]))))))))

@@ -1,0 +1,7 @@
+== t7720-yx_r: --w yx_r --beat 7720.3 --show 12
+Thu 31 Dec 2026 04:15:14 GMT
+form yx_r: 354 bits fixed, bound for the rest 5597.86, lower bound at the start 5614.07
+bound 5597.9: 0 states, 0 solved, 0 answers, 0.0s
+exit 0
+Thu 31 Dec 2026 04:15:14 GMT
+finished

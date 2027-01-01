@@ -1,0 +1,12 @@
+UNSAFE-alone-c               10313.61 1480 bits run 2041.6
+UNSAFE-alone-c.src: 10313.6 1480 bits; lets out 799 {'alone': 492, 'tag': 22, 'tag/nofield': 12, 'nofield': 101, 'several': 172}; refuses 0 good ones
+UNSAFE-alone-d               10320.53 1486 bits run 2048.5
+UNSAFE-alone-d.src: 10320.5 1486 bits; lets out 799 {'alone': 492, 'tag': 22, 'tag/nofield': 12, 'nofield': 101, 'several': 172}; refuses 0 good ones
+UNSAFE-alone-e               10182.36 1456 bits run 2042.4
+UNSAFE-alone-e.src: 10182.4 1456 bits; lets out 646 {'alone': 492, 'tag': 22, 'tag/nofield': 12, 'several': 76, 'nofield': 44}; refuses 0 good ones
+UNSAFE-sign-c                10053.63 1480 bits run 1781.6
+UNSAFE-sign-c.src: 10053.6 1480 bits; lets out 656 {'signed': 587, 'several': 22, 'tag': 22, 'tag/nofield': 12, 'nofield': 13}; refuses 0 good ones
+UNSAFE-alone-r5              10670.04 1538 bits run 2090.0
+UNSAFE-alone-r5.src: 10670.0 1538 bits; lets out 34 {'tag': 22, 'tag/nofield': 12}; refuses 0 good ones
+alone-r6                     10359.71 1490 bits run 2043.7
+alone-r6.src: 10359.7 1490 bits; lets out 0 {}; refuses 0 good ones

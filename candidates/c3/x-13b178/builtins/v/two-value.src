@@ -1,0 +1,2 @@
+(\ c (case (case [#unConstrData c] (\ _ f f)) (\ tx r [(\ v (case (case [#unListData [#headList (case [#unConstrData tx] (\ _ [#dropList 8]))]] [(\ s [s s]) (\ s x t [#addInteger [#lookupCoin [#unBData x] $ v] (case t [s s] 0)])]) error error unit unit))
+ (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case r (\ _ #headList))] #dropList)]] (\ _ #headList))] [(\ s [s s]) (\ s x t [#insertCoin [#unBData x] $ 1 (case t [s s] (raw 13 0))])])])))

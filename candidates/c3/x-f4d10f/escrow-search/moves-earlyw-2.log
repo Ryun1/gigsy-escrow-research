@@ -1,0 +1,10 @@
+start 10309.9 1472 bits, smooth 10177.9, 0 wrong of 14046
+  FOUND 10309.5 1479 bits: [(\ v1 [(\ v2 [v2 [v2 (\ v3 v4 v5 (case v5 (\ v6 (case [#unConstrData v6] (\ v7 v8 v9 (case v9 [v2 (\ v10 v11 v12 (case v11 [v2 [v2 (\ v13 v14 v15 v16 (case [#dropList 6 v4] [v2 [v2 (\ v17 v18 v19 v20 (case [(case [#unMapData (case v20 [v1 [#equalsData v13]])] (\ v21 (case v8 (\ v22 (case [#equalsData v13 (case [#unConstrData (case [#unConstrData v22] (\ v23 #headList))] (\ v24 [v1 [#equalsData [#constrData v24 [#mkCons v22 [#mkCons [v1 [v2 (\ v25 v26 (case [#equalsData v25 v10] false (case v26 [v2 (\ v27 v28 v29 (constr 1 v28))])))] v3] [#mkCons [#constrData v7 v15] v18]]]]] (case v4 (\ v30 #headList))]))] #chooseList)) (\ v31 [v2 (\ v32 v33 (case [#lessThanEqualsInteger [#unIData v32] [#unIData [#headList v14]]] v7))])))) v17] error unit))]]))]]))]))))))]]) (\ v34 v35 (case [#unConstrData v35] (\ v36 v37 (case v37 v34))))]) (\ v38 v39 (case [#unListData v39] [(\ v40 [v40 v40]) (\ v41 v42 v43 (case [v38 v42] (case v43 [v41 v41]) #headList))]))]
+    level 1, 5 s, by entry in
+level 1: opened 1 of 1, 242 priced, kept 42 right [6, 12, 12, 12] and 10 not yet, left 40; best 10309.5, smooth 10177.9; 6 s
+level 2: opened 9 of 52, 2011 priced, kept 44 right [8, 12, 12, 12] and 12 not yet, left 615; best 10309.5, smooth 10177.9; 44 s
+level 3: opened 11 of 56, 2416 priced, kept 44 right [8, 12, 12, 12] and 12 not yet, left 707; best 10309.5, smooth 10177.9; 67 s
+level 4: opened 3 of 56, 680 priced, kept 44 right [8, 12, 12, 12] and 10 not yet, left 186; best 10309.5, smooth 10177.9; 78 s
+round 2 from 2 programs, width 90
+level 5: opened 2 of 2, 449 priced, kept 52 right [6, 10, 18, 18] and 14 not yet, left 92; best 10309.5, smooth 10177.9; 85 s
+end (time): made 304360, repeats 158499, priced 5798, tested 4158, right 226; 10309.9 -> 10309.5; moves that helped {"entry": 1, "in": 1}

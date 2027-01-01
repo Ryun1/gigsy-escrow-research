@@ -1,0 +1,12 @@
+; L4: the search hands on: L p k x, a hit gives k, which then takes the rest of the list the case was feeding from
+(let (H (\ k x (case [#unConstrData x] (\ g f (case f k))))
+      L (\ p k x [(\ s [s s [#unListData x]]) (\ s l (case l (\ h t (case [p h] [s s t] k))))]))
+ [H [H (\ ins txr r (case r (\ red i (case i [H (\ ref od z (case od [H [H (\ cr dlr z1 z2
+  (case [#dropList 6 txr] [H [H (\ kind nn up u (case u [L [#equalsData cr] (\ v
+   (case (case [#unConstrData red] (\ tag fs (case fs
+      (\ w t [H (\ ow z3 (case [#unConstrData ow] (\ tg hs (case [#equalsData cr [#headList hs]]
+          [L [H (\ rf ot (case [#equalsData ref rf] false
+             (case ot [H (\ a vt z4 (case [#tailList txr] [L [#equalsData [#constrData tag [#mkCons w [#mkCons [#headList vt] [#mkCons [#constrData tg t] nn]]]]] (\ z6 t)]))])))]
+           [#tailList [#unMapData [#headList v]]] ins])))) w])
+      [H (\ s z5 (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dlr]]] tag)) kind])))
+    error unit))]))]]))]]))]))))]])

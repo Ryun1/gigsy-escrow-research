@@ -1,0 +1,16 @@
+## QS-hxny-eager | --under 5000.39 --lets 3 --rich --nosort | 9635840 choices, 20.0s, CUT OFF: 0 right, 22359 that open too much, 0 too dear for strangers
+## QS-hxny-lazy | --under 5000.39 --lets 3 --rich --nosort | 1173529 choices, 2.2s, finished: 0 right, 1292 that open too much, 0 too dear for strangers
+## QS-hxnym-eager | --under 5000.39 --lets 3 --rich --nosort | 1538949 choices, 2.9s, finished: 0 right, 2309 that open too much, 0 too dear for strangers
+## QS-hxnym-lazy | --under 5000.39 --lets 3 --rich --nosort | 52889 choices, 0.1s, finished: 0 right, 69 that open too much, 0 too dear for strangers
+## QS-xnhy-eager | --under 5000.39 --lets 3 --rich --nosort | 9671424 choices, 20.0s, CUT OFF: 0 right, 22114 that open too much, 0 too dear for strangers
+## QS-xnhy-lazy | --under 5000.39 --lets 3 --rich --nosort | 875141 choices, 1.7s, finished: 0 right, 1109 that open too much, 0 too dear for strangers
+## QS-xnhym-eager | --under 5000.39 --lets 3 --rich --nosort | 1139958 choices, 2.4s, finished: 0 right, 1782 that open too much, 0 too dear for strangers
+## QS-xnhym-lazy | --under 5000.39 --lets 3 --rich --nosort | 40573 choices, 0.1s, finished: 0 right, 63 that open too much, 0 too dear for strangers
+## QK-hxnx-eager | --under 5000.39 --lets 3 --rich --nosort | 9126912 choices, 20.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+## QK-hxnx-lazy | --under 5000.39 --lets 3 --rich --nosort | 5113096 choices, 11.3s, finished: 0 right, 38 that open too much, 0 too dear for strangers
+## QK-hxnxm-eager | --under 5000.39 --lets 3 --rich --nosort | 6386271 choices, 12.8s, finished: 0 right, 93 that open too much, 0 too dear for strangers
+## QK-hxnxm-lazy | --under 5000.39 --lets 3 --rich --nosort | 207809 choices, 0.4s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## QK-xnhx-eager | --under 5000.39 --lets 3 --rich --nosort | 9871104 choices, 20.0s, CUT OFF: 0 right, 30 that open too much, 0 too dear for strangers
+## QK-xnhx-lazy | --under 5000.39 --lets 3 --rich --nosort | 3589064 choices, 6.8s, finished: 0 right, 12 that open too much, 0 too dear for strangers
+## QK-xnhxm-eager | --under 5000.39 --lets 3 --rich --nosort | 4550150 choices, 8.0s, finished: 0 right, 48 that open too much, 0 too dear for strangers
+## QK-xnhxm-lazy | --under 5000.39 --lets 3 --rich --nosort | 157604 choices, 0.3s, finished: 0 right, 0 that open too much, 0 too dear for strangers

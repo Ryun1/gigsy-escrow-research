@@ -1,0 +1,41 @@
+drop-head: start 8041.469; 78 frames and 184 ways of working within 200, 36 others, 2 fail alone (tx=late; elem=rest-open); 22903 programs priced; 154 sets that could come within 90 of 7,720.39 (0 don't build), 3572 nodes; guess off by -0.00 to 0.00; 1.8 + 15.3 + 0.1 s
+  972 bits: least run 2361.061, 7817.061 | opener=snd, who=W:o, ilist=tail
+  973 bits: least run 2344.168, 7800.168 | opener=pair, who=W:o, ilist=tail; search=twice
+  974 bits: least run 2342.702, 7798.702 | pick=state, work=hit; opener=snd, who=W:o, ilist=tail
+  975 bits: least run 2264.389, 7720.389 | opener=pair, who=W:o, ilist=tail
+  976 bits: least run 2256.548, 7756.548 | pick=end-number, work=number; opener=pair, who=W:o, ilist=tail
+  977 bits: least run 2246.030, 7746.030 | pick=state, work=hit; opener=pair, who=W:o, ilist=tail
+  981 bits: least run 2271.172, 7771.172 | opener=pair, who=W:o, ilist=tail; map=case7
+  982 bits: least run 2263.330, 7763.330 | pick=end-number, work=number; opener=pair, who=W:o, ilist=tail; map=case7
+  983 bits: least run 2252.813, 7752.813 | pick=state, work=hit; opener=pair, who=W:o, ilist=tail; map=case7
+  984 bits: least run 2245.112, 7789.112 | pick=state, work=hit; opener=pair, who=W:o, ilist=tail; map=case8
+  985 bits: least run 2298.900, 7842.900 | pick=outs, V=opened; opener=pair, who=W:o, ilist=tail
+  986 bits: least run 2264.389, 7808.389 | opener=pair, who=W:o, ilist=tail; hname=yes
+  988 bits: least run 2246.030, 7790.030 | pick=state, work=hit; opener=pair, who=W:o, ilist=tail; hname=yes
+  989 bits: least run 2262.519, 7806.519 | pick=end-number, work=number; opener=pair, who=W:o, ilist=case; map=case7
+  990 bits: least run 2252.002, 7796.002 | pick=state, work=hit; opener=pair, who=W:o, ilist=case; map=case7
+  991 bits: least run 2243.618, 7787.618 | opener=pair, who=W:o, ilist=tail; search=karg
+  995 bits: least run 2223.765, 7811.765 | option=late; opener=pair, who=W:o, ilist=tail
+  996 bits: least run 2215.924, 7803.924 | pick=end-number, work=number, option=late; opener=pair, who=W:o, ilist=tail
+  997 bits: least run 2205.406, 7793.406 | pick=state, work=hit, option=late; opener=pair, who=W:o, ilist=tail
+ 0 7720.389 975 2264.389 opener=pair, who=W:o, ilist=tail  (2 alike)
+ 1 7746.030 977 2246.030 pick=state, work=hit; opener=pair, who=W:o, ilist=tail  (4 alike)
+ 2 7752.813 983 2252.813 pick=state, work=hit; opener=pair, who=W:o, ilist=tail; map=case7  (4 alike)
+ 3 7755.630 983 2255.630 pick=end-number, work=number; opener=pair, who=W:o, ilist=tail; map=case8  (6 alike)
+ 4 7755.737 983 2255.737 pick=end-number, work=number; opener=pair, who=W:o, ilist=case  (6 alike)
+ 5 7756.548 976 2256.548 pick=end-number, work=number; opener=pair, who=W:o, ilist=tail  (6 alike)
+ 6 7763.330 982 2263.330 pick=end-number, work=number; opener=pair, who=W:o, ilist=tail; map=case7  (6 alike)
+ 7 7763.471 982 2263.471 opener=pair, who=W:o, ilist=tail; map=case8  (2 alike)
+ 8 7763.578 982 2263.578 opener=pair, who=W:o, ilist=case  (2 alike)
+ 9 7771.172 981 2271.172 opener=pair, who=W:o, ilist=tail; map=case7  (2 alike)
+10 7787.618 991 2243.618 opener=pair, who=W:o, ilist=tail; search=karg  (2 alike)
+11 7788.302 991 2244.302 pick=state, work=hit; opener=pair, who=W:o, ilist=case; map=case8  (4 alike)
+12 7789.112 984 2245.112 pick=state, work=hit; opener=pair, who=W:o, ilist=tail; map=case8  (4 alike)
+13 7789.219 984 2245.219 pick=state, work=hit; opener=pair, who=W:o, ilist=case  (4 alike)
+14 7790.030 988 2246.030 pick=state, work=hit; opener=pair, who=W:o, ilist=tail; hname=yes  (4 alike)
+15 7793.406 997 2205.406 pick=state, work=hit, option=late; opener=pair, who=W:o, ilist=tail  (4 alike)
+16 7796.002 990 2252.002 pick=state, work=hit; opener=pair, who=W:o, ilist=case; map=case7  (4 alike)
+17 7798.702 974 2342.702 pick=state, work=hit; opener=snd, who=W:o, ilist=tail  (4 alike)
+18 7798.819 990 2254.819 pick=end-number, work=number; opener=pair, who=W:o, ilist=case; map=case8  (6 alike)
+19 7800.168 973 2344.168 opener=pair, who=W:o, ilist=tail; search=twice  (2 alike)
+nothing at 7,720 or less

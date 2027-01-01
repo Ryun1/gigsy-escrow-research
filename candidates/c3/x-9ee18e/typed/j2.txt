@@ -1,0 +1,51 @@
+ksy-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+ksy-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+sky-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+sky-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+kys-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+kys-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+N-HE 5000.375 100 --cmin 8 --glue 10 --first 10
+N-HNE 5000.375 100 --cmin 8 --glue 10 --first 10
+N-HR 5000.375 60 --cmin 8 --glue 10 --first 10
+--
+sky-g-PSR 5002.6 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager --part 0/2
+--
+sky-g-PSR 5002.6 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager --part 1/2
+--
+yks-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+yks-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+syk-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+syk-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+ysk-1-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+ysk-3-PSR 5000.375 40 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+--
+ksy-1-PSR 5036.3 200 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+ksy-3-PSR 5000.375 60 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+ksy-3-PSR 5074.3 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+sky-g-PSR 5000.375 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+--
+ksy-g-PSR 5000.375 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+kys-g-PSR 5000.375 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=x --eager
+--
+yks-g-PSR 5000.375 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+--
+syk-g-PSR 5000.375 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=s --eager
+--
+ysk-g-PSR 5000.375 290 --cmin 12 --glue 10 --first 10 --kind n=L,s=y --eager
+--
+N-HES 5000.375 290 --cmin 8 --glue 10 --first 10
+--
+N-HE 5063.2 290 --cmin 8 --glue 10 --first 10
+--
+N-HNES 5000.375 290 --cmin 8 --glue 10 --first 10
+--
+N-HRE 5000.375 290 --cmin 8 --glue 10 --first 10 --part 0/3
+--
+N-HRE 5000.375 290 --cmin 8 --glue 10 --first 10 --part 1/3
+--
+N-HRE 5000.375 290 --cmin 8 --glue 10 --first 10 --part 2/3
+--

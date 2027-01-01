@@ -1,0 +1,6 @@
+only-late: start 8127.803; 3 frames and 50 ways of working within 100, 31 others, 1 fail alone (elem=rest-open); 3825 programs priced; 8 sets that could come within 420 of 7,720.39 (0 don't build), 103 nodes; guess off by 0.00 to 0.00; 1.4 + 1.0 + 0.0 s
+  1036 bits: least run 2330.321, 8138.321 | pick=list, work=list, place=in
+  1037 bits: least run 2319.803, 8127.803 | as now
+ 0 8127.803 1037 2319.803 as now  (4 alike)
+ 1 8138.321 1036 2330.321 pick=list, work=list, place=in  (4 alike)
+nothing at 7,720 or less

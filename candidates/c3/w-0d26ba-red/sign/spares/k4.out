@@ -1,0 +1,23 @@
+== k4: 89 bytes, .hex the same: True
+   9870 contexts, all on scalus, 9004 possible, 3066 of them opened by theirs. HOLES 0, notes 10. engine against scalus 0 different. endless 0. opened and ours dearer in mem 0, cpu 0
+   possible [contexts, theirs opens, ours opens]: {'spend': [6200, 3066, 3066], 'spend without a datum': [22, 0, 0], 'mint': [32, 0, 0], 'withdraw': [30, 0, 0], 'vote': [62, 0, 0], 'certificate': [1860, 0, 0], 'proposal': [798, 0, 0]}
+     note theirs 0 ours 1 Constr0(Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b])
+     note theirs 0 ours 1 Constr0(Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b])
+     note theirs 0 ours 1 Constr0(Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]))
+   24 orders and subsets, linear in the strangers of each of the 4 gaps. Parts where ours is dearer: mem 0, cpu 0. Largest ours/theirs: mem 56.4%, cpu 37.8%
+   caught: one key is enough: 522 possible, 6 notes, opens wrongly on 522
+   caught: no miss allowed: 523 possible, 0 notes, opens wrongly on 0
+   MISSED: a second miss allowed (z = g again): 0 possible, 4 notes, opens wrongly on 0
+   caught: the last key may miss: 522 possible, 4 notes, opens wrongly on 522
+   caught: a hit gives the signers left, not the keys: 532 possible, 3 notes, opens wrongly on 356
+   caught: no signers counts as a hit: 30 possible, 8 notes, opens wrongly on 30
+   caught: only the first signer counts: 1023 possible, 3 notes, opens wrongly on 0
+   caught: smaller counts as equal: 902 possible, 4 notes, opens wrongly on 902
+   caught: answers swapped: 1014 possible, 5 notes, opens wrongly on 1014
+   caught: the redeemer read as the info: 1022 possible, 4 notes, opens wrongly on 0
+   caught: first field, whatever the purpose: 1023 possible, 8 notes, opens wrongly on 0
+   MISSED: last field, whatever the purpose: 0 possible, 6 notes, opens wrongly on 0
+   caught: not a spend opens: 918 possible, 269 notes, opens wrongly on 918
+   11 of 13, on 3290 contexts

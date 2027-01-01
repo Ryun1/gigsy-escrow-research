@@ -1,0 +1,5 @@
+(let (op (\ k x (case (case [#unConstrData x] #dropList) k)))
+[op (\ tx r [op [op (\ kl _ _
+ [(\ b [(\ _ unit) (case (case [#unListData [#headList (case [#unConstrData tx] (\ _ [#dropList 8]))]] [b b]) [b b])])
+     (\ s x t (case [#unListData kl] [(\ z [z z]) (\ z k u (case [#equalsData x k] (case u [z z] (case t [s s])) t))]))])]
+    (case r (\ _ #headList))])])

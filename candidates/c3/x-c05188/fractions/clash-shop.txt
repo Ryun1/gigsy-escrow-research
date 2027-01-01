@@ -1,0 +1,88 @@
+shop | slots | pairs | exclude | change |
+| opener+purpose x info+check+leftovers | 244 | 110 | 0 |
+| opener+purpose x ctx | 4 | 2 | 0 |
+| opener+purpose x option | 4 | 2 | 1 |
+| opener+purpose x place | 4 | 2 | 2 |
+| opener+purpose x loop | 12 | 6 | 0 |
+| opener+purpose x test | 20 | 12 | 0 |
+| opener+purpose x walk | 16 | 16 | 0 |
+| opener+purpose x map | 16 | 8 | 0 |
+| opener+purpose x outs | 16 | 8 | 0 |
+| opener+purpose x head | 4 | 2 | 0 |
+| opener+purpose x second | 4 | 4 | 0 |
+| opener+purpose x lookup | 4 | 2 | 0 |
+| opener+purpose x coin | 4 | 2 | 0 |
+| opener+purpose x hname | 12 | 6 | 0 |
+| opener+purpose x output | 8 | 4 | 2 |
+| info+check+leftovers x ctx | 61 | 18 | 0 |
+| info+check+leftovers x option | 61 | 16 | 0 |
+| info+check+leftovers x place | 61 | 41 | 16 |
+| info+check+leftovers x loop | 183 | 48 | 0 |
+| info+check+leftovers x test | 305 | 125 | 60 |
+| info+check+leftovers x walk | 244 | 244 | 0 |
+| info+check+leftovers x map | 244 | 64 | 0 |
+| info+check+leftovers x outs | 244 | 96 | 0 |
+| info+check+leftovers x head | 61 | 16 | 30 |
+| info+check+leftovers x second | 61 | 61 | 0 |
+| info+check+leftovers x lookup | 61 | 16 | 0 |
+| info+check+leftovers x coin | 61 | 16 | 0 |
+| info+check+leftovers x hname | 183 | 48 | 87 |
+| info+check+leftovers x output | 122 | 32 | 0 |
+| ctx x place | 1 | 1 | 0 |
+| ctx x test | 5 | 1 | 0 |
+| ctx x walk | 4 | 4 | 0 |
+| ctx x second | 1 | 1 | 0 |
+| option x place | 1 | 0 | 1 |
+| option x test | 5 | 1 | 0 |
+| option x walk | 4 | 4 | 0 |
+| option x second | 1 | 1 | 0 |
+| option x hname | 3 | 0 | 3 |
+| place x test | 5 | 1 | 0 |
+| place x walk | 4 | 4 | 0 |
+| place x second | 1 | 1 | 0 |
+| loop x test | 15 | 3 | 2 |
+| loop x walk | 12 | 12 | 0 |
+| loop x second | 3 | 3 | 0 |
+| loop x output | 6 | 4 | 2 |
+| test x walk | 20 | 20 | 0 |
+| test x map | 20 | 4 | 8 |
+| test x outs | 20 | 4 | 4 |
+| test x head | 5 | 1 | 2 |
+| test x second | 5 | 5 | 0 |
+| test x lookup | 5 | 1 | 2 |
+| test x coin | 5 | 1 | 2 |
+| test x hname | 15 | 3 | 4 |
+| test x output | 10 | 2 | 0 |
+| walk x map | 16 | 16 | 0 |
+| walk x outs | 16 | 16 | 0 |
+| walk x head | 4 | 4 | 0 |
+| walk x second | 4 | 4 | 0 |
+| walk x lookup | 4 | 4 | 0 |
+| walk x coin | 4 | 4 | 0 |
+| walk x hname | 12 | 12 | 0 |
+| walk x output | 8 | 8 | 0 |
+| map x outs | 16 | 6 | 0 |
+| map x second | 4 | 4 | 0 |
+| map x hname | 12 | 0 | 4 |
+| outs x second | 4 | 4 | 0 |
+| outs x hname | 12 | 0 | 10 |
+| head x second | 1 | 1 | 0 |
+| head x hname | 3 | 0 | 2 |
+| second x lookup | 1 | 1 | 0 |
+| second x coin | 1 | 1 | 0 |
+| second x hname | 3 | 3 | 0 |
+| second x output | 2 | 2 | 0 |
+| lookup x coin | 1 | 1 | 0 |
+cheapest together, among pairs that help each other (bits and run saved by meeting, then the pair's total 5.5 x bits + run):
+  -3 -6.924  total +60.607  info=head WITH hname=yes
+  -3 -6.924  total +60.607  info=head, nils=end WITH hname=yes
+  -3 -6.924  total +60.607  info=head, guard=amount WITH hname=yes
+  -3 -6.924  total +60.607  info=head, guard=amount, nils=end WITH hname=yes
+  -7 -0.000  total +92.378  info=head WITH hname=second
+  -7 -0.000  total +92.378  info=head, nils=end WITH hname=second
+  -7 -0.000  total +92.378  info=head, guard=amount WITH hname=second
+  -7 -0.000  total +92.378  info=head, guard=amount, nils=end WITH hname=second
+  +0 -60.881  total +114.320  guard=error WITH test=amount-first
+  +0 -60.881  total +114.320  guard=error, nils=end WITH test=amount-first
+  +0 -60.881  total +114.320  guard=end WITH test=amount-first
+  +0 -60.881  total +114.320  guard=end, nils=end WITH test=amount-first

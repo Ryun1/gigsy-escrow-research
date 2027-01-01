@@ -1,0 +1,3 @@
+; refund alone, time-lock's best layout with the redeemer opened by hand
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r4 (case (case [g (case [g r4] (\ _ g))] #dropList) (\ owner r9 [(\ s [(case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanEqualsInteger [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))] [#unIData [#headList r9]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s]
+ (case [#unConstrData [#headList r4]] (\ t f (case t error (case f error unit))))))]))))) (\ p [#unConstrData (case p (\ _ #headList))])])

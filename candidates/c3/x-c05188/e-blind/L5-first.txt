@@ -1,0 +1,12 @@
+; L5: a finished search is a function still waiting: L p x k gives k, and k is whatever list tail the case or the opener was going to pass anyway
+(let (H (\ k x (case [#unConstrData x] (\ g f (case f k))))
+      L (\ p x k [(\ s [s s [#unListData x]]) (\ s l (case l (\ h t (case [p h] [s s t] k))))]))
+ [H [H (\ ins txr r (case r (\ red i (case i [H (\ ref od z (case od [H [H (\ cr dlr z1 z2
+  (case [#dropList 6 txr] [H [H (\ kind nn up u (case (case u [L [#equalsData cr]]) (\ rd z7
+   (case (case [#unConstrData red] (\ tag fs (case fs
+      (\ w t [H (\ ow z3 (case [#unConstrData ow] (\ tg hs (case [#equalsData cr [#headList hs]]
+          (case [#unMapData rd] (\ pr [L [H (\ rf ot (case [#equalsData ref rf] false
+             (case ot [H (\ a vt [L [#equalsData [#constrData tag [#mkCons w [#mkCons [#headList vt] [#mkCons [#constrData tg t] nn]]]]] [#headList [#tailList txr]]])])))]
+             ins])))))) w])
+      [H (\ s z5 (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dlr]]] tag)) kind])))
+    error unit))))]]))]]))]))))]])

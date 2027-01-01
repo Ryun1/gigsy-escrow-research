@@ -1,0 +1,3 @@
+[(\ J [(\ W (\ c [(\ g (case (ints 0 0 1 2 3 2 2 2 2 2 2 3 4 2 3) [g g]))
+  (\ s n r k [(case n (\ p [J [p k]]) (\ p x [p [k x]]) (\ p l [p k [#tailList l]]) (\ p l (case l (\ h [p [k h]]))) (\ p _ [p k])) (case r [s s] (\ k k))])
+  (\ ins outs reds info _ @body) c])) @W]) @o]

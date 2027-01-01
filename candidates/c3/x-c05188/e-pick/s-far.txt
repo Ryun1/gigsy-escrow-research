@@ -1,0 +1,34 @@
+frames {'d6': 22, 'pick': 51, 'swap': 118, 'null': 1, 'open': 3, 'two-a': 137, 'two-b': 41}
+far: start 10882.091; frame 373, time 3, red 3, datum 3, sign 1, pay 2, search 10 within 60, 53 others, 8 fail alone (opener=drop; place=in; names=F; names=FN; names=FO; names=FON; names=I; names=IN); 22714 programs priced; 51 sets that could come within 40 of 10,173.78 (0 don't build), 156568 nodes; guess off by -0.00 to 0.00; 6.5 + 20.0 + 10.8 s
+  1458 bits: least run 2069.738, 10209.738 | frame=two-a, map=m, one=pick; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1459 bits: least run 2062.775, 10202.775 | map=list, winner=first; value=o; names=N; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1460 bits: least run 2042.004, 10182.004 | map=list, winner=first; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1461 bits: least run 2042.004, 10182.004 | map=list, winner=first, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1462 bits: least run 2065.831, 10205.831 | winner=first; value=o; names=N; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1463 bits: least run 2045.061, 10185.061 | winner=first; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1464 bits: least run 2045.061, 10229.061 | winner=first, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1465 bits: least run 2045.466, 10229.466 | map=list, winner=first; value=o; names=no; start=first; infov=case; eqname=no; mkname=no
+  1466 bits: least run 2045.466, 10229.466 | map=list, winner=first, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; mkname=no
+  1467 bits: least run 2041.545, 10225.545 | map=list, winner=first; value=inside; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+  1468 bits: least run 2041.545, 10225.545 | map=list, winner=first, slot=miss; value=inside; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+ 0 10182.004 1460 2042.004 map=list, winner=first; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+ 1 10182.004 1461 2042.004 map=list, winner=first, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+ 2 10185.061 1463 2045.061 winner=first; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+ 3 10202.775 1459 2062.775 map=list, winner=first; value=o; names=N; start=first; infov=case; eqname=no; cname=no; mkname=no
+ 4 10202.775 1460 2062.775 map=list, winner=first, slot=miss; value=o; names=N; start=first; infov=case; eqname=no; cname=no; mkname=no
+ 5 10205.831 1462 2065.831 winner=first; value=o; names=N; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+ 6 10205.831 1463 2065.831 winner=first, slot=miss; value=o; names=N; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+ 7 10209.738 1462 2069.738 frame=pick, map=m, one=pick; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+ 8 10209.738 1463 2069.738 frame=pick, map=m, one=pick, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+ 9 10209.738 1458 2069.738 frame=two-a, map=m, one=pick; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+10 10209.738 1459 2069.738 frame=two-a, map=m, one=pick, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+11 10212.701 1460 2072.701 map=list, winner=first; value=o; names=no; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+12 10212.701 1461 2072.701 map=list, winner=first, slot=miss; value=o; names=no; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+13 10213.200 1463 2073.200 frame=two-a, map=m, one=pick; value=o; names=no; start=first; infov=case; eqname=no; mkname=no  (2 alike)
+14 10216.622 1459 2076.622 map=list, winner=fsplain; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+15 10216.622 1460 2076.622 map=list, winner=fsplain, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+16 10218.473 1462 2078.473 frame=swap, map=early, one=pick; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no
+17 10218.473 1458 2078.473 frame=two-a, map=early, one=pick; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+18 10218.473 1459 2078.473 frame=two-a, map=early, one=pick, slot=miss; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+19 10221.935 1458 2081.935 frame=two-a, map=split, one=pick; value=o; names=no; start=first; infov=case; eqname=no; cname=no; mkname=no  (2 alike)
+nothing at 10,173.78 or less

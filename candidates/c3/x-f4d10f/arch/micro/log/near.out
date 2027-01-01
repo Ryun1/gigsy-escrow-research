@@ -1,0 +1,23 @@
+swap 848 tab hits 0 256 of 256
+counter 976 tab hits 0 305 of 306
+time-lock 704 tab hits 0 223 of 223
+two-of-three 651 tab hits 0 208 of 208
+shop 793 tab hits 0 254 of 254
+shop 795 tab hits 0 251 of 251
+secret 324 tab hits 0 84 of 84
+owner 483 tab hits 0 165 of 165
+time-lock 710 tab hits 0 203 of 203
+escrow 1478 tab hits 0 526 of 528
+swap 855 tab hits 0 245 of 246
+two-of-three 681 tab hits 0 216 of 216
+swap 848 mix hits 0 1183 of 1184
+counter 976 mix hits 0 779 of 780
+time-lock 704 mix hits 0 428 of 428
+two-of-three 651 mix hits 0 567 of 567
+shop 793 mix hits 0 1011 of 1011
+shop 795 mix hits 0 1151 of 1194
+secret 324 mix hits 0 78 of 78
+owner 483 mix hits 0 313 of 313
+time-lock 710 mix hits 0 379 of 379
+escrow 1478 mix hits 0 423 of 2814
+./near.sh: line 4: 57406 Terminated: 15          SRC=$R/near/$n-$b.tok ./run.sh $n $m --secs 55 --part $i/$k --show 5 >> log/near-$n-$b.$m 2>&1

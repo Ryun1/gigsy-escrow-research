@@ -1,0 +1,350 @@
+Analysis of sampling pj2 (pid 77439) every 1 millisecond
+Process:         pj2 [77439]
+Path:            /Users/USER/*/pj2
+Load Address:    0x102774000
+Identifier:      pj2
+Version:         0
+Code Type:       ARM64
+Platform:        macOS
+Parent Process:  zsh [77435]
+Target Type:     live task
+
+Date/Time:       2027-01-01 15:00:14.232 +0000
+Launch Time:     2027-01-01 15:00:06.040 +0000
+OS Version:      macOS 26.6.2 (25G83)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+----
+
+Call graph:
+    849 Thread_124758351   DispatchQueue_1: com.apple.main-thread  (serial)
+      833 start  (in dyld) + 6992  [0x187e7c4e4]
+      + 193 main  (in pj2) + 20512  [0x102782968]
+      + ! 162 main  (in pj2) + 18240,18256,...  [0x102782088,0x102782098,...]
+      + ! 14 app(int, int, int)  (in pj2) + 32,76,...  [0x102775a0c,0x102775a38,...]
+      + ! 11 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + ! : 11 run(int, int*, int)  (in pj2) + 48,180,...  [0x102775460,0x1027754e4,...]
+      + ! 4 app(int, int, int)  (in pj2) + 316  [0x102775b28]
+      + ! : 4 fits(int, int, int)  (in pj2) + 28,48,...  [0x102775da4,0x102775db8,...]
+      + ! 2 app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+      + !   2 fits(int, int, int)  (in pj2) + 48,112  [0x102775db8,0x102775df8]
+      + 113 main  (in pj2) + 19832  [0x1027826c0]
+      + ! 47 add(int, int, int, int, int, int, int)  (in pj2) + 6412  [0x10277b1dc]
+      + ! : 46 add(int, int, int, int, int, int, int)  (in pj2) + 8624,8648,...  [0x10277ba80,0x10277ba98,...]
+      + ! : 1 add(int, int, int, int, int, int, int)::$_0::operator()(int, bool) const  (in pj2) + 52  [0x10277be4c]
+      + ! 38 add(int, int, int, int, int, int, int)  (in pj2) + 8744  [0x10277baf8]
+      + ! : 25 add(int, int, int, int, int, int, int)  (in pj2) + 8624,8648,...  [0x10277ba80,0x10277ba98,...]
+      + ! : 4 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 496  [0x10277c1e4]
+      + ! : | 4 sub(int, int)  (in pj2) + 8  [0x10277520c]
+      + ! : 4 sub(int, int)  (in pj2) + 356,352  [0x102775368,0x102775364]
+      + ! : 3 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 52,144,...  [0x10277c028,0x10277c084,...]
+      + ! : 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 152  [0x10277c08c]
+      + ! : | 1 leq(int, int)  (in pj2) + 8  [0x10277508c]
+      + ! : 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 232  [0x10277c0dc]
+      + ! :   1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 232  [0x10277c0dc]
+      + ! :     1 leq(int, int)  (in pj2) + 156  [0x102775120]
+      + ! 10 main  (in pj2) + 18160,18240,...  [0x102782038,0x102782088,...]
+      + ! 6 add(int, int, int, int, int, int, int)  (in pj2) + 5040  [0x10277ac80]
+      + ! : 6 add(int, int, int, int, int, int, int)  (in pj2) + 6200,6276,...  [0x10277b108,0x10277b154,...]
+      + ! 4 add(int, int, int, int, int, int, int)  (in pj2) + 2564  [0x10277a2d4]
+      + ! : 4 add(int, int, int, int, int, int, int)  (in pj2) + 2512,2912,...  [0x10277a2a0,0x10277a430,...]
+      + ! 2 add(int, int, int, int, int, int, int)  (in pj2) + 356  [0x102779a34]
+      + ! : 1 _platform_memset  (in libsystem_platform.dylib) + 180  [0x188251144]
+      + ! : 1 add(int, int, int, int, int, int, int)  (in pj2) + 328  [0x102779a18]
+      + ! 2 add(int, int, int, int, int, int, int)  (in pj2) + 7164  [0x10277b4cc]
+      + ! : 2 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 152  [0x10277c08c]
+      + ! :   1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 152  [0x10277c08c]
+      + ! :   | 1 leq(int, int)  (in pj2) + 140  [0x102775110]
+      + ! :   1 leq(int, int)  (in pj2) + 88  [0x1027750dc]
+      + ! :     1 leq(int, int)  (in pj2) + 300  [0x1027751b0]
+      + ! :       1 leq(int, int)  (in pj2) + 304  [0x1027751b4]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 3060  [0x10277a4c4]
+      + ! : 1 add(int, int, int, int, int, int, int)  (in pj2) + 4956  [0x10277ac2c]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 6928  [0x10277b3e0]
+      + ! : 1 add(int, int, int, int, int, int, int)  (in pj2) + 7020  [0x10277b43c]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 7792  [0x10277b740]
+      + ! : 1 add(int, int, int, int, int, int, int)::$_0::operator()(int, bool) const  (in pj2) + 36  [0x10277be3c]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 9356  [0x10277bd5c]
+      + !   1 <deduplicated_symbol>  (in pj2) + 116  [0x10278d404]
+      + !     1 operator new(unsigned long)  (in libc++abi.dylib) + 52  [0x1881fe7e8]
+      + !       1 _xzm_xzone_malloc_freelist_outlined  (in libsystem_malloc.dylib) + 756  [0x18806a994]
+      + 92 main  (in pj2) + 20448  [0x102782928]
+      + ! 47 main  (in pj2) + 18240,18256,...  [0x102782088,0x102782098,...]
+      + ! 26 app(int, int, int)  (in pj2) + 880,180,...  [0x102775d5c,0x102775aa0,...]
+      + ! 8 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + ! : 7 run(int, int*, int)  (in pj2) + 48,180,...  [0x102775460,0x1027754e4,...]
+      + ! : 1 mk(int, int, int, int)  (in pj2) + 60  [0x102774b88]
+      + ! 5 app(int, int, int)  (in pj2) + 316  [0x102775b28]
+      + ! : 5 fits(int, int, int)  (in pj2) + 0,4,...  [0x102775d88,0x102775d8c,...]
+      + ! 3 app(int, int, int)  (in pj2) + 864  [0x102775d4c]
+      + ! : 2 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + ! : | 2 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 112,220  [0x10278d280,0x10278d2ec]
+      + ! : 1 mk(int, int, int, int)  (in pj2) + 48  [0x102774b7c]
+      + ! 2 app(int, int, int)  (in pj2) + 844  [0x102775d38]
+      + ! : 2 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + ! :   2 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 180,228  [0x10278d2c4,0x10278d2f4]
+      + ! 1 app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+      + !   1 fits(int, int, int)  (in pj2) + 136  [0x102775e10]
+      + 65 main  (in pj2) + 27380  [0x10278443c]
+      + ! 61 main  (in pj2) + 23060,24196,...  [0x10278335c,0x1027837cc,...]
+      + ! 2 app(int, int, int)  (in pj2) + 40,256  [0x102775a14,0x102775aec]
+      + ! 1 app(int, int, int)  (in pj2) + 316  [0x102775b28]
+      + ! : 1 fits(int, int, int)  (in pj2) + 60  [0x102775dc4]
+      + ! 1 app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+      + !   1 fits(int, int, int)  (in pj2) + 52  [0x102775dbc]
+      + 51 main  (in pj2) + 26804  [0x1027841fc]
+      + ! 29 add(int, int, int, int, int, int, int)  (in pj2) + 6412  [0x10277b1dc]
+      + ! : 29 add(int, int, int, int, int, int, int)  (in pj2) + 8624,8648,...  [0x10277ba80,0x10277ba98,...]
+      + ! 16 main  (in pj2) + 21744,21832,...  [0x102782e38,0x102782e90,...]
+      + ! 4 add(int, int, int, int, int, int, int)  (in pj2) + 8744  [0x10277baf8]
+      + ! : 2 add(int, int, int, int, int, int, int)  (in pj2) + 8624  [0x10277ba80]
+      + ! : 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 232  [0x10277c0dc]
+      + ! : | 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 232  [0x10277c0dc]
+      + ! : |   1 leq(int, int)  (in pj2) + 168  [0x10277512c]
+      + ! : 1 sub(int, int)  (in pj2) + 356  [0x102775368]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 2564  [0x10277a2d4]
+      + ! : 1 add(int, int, int, int, int, int, int)  (in pj2) + 2912  [0x10277a430]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 7352  [0x10277b588]
+      + !   1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 544  [0x10277c214]
+      + 51 main  (in pj2) + 27344  [0x102784418]
+      + ! 44 main  (in pj2) + 21744,21808,...  [0x102782e38,0x102782e78,...]
+      + ! 5 app(int, int, int)  (in pj2) + 96,212,...  [0x102775a4c,0x102775ac0,...]
+      + ! 1 app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+      + ! : 1 fits(int, int, int)  (in pj2) + 60  [0x102775dc4]
+      + ! 1 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + !   1 run(int, int*, int)  (in pj2) + 32  [0x102775450]
+      + 48 main  (in pj2) + 27592  [0x102784510]
+      + ! 41 main  (in pj2) + 23076,21940,...  [0x10278336c,0x102782efc,...]
+      + ! 7 app(int, int, int)  (in pj2) + 76,104,...  [0x102775a38,0x102775a54,...]
+      + 33 main  (in pj2) + 31376  [0x1027853d8]
+      + ! 31 main  (in pj2) + 30536,32412,...  [0x102785090,0x1027857e4,...]
+      + ! 1 main::$_49::operator()(int, int, int) const  (in pj2) + 660  [0x10278a6b4]
+      + ! : 1 std::__hash_table<std::__hash_value_type<unsigned long long, std::vector<int>>>::__emplace_unique[abi:nqe220106]<std::piecewise_construct_t const&, std::tuple<unsigned long long const&>, std::tuple<>>(std::piecewise_construct_t const&, std::tuple<unsigned long long const&>&&, std::tuple<>&&)::'lambda'(unsigned long long const&, std::piecewise_construct_t const&, std::tuple<unsigned long long const&>&&, std::tuple<>&&)::operator()(unsigned long long const&, std::piecewise_construct_t const&, std::tuple<unsigned long long const&>&&, std::tuple<>&&) const  (in pj2) + 92  [0x10278c7f0]
+      + ! 1 main::$_49::operator()(int, int, int) const  (in pj2) + 1160  [0x10278a8a8]
+      + 20 main  (in pj2) + 32664  [0x1027858e0]
+      + ! 13 main  (in pj2) + 30536,31248,...  [0x102785090,0x102785358,...]
+      + ! 6 app(int, int, int)  (in pj2) + 76,880,...  [0x102775a38,0x102775d5c,...]
+      + ! 1 app(int, int, int)  (in pj2) + 316  [0x102775b28]
+      + !   1 fits(int, int, int)  (in pj2) + 48  [0x102775db8]
+      + 19 main  (in pj2) + 27628  [0x102784534]
+      + ! 15 main  (in pj2) + 24232,27000,...  [0x1027837f0,0x1027842c0,...]
+      + ! 3 app(int, int, int)  (in pj2) + 256,288,...  [0x102775aec,0x102775b0c,...]
+      + ! 1 app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+      + !   1 fits(int, int, int)  (in pj2) + 136  [0x102775e10]
+      + 18 main  (in pj2) + 19088  [0x1027823d8]
+      + ! 9 main  (in pj2) + 18240,19108,...  [0x102782088,0x1027823ec,...]
+      + ! 7 app(int, int, int)  (in pj2) + 88,96,...  [0x102775a44,0x102775a4c,...]
+      + ! 1 app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+      + ! : 1 fits(int, int, int)  (in pj2) + 48  [0x102775db8]
+      + ! 1 run(int, int*, int)  (in pj2) + 708  [0x1027756f4]
+      + 16 main  (in pj2) + 32696  [0x102785900]
+      + ! 14 main  (in pj2) + 32484,32392,...  [0x10278582c,0x1027857d0,...]
+      + ! 1 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + ! : 1 run(int, int*, int)  (in pj2) + 180  [0x1027754e4]
+      + ! 1 app(int, int, int)  (in pj2) + 880  [0x102775d5c]
+      + 15 app(int, int, int)  (in pj2) + 908,912,...  [0x102775d78,0x102775d7c,...]
+      + 15 main  (in pj2) + 19256  [0x102782480]
+      + ! 8 app(int, int, int)  (in pj2) + 40,52,...  [0x102775a14,0x102775a20,...]
+      + ! 3 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + ! : 3 run(int, int*, int)  (in pj2) + 48,152,...  [0x102775460,0x1027754c8,...]
+      + ! 3 main  (in pj2) + 19216,19336  [0x102782458,0x1027824d0]
+      + ! 1 app(int, int, int)  (in pj2) + 844  [0x102775d38]
+      + !   1 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + !     1 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 112  [0x10278d280]
+      + 15 main  (in pj2) + 31840  [0x1027855a8]
+      + ! 6 main  (in pj2) + 30708,31248,...  [0x10278513c,0x102785358,...]
+      + ! 5 app(int, int, int)  (in pj2) + 32,88,...  [0x102775a0c,0x102775a44,...]
+      + ! 2 app(int, int, int)  (in pj2) + 316  [0x102775b28]
+      + ! : 2 fits(int, int, int)  (in pj2) + 0,156  [0x102775d88,0x102775e24]
+      + ! 2 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + !   2 run(int, int*, int)  (in pj2) + 180,1084  [0x1027754e4,0x10277586c]
+      + 14 main  (in pj2) + 15092  [0x10278143c]
+      + ! 14 main::$_45::operator()(int, std::function<void (int)>) const  (in pj2) + 108  [0x10278a328]
+      + !   8 std::__function::__func<main::$_28, void (int)>::operator()(int&&)  (in pj2) + 684  [0x1027951dc]
+      + !   : 5 add(int, int, int, int, int, int, int)  (in pj2) + 8744  [0x10277baf8]
+      + !   : | 2 add(int, int, int, int, int, int, int)  (in pj2) + 8624  [0x10277ba80]
+      + !   : | 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 152  [0x10277c08c]
+      + !   : | + 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 152  [0x10277c08c]
+      + !   : | +   1 leq(int, int)  (in pj2) + 376  [0x1027751fc]
+      + !   : | 1 add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 64  [0x10277c034]
+      + !   : | 1 sub(int, int)  (in pj2) + 356  [0x102775368]
+      + !   : 2 add(int, int, int, int, int, int, int)  (in pj2) + 6928  [0x10277b3e0]
+      + !   : | 2 add(int, int, int, int, int, int, int)  (in pj2) + 6892,7020  [0x10277b3bc,0x10277b43c]
+      + !   : 1 add(int, int, int, int, int, int, int)  (in pj2) + 9404  [0x10277bd8c]
+      + !   :   1 <deduplicated_symbol>  (in pj2) + 116  [0x10278d404]
+      + !   :     1 operator new(unsigned long)  (in libc++abi.dylib) + 52  [0x1881fe7e8]
+      + !   :       1 _xzm_xzone_malloc  (in libsystem_malloc.dylib) + 136  [0x1880639d8]
+      + !   2 std::__function::__func<main::$_28, void (int)>::operator()(int&&)  (in pj2) + 524  [0x10279513c]
+      + !   : 2 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + !   :   2 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 244,272  [0x10278d304,0x10278d320]
+      + !   2 std::__function::__func<main::$_28, void (int)>::operator()(int&&)  (in pj2) + 560  [0x102795160]
+      + !   : 2 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + !   :   2 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 152,220  [0x10278d2a8,0x10278d2ec]
+      + !   1 mk(int, int, int, int)  (in pj2) + 836  [0x102774e90]
+      + !   1 std::__function::__func<main::$_28, void (int)>::operator()(int&&)  (in pj2) + 688  [0x1027951e0]
+      + 10 main  (in pj2) + 17848  [0x102781f00]
+      + ! 10 main  (in pj2) + 22996,23060,...  [0x10278331c,0x10278335c,...]
+      + 9 main  (in pj2) + 34244  [0x102785f0c]
+      + ! 4 main  (in pj2) + 30556,32444,...  [0x1027850a4,0x102785804,...]
+      + ! 2 add(int, int, int, int, int, int, int)  (in pj2) + 356  [0x102779a34]
+      + ! : 2 add(int, int, int, int, int, int, int)  (in pj2) + 316,328  [0x102779a0c,0x102779a18]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 2564  [0x10277a2d4]
+      + ! : 1 add(int, int, int, int, int, int, int)  (in pj2) + 3208  [0x10277a558]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 3060  [0x10277a4c4]
+      + ! : 1 live(int)  (in pj2) + 40  [0x10277606c]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 6928  [0x10277b3e0]
+      + !   1 add(int, int, int, int, int, int, int)  (in pj2) + 6880  [0x10277b3b0]
+      + 7 main  (in pj2) + 31876  [0x1027855cc]
+      + ! 3 app(int, int, int)  (in pj2) + 36,48,...  [0x102775a10,0x102775a1c,...]
+      + ! 3 main  (in pj2) + 30572,30740,...  [0x1027850b4,0x10278515c,...]
+      + ! 1 app(int, int, int)  (in pj2) + 788  [0x102775d00]
+      + !   1 run(int, int*, int)  (in pj2) + 48  [0x102775460]
+      + 6 main  (in pj2) + 32252  [0x102785744]
+      + ! 4 main  (in pj2) + 30708,30728,...  [0x10278513c,0x102785150,...]
+      + ! 2 app(int, int, int)  (in pj2) + 88,96  [0x102775a44,0x102775a4c]
+      + 5 main  (in pj2) + 25992  [0x102783ed0]
+      + ! 5 main  (in pj2) + 22020,23060,...  [0x102782f4c,0x10278335c,...]
+      + 4 main  (in pj2) + 15048  [0x102781410]
+      + ! 3 close_level(int)  (in pj2) + 756  [0x10277c738]
+      + ! : 3 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+      + ! :   3 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+      + ! :     3 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+      + ! :       2 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+      + ! :       | 1 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+      + ! :       | + 1 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+      + ! :       | +   1 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 240  [0x10278e038]
+      + ! :       | +     1 std::__sort3[abi:nqe220106]<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, 0>(E*, E*, E*, close_level(int)::$_2&)  (in pj2) + 200  [0x10278f430]
+      + ! :       | 1 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1168  [0x10278e3d8]
+      + ! :       1 std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 4968  [0x10278f2b0]
+      + ! 1 close_level(int)  (in pj2) + 2596  [0x10277ce68]
+      + 3 main  (in pj2) + 17672  [0x102781e50]
+      + ! 3 main::$_45::operator()(int, std::function<void (int)>) const  (in pj2) + 108  [0x10278a328]
+      + !   2 add(int, int, int, int, int, int, int)  (in pj2) + 8744  [0x10277baf8]
+      + !   : 2 add(int, int, int, int, int, int, int)  (in pj2) + 8624  [0x10277ba80]
+      + !   1 add(int, int, int, int, int, int, int)  (in pj2) + 6412  [0x10277b1dc]
+      + !     1 add(int, int, int, int, int, int, int)  (in pj2) + 8648  [0x10277ba98]
+      + 3 main  (in pj2) + 32280  [0x102785760]
+      + ! 2 main  (in pj2) + 30536,30728  [0x102785090,0x102785150]
+      + ! 1 app(int, int, int)  (in pj2) + 212  [0x102775ac0]
+      + 2 main  (in pj2) + 15212  [0x1027814b4]
+      + ! 2 main::$_45::operator()(int, std::function<void (int)>) const  (in pj2) + 108  [0x10278a328]
+      + !   1 std::__function::__func<main::$_29, void (int)>::operator()(int&&)  (in pj2) + 312  [0x102795760]
+      + !   : 1 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + !   :   1 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 120  [0x10278d288]
+      + !   1 std::__function::__func<main::$_29, void (int)>::operator()(int&&)  (in pj2) + 720  [0x1027958f8]
+      + !     1 mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+      + !       1 std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 272  [0x10278d320]
+      + 2 main  (in pj2) + 30276  [0x102784f8c]
+      + ! 1 add(int, int, int, int, int, int, int)  (in pj2) + 4572  [0x10277aaac]
+      + ! : 1 clash(int, int)  (in pj2) + 180  [0x1027790b4]
+      + ! 1 main  (in pj2) + 30552  [0x1027850a0]
+      + 1 main  (in pj2) + 26028  [0x102783ef4]
+      + ! 1 main  (in pj2) + 22996  [0x10278331c]
+      + 1 main  (in pj2) + 31352  [0x1027853c0]
+      + ! 1 main::$_49::operator()(int, int, int) const  (in pj2) + 104  [0x10278a488]
+      + 1 main  (in pj2) + 34364  [0x102785f84]
+      + ! 1 main  (in pj2) + 33852  [0x102785d84]
+      + 1 main::$_49::operator()(int, int, int) const  (in pj2) + 124  [0x10278a49c]
+      16 start  (in dyld) + 7040  [0x187e7c514]
+        16 dyld4::LibSystemHelpersWrapper::exit(int) const  (in dyld) + 164  [0x187e7c5f0]
+          16 dyld4::LibSystemHelpers::exit(int) const  (in libdyld.dylib) + 20  [0x187e442e4]
+            16 exit  (in libsystem_c.dylib) + 44  [0x1880fc5dc]
+              16 __cxa_finalize_ranges  (in libsystem_c.dylib) + 416  [0x1880fc7dc]
+                8 std::unordered_map<V, int, H>::~unordered_map[abi:nqe220106]()  (in pj2) + 32  [0x102774798]
+                ! 7 _xzm_free  (in libsystem_malloc.dylib) + 136,48,...  [0x1880641a0,0x188064148,...]
+                ! 1 _xzm_xzone_madvise_batch  (in libsystem_malloc.dylib) + 456  [0x18806c098]
+                !   1 xzm_reclaim_mark_free_locked  (in libsystem_malloc.dylib) + 232  [0x18804b9dc]
+                !     1 mach_vm_reclaim_ring_resize  (in libsystem_kernel.dylib) + 88  [0x188216fc4]
+                !       1 mach_vm_deferred_reclamation_buffer_resize  (in libsystem_kernel.dylib) + 140  [0x18822c500]
+                !         1 mach_msg2_internal  (in libsystem_kernel.dylib) + 76  [0x1882165a4]
+                !           1 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x188203c34]
+                5 std::vector<std::vector<Ent>>::~vector[abi:nqe220106]()  (in pj2) + 80  [0x10277617c]
+                ! 2 _free  (in libsystem_malloc.dylib) + 96,104  [0x188073d30,0x188073d38]
+                ! 1 DYLD-STUB$$free  (in libc++abi.dylib) + 8  [0x1881febd8]
+                ! 1 _xzm_free  (in libsystem_malloc.dylib) + 352  [0x188064278]
+                ! : 1 _platform_memset  (in libsystem_platform.dylib) + 140  [0x18825111c]
+                ! 1 _xzm_xzone_madvise_batch  (in libsystem_malloc.dylib) + 456  [0x18806c098]
+                !   1 xzm_reclaim_mark_free_locked  (in libsystem_malloc.dylib) + 232  [0x18804b9dc]
+                !     1 mach_vm_reclaim_ring_resize  (in libsystem_kernel.dylib) + 88  [0x188216fc4]
+                !       1 mach_vm_deferred_reclamation_buffer_resize  (in libsystem_kernel.dylib) + 140  [0x18822c500]
+                !         1 mach_msg2_internal  (in libsystem_kernel.dylib) + 76  [0x1882165a4]
+                !           1 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x188203c34]
+                2 std::unordered_map<unsigned long long, int>::~unordered_map[abi:nqe220106]()  (in pj2) + 32  [0x102776104]
+                ! 1 _free  (in libsystem_malloc.dylib) + 76  [0x188073d1c]
+                ! 1 _xzm_free  (in libsystem_malloc.dylib) + 232  [0x188064200]
+                1 std::vector<std::vector<Ent>>::~vector[abi:nqe220106]()  (in pj2) + 52  [0x102776160]
+
+Total number in stack (recursive counted multiple, when >=5):
+        23       main  (in pj2) + 0  [0x10277d948]
+        17       add(int, int, int, int, int, int, int)  (in pj2) + 0  [0x1027798d0]
+        15       app(int, int, int)  (in pj2) + 0  [0x1027759ec]
+        11       fits(int, int, int)  (in pj2) + 0  [0x102775d88]
+        8       run(int, int*, int)  (in pj2) + 0  [0x102775430]
+        7       app(int, int, int)  (in pj2) + 788  [0x102775d00]
+        7       mk(int, int, int, int)  (in pj2) + 80  [0x102774b9c]
+        7       std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2) + 0  [0x10278d210]
+        6       app(int, int, int)  (in pj2) + 544  [0x102775c0c]
+        6       leq(int, int)  (in pj2) + 0  [0x102775084]
+        6       std::__introsort<std::_ClassicAlgPolicy, close_level(int)::$_2&, E*, false>(E*, E*, close_level(int)::$_2&, std::iterator_traits<E*>::difference_type, bool)  (in pj2) + 1368  [0x10278e4a0]
+        5       add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2) + 152  [0x10277c08c]
+        5       app(int, int, int)  (in pj2) + 316  [0x102775b28]
+
+Sort by top of stack, same collapsed (when >= 5):
+        main  (in pj2)        503
+        add(int, int, int, int, int, int, int)  (in pj2)        127
+        app(int, int, int)  (in pj2)        105
+        run(int, int*, int)  (in pj2)        27
+        fits(int, int, int)  (in pj2)        20
+        std::__hash_table<std::__hash_value_type<V, int>>::find<V>(V const&)  (in pj2)        11
+        sub(int, int)  (in pj2)        10
+        _xzm_free  (in libsystem_malloc.dylib)        8
+        leq(int, int)  (in pj2)        6
+        add(int, int, int, int, int, int, int)::$_1::operator()(int*, int*, int*, int*, int) const  (in pj2)        5
+
+Binary Images:
+       0x102774000 -        0x102799b3f +pj2 (0) <7FEE212A-6F65-3108-94D3-005A63CA9C6B> /Users/*/pj2
+       0x187dd4000 -        0x187e26b4b  libobjc.A.dylib (951.7) <03BD9E32-CF0A-37B0-898A-3CE8DE06D842> /usr/lib/libobjc.A.dylib
+       0x187e27000 -        0x187e5bd58  libdyld.dylib (1387) <957F93B3-8805-39C7-9C51-EDD1715F550E> /usr/lib/system/libdyld.dylib
+       0x187e5c000 -        0x187f0f4ff  dyld (1.0.0 - 1387) <74E52480-C2BD-3C8D-812D-95FE2B74A096> /usr/lib/dyld
+       0x187f10000 -        0x187f13228  libsystem_blocks.dylib (96) <E0AC1231-27AA-3A13-8FAC-41D5802B1F3C> /usr/lib/system/libsystem_blocks.dylib
+       0x187f14000 -        0x187f6855f  libxpc.dylib (3102.160.5) <33E44C2D-D65E-37A6-B85F-1A4CF524A050> /usr/lib/system/libxpc.dylib
+       0x187f69000 -        0x187f899ff  libsystem_trace.dylib (1861.160.4) <93F1DD8C-6CD9-32B9-B222-D23DA5D161B4> /usr/lib/system/libsystem_trace.dylib
+       0x187f8a000 -        0x1880385f7  libcorecrypto.dylib (1922.160.10) <0642DDAD-4771-3C82-805C-E7C6701C1461> /usr/lib/system/libcorecrypto.dylib
+       0x188039000 -        0x188089257  libsystem_malloc.dylib (812.160.5) <D969A907-3E43-3951-9365-8C2DB3812E9D> /usr/lib/system/libsystem_malloc.dylib
+       0x18808a000 -        0x1880d123f  libdispatch.dylib (1542.160.2) <B2000CD5-F580-314A-A141-E036719D854E> /usr/lib/system/libdispatch.dylib
+       0x1880d2000 -        0x1880d4ffb  libsystem_featureflags.dylib (103) <FEE12F9C-344B-33B3-8EDD-283580EF1C67> /usr/lib/system/libsystem_featureflags.dylib
+       0x1880d5000 -        0x1881561e7  libsystem_c.dylib (1752.160.4) <D77CEB62-AFF6-3CEC-BA9B-4F057FBE2EB5> /usr/lib/system/libsystem_c.dylib
+       0x188157000 -        0x1881e7ae7  libc++.1.dylib (2100.43) <F0FD393C-15BC-3C75-A19D-897F7B225C78> /usr/lib/libc++.1.dylib
+       0x1881e8000 -        0x18820275f  libc++abi.dylib (2100.43) <F38A9C58-22AB-3798-BBAE-8DCD9CC0CE27> /usr/lib/libc++abi.dylib
+       0x188203000 -        0x1882402e7  libsystem_kernel.dylib (12377.161.14) <C6A4A4CB-92E6-3BAF-AAE0-E8306259209A> /usr/lib/system/libsystem_kernel.dylib
+       0x188241000 -        0x18824db3b  libsystem_pthread.dylib (539.100.4) <A373F0B0-9880-326A-88B4-DD8BE4E33072> /usr/lib/system/libsystem_pthread.dylib
+       0x18824e000 -        0x188256963  libsystem_platform.dylib (375.120.2) <EDB83A19-EC17-32DE-9350-6145970A85D6> /usr/lib/system/libsystem_platform.dylib
+       0x188257000 -        0x1882866eb  libsystem_info.dylib (600) <9B5FB84B-31AD-3EA7-8F89-8C700D369DC8> /usr/lib/system/libsystem_info.dylib
+       0x18c224000 -        0x18c22de5f  libsystem_darwin.dylib (1752.160.4) <8E07D22E-CE5A-38A0-B091-5B0338C326F5> /usr/lib/system/libsystem_darwin.dylib
+       0x18c68f000 -        0x18c6a11b6  libsystem_notify.dylib (348.160.3) <15799128-6CBD-30D6-A2BB-B9D02B4470C0> /usr/lib/system/libsystem_notify.dylib
+       0x18e960000 -        0x18e97af7b  libsystem_networkextension.dylib (2226.161.1) <9C7B1EEB-47BE-3791-93A9-CFC693CB9417> /usr/lib/system/libsystem_networkextension.dylib
+       0x18e9fd000 -        0x18ea14fdf  libsystem_asl.dylib (406) <54439739-33EE-3273-839F-CBA67D7F5CB1> /usr/lib/system/libsystem_asl.dylib
+       0x1905b6000 -        0x1905be387  libsystem_symptoms.dylib (2169.160.3) <229122B9-B8B1-3F2F-870E-8650AE3C4FB5> /usr/lib/system/libsystem_symptoms.dylib
+       0x19485b000 -        0x1948935b7  libsystem_containermanager.dylib (725.160.3) <14B2A47F-19C8-392F-8FDB-FE8AE375DD41> /usr/lib/system/libsystem_containermanager.dylib
+       0x195c6d000 -        0x195c715d7  libsystem_configuration.dylib (1405.160.3) <D8D6280B-783D-3550-BDBA-2861AE40604F> /usr/lib/system/libsystem_configuration.dylib
+       0x195c72000 -        0x195c7899f  libsystem_sandbox.dylib (2680.160.6) <54688162-B50D-3D31-A1E8-7B9766D3530D> /usr/lib/system/libsystem_sandbox.dylib
+       0x1972cd000 -        0x1972d01fb  libquarantine.dylib (196.160.2) <EEE5AADB-52E1-3C4C-881A-70405770B1F1> /usr/lib/system/libquarantine.dylib
+       0x197a6c000 -        0x197a72d03  libsystem_coreservices.dylib (191.5.1) <D4ACD2AC-5702-3C45-85A0-300B2C2D19E1> /usr/lib/system/libsystem_coreservices.dylib
+       0x197ffb000 -        0x198038a77  libsystem_m.dylib (3312.100.1) <B54FBE99-DB0B-32C7-ABDD-C2206DF606A4> /usr/lib/system/libsystem_m.dylib
+       0x19803a000 -        0x19803d527  libmacho.dylib (1387) <949131E5-BDA2-39BA-AA50-62651BB51802> /usr/lib/system/libmacho.dylib
+       0x198057000 -        0x1980643a7  libcommonCrypto.dylib (600035) <3B110564-5278-3CB0-85F1-2CE8431FF935> /usr/lib/system/libcommonCrypto.dylib
+       0x198065000 -        0x19806eca3  libunwind.dylib (2100.2) <05FD0014-55B1-3B8A-A6BA-6C7A389C4123> /usr/lib/system/libunwind.dylib
+       0x198077000 -        0x198081bef  libcopyfile.dylib (240.160.2.0.1) <D0009B8A-8ECC-3D56-9206-7E1839707F93> /usr/lib/system/libcopyfile.dylib
+       0x198082000 -        0x198085987  libcompiler_rt.dylib (103.3) <6FB345CA-7F5C-3263-A23F-143F7539FD8A> /usr/lib/system/libcompiler_rt.dylib
+       0x198086000 -        0x19808a78b  libsystem_collections.dylib (1752.160.4) <C8160BD2-5941-3DC0-BB40-F8C2B8156EC4> /usr/lib/system/libsystem_collections.dylib
+       0x19808b000 -        0x19808e4cf  libsystem_secinit.dylib (168.100.7) <ECABC024-8F02-374A-BB7E-29437CEA2ABD> /usr/lib/system/libsystem_secinit.dylib
+       0x19808f000 -        0x198091bf7  libremovefile.dylib (85.100.6) <7460B5AE-469A-36A0-A7EC-6C7D69628E86> /usr/lib/system/libremovefile.dylib
+       0x198092000 -        0x198092f27  libkeymgr.dylib (31) <7E863FCA-F3FF-32C7-8A8C-F983E946AFC3> /usr/lib/system/libkeymgr.dylib
+       0x198093000 -        0x19809be37  libsystem_dnssd.dylib (2881.160.4) <305F4398-E688-3384-B351-02D865EC8A04> /usr/lib/system/libsystem_dnssd.dylib
+       0x19809c000 -        0x1980a109b  libcache.dylib (95) <9CD7B1E1-3E47-339C-A193-2392E3E0ED23> /usr/lib/system/libcache.dylib
+       0x1980a2000 -        0x1980a3ce3  libSystem.B.dylib (1356) <4FED5EE2-5D3E-35B1-A170-9859C4B683BB> /usr/lib/libSystem.B.dylib
+       0x28c065000 -        0x28c06c349  libRosetta.dylib (367.9) <0C7397C6-D747-31F2-8BC1-4096213BDE5C> /usr/lib/libRosetta.dylib
+       0x28dc78000 -        0x28dc7ba4b  libsystem_darwindirectory.dylib (122) <971A4F65-493D-39F3-846D-0D33FA2769FD> /usr/lib/system/libsystem_darwindirectory.dylib
+       0x28dc7c000 -        0x28dc8639b  libsystem_eligibility.dylib (319.160.17) <750CA446-92EA-3A56-9A7B-CC0841686C50> /usr/lib/system/libsystem_eligibility.dylib
+       0x28dc87000 -        0x28dc8e88b  libsystem_sanitizers.dylib (26.1) <D88EC709-9AA8-3083-B22B-D3CB39678D71> /usr/lib/system/libsystem_sanitizers.dylib
+       0x28dc8f000 -        0x28dc8fbb7  libsystem_trial.dylib (474.2.18.2) <7194FF5B-A6C5-3D67-B00A-90209F10D603> /usr/lib/system/libsystem_trial.dylib

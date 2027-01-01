@@ -1,0 +1,9 @@
+## GS-sxny-h10-miss | --under 5000.39 --lets 2 | 11760879 choices, 19.2s, finished: 1 right, 244 that open too much, 0 too dear for strangers
+FOUND 5000.38 core 353 bits strangers 9985/2.13M 9985/2.13M 0/0.00M run 630.429 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y8 [(\ u unit) (case (case SIGNERS y8) y8)]) [y1 (\ y3 (\ y4 (\ y5 (\ y6 (case [#equalsByteString [#unBData y4] [#unBData y6]] [(case y5 [y3 y3] (\ y10 (\ y11 (case y11 [y1 y3])))) y6] (\ y9 y9))))))]]) (\ y7 (case KEYS [y7 y7]))]
+## GS-xnsy-h01-miss | --under 5000.39 --lets 2 | 12327567 choices, 19.2s, finished: 0 right, 243 that open too much, 0 too dear for strangers
+## GK-synx-h10-miss | --under 5000.39 --lets 2 | 17201502 choices, 24.2s, finished: 0 right, 52 that open too much, 0 too dear for strangers
+## GK-ynsx-h01-miss | --under 5000.39 --lets 2 | 17401639 choices, 22.0s, finished: 0 right, 52 that open too much, 0 too dear for strangers
+## GS-sxny-h10-hit | --under 5000.39 --lets 2 | 23598374 choices, 37.9s, finished: 0 right, 737 that open too much, 0 too dear for strangers
+## GS-xnsy-h01-hit | --under 5000.39 --lets 2 | 24987684 choices, 33.1s, finished: 0 right, 711 that open too much, 0 too dear for strangers
+## GK-synx-h10-hit | --under 5000.39 --lets 2 | 25042233 choices, 37.3s, finished: 0 right, 170 that open too much, 0 too dear for strangers
+## GK-ynsx-h01-hit | --under 5000.39 --lets 2 | 25222296 choices, 30.8s, finished: 0 right, 86 that open too much, 0 too dear for strangers

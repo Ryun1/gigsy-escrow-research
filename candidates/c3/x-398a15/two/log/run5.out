@@ -1,0 +1,12 @@
+== j-end2
+115149090 choices, 101.5s, finished: 0 right, 17001 that open too much
+== j-endb
+136110080 choices, 120.0s, CUT OFF, so no find says nothing: 0 right, 24853 that open too much
+== uc-hitmiss2
+11173888 choices, 120.0s, CUT OFF, so no find says nothing: 1 right, 7172 that open too much
+FOUND 5086.71 core 329 bits run 764.894 vk 3 vs 8 t 13/3 : [(\ y1 [(\ u unit) [(case [(case KEYS y1) y1] y1) y1]]) (\ y3 (\ y4 (\ y5 [(\ y6 [(case SIGNERS y6) y6]) (\ y7 (\ y8 (\ y9 (case [#equalsByteString [#unBData y3] [#unBData y7]] [(case y8 y9 (case y4 y5)) y9] y4))))])))]
+== one-w2
+199974912 choices, 120.0s, CUT OFF, so no find says nothing: 0 right, 233 that open too much
+== uc-all
+187252736 choices, 120.0s, CUT OFF, so no find says nothing: 0 right, 92815 that open too much
+ALLDONE

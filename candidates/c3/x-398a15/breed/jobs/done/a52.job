@@ -1,0 +1,1 @@
+ctl2 shop c2-shop.tsv c2-shop.tsv 5934.8 120 --slack 60  --far lab/c3/work/time-lock.cases:candidates/c3/x-398a15/breed/lib/c2-tl.tsv --loose 200

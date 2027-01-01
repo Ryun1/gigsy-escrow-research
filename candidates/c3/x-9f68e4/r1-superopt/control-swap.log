@@ -1,0 +1,13 @@
+start 6320.40 862 bits, smooth 6221.40, right
+2725 breaks, 4 looked at, 4 of them only accept more
+  BEST 6265.34 848 bits, smooth 6133.34, weight 33, 14 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 (case v5 (\ v6 v7 (case v7 (\ v8 v9 [(\ v10 (case [#unListData (case v2 (\ v11 #headList))] [v10 v10])) (\ v10 [v0 (\ v11 v12 v13 (case (case [#equalsData v11 v4] false [#lessThanEqualsInteger [#unIData (case v9 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 #chooseList)))] [#lookupCoin [#unBData v6] [#unBData v8] [#unValueData [#headList v12]]]]) (case v13 [v10 v10]) (\ v14 v15 v16 unit)))])])))))]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    broke: (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [(.. -> [(\ v10 (case [#unListData (case v2 (\ v11 #headList))] [v10 v10])) ..
+    mended: [#headList v9] -> (case v9 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v255 #chooseList)))
+  find 6265.34 848 bits, smooth 6133.34, weight 33, 20 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 (case v5 (\ v6 v7 (case v7 (\ v8 v9 [(\ v10 (case [#unListData (case v2 (\ v11 #headList))] [v10 v10])) (\ v10 [v0 (\ v11 v12 v13 (case (case [#equalsData v11 v4] false [#lessThanEqualsInteger [#unIData [#headList v9]] [#lookupCoin [#unBData v6] [#unBData v8] [#unValueData (case v12 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 #chooseList)))]]]) (case v13 [v10 v10]) (\ v14 v15 v16 unit)))])])))))]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    broke: (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [(.. -> [(\ v10 (case [#unListData (case v2 (\ v11 #headList))] [v10 v10])) ..
+    mended: [#headList v14] -> (case v14 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v255 #chooseList)))
+ 117 bits saved, wrong on 0 allowed and 51 refused, 63 places, 2 finds: (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [(.. -> [(\ v10 (case [#unListData (case v2 (\ v11 #headList))] [v10 v10])) ..
+  75 bits saved, wrong on 0 allowed and 51 refused, 66 places, 0 finds: [#unMapData [#headList [#dropList 8 v2]]] -> v9
+  61 bits saved, wrong on 0 allowed and 37 refused, 69 places, 0 finds: (case [#equalsData v13 v4] false [#lessThanEqualsInteger [#unIData [.. -> [#lessThanEqualsInteger [#unIData [#headList v9]] [#lookupCoin [#unB..
+  56 bits saved, wrong on 0 allowed and 403 refused, 5 places, 0 finds: (case (case [#unConstrData v20] #dropList) v19) -> unit
+end: 4 of 4 breaks, 292 pairs, 89 ruled out by angelic runs, 0 cut short, 40711722 terms, 1927 whole checks, 31 s; start 6320.40, best 6265.34

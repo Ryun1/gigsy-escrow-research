@@ -1,0 +1,16 @@
+FSx-ymsx | [(\ f ?) (\ y m s x (case (T x y) ?79 ?12))] | --glue 11 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 9 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-symx | [(\ f ?) (\ s y m x (case (T x y) ?79 ?12))] | --glue 11 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 9 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-ymszx | [(\ f ?) (\ y m s z x (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 10 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-ymzsx | [(\ f ?) (\ y m z s x (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 10 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-symzx | [(\ f ?) (\ s y m z x (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 10 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-szymx | [(\ f ?) (\ s z y m x (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 10 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-zymsx | [(\ f ?) (\ z y m s x (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 10 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FSx-zsymx | [(\ f ?) (\ z s y m x (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:3 --self s  --extra 0 --first 10 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+FKx-xmsy | [(\ f ?) (\ x m s y (case (T x y) ?79 ?12))] | --glue 11 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 9 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-sxmy | [(\ f ?) (\ s x m y (case (T x y) ?79 ?12))] | --glue 11 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 9 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-xmszy | [(\ f ?) (\ x m s z y (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 10 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-xmzsy | [(\ f ?) (\ x m z s y (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 10 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-sxmzy | [(\ f ?) (\ s x m z y (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 10 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-szxmy | [(\ f ?) (\ s z x m y (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 10 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-zxmsy | [(\ f ?) (\ z x m s y (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 10 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+FKx-zsxmy | [(\ f ?) (\ z s x m y (case (T x y) ?95 ?12))] | --glue 14 --hglue 4 --kinds s:1,m:2 --self s  --extra 0 --first 10 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0

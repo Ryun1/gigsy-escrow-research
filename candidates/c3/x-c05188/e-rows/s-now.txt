@@ -1,0 +1,127 @@
+start 1463 bits, run 2033.781
+red     as now                                                                   +0    +0.000    +0.000
+red     infov=value                                                             +13   +21.689   +93.189
+red     red=early-list                                                          +12   +29.530   +95.530
+refund  as now                                                                   +0    +0.000    +0.000
+refund  start=o                                                                  +0   +30.697   +30.697
+refund  refund=record                                                            +0   +30.697   +30.697
+refund  dl=case                                                                  +7    -0.459   +38.041
+refund  start=o, dl=case                                                         +7   +30.238   +68.738
+refund  refund=record, dl=case                                                   +7   +30.238   +68.738
+refund  start=sndhead                                                           +17   +16.427  +109.927
+refund  refund=whole                                                            +20   +10.385  +120.385
+refund  refund=swapped                                                          +20   +10.385  +120.385
+refund  start=sndhead, dl=case                                                  +24   +15.968  +147.968
+refund  refund=whole, start=o                                                   +20   +41.083  +151.083
+refund  refund=swapped, start=o                                                 +20   +41.083  +151.083
+refund  refund=whole, dl=case                                                   +27    +9.926  +158.426
+refund  refund=swapped, dl=case                                                 +27    +9.926  +158.426
+refund  refund=whole, start=o, dl=case                                          +27   +40.624  +189.124
+refund  refund=swapped, start=o, dl=case                                        +27   +40.624  +189.124
+datum   as now                                                                   +0    +0.000    +0.000
+datum   eqname=yes                                                               +5   +13.847   +41.347
+datum   somev=value                                                             +13   +21.689   +93.189
+datum   somev=value, eqname=yes                                                 +18   +35.536  +134.536
+sign    as now                                                                   +0    +0.000    +0.000
+pay     as now                                                                   +0    +0.000    +0.000
+pay     winner=fs                                                                -1   +34.618   +29.118
+pay     winner=o                                                                 +0   +30.697   +30.697
+pay     cname=yes                                                                +5    +3.462   +30.962
+pay     winner=fs, cname=yes                                                     +4   +38.080   +60.080
+pay     winner=o, cname=yes                                                      +5   +34.159   +61.659
+pay     cred=drop                                                               +15   +11.246   +93.746
+pay     cred=fields                                                             +20   +10.385  +120.385
+pay     winner=fs, cred=drop                                                    +14   +45.864  +122.864
+pay     winner=o, cred=drop                                                     +15   +41.944  +124.444
+pay     cred=drop, cname=yes                                                    +20   +14.708  +124.708
+pay     winner=fs, cred=fields                                                  +19   +45.003  +149.503
+pay     winner=o, cred=fields                                                   +20   +41.083  +151.083
+pay     cred=fields, cname=yes                                                  +25   +13.847  +151.347
+pay     winner=fs, cred=drop, cname=yes                                         +19   +49.326  +153.826
+pay     winner=o, cred=drop, cname=yes                                          +20   +45.405  +155.405
+pay     winner=fs, cred=fields, cname=yes                                       +24   +48.465  +180.465
+pay     winner=o, cred=fields, cname=yes                                        +25   +44.544  +182.044
+opener  as now                                                                   +0    +0.000    +0.000
+opener  opener=snd                                                               -3   +96.672   +80.172
+opener  opener=all                                                             +208    +0.000 +1144.000
+ctx     as now                                                                   +0    +0.000    +0.000
+ctx     ctx=drop                                                                +42   -19.049  +211.951
+ctx     ctx=snd                                                                 +44    -8.687  +233.313
+ctx     ctx=pair                                                                +47   -20.771  +237.729
+ctx     ctx=list                                                                +99   +50.194  +594.694
+tx      as now                                                                   +0    +0.000    +0.000
+tx      tx=drop                                                                 +42   -19.049  +211.951
+tx      tx=snd                                                                  +44    -8.687  +233.313
+tx      tx=pair                                                                 +47   -20.771  +237.729
+tx      tx=list                                                                 +75   -15.707  +396.793
+range   as now                                                                   +0    +0.000    +0.000
+range   range=drop                                                              +42   -19.049  +211.951
+range   range=snd                                                               +44    -8.687  +233.313
+range   range=pair                                                              +47   -20.771  +237.729
+range   range=list                                                              +80   +21.689  +461.689
+bound   as now                                                                   +0    +0.000    +0.000
+bound   bound=drop                                                              +42   -19.049  +211.951
+bound   bound=snd                                                               +44    -8.687  +233.313
+bound   bound=pair                                                              +47   -20.771  +237.729
+bound   bound=each                                                              +60   -40.677  +289.323
+bound   bound=list                                                              +59   -19.907  +304.593
+bound   bound=const                                                             +87   -58.343  +420.157
+bound   bound=shut-const                                                       +107  -125.468  +463.032
+bound   bound=shut                                                             +120   -81.301  +578.699
+elem    as now                                                                   +0    +0.000    +0.000
+elem    elem=drop                                                               +42    -9.524  +221.476
+elem    elem=snd                                                                +44    -4.343  +237.657
+elem    elem=pair                                                               +47   -10.385  +248.115
+elem    elem=twice                                                              +60    +6.136  +336.136
+order   as now                                                                   +0    +0.000    +0.000
+outs    as now                                                                   +0    +0.000    +0.000
+outs    outs=head-tail                                                          +13   +10.791   +82.291
+outs    outs=case-case                                                          +27    +9.926  +158.426
+value   as now                                                                   +0    +0.000    +0.000
+value   value=inside                                                             +7    -0.459   +38.041
+value   value=tail                                                              +20   -20.365   +89.635
+value   value=drop                                                              +22   -19.910  +101.090
+value   value=pair                                                              +27   -20.771  +127.729
+own     as now                                                                   +0    +0.000    +0.000
+loop    as now                                                                   +0    +0.000    +0.000
+loop    loop=old                                                                +18   +41.542  +140.542
+loop    loop=raw                                                                +18   +41.542  +140.542
+payment as now                                                                   +0    +0.000    +0.000
+payment payment=inline                                                         +153   -10.385  +831.115
+inputs  as now                                                                   +0    +0.000    +0.000
+inputs  inputs=inline                                                          +133   -20.771  +710.729
+mkname  as now                                                                   +0    +0.000    +0.000
+mkname  mkname=yes                                                              +14   +17.309   +94.309
+pairs   as now                                                                   +0    +0.000    +0.000
+pairs   pairs=yes                                                                +8   +83.083  +127.083
+pairs   pairs=eat                                                               +40  +103.854  +323.854
+left    as now                                                                   +0    +0.000    +0.000
+names   as now                                                                   +0    +0.000    +0.000
+names   names=N                                                                  -1   +20.771   +15.271
+names   names=H                                                                  +5    -3.462   +24.038
+names   names=NH                                                                +13   +17.309   +88.809
+names   names=F                                                                 +16   +41.542  +129.542
+names   names=FN                                                                +22   +62.312  +183.312
+now: start 10173.781; red 3, refund 16, datum 4, sign 1, pay 18 within 200, 61 others, 1 fail alone (opener=drop); 3086 programs priced; 18 sets that could come within 60 of 10,173.78 (0 don't build), 37769 nodes; guess off by 0.00 to 0.00; 0.1 + 1.6 + 0.4 s
+  1462 bits: least run 2054.552, 10194.552 | names=N
+  1463 bits: least run 2033.781, 10173.781 | as now
+  1467 bits: least run 2058.014, 10242.014 | cname=yes; names=N
+  1468 bits: least run 2030.319, 10214.319 | names=H
+  1469 bits: least run 2054.093, 10238.093 | dl=case; names=N
+  1470 bits: least run 2033.322, 10217.322 | value=inside
+  1473 bits: least run 2033.781, 10261.781 | cname=yes; names=H
+ 0 10173.781 1463 2033.781 as now
+ 1 10194.552 1462 2054.552 names=N
+ 2 10204.478 1463 2064.478 start=o  (3 alike)
+ 3 10208.399 1462 2068.399 winner=fs
+ 4 10214.319 1468 2030.319 names=H
+ 5 10217.322 1470 2033.322 value=inside  (2 alike)
+ 6 10221.243 1468 2037.243 cname=yes
+ 7 10231.628 1468 2047.628 eqname=yes
+ 8 10238.093 1469 2054.093 dl=case; names=N
+ 9 10239.096 1462 2099.096 winner=fs; start=o  (2 alike)
+10 10242.014 1467 2058.014 cname=yes; names=N
+11 10248.937 1467 2064.937 winner=fs; names=H
+12 10252.399 1467 2068.399 names=N; eqname=yes
+13 10261.781 1473 2033.781 cname=yes; names=H
+nothing at 10,173.78 or less

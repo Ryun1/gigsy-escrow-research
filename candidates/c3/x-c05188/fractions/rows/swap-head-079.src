@@ -1,0 +1,2 @@
+; walk=drop2
+[(\ o [o [o (\ inp t i [[o [o [o (\ m f _ _ [(\ s (case [#unListData (case t (\ _ #headList))] [s s])) (\ s [o (\ a v r (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList [#dropList 2 f]]] [#lookupCoin [#unBData [#headList f]] [#unBData (case f (\ _ #headList))] [#unValueData (case v (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))]]]) (case r [s s]) unit))])])]]] (case i (\ _ #headList))])]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

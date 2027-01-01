@@ -1,0 +1,12 @@
+; L3: both branches answer with "true, nil or 1"; one case reads all three kinds; the signature search is the last word
+(let (H (\ k x (case [#unConstrData x] (\ g f (case f k))))
+      L (\ p x [(\ s [s s [#unListData x]]) (\ s l (case l (\ h t (case [p h] [s s t] unit))))]))
+ [H [H (\ ins txr r (case r (\ red i (case i [H (\ ref od z (case od [H [H (\ cr dlr z1 z2
+  (case [#dropList 6 txr] [H [H (\ kind nn up u (case u (\ sig v
+   (case (case [#unConstrData red] (\ tag fs (case fs
+      (\ w t [H (\ ow z3 (case [#unConstrData ow] (\ tg hs (case [#equalsData cr [#headList hs]]
+          (case [L [H (\ rf ot (case [#equalsData ref rf] false
+             (case ot [H (\ a vt z4 (case [L [#equalsData [#constrData tag [#mkCons w [#mkCons [#headList vt] [#mkCons [#constrData tg t] nn]]]]] [#headList [#tailList txr]]] t))])))]
+           ins] [#tailList [#unMapData [#headList v]]]))))) w])
+      [H (\ s z5 (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dlr]]] tag)) kind])))
+    error [L [#equalsData cr] sig]))))]]))]]))]))))]])

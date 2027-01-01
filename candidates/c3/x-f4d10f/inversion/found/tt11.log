@@ -1,0 +1,21 @@
+start 5159.8 680 bits, smooth 5027.8, 0 wrong of 10003
+level 1: opened 1 of 1, 104 priced, kept 17 right [0, 1, 8, 8] and 7 not yet, left 4; best 5159.8, smooth 5027.8; 1 s
+level 2: opened 24 of 24, 1726 priced, kept 20 right [0, 4, 8, 8] and 6 not yet, left 128; best 5159.8, smooth 5027.8; 7 s
+level 3: opened 26 of 26, 2781 priced, kept 22 right [0, 6, 8, 8] and 6 not yet, left 355; best 5159.8, smooth 5027.8; 15 s
+round 2 from 1 programs, width 60
+level 4: opened 1 of 1, 104 priced, kept 20 right [0, 1, 11, 8] and 7 not yet, left 1; best 5159.8, smooth 5027.8; 17 s
+level 5: opened 27 of 27, 3099 priced, kept 28 right [0, 4, 12, 12] and 7 not yet, left 136; best 5159.8, smooth 5027.8; 27 s
+level 6: opened 35 of 35, 3294 priced, kept 30 right [0, 6, 12, 12] and 6 not yet, left 385; best 5159.8, smooth 5027.8; 37 s
+round 3 from 1 programs, width 90
+level 7: opened 1 of 1, 104 priced, kept 20 right [0, 1, 11, 8] and 7 not yet, left 1; best 5159.8, smooth 5027.8; 38 s
+level 8: opened 27 of 27, 3096 priced, kept 40 right [0, 4, 18, 18] and 6 not yet, left 124; best 5159.8, smooth 5027.8; 48 s
+level 9: opened 46 of 46, 4029 priced, kept 42 right [0, 6, 18, 18] and 6 not yet, left 419; best 5159.8, smooth 5027.8; 61 s
+round 4 from 1 programs, width 135
+level 10: opened 1 of 1, 104 priced, kept 20 right [0, 1, 11, 8] and 7 not yet, left 1; best 5159.8, smooth 5027.8; 62 s
+level 11: opened 27 of 27, 3101 priced, kept 58 right [0, 4, 27, 27] and 11 not yet, left 82; best 5159.8, smooth 5027.8; 71 s
+level 12: opened 69 of 69, 5862 priced, kept 60 right [0, 6, 27, 27] and 6 not yet, left 472; best 5159.8, smooth 5027.8; 84 s
+round 5 from 1 programs, width 202
+level 13: opened 1 of 1, 104 priced, kept 20 right [0, 1, 11, 8] and 7 not yet, left 1; best 5159.8, smooth 5027.8; 85 s
+level 14: opened 27 of 27, 3104 priced, kept 83 right [0, 4, 39, 40] and 15 not yet, left 44; best 5159.8, smooth 5027.8; 91 s
+level 15: opened 18 of 98, 1358 priced, kept 86 right [0, 6, 40, 40] and 9 not yet, left 242; best 5159.8, smooth 5027.8; 97 s
+end (time): made 407808, repeats 224216, priced 31970, tested 29575, right 566; 5159.8 -> 5159.8; moves that helped {}

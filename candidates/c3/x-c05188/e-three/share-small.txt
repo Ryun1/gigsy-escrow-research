@@ -1,0 +1,44 @@
+== d6b spellings up to + 25 cap 60 parameters 3
+spellings {'W': 3, 'O': 2, 'ctx': 4, 'red': 5, 'info': 5, 'dat': 5, 'rng': 6, 'sig': 6, 'val': 18, 'pay': 20, 'end': 2, 'aw': 23, 'ls': 27, 'right': 7} bits of all parts 1432
+pieces 685
+patterns 1199
+pairs 780
+1 -4 5 [O (\ a b a)] [#constrData kt]
+2 -3 5 (\ a b [#unIData a]) [#constrData kt]
+3 -3 -1 (\ a b [#unIData a]) (\ a #headList)
+4 -4 8 [O (\ a b a)] [O [O ?0]]
+4 -1 5 (\ a #headList) [#constrData kt]
+5 -3 8 (\ a b [#unIData a]) [O [O ?0]]
+7 -1 8 (\ a #headList) [O [O ?0]]
+9 -4 -1 [O (\ a b a)] (\ a #headList)
+13 5 8 [#constrData kt] [O [O ?0]]
+16 -4 -3 [O (\ a b a)] (\ a b [#unIData a])
+16 -4 12 [O (\ a b a)] (\ a b a)
+16 -4 20 [O (\ a b a)] (case g [W [#equalsData cre]])
+-4 [O (\ a b a)] [('aw', -24), ('ls', -24)]
+-3 (\ a b [#unIData a]) [('ls', -23), ('right', -23)]
+-1 (\ a #headList) [('val', -7), ('pay', -7), ('aw', -7), ('ls', -7)]
+5 [#constrData kt] [('pay', -30)]
+../../../../.venv/bin/python go.py $n 25 60 3 7 40  4.17s user 0.02s system 98% cpu 4.251 total
+== two spellings up to + 25 cap 60 parameters 3
+spellings {'W': 3, 'O': 2, 'ctx': 4, 'red': 5, 'info': 5, 'dat': 5, 'rng': 6, 'sig': 6, 'val': 18, 'pay': 20, 'end': 6, 'ls': 27, 'dl': 5, 'aw': 15} bits of all parts 1430
+pieces 670
+patterns 1225
+pairs 780
+9 4 5 (\ a b [#unIData a]) [#constrData kt]
+9 4 5 (\ a b [#unIData a]) [#equalsData cre]
+10 5 5 [#constrData kt] [#equalsData cre]
+11 5 6 [#constrData kt] (\ a #headList)
+11 5 6 [#equalsData cre] (\ a #headList)
+12 4 8 (\ a b [#unIData a]) [O [O ?0]]
+13 5 8 [#constrData kt] [O [O ?0]]
+13 5 8 [#equalsData cre] [O [O ?0]]
+14 6 8 (\ a #headList) [O [O ?0]]
+17 4 6 (\ a b [#unIData a]) (\ a #headList)
+24 4 20 (\ a b [#unIData a]) #chooseList
+24 4 20 (\ a b [#unIData a]) (\ a [a a])
+4 (\ a b [#unIData a]) [('ls', -23), ('dl', -16)]
+5 [#constrData kt] [('pay', -30)]
+5 [#equalsData cre] [('sig', -15), ('end', -15)]
+6 (\ a #headList) [('val', -7), ('pay', -7), ('ls', -7)]
+../../../../.venv/bin/python go.py $n 25 60 3 7 40  4.17s user 0.02s system 98% cpu 4.232 total

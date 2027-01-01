@@ -1,0 +1,8 @@
+base price 4694.515 bits 613 steps 118.0 wrong Some(Ok(10)) in 53.916µs
+piece, needs 5 names: [v3 v4]
+1471 mutants, 0 exact, 0 cheaper; 6 sharp cases (4 allowed) in 6.922416ms
+repair: the start is wrong on 1297, to beat 5011
+32 regions
+#11 region 22 bits, searched to 54 COMPLETE BACK 42.2s tests 8124884 tabs 273 sols 1 sharp 20 | (case v6 [v4 v4]) | keep [v4 v4]
+  FOUND 5002.515 668 bits: (\ v0 (case (case [#unConstrData v0] #dropList) (\ v1 v2 [(\ v3 [(\ v4 [(\ v5 unit) (case (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) v4)]) [v3 (\ v4 v5 v6 v7 (case [#equalsData v7 v5] [(case v6 [v4 v4] (\ v8 v9 (case v9 [v3 v4]))) v7] (\ v8 v8)))]]) (\ v3 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]] (\ v4 #headList))] [v3 v3]))])))
+1 regions tried, 1 complete, 42.83743375s

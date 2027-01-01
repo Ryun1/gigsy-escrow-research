@@ -1,0 +1,5 @@
+start 4995.644, 699 bits, 4 free, 0 wrong of 10002; target 4995
+4270 micro changes, 344 whole moves
+120 programs opened, 0 waiting
+made 545933, cheap enough and allowed 32303, right 120; complete in 19 s
+4995.644 (+0.000) 699 bits [] (\ v1 [(\ v2 (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [v2 (case [v2 v4] (\ v5 v2))] #dropList) (\ v6 v7 [(\ v8 [(case [#unListData (case (case [#unConstrData v3] (\ v9 [#dropList 7])) (\ v10 (case [#lessThanInteger [#unIData (case [v2 [v2 [#unConstrData v10]]] (\ v11 #headList))] [#unIData [#headList v7]]] #headList)))] v8) v8]) (\ v12 v13 v14 (case [#equalsData v12 v6] [(case v13 v14) v14] unit))]))))) (\ v15 [#unConstrData (case v15 (\ v16 #headList))])])

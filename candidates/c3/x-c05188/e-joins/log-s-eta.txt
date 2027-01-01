@@ -1,0 +1,15 @@
+45 cases (8 good), 18 values, 5 pairs, joins up to 52, base 335, fixed 1060, least run 2612.8 1338.3
+cost 25: 45 terms, 2+0 open, 58 tried, 434 values, 0 s
+cost 50: 1071 terms, 287+0 open, 2474 tried, 3731 values, 0 s
+cost 75: 12557 terms, 700+0 open, 65176 tried, 49008 values, 0 s
+cost 100: 92654 terms, 1770+0 open, 604952 tried, 134874 values, 0 s
+cost 125: 266788 terms, 1770+0 open, 1902143 tried, 197133 values, 1 s
+cost 150: 509308 terms, 1770+0 open, 3489326 tried, 277101 values, 3 s
+cost 175: 671506 terms, 1770+0 open, 4747042 tried, 369294 values, 5 s
+cost 200: 1009911 terms, 1770+0 open, 7863755 tried, 461050 values, 10 s
+cost 225: 1404401 terms, 1770+0 open, 11531236 tried, 500047 values, 15 s
+cost 250: 1600105 terms, 1770+0 open, 13332399 tried, 528245 values, 21 s
+cost 275: 1789643 terms, 1770+0 open, 15719099 tried, 552509 values, 29 s
+cost 300: 2006569 terms, 1770+0 open, 18174496 tried, 564075 values, 37 s
+cost 325: 2100281 terms, 1770+0 open, 19003714 tried, 568164 values, 42 s
+cost 350: 2137052 terms, 1770+0 open, 19354460 tried, 568977 values, 46 s

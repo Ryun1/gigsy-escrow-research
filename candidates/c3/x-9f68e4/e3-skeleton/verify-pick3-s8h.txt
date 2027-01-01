@@ -1,0 +1,20 @@
+=== /Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/x-9f68e4/e3-skeleton/../e4-sharing/pick3.src
+  ok    price           award 11044  189 bytes (1494 bits, 2 spare)  30340 mem  13550075 cpu  294.8 steps  refund 9779
+  ok    fast.sh         0 WRONG      candidates/c3/x-9f68e4/e4-sharing/pick3.src: approx 11043.6 bits 1494 steps 294.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuse
+  ok    trap2           reference [0, 0, 0]; pick3.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; pick3.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+=== /Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/x-9f68e4/e3-skeleton/../e4-sharing/s8h.src
+  ok    price           award 11051  189 bytes (1490 bits, 6 spare)  30440 mem  13566075 cpu  295.8 steps  refund 9765
+  ok    fast.sh         0 WRONG      candidates/c3/x-9f68e4/e4-sharing/s8h.src: approx 11050.5 bits 1490 steps 295.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 
+  ok    trap2           reference [0, 0, 0]; s8h.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; s8h.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run

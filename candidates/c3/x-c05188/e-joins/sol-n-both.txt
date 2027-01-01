@@ -1,0 +1,2 @@
+10173.78 1463 2033.8 0{} 1 [(case tag #tailList [#lessThanInteger [#unIData [#headList dl]]]) [(case fs (\ w ex (case [[#equalsData cre] KEYkk] #unMapData)) (\ _ START)) SIG]]
+10182.00 1460 2042.0 0{} 0 [(case fs (\ w ex [#equalsData KEYkk]) [#lessThanEqualsInteger START]) (case [(case tag #tailList (\ _ dl)) [#unMapData SIG]] (\ x (\ _ [#unIData x])) cre)]

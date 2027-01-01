@@ -1,0 +1,42 @@
+m5087 is 5089 with the context opened by (\ a b b) in place of dropList and nothing else: the same bytes
+== loop
+   1 signers, k3 missing: endless after 3,000,000 steps; 152323 comparisons, 551 turns, true ones 0; as traced by hand: True
+   1 signers, k3 signs: endless after 3,000,000 steps; 152323 comparisons, 551 turns, true ones 0; as traced by hand: True
+   2 signers, k3 missing: endless after 3,000,000 steps; 152380 comparisons, 550 turns, true ones 0; as traced by hand: True
+   2 signers, k3 signs: endless after 3,000,000 steps; 152380 comparisons, 550 turns, true ones 0; as traced by hand: True
+   7 signers, k3 missing: endless after 3,000,000 steps; 152661 comparisons, 546 turns, true ones 0; as traced by hand: True
+   7 signers, k3 signs: endless after 3,000,000 steps; 152661 comparisons, 546 turns, true ones 0; as traced by hand: True
+   100 signers, k3 missing: endless after 3,000,000 steps; 157111 comparisons, 469 turns, true ones 0; as traced by hand: True
+   100 signers, k3 signs: endless after 3,000,000 steps; 157111 comparisons, 469 turns, true ones 0; as traced by hand: True
+== cost
+   24 orders and subsets, linear in the strangers of each of the 4 gaps. Parts where ours is dearer: mem 0, cpu 0. Largest ours/theirs: mem 56.4%, cpu 37.8%
+== purposes
+   certificate contexts, theirs opens, ours opens, ours compares anything: [1860, 0, 0, 0]
+   certificate (impossible) contexts, theirs opens, ours opens, ours compares anything: [688, 0, 0, 0]
+   mint contexts, theirs opens, ours opens, ours compares anything: [32, 0, 0, 0]
+   mint (impossible) contexts, theirs opens, ours opens, ours compares anything: [20, 0, 4, 6]
+   proposal contexts, theirs opens, ours opens, ours compares anything: [798, 0, 0, 0]
+   proposal (impossible) contexts, theirs opens, ours opens, ours compares anything: [14, 0, 0, 0]
+   spend contexts, theirs opens, ours opens, ours compares anything: [6200, 3066, 3066, 6110]
+   spend (impossible) contexts, theirs opens, ours opens, ours compares anything: [40, 10, 12, 18]
+   spend without a datum contexts, theirs opens, ours opens, ours compares anything: [22, 0, 0, 0]
+   vote contexts, theirs opens, ours opens, ours compares anything: [62, 0, 0, 0]
+   vote (impossible) contexts, theirs opens, ours opens, ours compares anything: [60, 0, 0, 0]
+   withdraw contexts, theirs opens, ours opens, ours compares anything: [30, 0, 0, 0]
+   withdraw (impossible) contexts, theirs opens, ours opens, ours compares anything: [44, 0, 4, 6]
+== answers
+longest run that opens: 11800 steps
+9870 contexts, 9004 possible, 3066 opened by theirs. HOLES 0, notes 10. Endless 1477, of which theirs opens 0. scalus against engine on the 8393 that end: 0 different
+   note theirs False ours True Constr0(Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b])) signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc]
+   note theirs False ours True Constr2(0, 0, Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]) signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc]
+   note theirs False ours True Constr0(Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b])) signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc]
+   note theirs False ours True Constr2(0, 0, Constr0([#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, #e706293e481ec2838b8b251e3c5aea1b2006308a8200d01cfc2aae48, #872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b]) signers [#872894f3afe7140a69467520a99114a2665c42f84e270c24726c318b, #db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc]
+   note theirs False ours True Constr0(Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f])) signers [#05000000000000000000000000000000000000000000000000000000, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]
+   note theirs False ours True Constr2(0, 0, Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]) signers [#05000000000000000000000000000000000000000000000000000000, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]
+   note theirs False ours True Constr0(Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f])) signers [#05000000000000000000000000000000000000000000000000000000, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]
+   note theirs False ours True Constr2(0, 0, Constr0([#05000000000000000000000000000000000000000000000000000000, #faffffffffffffffffffffffffffffffffffffffffffffffffffffff, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]) signers [#05000000000000000000000000000000000000000000000000000000, #b1dc30c886ec568fece080886ce0f38f3c68703704f2e7fea8b8d98f]
+   endless when the first two of the datum are missing and there is a signer, otherwise never: exceptions 0
+   endless runs that are not a spend: 0 | not possible: 1
+   opened, ours dearer than theirs in mem or cpu: 0
+   25 endless ones on scalus: opened 0, theirs 0; budget used 16500014..16500099 mem, 3133217334..3177900988 cpu; 0.08 s each
+== allend

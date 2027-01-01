@@ -1,0 +1,7 @@
+#!/bin/bash
+cd "$(dirname "$0")"; C=../..; MAP="a b unMapData a b headList a a b dropList ki 8 v 2"; P=../../../../.venv/bin/python
+for f in "../count/UNSAFE-p1-no-redeemer-check.src p1" "d/UNSAFE-ctl-c-alone.src p0"; do set -- $f; ./rep.sh counter $1 A-$2-k 7720.38 --piece "$MAP" --kept 1 --lo 4 --hi 40 --max 50 --slack 104 --secs 6 --total 150;  ./rep.sh counter $1 A-$2-kk 7720.38 --piece "$MAP" --kept 2 --lo 4 --hi 34 --max 48 --slack 104 --secs 4 --total 120; done
+./rep.sh counter d/UNSAFE-c-value.src V-w 7720.38 --lo 4 --hi 48 --max 54 --slack 56 --secs 6 --total 50; ./rep.sh counter d/UNSAFE-c-value.src V-k 7720.38 --kept 1 --lo 4 --hi 40 --max 50 --slack 56 --secs 5 --total 120
+$P pair.py counter second $C/counter/best-7721.src c-second 7720.389 20 200; $P pair.py counter value $C/counter/best-7721.src c-value 7720.389 20 200; $P pair.py counter alone $C/counter/best-7721.src c-alone 7720.389 20 200 44 52 "$MAP"
+$P pair.py two-of-three distinct $C/two-of-three/w-b87ff1/g668-5002.src t-distinct 5000.375 20 200; $P pair.py two-of-three between $C/two-of-three/w-b87ff1/g668-5002.src t-between 5000.375 20 200; $P pair.py two-of-three before $C/two-of-three/w-b87ff1/g668-5002.src t-before 5000.375 20 120; $P pair.py two-of-three falling $C/two-of-three/w-b87ff1/g668-5002.src t-falling 5000.375 20 200; $P pair.py two-of-three three $C/two-of-three/w-b87ff1/g668-5002.src t-three 5000.375 20 200
+for f in signed notposter tag one nofield own alone; do $P pair.py escrow $f ../proofs/FIND-10174.src e-$f 10173.781 25 150; done

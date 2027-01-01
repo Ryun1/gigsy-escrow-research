@@ -1,0 +1,14 @@
+; l5 with the loop applied to the tail by the case itself, and the state fed the head of the leftovers
+(\ ctx
+ (let (I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W (\ key V [(\ z [z z]) (\ z k l (case l (\ h (case [I h] (\ a r [z z (case [#equalsData a key] k (case r [k [#headList V]]))]))) k))]))
+     [(case [I [#headList [#tailList q]]] W)
+       (\ opt o _ [(case [I o] W)
+          (\ val v D
+            (case [#equalsData v val] error
+             (case [#subtractInteger [#unIData [#headList [I [#headList D]]]] [#unIData [#headList [I opt]]]] error unit)))
+          [#unListData [#headList [#tailList T]]]])
+       [#unListData ins]]))))))))

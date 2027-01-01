@@ -1,0 +1,33 @@
+time-lock --beat 4995.6 --bodies 2 --cap 7 --loose 20
+time-lock --beat 4995.6 --bodies 0 --openers 3 --cross --cap 7
+owner --beat 3349.55 --miss 3252,1980467 --bodies 3 --cap 7
+owner --beat 3349.55 --miss 3252,1980467 --bodies 0 --openers 3 --cross --cap 7
+owner --beat 3306.5 --bodies 0 --openers 3 --cross
+owner --beat 3306.5 --cap 8 --loose 60
+owner --beat 3349.55 --miss 3252,1980467 --cap 8 --loose 60
+time-lock --beat 4995.6 --bodies 4 --part 0/6
+time-lock --beat 4995.6 --bodies 4 --part 1/6
+time-lock --beat 4995.6 --bodies 4 --part 2/6
+time-lock --beat 4995.6 --bodies 4 --part 3/6
+time-lock --beat 4995.6 --bodies 4 --part 4/6
+time-lock --beat 4995.6 --bodies 4 --part 5/6
+owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 0/3
+owner --beat 3306.5 --bodies 4 --part 0/3
+owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 1/3
+owner --beat 3306.5 --bodies 4 --part 1/3
+owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 2/3
+owner --beat 3306.5 --bodies 4 --part 2/3
+time-lock --beat 4995.6 --bodies 2 --two --part 0/6
+time-lock --beat 4995.6 --bodies 2 --two --part 1/6
+time-lock --beat 4995.6 --bodies 2 --two --part 2/6
+time-lock --beat 4995.6 --bodies 2 --two --part 3/6
+time-lock --beat 4995.6 --bodies 2 --two --part 4/6
+time-lock --beat 4995.6 --bodies 2 --two --part 5/6
+owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 0/3
+owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 1/3
+owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 2/3
+time-lock --beat 4995.6 --bodies 3 --openers 2 --part 0/4
+time-lock --beat 4995.6 --bodies 3 --openers 2 --part 1/4
+time-lock --beat 4995.6 --bodies 3 --openers 2 --part 2/4
+time-lock --beat 4995.6 --bodies 3 --openers 2 --part 3/4
+owner --beat 3349.55 --miss 3252,1980467 --bodies 3 --openers 2 --part 0/1

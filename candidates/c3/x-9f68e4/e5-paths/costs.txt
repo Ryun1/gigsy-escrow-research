@@ -1,0 +1,24 @@
+named0 DEFS 280 611660 611660
+named0 SI 115 4042181 4042181
+named0 O 0 728552 728552
+named0 SC 0 2236548 2236548
+named0 SO 0 3475642 0
+named1 DEFS 300 888604 888604
+named1 SI 115 3972945 3972945
+named1 O 0 728552 728552
+named1 SC 0 2167312 2167312
+named1 SO 0 3406406 0
+bi headList 78415
+bi tailList 77343
+bi nullList 72130
+bi unConstrData 36192
+bi unListData 37162
+bi unMapData 36217
+bi unIData 33420
+bi sndPair 120840
+bi constrData 34435
+bi mkCons 70637
+bi chooseList 114353
+bi dropList0 86457 each 1411
+step 69236.0
+bits nil 21 unit 10 0 18 error 4 const at 0..7 [88, 87, 86, 85, 84, 83, 90, 89]

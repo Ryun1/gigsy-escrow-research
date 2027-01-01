@@ -1,0 +1,4 @@
+GS-sxny-h10-hit | [(\ w [(\ f ?) (\ s x n y (case (D x y) ?71:n ?20:w))]) (\ q (case KEYS [q q]))] | --glue 11 --hglue 4 --kinds s:1,n:2 --self s --outer 3 --extra 0 --first 9 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+GS-xnsy-h01-hit | [(\ w [(\ f ?) (\ x n s y (case (D x y) ?71:n ?20:w))]) (\ q [(case KEYS q) q])] | --glue 11 --hglue 4 --kinds s:1,n:2 --self s --outer 3 --extra 0 --first 9 --lam 0 --ts 12 --vk 3 --vs 3 --inline --big --lits 0
+GK-synx-h10-hit | [(\ w [(\ f ?) (\ s y n x (case (D x y) ?71:n ?20:w))]) (\ q (case SIGNERS [q q]))] | --glue 11 --hglue 4 --kinds s:1,n:3 --self s --outer 2 --extra 0 --first 9 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0
+GK-ynsx-h01-hit | [(\ w [(\ f ?) (\ y n s x (case (D x y) ?71:n ?20:w))]) (\ q [(case SIGNERS q) q])] | --glue 11 --hglue 4 --kinds s:1,n:3 --self s --outer 2 --extra 0 --first 9 --lam 0 --ts 13 --vk 3 --vs 3 --inline --big --lits 0

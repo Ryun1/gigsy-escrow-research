@@ -1,0 +1,2 @@
+two-of-three exit 0 at 984 s
+escrow: no time left

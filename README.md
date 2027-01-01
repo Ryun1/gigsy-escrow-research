@@ -4,15 +4,17 @@ Notes, programs, tools and dead ends from [Ryun1](https://github.com/Ryun1)'s en
 
 **Don't use any of these contracts with real money.** Nothing here is audited. Files with `UNSAFE` in the name are wrong on purpose: they're near misses, kept because they show where the savings are. Many other work files are unfinished or wrong too, and only the ones a note calls exact have passed the checks.
 
-## Where things stand (30 December 2026, 16:20 UTC)
+## Where things stand (1 January 2027, 15:00 UTC)
 
 | Challenge | Our best | Start reading |
 |---|---|---|
-| Round 2, escrow ([thread](https://github.com/Ennyw/Gigsy/issues/47)) | **11,038** lovelace, exact: `candidates/r3-orch/snap5.src` | `inbox/r2-handover.md` |
-| Challenge 3, eight small contracts ([thread](https://github.com/Ennyw/Gigsy/issues/78)) | not open yet; warm-up 2,562 against 6,294 | `inbox/c3-handover.md` |
+| Round 2, escrow ([thread](https://github.com/Ennyw/Gigsy/issues/47)) | **11,038** lovelace, exact: `candidates/r3-orch/snap5.src`; entries closed on 30 December | `inbox/r2-handover.md` |
+| Challenge 3, eight small contracts ([thread](https://github.com/Ennyw/Gigsy/issues/78)) | **45,598** lovelace for all eight, first by time (level with quant-1-tom); open until 9 January, 20:00 UTC | `inbox/c3-handover.md` |
 | Round 1 | finished | `guides/`, `candidates/` |
 
-The open question in Round 2 is an exact escrow **under 11,000**. We have 11,038, and near misses at 10,937 and 10,940 that each lack one check. `inbox/HANDOFF-w-ideas.md` lists every design we tried and why it lost.
+**Challenge 3:** the handover lists the file of each live contract, what's searched out and the likeliest openings. `candidates/c3/BLOCKS.md` has every trick and what it costs, and `candidates/c3/TEAM.md` is the log. Two of the eight, owner 3,307 and two-of-three 5,001, aren't fully exact: they run out of budget in some very large transactions where the organiser's contract still fits. The exact versions cost 3,350 and 5,087.
+
+The question we left open in Round 2 was an exact escrow **under 11,000**. We have 11,038, and near misses at 10,937 and 10,940 that each lack one check. `inbox/HANDOFF-w-ideas.md` lists every design we tried and why it lost.
 
 ## Finding your way around
 
@@ -54,6 +56,6 @@ We only enter contracts that give the organiser's answer everywhere, not just on
 
 ## Credits and licence
 
-`candidates/public/`, `candidates/y0/mix/rivals/` and `data/intel/` hold entries and comments that other people posted on the public Gigsy threads: angerman, kenerik, odinfree, ramosn, thenic95 and others. They're theirs, posted for reuse under Gigsy's licence, and any notice in them still applies. The contracts and judge we compare with are by [Ennyw/Gigsy](https://github.com/Ennyw/Gigsy) (MIT). Research records use [auto-research-toolkit](https://github.com/Ryun1/auto-research-toolkit).
+`candidates/public/`, `candidates/y0/mix/rivals/` and `data/intel/`, and for Challenge 3 `candidates/c3/rivals/`, `candidates/c3/w-0d26ba-mine/`, `candidates/c3/x-13b178/thread/` and any folder named `rival` or `rivals`, hold entries and comments that other people posted on the public Gigsy threads: angerman, iamwilco, kenerik, odinfree, quant-1-tom, ramosn, thenic95 and others. Some of ramosn's are marked Apache-2.0. They're theirs, posted for reuse under Gigsy's licence, and any notice in them still applies. The contracts and judge we compare with are by [Ennyw/Gigsy](https://github.com/Ennyw/Gigsy) (MIT). Research records use [auto-research-toolkit](https://github.com/Ryun1/auto-research-toolkit).
 
 Our own work is under the MIT licence: see `LICENSE`.

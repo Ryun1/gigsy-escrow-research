@@ -1,0 +1,36 @@
+caught one is enough {'std': 3918, 'std against theirs': 3918, 'imp': 124, 'imp against theirs': 79, 'odd': 2176, 'odd against theirs': 1262} opens wrongly 3918
+caught three needed {'std': 3848, 'std against theirs': 3848, 'imp': 218, 'imp against theirs': 145, 'odd': 1169, 'odd against theirs': 1139} opens wrongly 0
+caught no second signer needed (end of list opens) {'std': 894, 'std against theirs': 894, 'imp': 44, 'imp against theirs': 31, 'odd': 1488, 'odd against theirs': 913} opens wrongly 894
+caught end of the signers is a hit {'std': 3024, 'std against theirs': 3024, 'odd': 598, 'odd against theirs': 259, 'imp': 80, 'imp against theirs': 48} opens wrongly 3024
+caught second search starts from the beginning {'std': 3918, 'std against theirs': 3918, 'imp': 124, 'imp against theirs': 79, 'odd': 2176, 'odd against theirs': 1262} opens wrongly 3918
+caught a signer stays in the list after its hit {'std': 3918, 'std against theirs': 3918, 'imp': 124, 'imp against theirs': 79, 'odd': 2176, 'odd against theirs': 1262} opens wrongly 3918
+caught a hit also skips the next signer {'std': 2071, 'std against theirs': 2071, 'imp': 320, 'imp against theirs': 236, 'odd': 1182, 'odd against theirs': 1146} opens wrongly 0
+caught branches swapped {'std': 4637, 'std against theirs': 4637, 'imp': 148, 'imp against theirs': 103, 'odd': 2954, 'odd against theirs': 2200} opens wrongly 4637
+caught only the first key counts {'std': 4959, 'std against theirs': 4959, 'imp': 370, 'imp against theirs': 322, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 0
+caught only the first two keys count {'std': 2586, 'std against theirs': 2586, 'imp': 98, 'imp against theirs': 74, 'odd': 802, 'odd against theirs': 790} opens wrongly 0
+caught first key skipped {'std': 2570, 'std against theirs': 2570, 'imp': 234, 'imp against theirs': 165, 'odd': 575, 'odd against theirs': 545} opens wrongly 0
+caught first signer skipped {'std': 1262, 'std against theirs': 1262, 'imp': 127, 'imp against theirs': 80, 'odd': 840, 'odd against theirs': 810} opens wrongly 0
+caught a miss skips the next signer {'std': 2928, 'std against theirs': 2928, 'odd': 599, 'odd against theirs': 599, 'imp': 104, 'imp against theirs': 73} opens wrongly 0
+caught no signer after a miss {'std': 4307, 'std against theirs': 4307, 'odd': 998, 'odd against theirs': 998, 'imp': 239, 'imp against theirs': 184} opens wrongly 0
+caught after a miss any next signer is a hit {'std': 3903, 'std against theirs': 3903, 'odd': 760, 'odd against theirs': 348, 'imp': 114, 'imp against theirs': 74} opens wrongly 3903
+caught <= for = {'std': 4427, 'std against theirs': 4427, 'imp': 121, 'imp against theirs': 84, 'odd': 2848, 'odd against theirs': 2132} opens wrongly 4427
+caught < for = {'std': 4382, 'std against theirs': 4382, 'odd': 2481, 'odd against theirs': 1925, 'imp': 202, 'imp against theirs': 169} opens wrongly 4200
+caught key compared with itself {'std': 4637, 'std against theirs': 4637, 'imp': 148, 'imp against theirs': 103, 'odd': 3128, 'odd against theirs': 2338} opens wrongly 4637
+caught signer compared with itself {'std': 4637, 'std against theirs': 4637, 'imp': 148, 'imp against theirs': 103, 'odd': 3648, 'odd against theirs': 2858} opens wrongly 4637
+caught only the length compared {'std': 4637, 'std against theirs': 4637, 'imp': 148, 'imp against theirs': 103, 'odd': 3128, 'odd against theirs': 2338} opens wrongly 4637
+caught last byte ignored {'std': 2471, 'std against theirs': 2471} opens wrongly 2471
+caught first byte ignored {'std': 726, 'std against theirs': 726} opens wrongly 726
+caught field 0 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 1 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 2 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 5 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 7 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 9 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 12 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught field 13 for the signers {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 2
+caught keys from the redeemer {'std': 5823, 'std against theirs': 5823, 'imp': 776, 'imp against theirs': 677, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 868
+caught redeemer read as the purpose {'std': 4959, 'std against theirs': 4959, 'imp': 526, 'imp against theirs': 421, 'odd': 1356, 'odd against theirs': 1320} opens wrongly 4
+MISSED purpose not checked (second field of anything) {'imp': 26, 'imp against theirs': 14} opens wrongly 0
+MISSED equalsData for the comparison {'odd': 492, 'odd against theirs': 492} opens wrongly 0
+MISSED option tag checked too {'imp': 4, 'imp against theirs': 0} opens wrongly 0
+32 of 35

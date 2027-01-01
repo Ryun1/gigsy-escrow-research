@@ -1,0 +1,68 @@
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 0/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 0/10
+1141 sets of value helpers, 798 sets with openers tried in this part, 80.8s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 1/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 1/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 77.0s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 2/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 2/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 51.9s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 3/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 3/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 45.4s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 4/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 4/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 44.8s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 5/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 5/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 45.9s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 6/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 6/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 51.4s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 7/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 7/10
+1141 sets of value helpers, 799 sets with openers tried in this part, 57.4s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 8/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 8/10
+1141 sets of value helpers, 798 sets with openers tried in this part, 42.2s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 3 --openers 2 --part 9/10
+== loopdp swap --beat 6229.1 --bodies 3 --openers 2 --part 9/10
+1141 sets of value helpers, 798 sets with openers tried in this part, 42.0s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## shop --beat 5934.6 --bodies 2 --two --part 0/6
+== loopdp shop --beat 5934.6 --bodies 2 --two --part 0/6
+21528 sets of value helpers, 3588 sets with openers tried in this part, 28.9s
+NOTHING at or under 5934.6 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 2 --two --part 0/6
+== loopdp swap --beat 6229.1 --bodies 2 --two --part 0/6
+24090 sets of value helpers, 4015 sets with openers tried in this part, 193.2s
+NOTHING at or under 6229.1 with these helpers
+   finished
+## shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 0/6
+== loopdp shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 0/6
+23 sets of value helpers, 3890 sets with openers tried in this part, 83.2s
+NOTHING at or under 5934.6 with these helpers
+   finished
+## swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 0/6
+== loopdp swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 0/6
+   CUT OFF (exit 152): says nothing

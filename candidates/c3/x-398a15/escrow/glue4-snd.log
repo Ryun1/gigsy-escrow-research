@@ -1,0 +1,17 @@
+snd after offset 0 least 6298.06 against early-w's 6316.1 states 111553 13.7 s
+snd nils3 offset 42.6 least 6298.06 against early-w's 6316.1 states 159497 954.8 s
+snd nils2 offset 71.5 least 6298.06 against early-w's 6316.1 states 147614 17.3 s
+snd nil1 offset 100.4 least 6298.06 against early-w's 6316.1 states 121567 11.2 s
+snd more offset 173.3 least 6319.88 against early-w's 6316.1 states 61792 6.0 s
+snd dl offset 231.2 least over 6346.1 against early-w's 6316.1 states 21631 2.5 s
+3204 programs
+Counter({'right': 3204})
+right 10330.7 1478 smooth 10231.7 model 6337.4
+right 10335.23 1483 smooth 10219.7 model 6314.6
+right 10335.23 1487 smooth 10241.7 model 6336.6
+right 10338.29 1486 smooth 10239.3 model 6334.1
+right 10339.56 1480 smooth 10207.6 model 6298.1
+right 10342.61 1483 smooth 10227.1 model 6317.6
+right 10342.61 1487 smooth 10249.1 model 6339.6
+right 10346.22 1486 smooth 10247.2 model 6337.7
+right 10362.24 1483 smooth 10246.7 model 6319.9

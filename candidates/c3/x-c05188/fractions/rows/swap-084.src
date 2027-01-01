@@ -1,0 +1,2 @@
+; outs=r7
+[(\ o [o [o (\ inp t i (case t (\ _ w (case [#tailList i] [o [o [o (\ m f _ _ _ [(\ s (case [#unListData [#headList w]] [s s])) (\ s [o (\ a v r (case (case [#equalsData a m] false (case f (\ p g [#lessThanEqualsInteger [#unIData (case g (\ _ #headList))] [#lookupCoin [#unBData p] [#unBData [#headList g]] [#unValueData (case v (case [#unMapData [#headList [#dropList 7 w]]] (\ _ #chooseList)))]]]))) (case r [s s]) unit))])])]]]))))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

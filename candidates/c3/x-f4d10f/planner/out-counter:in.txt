@@ -1,0 +1,6 @@
+counter:in {'cpu': 3.2, 'sets': 307, 'full': True, 'w': {'1': 1, 'u': 1}, 'fixed': 5084.4}
+   8112 1023 model 8017.8 real 8017.8 ((), (), ('open',))
+   8200 1034 model 8078.4 real 8078.4 ((), ('hd',), ('open',))
+   99999 0 model 8098.6 real None ((), (), ('openG',))
+   8258 1040 model 8125.2 real 8125.2 ((), ('tl',), ('open',))
+      [(\ hopen [(\ num [(\ search [hopen [hopen (\ n0 n1 n2 (case [#tailList n2] [hopen (\ n3 n4 _ (case [#tailList [#unMapData [#headList [#dropList 8 n1]]]] error [search n3 [hopen (\ n5 n6 _ _ [(\ sa [sa (\ v d (case [#equalsData v [#headList n6]] error (case [#subtractInteger (case d num) (case n4 num)] error [sa unit]))) [#unListData (case n1 (\ _ #headList))]]) [search n5]])] [#unListData n0]]))]))]]) (\ key k [(\ p [p p]) (\ s l (case l [hopen (\ a b (case [#equalsData a key] [s s] (case b k)))] k))])]) [hopen (\ n _ _ [#unIData n])]]) (\ k x (case [#unConstrData x] (\ _ y (case y k))))]

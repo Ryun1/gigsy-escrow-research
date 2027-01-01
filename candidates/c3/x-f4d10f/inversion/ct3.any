@@ -1,0 +1,5 @@
+reference.hex: 23277  421 bytes (3341 bits, 3 spare)  51974 mem  24319368 cpu  485.0 steps
+ct3.hex: 8287  134 bytes (1049 bits, 7 spare)  27686 mem  10995055 cpu  271.0 steps
+reference.hex: other uses all refused, of 6574
+ct3.hex: other uses all refused, of 6574
+{"file":"candidates/c3/x-f4d10f/inversion/ct3.hex","ok":true,"mem":27686,"cpu":10995055,"bytes":134,"cost":8287,"par":23277,"checks":20002,"hard":20000,"extra":60000,"allowed":21855}

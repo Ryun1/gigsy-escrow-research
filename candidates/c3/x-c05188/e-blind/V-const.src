@@ -1,0 +1,13 @@
+; V-const: L6 with the closing [NoDatum, None] as a constant, the range opened by the refund only
+(let (H (\ k x (case [#unConstrData x] (\ g f (case f k))))
+      L (\ p [(\ s [s s]) (\ s x (case [#unListData x] (\ h t (case [p h] [s s [#listData t]] (\ k k)))))]))
+ [H [H (\ ins txr r (case r (\ red i (case i [H (\ ref od z (case od [H [H (\ cr dlr z1 z2
+  (case [#dropList 6 txr] (\ range u (case (case u [L [#equalsData cr]]) (\ rd z7
+   (case (case [#unConstrData red] (\ tag fs (case fs
+      [H (\ ow z3 (case [#unConstrData ow] (\ tg hs (case tg (case [#equalsData cr [#headList hs]]
+          [L [H (\ rf ot (case [#equalsData ref rf] false
+             (case ot [H (\ a vt z4 (case [#unMapData rd] (\ pr
+               [L [#equalsData [#constrData tag [#mkCons [#headList fs] [#mkCons [#headList vt] [#unListData (data 82d87980d87a80)]]]]] [#headList [#tailList txr]]])))])))]
+             ins])))))]
+      [H [H [H (\ s z5 z8 z9 (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dlr]]] tag))]] range])))
+    error unit))))))]]))]))))]])

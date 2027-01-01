@@ -1,0 +1,1 @@
+c05188-dsingle-1: base price 9934.204 bits 1422 steps 236.0 wrong Some(Ok(3)) in 100.209µs repair: the start is wrong on 492, to beat 10173  164 regions tried, 159 complete, 42.781033417s

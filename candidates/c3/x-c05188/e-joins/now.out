@@ -1,0 +1,18 @@
+w-lists | CLASS=7 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger nil closed unit | complete: 1771219 terms, 398156 values, 15434677 tried, 42.1 s, 668 MB | 0 right, 0 wrong | 
+w-unit | CLASS=8 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger | STOPPED on terms: 3000001 terms, 661562 values, 30089136 tried, 64.6 s, 1127 MB | 0 right, 0 wrong | 
+w-named-pick | CLASS=7 CO=80 JO=20 LIM=10173.7 NAMED=1 ON=#lessThanInteger nil closed PICK=1 | complete: 263955 terms, 122341 values, 1942824 tried, 4.5 s, 142 MB | 0 right, 0 wrong | 
+w-slots | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger nil #constrData bnd red SLOTS=o d l w | STOPPED on terms: 3019905 terms, 1102426 values, 30754241 tried, 18.7 s, 1380 MB | 0 right, 0 wrong | 
+w-two | CLASS=3 CO=80 ETA=1 JO=20 LIM=10173.7 ON=#lessThanInteger nil TWO=1 | STOPPED on terms: 3000001 terms, 3598128 values, 9862227 tried, 12.3 s, 1651 MB | 0 right, 0 wrong | 
+w-hl | CLASS=3 CO=80 HL=1 JO=20 LIM=10173.7 ON=#lessThanInteger | complete: 519010 terms, 142132 values, 3834256 tried, 9.3 s, 222 MB | 0 right, 0 wrong | 
+w-test | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger TEST=1 | complete: 558224 terms, 161913 values, 4183411 tried, 10.2 s, 234 MB | 0 right, 0 wrong | 
+w-named | CLASS=7 CO=80 JO=20 LIM=10173.7 NAMED=1 ON=#lessThanInteger nil closed | complete: 103856 terms, 47042 values, 705952 tried, 1.4 s, 77 MB | 0 right, 0 wrong | 
+w-left-list | CLASS=16 CO=80 JO=20 LIM=10173.7 OFF=#ifThenElse ON=#lessThanInteger | STOPPED on memory: 3001954 terms, 851790 values, 20093032 tried, 69.9 s, 1307 MB | 0 right, 0 wrong | 
+w-left-ite | CLASS=16 CO=80 JO=20 LIM=10173.7 OFF=#chooseList ON=#lessThanInteger | complete: 1480825 terms, 223631 values, 10590465 tried, 48.7 s, 561 MB | 0 right, 0 wrong | 
+w-start | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger RAWST=1 | STOPPED on terms: 3000001 terms, 1047559 values, 24709889 tried, 26.0 s, 1238 MB | 0 right, 0 wrong | 
+w-bytes | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger #equalsByteString #unBData | complete: 2069050 terms, 444606 values, 16123526 tried, 70.6 s, 779 MB | 0 right, 0 wrong | 
+n-both | CLASS=3 CO=80 JO=20 ON=#lessThanInteger | complete: 1758994 terms, 396103 values, 13602398 tried, 59.2 s, 663 MB | 2 right, 0 wrong | 10173.78 1463 2033.8
+n-named-pick | CLASS=3 CO=80 JO=20 NAMED=1 ON=#lessThanInteger PICK=1 | complete: 268494 terms, 122092 values, 1877536 tried, 7.1 s, 144 MB | 1 right, 0 wrong | 10209.74 1458 2069.7
+h-both | CLASS=3 CO=80 HOLES=6 JO=20 ON=#lessThanInteger | complete: 1758994 terms, 396103 values, 13602398 tried, 47.2 s, 664 MB | 2 right, 33 wrong | 10173.78 1463 2033.8
+h-named-pick | CLASS=3 CO=80 HOLES=6 JO=20 NAMED=1 ON=#lessThanInteger PICK=1 | complete: 268494 terms, 122092 values, 1877536 tried, 6.4 s, 144 MB | 1 right, 18 wrong | 10209.74 1458 2069.7
+h-left-list | CLASS=16 CO=80 HOLES=6 JO=20 OFF=#ifThenElse ON=#lessThanInteger | STOPPED on terms: 3000001 terms, 847732 values, 20102670 tried, 84.1 s, 1192 MB | 0 right, 0 wrong | 
+ALL DONE

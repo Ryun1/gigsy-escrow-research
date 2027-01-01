@@ -1,0 +1,12 @@
+; WLH on the stack
+loops
+dups 1
+need 2
+leaves T
+probe hit 0 40 1 keys:hm [(\ w [w w L H]) ?P]
+probe hit 0 60 0 keys:mhm [(\ w [w w L H]) ?P]
+probe hit 0 80 0 keys:mmhm [(\ w [w w L H]) ?P]
+probe hit 0 40 0 keys:hh [(\ w [w w L H]) ?P]
+probe end 1 30 0 keys: [(\ w [w w L H]) ?P]
+probe end 1 50 0 keys:m [(\ w [w w L H]) ?P]
+probe end 1 70 0 keys:mm [(\ w [w w L H]) ?P]

@@ -1,0 +1,2 @@
+[(\ j [(\ g ?) (\ x [[j SIGNERS] (\ y (case (D x y) j ?))])]) (\ l k [(case l k (\ k [k c])) k])] --ts 13 --vs 8 --glue 7 --extra 3 --first 15 --under 5086.72 --dummy --eqd 1
+2238882 choices, 5.6s, finished: 0 right, 427 that open too much

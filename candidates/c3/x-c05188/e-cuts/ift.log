@@ -1,0 +1,14 @@
+base-w1 to beat 10173  4 regions tried, 0 complete, 64.16571925s
+base-w2 to beat 10173  3 regions tried, 0 complete, 80.9069455s
+nt-w1 to beat 10173  106 regions tried, 106 complete, 1.208751333s
+nt-k1 to beat 10173  135 regions tried, 135 complete, 3.632022s
+nt-t1 to beat 10173  84 regions tried, 84 complete, 1.818658792s
+dl-w1 to beat 10173  113 regions tried, 113 complete, 1.255120625s
+dl-k1 to beat 10173  163 regions tried, 163 complete, 1.3746555s
+dl-t1 to beat 10173  100 regions tried, 100 complete, 875.915959ms
+base-k1 to beat 10173  5 regions tried, 0 complete, 66.727073041s
+base-t1 to beat 10173  5 regions tried, 0 complete, 69.195379375s
+sb-w1 to beat 10173  113 regions tried, 113 complete, 1.202818708s
+sb-k1 to beat 10173  165 regions tried, 165 complete, 1.13184275s
+sb-t1 to beat 10173  101 regions tried, 101 complete, 942.248167ms
+DONE

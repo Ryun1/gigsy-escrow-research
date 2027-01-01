@@ -1,0 +1,67 @@
+start 5945.07 788 bits, 0 wrong of 10002
+32 jobs
+job 0: up 1 down 0, the function at [1, 0] held by {16}: 26 bits open, 1 holes, 1 pieces
+    finished after 0.0 s, 1018 fills, 1 whole programs, 0 right
+job 1: up 1 down 0, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1] held by {16}: 34 bits open, 2 holes, 2 pieces
+    finished after 0.0 s, 7167 fills, 1 whole programs, 0 right
+job 2: up 1 down 0, the function at [0, 0, 1, 1] held by {16}: 34 bits open, 2 holes, 2 pieces
+    finished after 0.0 s, 19800 fills, 1 whole programs, 0 right
+job 3: up 1 down 0, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1] held by {16}: 42 bits open, 2 holes, 2 pieces
+    finished after 0.0 s, 35147 fills, 1 whole programs, 0 right
+job 4: up 1 down 1, the function at [0, 0, 1, 1] held by {16}: 44 bits open, 2 holes, 3 pieces
+    finished after 0.1 s, 194519 fills, 1 whole programs, 0 right
+job 5: up 1 down 2, the function at [1, 0] held by {16}: 47 bits open, 1 holes, 1 pieces
+    finished after 0.0 s, 80399 fills, 1 whole programs, 0 right
+job 6: up 1 down 1, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1] held by {16}: 55 bits open, 2 holes, 3 pieces
+    finished after 0.2 s, 561818 fills, 3 whole programs, 0 right
+job 7: up 1 down 1, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1] held by {16}: 60 bits open, 2 holes, 3 pieces
+    CUT OFF after 40.0 s, 149946368 fills, 12 whole programs, 0 right
+job 8: up 1 down 0, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 68 bits open, 4 holes, 2 pieces
+    finished after 0.1 s, 134751 fills, 2 whole programs, 0 right
+job 9: up 1 down 2, the function at [0, 0, 1, 1] held by {16}: 81 bits open, 2 holes, 3 pieces
+    CUT OFF after 40.0 s, 217254912 fills, 44 whole programs, 0 right
+job 10: up 2 down 0, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 92 bits open, 3 holes, 2 pieces
+    finished after 0.6 s, 2407916 fills, 15 whole programs, 0 right
+job 11: up 1 down 3, the function at [0, 0, 1, 1] held by {16}: 97 bits open, 2 holes, 3 pieces
+    CUT OFF after 40.0 s, 224495616 fills, 0 whole programs, 0 right
+job 12: up 1 down 1, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 104 bits open, 2 holes, 2 pieces
+    CUT OFF after 40.0 s, 170934272 fills, 129 whole programs, 0 right
+job 13: up 1 down 2, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1] held by {16}: 108 bits open, 2 holes, 4 pieces
+    CUT OFF after 40.0 s, 160136194 fills, 0 whole programs, 0 right
+job 14: up 1 down 2, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1] held by {16}: 111 bits open, 2 holes, 4 pieces
+    CUT OFF after 28.1 s, 155857920 fills, 0 whole programs, 0 right
+job 15: up 1 down 0, the function at [1] held by {0}: 112 bits open, 4 holes, 4 pieces
+    no time left
+job 16: up 3 down 0, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 113 bits open, 3 holes, 3 pieces
+    no time left
+job 17: up 2 down 1, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 122 bits open, 2 holes, 2 pieces
+    no time left
+job 18: up 2 down 0, the function at [1] held by {0}: 122 bits open, 4 holes, 5 pieces
+    no time left
+job 19: up 1 down 2, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 125 bits open, 2 holes, 3 pieces
+    no time left
+job 20: up 1 down 4, the function at [0, 0, 1, 1] held by {16}: 129 bits open, 2 holes, 3 pieces
+    no time left
+job 21: up 1 down 1, the function at [1] held by {0}: 130 bits open, 3 holes, 4 pieces
+    no time left
+job 22: up 1 down 3, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 0, 1] held by {16}: 136 bits open, 2 holes, 3 pieces
+    no time left
+job 23: up 2 down 1, the function at [1] held by {0}: 140 bits open, 3 holes, 5 pieces
+    no time left
+job 24: up 2 down 2, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 143 bits open, 1 holes, 2 pieces
+    no time left
+job 25: up 1 down 5, the function at [0, 0, 1, 1] held by {16}: 147 bits open, 2 holes, 4 pieces
+    no time left
+job 26: up 1 down 3, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1] held by {9, 11}: 157 bits open, 1 holes, 3 pieces
+    no time left
+job 27: up 1 down 2, the function at [1] held by {0}: 159 bits open, 3 holes, 4 pieces
+    no time left
+job 28: up 1 down 3, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1] held by {16}: 160 bits open, 2 holes, 4 pieces
+    no time left
+job 29: up 1 down 3, the function at [1] held by {0}: 169 bits open, 2 holes, 4 pieces
+    no time left
+job 30: up 1 down 4, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1] held by {16}: 192 bits open, 2 holes, 5 pieces
+    no time left
+job 31: up 1 down 5, the function at [0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 1] held by {16}: 220 bits open, 2 holes, 4 pieces
+    no time left
+best 1000000000.00; 9 jobs finished, 6 cut off, 0 of the finished ones lost the start

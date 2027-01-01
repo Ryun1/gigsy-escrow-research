@@ -1,0 +1,12 @@
+; l11 with the walker already behind J: [W x k list] walks list for the first field of x
+(let (J (\ k x (case [#unConstrData x] (\ _ f (case f k)))))
+ [J [J (\ ins T q
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W [J (\ key V k [(\ z [z z]) (\ z l (case l [J (\ a r (case [#equalsData a key] [z z] (case r (case V k))))] k))])])
+     [W [#headList [#tailList q]]
+       [J (\ n _ _ o _ _ [W o
+          (\ val _ v D
+            (case [#equalsData v val] error
+             (case D [J (\ m _ _ (case [#subtractInteger [#unIData m] [#unIData n]] error [W o unit]))])))
+          [#unListData [#headList [#tailList T]]]])]
+       [#unListData ins]])))]])

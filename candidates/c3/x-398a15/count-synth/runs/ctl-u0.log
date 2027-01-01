@@ -1,0 +1,44 @@
+== ctl-u0: --w w_vr --beat 7720.5 --show 12
+Wed 30 Dec 2026 23:36:01 GMT
+form w_vr: 346 bits fixed, bound for the rest 5642.06, lower bound at the start 5440.22
+BOUND TOO HIGH by 101.85: names {REDD} waiting [REDD] facts 0 want REDM (pop) costs 71.05: #unMapData
+BOUND TOO HIGH by 101.85: names {REDD} waiting [REDD] facts 0 want REDM (pop) costs 71.05: #unMapData
+BOUND TOO HIGH by 101.85: names {REDD} waiting [REDD] facts 0 want REDM (pop) costs 71.05: #unMapData
+BOUND TOO HIGH by 25.81: names {VAL NF1 NF2} waiting [] facts 4 want DAT costs 694.55: (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))
+BOUND TOO HIGH by 25.81: names {VAL NF1 NF2} waiting [] facts 4 want DAT * costs 694.55: (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))
+bound 5642.1: 865371 states, 2296813 solved, 6 answers, 45.7s
+7665.17 956 bits linear 5570.23 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [[#dropList 8] tf1] (\ redd (case [[#subtractInteger [#unIData [[J (case [#unMapData redd] (\ _ #chooseList))] (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))]]] [#unIData n]] error {fo junk unit}))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]])]]
+7708.36 963 bits linear 5607.92 [J [J (\ insd tf1 c1 (case c1 (\ _ c2 [[(case c2 W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [[#dropList 8] tf1] (\ redd (case [[#subtractInteger [#unIData [[J (case [#unMapData redd] (\ _ #chooseList))] (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))]]] [#unIData n]] error {fo junk unit}))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]])))]]
+7720.39 975 bits linear 5641.95 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo (case [[#subtractInteger [[fo (\ val _ {fo nf1 [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData (case of1 (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList)))] vv] error #headList)))] (\ _ #headList))]})] [#unListData (case tf1 (\ _ #headList))]]] [#unIData n]] error unit)) (case r1 W)])]] [#unListData insd]])]]
+7744.95 954 bits linear 5639.01 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [[(case r1 W) (\ val _ nf1 (case [[#dropList 8] tf1] (\ redd (case [[#subtractInteger [#unIData [[J (case [#unMapData redd] (\ _ #chooseList))] (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))]]] [#unIData n]] error (case r1 {W junk unit})))))] [#unListData (case tf1 (\ _ #headList))]])]] [#unListData insd]])]]
+7745.92 977 bits linear 5634.49 [J [J (\ insd tf1 c1 (case [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [[#dropList 8] tf1] (\ redd (case [[#subtractInteger [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))] (\ _ #headList))]] [#unIData n]] error {fo junk [#tailList [#unMapData redd]]}))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]] error unit))]]
+7756.55 976 bits linear 5639.61 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) (\ some _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [[#dropList 8] tf1] (\ redd (case [[#subtractInteger [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))] (\ _ #headList))]] [#unIData [[J (case [#unMapData redd] (\ _ #chooseList))] some]]] error {fo junk unit}))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])] [#unListData insd]])]]
+  275139 1949.0 names {TF1 R1} waiting [OUT JUNK RT TF2 OF0] facts 7 want DF0 (pop)
+  208904 1439.8 names {TF1 INSD N1} waiting [REDD JUNK] facts 1 want DIFF (pop)
+  192086 4058.9 names {TF1 INSD REDD} waiting [JUNK TF2 TF2 RT JUNK] facts 7 want DIFF (pop)
+  163158 794.9 names {TF1 INSD} waiting [JUNK TF2 TF2 TF3 TF3] facts 1 want A2OUT (pop)
+  161510 453.2 names {TF1 INSD} waiting [K INSL' RT TF3] facts 0 want A2OUT (finder)
+  122275 564.3 names {TF1 R1 OF1 VV} waiting [RT NF2] facts 5 want DF0 *
+  109356 533.1 names {TF1 OUT NF1} waiting [A6OUT' T2 RT JUNK] facts 3 want DF0 (take)
+   46299 1022.9 names {C1 INSD REDD N1} waiting [JUNK RT JUNK IF0] facts 9 want UNIT (pop)
+   42914 81.3 names {TF1 REDD R1} waiting [RT JUNK TF2 DF0] facts 1 want DF0 *
+   34603 629.4 names {TF1 INSD} waiting [REDD JUNK TF2] facts 1 want SF0 (pop)
+   33489 678.0 names {C1 INSD IF1 N1} waiting [SOME JUNK JUNK] facts 0 want DIFF (pop)
+   33312 611.6 names {OUTSD OUT NF1} waiting [JUNK NF2 T2] facts 2 want DF0 (pop)
+   30827 1816.8 names {C1 TF1 INSD N1} waiting [JUNK TF2] facts 8 want RT (pop)
+   26660 401.9 names {TF1 REDD R1} waiting [JUNK DF0] facts 1 want N1 *
+   25601 781.0 names {TF1 INSD} waiting [INSL' TF2] facts 0 want A2N (k)
+   25321 1081.9 names {R1 VAL NF1 T2} waiting [R1' T2'] facts 6 want DF0 (finder)
+   22681 468.0 names {VAL NF2 VV} waiting [JUNK TF2] facts 4 want DF0 *
+   19209 909.6 names {TF1 N1} waiting [JUNK TF2 JUNK] facts 1 want N1I (pop)
+   18011 3872.0 names {TF1 INSD REDD} waiting [OUTSL' RT JUNK] facts 14 want RT (k)
+   17974 52.3 names {TF1 UNIT} waiting [TF3 JUNK RT] facts 1 want UNIT *
+   17090 4428.5 names {TF1 INSD REDD} waiting [K INSL' JUNK C1] facts 15 want UNIT (finder)
+   16332 290.9 names {TF1 R1} waiting [JUNK RT TF2 DF0] facts 0 want A2N1 (pop)
+   15786 0.0 names {TF1} waiting [OUTSL' RT] facts 1 want OUTSL (k)
+   14382 401.9 names {INSD REDD} waiting [JUNK SF0] facts 1 want N (pop)
+   14150 3977.6 names {TF1 INSD} waiting [JUNK TF2] facts 6 want DIFF (pop)
+5 states where the bound was too high
+exit 0
+Wed 30 Dec 2026 23:36:47 GMT
+finished

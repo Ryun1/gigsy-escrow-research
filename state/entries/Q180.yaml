@@ -1,0 +1,58 @@
+id: Q180
+track: research
+title: 'C3 S4 (all): code golf in functional and stack languages'
+status: refuted
+created: '2026-12-31T13:09:49+00:00'
+updated: '2026-12-31T13:34:40+00:00'
+hypothesis: Golf tricks for k-of-n, search with early exit and record access carry over
+prediction: A program that passes keep.sh at a lower unrounded price than the live one
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- golf-tricks
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/golf/memo.md
+  at: '2026-12-31T13:34:40+00:00'
+  session: x13b-golf
+  summary: 'Code golf tricks give 15 more two-of-three programs, best built 5,161.75 (5,156.88 after an
+    unfinished search) against 5,000.38. New block: the loop closes over its element and the inner end
+    is the outer loop, 28 bits against 54 (a-sig.src, 660 bits, 5,230.26).'
+  closure_kind: cell
+  reopen_condition: keys kept for the second signer in a-sig.src for 3 bits, or a-sig-o and a-cell searched
+    to the end
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - golf-tricks
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:49+00:00'
+  kind: queued->in-progress
+  who: x13b-golf
+  detail: 'C3 S4 (all): code golf in functional and stack languages'
+  snapshot: {}
+- at: '2026-12-31T13:34:40+00:00'
+  kind: in-progress->refuted
+  who: x13b-golf
+  detail: ''
+  snapshot: {}

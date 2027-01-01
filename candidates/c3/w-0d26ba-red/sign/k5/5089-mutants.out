@@ -1,0 +1,12 @@
+== mutants
+   mutant caught: one key is enough: 316 possible, 4 notes, opens wrongly on 316
+   mutant caught: no miss allowed: 314 possible, 0 notes, opens wrongly on 0
+   mutant caught: a hit gives the signers left, not the keys: 346 possible, 0 notes, opens wrongly on 209
+   mutant caught: no signers counts as a hit: 19 possible, 2 notes, opens wrongly on 19
+   mutant caught: the last key may miss: 316 possible, 2 notes, opens wrongly on 316
+   mutant caught: only the first signer counts: 613 possible, 2 notes, opens wrongly on 0
+   mutant caught: smaller counts as equal: 543 possible, 2 notes, opens wrongly on 543
+   mutant MISSED: last field of anything: 0 possible, 2 notes, opens wrongly on 0
+   mutant caught: the redeemer read as the info: 612 possible, 2 notes, opens wrongly on 0
+   mutant caught: first field, whatever the purpose: 613 possible, 2 notes, opens wrongly on 0
+   mutant caught: answers swapped: 609 possible, 2 notes, opens wrongly on 609

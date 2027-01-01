@@ -1,0 +1,9 @@
+Written before reading the earlier memos (hand counts against best-10289's own bit count).
+S1 expected tail from the transaction: lower bound's rest is always [Constr 1 []] = [None]; NoDatum = [#constrData tag nil-in-hand]. No constant, no byte alignment.
+S2 finder returns the item found, not a function: input test loses `constr 1 res`, value by two "second"s.
+S3 drop-by-tag opener everywhere (refuses scripts for free); info and Option datum have tag 1 and need another way.
+S4 pick LISTS by tag: (case (case tag f U) K), U = [#dropList 6 tx], signers by a second #dropList 7; range not opened in an award.
+S5 part on the redeemer's field list (cons = award, nil = refund), tag checked by being used as the expected output's tag.
+S6 leftover of the credential's address (award: [staking], refund: []) as the chooser between "one redeemer" and "no fields", instead of dropping it with a lambda.
+S7 finder takes the wanted item, #equalsData inside; inputs need their own loop.
+S8 credential tag = redeemer tag in every good case (0 award, 1 = finite start): part on it.

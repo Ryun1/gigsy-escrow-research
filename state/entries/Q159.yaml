@@ -1,0 +1,59 @@
+id: Q159
+track: research
+title: 'C3 H15 (shop, swap): The amount''s answer goes into the address comparison, so there''s one answer
+  and no `false`'
+status: refuted
+created: '2026-12-30T22:29:05+00:00'
+updated: '2026-12-30T22:56:02+00:00'
+hypothesis: The amount's answer goes into the address comparison, so there's one answer and no `false`
+prediction: 'An exact program cheaper than the best for: shop, swap'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-pay
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/pay/memo.md
+  at: '2026-12-30T22:56:02+00:00'
+  session: x398-H15
+  summary: 'Best exact: swap 6,273.2 at 848 bits, one bit over at the same run cost; shop 6,103.5. Joining
+    two answers with false costs 18 bits; a name in its place 19, a builtin 18. Returning a value from
+    the search needs a second way back in, because a payment that is too small must not stop it.'
+  closure_kind: slope
+  reopen_condition: A leaf that lets the search go on for under 11 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-pay
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:05+00:00'
+  kind: queued->in-progress
+  who: x398-H15
+  detail: 'C3 H15 (shop, swap): The amount''s answer goes into the address comparison, so there''s one
+    answer and no `false`'
+  snapshot: {}
+- at: '2026-12-30T22:56:02+00:00'
+  kind: in-progress->refuted
+  who: x398-H15
+  detail: ''
+  snapshot: {}

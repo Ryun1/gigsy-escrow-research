@@ -1,0 +1,11 @@
+; CTH on the stack
+loops
+need 3
+leaves 
+probe hit 0 40 1 keys:hm [(case L ?P) T H]
+probe hit 0 60 0 keys:mhm [(case L ?P) T H]
+probe hit 0 80 0 keys:mmhm [(case L ?P) T H]
+probe hit 0 40 0 keys:hh [(case L ?P) T H]
+probe end 1 30 0 keys: [(case L ?P) T H]
+probe end 1 50 0 keys:m [(case L ?P) T H]
+probe end 1 70 0 keys:mm [(case L ?P) T H]

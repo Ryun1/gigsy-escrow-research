@@ -1,0 +1,32 @@
+| Call | cpu | mem | lovelace | second transaction |
+|---|---|---|---|---|
+| unConstrData | 24,588 | 32 | 3.619 | same |
+| dropList | 116,711 | 4 | 8.646 | same |
+| unConstrData | 24,588 | 32 | 3.619 | same |
+| dropList | 116,711 | 4 | 8.646 | same |
+| tailList | 81,663 | 32 | 7.734 | same |
+| headList | 83,150 | 32 | 7.842 | same |
+| unConstrData | 24,588 | 32 | 3.619 | same |
+| dropList | 118,668 | 4 | 8.787 | same |
+| unConstrData | 24,588 | 32 | 3.619 | same |
+| dropList | 116,711 | 4 | 8.646 | same |
+| unConstrData | 24,588 | 32 | 3.619 | same |
+| dropList | 116,711 | 4 | 8.646 | same |
+| unListData | 25,933 | 32 | 3.716 | same |
+| unConstrData | 24,588 | 32 | 3.619 | same |
+| dropList | 116,711 | 4 | 8.646 | same |
+| equalsData | 1,880,192 | 1 | 135.620 | same |
+| headList | 83,150 | 32 | 7.842 | same |
+| unIData | 20,744 | 32 | 3.342 | same |
+| unBData | 20,142 | 32 | 3.299 | same |
+| unBData | 20,142 | 32 | 3.299 | same |
+| headList | 83,150 | 32 | 7.842 | same |
+| unValueData | 864,478 | 100 | 68.099 | 1,248,298, 144: 98.311 |
+| lookupCoin | 248,283 | 1 | 17.959 | same |
+| lessThanEqualsInteger | 43,837 | 1 | 3.218 | same |
+| dropList | 128,453 | 4 | 9.492 | same |
+| headList | 83,150 | 32 | 7.842 | same |
+| unMapData | 24,623 | 32 | 3.622 | same |
+| tailList | 81,663 | 32 | 7.734 | same |
+
+28 and 28 calls, 372.230 on the first

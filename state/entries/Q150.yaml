@@ -1,0 +1,39 @@
+id: Q150
+track: research
+title: 'C3 H6 (all): Breeding: parts exchanged between the thousands of right programs on disk give a
+  cheaper o'
+status: queued
+created: '2026-12-30T22:28:57+00:00'
+updated: '2026-12-31T12:59:36+00:00'
+hypothesis: 'Breeding: parts exchanged between the thousands of right programs on disk give a cheaper
+  one'
+prediction: 'An exact program cheaper than the best for: all'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-breed
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T22:28:57+00:00'
+  kind: queued->in-progress
+  who: x398-H6
+  detail: 'C3 H6 (all): Breeding: parts exchanged between the thousands of right programs on disk give
+    a cheaper o'
+  snapshot: {}
+- at: '2026-12-31T12:59:36+00:00'
+  kind: in-progress->queued
+  who: x398-H6
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}
+- at: '2026-12-31T12:59:36.276729+00:00'
+  kind: released
+  who: x398-H6
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}

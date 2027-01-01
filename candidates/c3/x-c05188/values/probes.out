@@ -1,0 +1,32 @@
+tail of one redeemer -> mapData -> unValueData, looked up: 0    254 bits  ok 192.08
+the same with two redeemers                                     310 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({<0, ["bb"]>: 
+unValueData: a zero amount                                      176 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 0}})
+unValueData: keys in the wrong order                            224 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"bb": {"": 1}
+unValueData: a key twice                                        224 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"aa": {"": 1}
+unValueData: an empty inner map                                 168 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"aa": {}}))),
+unValueData: a list                                             144 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data([]))), caused 
+unValueData: a negative amount                                  210 bits  ok 192.98
+lookupCoin: a key of 40 bytes gives 0                           616 bits  ok 188.77
+insertCoin: replaces, doesn't add                               410 bits  ok 315.21
+insertCoin: amount 0 deletes                                    376 bits  ok 279.42
+insertCoin: a key of 33 bytes                                   461 bits  FAILS Builtin error: InsertCoin Apply(Apply(Apply(Apply(Builtin(InsertCoin), Const(Byt
+unionValue adds                                                 602 bits  ok 391.05
+scaleValue by 0 is empty                                        320 bits  ok 257.63
+scaleValue by -1                                                418 bits  ok 294.78
+valueContains: a negative on the right                          344 bits  FAILS Builtin error: ValueContains Apply(Apply(Builtin(ValueContains), Const(BuiltinVa
+valueContains: an empty right side is true                      248 bits  ok 201.89
+valueData then unMapData: a list of 2                           274 bits  ok 204.24
+serialiseData: first byte of a map of one is 161                204 bits  ok 472.95
+serialiseData: first byte of a map of two is 162                260 bits  ok 689.89
+sliceByteString clamps                                          186 bits  ok 141.69
+consByteString refuses 256                                      107 bits  FAILS Builtin error: ConsByteString Apply(Apply(Builtin(ConsByteString), Const(Integer
+readBit past the end                                            101 bits  FAILS Builtin error: ReadBit Apply(Apply(Builtin(ReadBit), Const(ByteString("aa"))), C
+integerToByteString: width too small                            120 bits  FAILS Builtin error: IntegerToByteString Apply(Apply(Apply(Builtin(IntegerToByteString
+integerToByteString: 0 with width 0 is empty                    101 bits  ok 200.30
+dropList past the end gives []                                  195 bits  ok 137.02
+dropList negative keeps all                                     176 bits  ok 122.04
+mkCons onto the redeemers' tail, then a Value                   416 bits  ok 346.52
+the same with two redeemers                                     472 bits  FAILS Builtin error: UnValueData Apply(Builtin(UnValueData), Const(Data({"": {"": 5}, 
+chooseData waits for all six                                    122 bits  FAILS Error evaluated
+chooseData picks the list branch                                186 bits  ok 145.98
+equalsData on a list                                            139 bits  FAILS Builtin error: EqualsData Apply(Apply(Builtin(EqualsData), Const(Data([]))), Con

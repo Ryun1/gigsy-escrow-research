@@ -1,0 +1,4 @@
+main = (\ c (case (case [#unConstrData c] #dropList) (\ tx rest (case @KEYS (\ a r (case r (\ b q [(\ o [(\ _ unit) (case (case @S [o o]) [o o])]) (\ o x xs @in)])))))))
+S = [#unListData [#headList (case [#unConstrData tx] (\ _ [#dropList 8]))]]
+KEYS = [#unListData (case [#unConstrData [#headList (case [#unConstrData (case rest (\ _ #headList))] #dropList)]] (\ _ #headList))]
+in = (case [#equalsData x a] (case [#equalsData x b] (case [#equalsData x [#headList q]] (case xs [o o]) xs) xs) xs)

@@ -1,0 +1,2 @@
+; coin=walk
+[(\ o [o [o (\ inp t i (case [#tailList i] [o [o [o (\ m f _ _ _ [(\ s [(case [#unListData (case t (\ _ #headList))] s) s]) [o (\ a v r s (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList f]] (case (case [#unMapData (case v (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))] (\ p _ p)) (\ _ z (case (case [#unMapData z] (\ p _ p)) (\ _ #unIData))))]) [(case r s) s] unit))]])]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

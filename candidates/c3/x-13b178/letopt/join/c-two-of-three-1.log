@@ -1,0 +1,34 @@
+== join/c.tok 5000.38 703 bits, smooth 4906.9, right true
+  4 cores, 2159 sets, 20 programs made, 16 priced, 16 right, 0.5 s; estimate under the truth by up to 106.3, over by -0.0
+  5000.38 703 bits run 1040.4 [2 names, kept 0, est 4808] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 [(\ h6 [(\ h7 [(\ v8 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v9 [#dropList 8]))]] h7) h7)]) [h6 (\ v10 v11 v12 v13 (case [#equalsByteString [#unBData v11] [#unBData v13]] [(case v12 [v10 v10] (\ v14 v15 (case v15 [h6 v10]))) v13] (\ v16 v16)))]]) (\ k17 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v5 (\ v18 #headList))] #dropList)]] (\ v19 #headList))] [k17 k17]))])))
+== join/c.tok 5117.80 715 bits, smooth 5002.3, right true
+  4 cores, 2082 sets, 2 programs made, 2 priced, 2 right, 0.2 s; estimate under the truth by up to 99.4, over by -0.0
+  5117.80 715 bits run 1069.8 [2 names, kept 0, est 4903] (\ v1 (case [#unConstrData v1] (\ v2 v3 [(\ h4 [(\ h5 [(\ v6 unit) (case (case [#unListData [#headList (case [#unConstrData [#headList v3]] (\ v7 [#dropList 8]))]] h5) h5)]) [h4 (\ v8 v9 v10 v11 (case [#equalsByteString [#unBData v9] [#unBData v11]] [(case v10 [v8 v8] (\ v12 v13 (case v13 [h4 v8]))) v11] (\ v14 v14)))]]) (\ k15 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case [#tailList v3] (\ v16 #headList))] #dropList)]] (\ v17 #headList))] [k15 k15]))])))
+== join/c.tok 8905.81 1375 bits, smooth 8812.3, right true
+  1 cores, 959 sets, 16 programs made, 7 priced, 7 right, 0.2 s; estimate under the truth by up to 99.4, over by -0.0
+  BETTER 5000.38 703 bits run 1040.4 [2 names, kept 0, est 4808] (\ v1 [(\ v2 unit) (case (case [#unConstrData v1] (\ v3 v4 v4)) (\ v5 v6 [(\ h7 [(\ h8 (case (case [#unListData [#headList (case [#unConstrData v5] (\ v9 [#dropList 8]))]] h8) h8)) [h7 (\ v10 v11 v12 v13 (case [#equalsByteString [#unBData v11] [#unBData v13]] [(case v12 [v10 v10] (\ v14 v15 (case v15 [h7 v10]))) v13] (\ v16 v16)))]]) (\ k17 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v6 (\ v18 #headList))] #dropList)]] (\ v19 #headList))] [k17 k17]))]))])
+== join/c.tok 8905.81 1375 bits, smooth 8812.3, right true
+  1 cores, 959 sets, 16 programs made, 14 priced, 14 right, 0.4 s; estimate under the truth by up to 99.4, over by -0.0
+  BETTER 5000.38 703 bits run 1040.4 [2 names, kept 0, est 4808] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 [(\ h6 [(\ h7 [(\ v8 unit) (case (case [#unListData [#headList (case [#unConstrData v4] (\ v9 [#dropList 8]))]] h7) h7)]) [h6 (\ v10 v11 v12 v13 (case [#equalsByteString [#unBData v11] [#unBData v13]] [(case v12 [v10 v10] (\ v14 v15 (case v15 [h6 v10]))) v13] (\ v16 v16)))]]) (\ k17 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v5 (\ v18 #headList))] #dropList)]] (\ v19 #headList))] [k17 k17]))])))
+== join/c.tok 9359.74 1444 bits, smooth 9249.7, right true
+  1 cores, 848 sets, 2 programs made, 1 priced, 1 right, 0.1 s; estimate under the truth by up to 99.4, over by -0.0
+  BETTER 5117.80 715 bits run 1069.8 [2 names, kept 0, est 4903] (\ v1 [(\ v2 unit) (case [#unConstrData v1] (\ v3 v4 [(\ h5 [(\ h6 (case (case [#unListData [#headList (case [#unConstrData [#headList v4]] (\ v7 [#dropList 8]))]] h6) h6)) [h5 (\ v8 v9 v10 v11 (case [#equalsByteString [#unBData v9] [#unBData v11]] [(case v10 [v8 v8] (\ v12 v13 (case v13 [h5 v8]))) v11] (\ v14 v14)))]]) (\ k15 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case [#tailList v4] (\ v16 #headList))] #dropList)]] (\ v17 #headList))] [k15 k15]))]))])
+== join/c.tok 9359.74 1444 bits, smooth 9249.7, right true
+  1 cores, 812 sets, 2 programs made, 2 priced, 2 right, 0.1 s; estimate under the truth by up to 99.4, over by -0.0
+  BETTER 5117.80 715 bits run 1069.8 [2 names, kept 0, est 4903] (\ v1 (case [#unConstrData v1] (\ v2 v3 [(\ h4 [(\ h5 [(\ v6 unit) (case (case [#unListData [#headList (case [#unConstrData [#headList v3]] (\ v7 [#dropList 8]))]] h5) h5)]) [h4 (\ v8 v9 v10 v11 (case [#equalsByteString [#unBData v9] [#unBData v11]] [(case v10 [v8 v8] (\ v12 v13 (case v13 [h4 v8]))) v11] (\ v14 v14)))]]) (\ k15 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case [#tailList v3] (\ v16 #headList))] #dropList)]] (\ v17 #headList))] [k15 k15]))])))
+== join/c.tok 7402.04 1105 bits, smooth 7275.5, right true
+  1 cores, 75 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 7402.04 1105 bits, smooth 7275.5, right true
+  1 cores, 75 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 7633.60 1145 bits, smooth 7507.1, right true
+  1 cores, 164 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 7633.60 1145 bits, smooth 7507.1, right true
+  1 cores, 159 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 9070.78 1390 bits, smooth 8971.8, right true
+  1 cores, 136 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 9070.78 1390 bits, smooth 8971.8, right true
+  1 cores, 132 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 9302.24 1430 bits, smooth 9203.2, right true
+  1 cores, 221 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0
+== join/c.tok 9302.24 1430 bits, smooth 9203.2, right true
+  1 cores, 221 sets, 0 programs made, 0 priced, 0 right, 0.1 s; estimate under the truth by up to 0.0, over by -0.0

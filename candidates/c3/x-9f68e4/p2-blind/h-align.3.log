@@ -1,0 +1,72 @@
+start 6000.1 799 bits, smooth 5868.1, 0 wrong of 10002
+level 1: opened 1 of 1, 78 priced, kept 30 right [3, 9, 6, 12] and 11 not yet, left 12; best 6000.1, smooth 5868.1; 0 s
+level 2: opened 41 of 41, 1996 priced, kept 38 right [2, 12, 12, 12] and 8 not yet, left 373; best 6000.1, smooth 5868.1; 1 s
+level 3: opened 46 of 46, 2148 priced, kept 38 right [2, 12, 12, 12] and 10 not yet, left 582; best 6000.1, smooth 5868.1; 2 s
+round 2 from 1 programs, width 90
+level 4: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 2 s
+level 5: opened 42 of 42, 2267 priced, kept 55 right [2, 17, 18, 18] and 14 not yet, left 355; best 6000.1, smooth 5868.1; 3 s
+level 6: opened 69 of 69, 2900 priced, kept 52 right [2, 14, 18, 18] and 8 not yet, left 751; best 6000.1, smooth 5868.1; 5 s
+round 3 from 1 programs, width 135
+level 7: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 5 s
+level 8: opened 42 of 42, 2265 priced, kept 73 right [2, 17, 27, 27] and 16 not yet, left 327; best 6000.1, smooth 5868.1; 6 s
+level 9: opened 89 of 89, 3421 priced, kept 70 right [2, 14, 27, 27] and 8 not yet, left 806; best 6000.1, smooth 5868.1; 9 s
+round 4 from 1 programs, width 202
+level 10: opened 1 of 1, 78 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 6; best 6000.1, smooth 5868.1; 9 s
+level 11: opened 42 of 42, 2268 priced, kept 99 right [2, 17, 40, 40] and 16 not yet, left 305; best 6000.1, smooth 5868.1; 10 s
+level 12: opened 115 of 115, 4119 priced, kept 96 right [2, 14, 40, 40] and 10 not yet, left 968; best 6000.1, smooth 5868.1; 13 s
+round 5 from 1 programs, width 303
+level 13: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 13 s
+level 14: opened 42 of 42, 2271 priced, kept 129 right [2, 17, 50, 60] and 16 not yet, left 253; best 6000.1, smooth 5868.1; 15 s
+level 15: opened 145 of 145, 4742 priced, kept 136 right [2, 14, 60, 60] and 10 not yet, left 1026; best 6000.1, smooth 5868.1; 19 s
+round 6 from 1 programs, width 454
+level 16: opened 1 of 1, 78 priced, kept 34 right [3, 9, 7, 15] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 19 s
+level 17: opened 43 of 43, 2299 priced, kept 141 right [2, 17, 50, 72] and 18 not yet, left 221; best 6000.1, smooth 5868.1; 21 s
+level 18: opened 159 of 159, 5070 priced, kept 173 right [2, 14, 67, 90] and 14 not yet, left 1075; best 6000.1, smooth 5868.1; 27 s
+round 7 from 1 programs, width 681
+level 19: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 27 s
+level 20: opened 42 of 42, 2269 priced, kept 141 right [2, 17, 50, 72] and 18 not yet, left 215; best 6000.1, smooth 5868.1; 29 s
+level 21: opened 159 of 159, 5031 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 988; best 6000.1, smooth 5868.1; 36 s
+round 8 from 1 programs, width 1021
+level 22: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 36 s
+level 23: opened 42 of 42, 2267 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 212; best 6000.1, smooth 5868.1; 38 s
+level 24: opened 158 of 158, 5064 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 981; best 6000.1, smooth 5868.1; 44 s
+round 9 from 1 programs, width 1531
+level 25: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 45 s
+level 26: opened 42 of 42, 2264 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 213; best 6000.1, smooth 5868.1; 47 s
+level 27: opened 158 of 158, 5011 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 979; best 6000.1, smooth 5868.1; 53 s
+round 10 from 1 programs, width 2296
+level 28: opened 1 of 1, 78 priced, kept 34 right [3, 9, 7, 15] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 53 s
+level 29: opened 43 of 43, 2298 priced, kept 141 right [2, 17, 50, 72] and 18 not yet, left 222; best 6000.1, smooth 5868.1; 54 s
+level 30: opened 159 of 159, 5034 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 985; best 6000.1, smooth 5868.1; 60 s
+round 11 from 1 programs, width 3444
+level 31: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 60 s
+level 32: opened 42 of 42, 2266 priced, kept 141 right [2, 17, 50, 72] and 18 not yet, left 215; best 6000.1, smooth 5868.1; 61 s
+level 33: opened 159 of 159, 5026 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 989; best 6000.1, smooth 5868.1; 66 s
+round 12 from 1 programs, width 5166
+level 34: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 66 s
+level 35: opened 42 of 42, 2271 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 216; best 6000.1, smooth 5868.1; 68 s
+level 36: opened 158 of 158, 4998 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 975; best 6000.1, smooth 5868.1; 73 s
+round 13 from 1 programs, width 7749
+level 37: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 73 s
+level 38: opened 42 of 42, 2271 priced, kept 141 right [2, 17, 50, 72] and 18 not yet, left 215; best 6000.1, smooth 5868.1; 75 s
+level 39: opened 159 of 159, 5064 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 987; best 6000.1, smooth 5868.1; 81 s
+round 14 from 1 programs, width 11623
+level 40: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 81 s
+level 41: opened 42 of 42, 2267 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 216; best 6000.1, smooth 5868.1; 83 s
+level 42: opened 158 of 158, 4993 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 972; best 6000.1, smooth 5868.1; 90 s
+round 15 from 1 programs, width 17434
+level 43: opened 1 of 1, 78 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 6; best 6000.1, smooth 5868.1; 90 s
+level 44: opened 42 of 42, 2271 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 220; best 6000.1, smooth 5868.1; 92 s
+level 45: opened 158 of 158, 5004 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 983; best 6000.1, smooth 5868.1; 98 s
+round 16 from 1 programs, width 26151
+level 46: opened 1 of 1, 78 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 6; best 6000.1, smooth 5868.1; 98 s
+level 47: opened 42 of 42, 2268 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 218; best 6000.1, smooth 5868.1; 100 s
+level 48: opened 158 of 158, 4989 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 974; best 6000.1, smooth 5868.1; 105 s
+round 17 from 1 programs, width 39226
+level 49: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 105 s
+level 50: opened 42 of 42, 2273 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 218; best 6000.1, smooth 5868.1; 106 s
+level 51: opened 158 of 158, 5004 priced, kept 200 right [2, 14, 67, 117] and 16 not yet, left 983; best 6000.1, smooth 5868.1; 111 s
+round 18 from 1 programs, width 58839
+level 52: opened 1 of 1, 77 priced, kept 33 right [3, 9, 7, 14] and 9 not yet, left 5; best 6000.1, smooth 5868.1; 111 s
+level 53: opened 42 of 42, 2267 priced, kept 140 right [2, 17, 50, 71] and 18 not yet, left 215; best 6000.1, smooth 5868.1; 113 s
+end (time): made 8048780, repeats 4923147, priced 119628, tested 99095, right 5577; 6000.1 -> 6000.1; moves that helped {}

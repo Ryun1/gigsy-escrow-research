@@ -1,0 +1,20 @@
+start 6028.2 785 bits, smooth 5863.2, 0 wrong of 10002
+level 1: opened 1 of 1, 67 priced, kept 16 right [0, 8, 0, 8] and 7 not yet, left 28; best 6028.2, smooth 5863.2; 0 s
+level 2: opened 23 of 23, 2296 priced, kept 21 right [0, 5, 8, 8] and 12 not yet, left 1363; best 6028.2, smooth 5863.2; 4 s
+level 3: opened 33 of 33, 2637 priced, kept 18 right [0, 2, 8, 8] and 10 not yet, left 349; best 6028.2, smooth 5863.2; 9 s
+round 2 from 1 programs, width 60
+level 4: opened 1 of 1, 67 priced, kept 20 right [0, 8, 0, 12] and 7 not yet, left 24; best 6028.2, smooth 5863.2; 9 s
+level 5: opened 27 of 27, 1111 priced, kept 29 right [0, 5, 12, 12] and 15 not yet, left 152; best 6028.2, smooth 5863.2; 13 s
+level 6: opened 44 of 44, 1810 priced, kept 26 right [0, 2, 12, 12] and 10 not yet, left 399; best 6028.2, smooth 5863.2; 19 s
+round 3 from 1 programs, width 90
+level 7: opened 1 of 1, 67 priced, kept 24 right [0, 8, 0, 16] and 7 not yet, left 20; best 6028.2, smooth 5863.2; 19 s
+level 8: opened 31 of 31, 1167 priced, kept 41 right [0, 5, 18, 18] and 16 not yet, left 142; best 6028.2, smooth 5863.2; 23 s
+level 9: opened 57 of 57, 2087 priced, kept 38 right [0, 2, 18, 18] and 10 not yet, left 440; best 6028.2, smooth 5863.2; 32 s
+round 4 from 1 programs, width 135
+level 10: opened 1 of 1, 67 priced, kept 24 right [0, 8, 0, 16] and 7 not yet, left 20; best 6028.2, smooth 5863.2; 32 s
+level 11: opened 31 of 31, 1166 priced, kept 59 right [0, 5, 27, 27] and 15 not yet, left 125; best 6028.2, smooth 5863.2; 37 s
+level 12: opened 22 of 74, 756 priced, kept 56 right [0, 2, 27, 27] and 10 not yet, left 237; best 6028.2, smooth 5863.2; 41 s
+round 5 from 1 programs, width 202
+level 13: opened 1 of 1, 68 priced, kept 24 right [0, 8, 0, 16] and 7 not yet, left 21; best 6028.2, smooth 5863.2; 42 s
+level 14: opened 14 of 31, 408 priced, kept 80 right [0, 5, 35, 40] and 14 not yet, left 94; best 6028.2, smooth 5863.2; 44 s
+end (time): made 705090, repeats 384952, priced 13774, tested 10360, right 476; 6028.2 -> 6028.2; moves that helped {}

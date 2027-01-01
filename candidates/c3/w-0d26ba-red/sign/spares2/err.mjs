@@ -1,0 +1,4 @@
+// err.mjs FILE.txt LINE: scalus's own message for one context
+import fs from 'node:fs'; const base = new URL('../../../../../third_party/Gigsy-round3/', import.meta.url); const { load } = await import(new URL('scripts/round2/world.mjs', base).href); const { PlutusVM } = await import(new URL('node_modules/scalus/scalus.js', base).href);
+const cm = JSON.parse(fs.readFileSync(new URL('scripts/round2/v3-costs.json', base), 'utf8')), vm = new PlutusVM({ plutusVersion: 'PlutusV3', protocolMajorVersion: 11, costModel: cm, maxBudget: { memory: 16_500_000n, steps: 10_000_000_000n } });
+const l = fs.readFileSync(process.argv[2], 'utf8').split('\n'), r = vm.evaluateScript(load(JSON.parse(l[0])[0]), [l[+process.argv[3]]]); console.log(r.isSuccess, r.budget, r.logs, Object.keys(r), r.errorMessage ?? r.error);

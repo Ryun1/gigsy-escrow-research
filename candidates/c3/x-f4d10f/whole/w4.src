@@ -1,0 +1,3 @@
+[(\ O c (case (case [#unConstrData c] #dropList) (\ tx rest (case (case [O (case [O rest] (\ _ O))] #dropList) (\ maker r (case r (\ p r2 (case r2 (\ n am 
+ (case [#tailList [#unMapData [#headList (case (case [#unConstrData tx] (\ _ [#dropList 2])) (\ outs 
+ [(\ s (case [#unListData outs] [s s])) (\ s x t (case (case (case [#unConstrData x] #dropList) (\ a o (case [#equalsData a maker] false [#lessThanEqualsInteger [#unIData [#headList am]] [#lookupCoin [#unBData p] [#unBData n] [#unValueData [#headList o]]]]))) (case t [s s]) [#dropList 6]))]))]]] error unit)))))))))) (\ l [#unConstrData (case l (\ _ #headList))])]

@@ -1,0 +1,58 @@
+id: Q140
+track: research
+title: 'C3 B3 blind design: shop and swap'
+status: refuted
+created: '2026-12-30T18:14:42+00:00'
+updated: '2026-12-30T20:06:24+00:00'
+hypothesis: A designer who hasn't seen ours finds another structure
+prediction: Under 6,601 or 6,822
+confidence: 0.11
+impact: 0.04
+cost: 1.0
+mechanisms:
+- c3-blind-pay
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/c3/x-f4d10f/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/c3/x-f4d10f/blind-pay/memo.md
+  at: '2026-12-30T20:06:24+00:00'
+  session: x-blind-pay
+  summary: 'Blind layouts for shop (6,593.5) and swap (6,900.3), --check only, never fully checked: both
+    lost to the later 5,990 and 6,321.'
+  closure_kind: slope
+  reopen_condition: A blind layout under 5,990 for shop or 6,321 for swap would reopen it
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-blind-pay
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:42+00:00'
+  kind: queued->in-progress
+  who: x-blind-pay
+  detail: Challenge 3 idea agent
+  snapshot: {}
+- at: '2026-12-30T20:06:24+00:00'
+  kind: in-progress->refuted
+  who: x-blind-pay
+  detail: ''
+  snapshot: {}

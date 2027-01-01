@@ -1,0 +1,5 @@
+reference.hex: 23277  421 bytes (3341 bits, 3 spare)  51974 mem  24319368 cpu  485.0 steps
+counter9a.hex: 8473  145 bytes (1142 bits, 2 spare)  22338 mem  11151835 cpu  216.0 steps
+reference.hex: other uses all refused, of 6574
+counter9a.hex: other uses all refused, of 6574
+candidates/c3/x-f4d10f/slot.sh: line 7: 91173 Terminated: 15          nice -n 10 "$@"

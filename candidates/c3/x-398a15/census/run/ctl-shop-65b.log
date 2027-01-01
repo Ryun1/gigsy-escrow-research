@@ -1,0 +1,5 @@
+base price 6033.7 bits 802 steps 158.0 wrong None in 14.631167ms
+0 mutants, 0 exact, 0 cheaper; 7 sharp cases (3 allowed) in 14.844583ms
+1 regions
+#0 region 65 bits, searched to 53 COMPLETE 0.5s tests 5612969 tabs 14 sols 0 sharp 7 | (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [#headList v10]) | keep [#unMapData [#headList [#dropList 8 v2]]]
+1 regions tried, 1 complete, 573.608ms

@@ -1,0 +1,54 @@
+== kys-1-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager
+round 0: FINISHED | 1737373 nodes, 0 dups, 0.3s, parts 4087/4087 done, 0 right, 0 wrong on more cases
+== kys-3-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager
+round 0: FINISHED | 6079880 nodes, 0 dups, 1.3s, parts 4077/4077 done, 0 right, 0 wrong on more cases
+== kys-1-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager
+round 0: FINISHED | 3342805 nodes, 0 dups, 0.7s, parts 4170/4170 done, 0 right, 0 wrong on more cases
+== kys-3-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager
+round 0: FINISHED | 12636434 nodes, 0 dups, 2.8s, parts 4120/4120 done, 0 right, 0 wrong on more cases
+== yks-1-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 1800723 nodes, 0 dups, 0.4s, parts 16637/16637 done, 0 right, 0 wrong on more cases
+== yks-3-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 6156797 nodes, 0 dups, 1.3s, parts 18645/18645 done, 0 right, 0 wrong on more cases
+== yks-1-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 3326074 nodes, 0 dups, 0.7s, parts 4006/4006 done, 0 right, 0 wrong on more cases
+== yks-3-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 12626745 nodes, 0 dups, 2.7s, parts 4026/4026 done, 0 right, 0 wrong on more cases
+== syk-1-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager
+round 0: FINISHED | 1780066 nodes, 0 dups, 0.4s, parts 16345/16345 done, 0 right, 0 wrong on more cases
+== syk-3-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager
+round 0: FINISHED | 6094423 nodes, 0 dups, 1.3s, parts 18281/18281 done, 0 right, 0 wrong on more cases
+== syk-1-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager
+round 0: FINISHED | 3372318 nodes, 0 dups, 0.7s, parts 17996/17996 done, 0 right, 0 wrong on more cases
+== syk-3-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager
+round 0: FINISHED | 12606944 nodes, 0 dups, 2.7s, parts 19111/19111 done, 0 right, 0 wrong on more cases
+== ysk-1-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 1779033 nodes, 0 dups, 0.4s, parts 16344/16344 done, 0 right, 0 wrong on more cases
+== ysk-3-PSR under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 6083919 nodes, 0 dups, 1.3s, parts 18280/18280 done, 0 right, 0 wrong on more cases
+== ysk-1-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 3370227 nodes, 0 dups, 0.7s, parts 17995/17995 done, 0 right, 0 wrong on more cases
+== ysk-3-PSRH under 5000.375, 10 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=y --eager
+round 0: FINISHED | 12585146 nodes, 0 dups, 2.6s, parts 19110/19110 done, 0 right, 0 wrong on more cases
+== ksy-1-PSRM under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager --part 7/200
+round 0: CUT OFF | 21738534 nodes, 0 dups, 5.0s, parts 10/36 done, 0 right, 0 wrong on more cases
+== ksy-g-PSR under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager --part 7/200
+round 0: FINISHED | 293800 nodes, 0 dups, 0.1s, parts 65/65 done, 0 right, 0 wrong on more cases
+== ksy-g-PSRH under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager --part 7/200
+round 0: FINISHED | 560206 nodes, 0 dups, 0.2s, parts 65/65 done, 0 right, 0 wrong on more cases
+== ksy-g-PSRM under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager --part 7/200
+round 0: CUT OFF | 17829583 nodes, 0 dups, 5.0s, parts 0/60 done, 0 right, 0 wrong on more cases
+== sky-1-PSRM under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager --part 7/200
+round 0: CUT OFF | 15870072 nodes, 0 dups, 5.0s, parts 6/36 done, 0 right, 0 wrong on more cases
+== sky-g-PSR under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager --part 7/200
+round 0: FINISHED | 393391 nodes, 0 dups, 0.2s, parts 63/63 done, 0 right, 0 wrong on more cases
+== sky-g-PSRH under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager --part 7/200
+round 0: FINISHED | 803434 nodes, 0 dups, 0.2s, parts 64/64 done, 0 right, 0 wrong on more cases
+== sky-g-PSRM under 5000.375, 5 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=s --eager --part 7/200
+round 0: CUT OFF | 17957311 nodes, 0 dups, 5.0s, parts 0/60 done, 0 right, 0 wrong on more cases
+== ksy-1-PSRH under 5036.3, 8 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager
+FOUND 5036.19 669 bits run 1252.2 0s [(\ v0 (case (case [#unListData [#headList FLD]] v0) v0)) [(case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 (\ v21 (\ v22 (case v22 [(case (KO v5) v18) v18]))))])) unit]]
+round 0: FINISHED | 9098248 nodes, 0 dups, 2.5s, parts 4229/4229 done, 1 right, 0 wrong on more cases, best 5036.19 669 bits [(\ v0 (case (case [#unListData [#headList FLD]] v0) v0)) [(case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 (\ v21 (\ v22 (case v22 [(case (KO v5) v18) v18]))))])) unit]]
+== ksy-3-PSRH under 5074.3, 12 s --cmin 12 --glue 10 --first 10 --show 1 --kind n=L,s=x --eager
+FOUND 5074.14 651 bits run 1378.1 2s [(\ v0 [v0 [v0 [#unListData [#headList FLD]]]]) (case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 (\ v20 (\ v21 (case v21 [(case (KO v5) v18) v18]))))]))]
+round 0: CUT OFF | 39662614 nodes, 0 dups, 12.0s, parts 1477/4412 done, 3 right, 0 wrong on more cases, best 5063.88 671 bits [(\ v0 [v0 [v0 [#unListData [#headList FLD]]]]) (case OPT (\ v5 [(\ v6 [v6 (\ v9 (\ v10 (\ v11 (\ v12 (case [#equalsData v9 v12] [[(case v10 v11 v6) v11] v12] (\ v17 v17))))))]) (\ v18 (\ v20 [(\ v21 (\ v22 (case v22 v21))) [(case (KO v5) v18) v18]]))]))]

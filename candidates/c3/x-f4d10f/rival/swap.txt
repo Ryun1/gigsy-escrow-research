@@ -1,0 +1,7 @@
+== swap
+swap-8231806091.hex: 6570  116 bytes (907 bits, 5 spare)  16365 mem  7231278 cpu  157.0 steps
+swap-8231984432.hex: 6679  118 bytes (927 bits, 1 spare)  16665 mem  7280765 cpu  160.0 steps
+swap-8231583834.hex: 6494  113 bytes (884 bits, 4 spare)  17097 mem  7421027 cpu  164.0 steps
+swap-8231940012.hex: 6473  113 bytes (882 bits, 6 spare)  16797 mem  7373027 cpu  161.0 steps
+swap-8231042078.hex: 6570  116 bytes (907 bits, 5 spare)  16365 mem  7231278 cpu  157.0 steps
+6884 runs; differ from the reference: [('swap-8231806091.hex', 0, None), ('swap-8231984432.hex', 0, None), ('swap-8231583834.hex', 0, None), ('swap-8231940012.hex', 0, None), ('swap-8231042078.hex', 0, None)]

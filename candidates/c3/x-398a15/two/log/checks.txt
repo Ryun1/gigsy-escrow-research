@@ -1,0 +1,9 @@
+j-once.hex (14127, 3161464) (3530, 682678) | batches: none | at most 37.12% of mem, 11.91% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+j-once.hex (14127, 3161464) (1765, 341339) | batches: none | at most 28.14% of mem, 10.18% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+o-sig.hex (14727, 3314681) (7995, 1456017) | batches: none | at most 82.50% of mem, 24.89% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+o-sig.hex (14727, 3314681) (7995, 1456017) | batches: 4194 MISMATCHES, e.g. (77, 25, 1925, 7484, 16524354, 3058063162) | at most 120.92% of mem, 36.47% of cpu | dearer than theirs from this many others on (mem, cpu): [22, None]
+j-stack.hex (14235, 6350587) (2602, 2648760) | batches: none | at most 27.78% of mem, 45.32% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+j-stack.hex (14235, 6350587) (1301, 1324380) | batches: none | at most 27.78% of mem, 33.91% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+maj-rest.hex (14527, 3225464) (3530, 682678) | batches: none | at most 37.16% of mem, 11.92% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+maj-rest.hex (14527, 3225464) (1765, 341339) | batches: none | at most 28.35% of mem, 10.39% of cpu | dearer than theirs from this many others on (mem, cpu): [None, None]
+j-once.hex: 1860 tried, 960 should open, 0 wrong

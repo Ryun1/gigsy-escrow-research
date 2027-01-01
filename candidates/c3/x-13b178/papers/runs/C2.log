@@ -1,0 +1,342 @@
+== turn 1 queued 15:03:34
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 0: up 1 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 72 bits open, 4 holes, 2 pieces
+    (0 s in all, taken up at depth 0)
+    finished after 0.2 s, 487643 fills, 83 whole programs, 0 right
+job 1: up 1 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 100 bits open, 5 holes, 2 pieces
+    (2 s in all, taken up at depth 0)
+    finished after 2.1 s, 4268723 fills, 16 whole programs, 0 right
+job 2: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 109 bits open, 3 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8365056 fills, 0 whole programs, 0 right
+job 3: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 113 bits open, 2 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 10016768 fills, 0 whole programs, 0 right
+job 4: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 128 bits open, 2 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8995840 fills, 0 whole programs, 0 right
+job 5: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 130 bits open, 4 holes, 3 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8230912 fills, 0 whole programs, 0 right
+job 6: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 132 bits open, 1 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8968193 fills, 0 whole programs, 0 right
+job 7: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 142 bits open, 4 holes, 3 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8182784 fills, 0 whole programs, 0 right
+job 8: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 150 bits open, 1 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 9781248 fills, 0 whole programs, 0 right
+job 9: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 153 bits open, 3 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 7701504 fills, 0 whole programs, 0 right
+job 10: up 2 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 2 holes, 3 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8491008 fills, 0 whole programs, 0 right
+job 11: up 4 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 3 holes, 5 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8842240 fills, 49 whole programs, 0 right
+job 12: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 178 bits open, 1 holes, 1 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 9460736 fills, 0 whole programs, 0 right
+job 13: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 185 bits open, 3 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8991744 fills, 0 whole programs, 0 right
+job 14: up 3 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 191 bits open, 2 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 9101312 fills, 0 whole programs, 0 right
+job 15: up 2 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 209 bits open, 2 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 9597952 fills, 6 whole programs, 0 right
+job 16: up 4 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 210 bits open, 1 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8453120 fills, 0 whole programs, 0 right
+job 17: up 3 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 228 bits open, 1 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 9362432 fills, 0 whole programs, 0 right
+job 18: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 238 bits open, 2 holes, 4 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 9506816 fills, 0 whole programs, 0 right
+job 19: up 2 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 256 bits open, 1 holes, 3 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8900608 fills, 0 whole programs, 0 right
+job 20: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 284 bits open, 1 holes, 2 pieces
+    (3 s in all, taken up at depth 0)
+    CUT OFF after 3.0 s, 8482816 fills, 0 whole programs, 0 right
+job 2: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 109 bits open, 3 holes, 2 pieces
+    (13 s in all, taken up at depth 15)
+    CUT OFF after 10.0 s, 26934273 fills, 0 whole programs, 0 right
+job 3: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 113 bits open, 2 holes, 2 pieces
+    (13 s in all, taken up at depth 12)
+    CUT OFF after 10.0 s, 34387968 fills, 0 whole programs, 0 right
+job 4: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 128 bits open, 2 holes, 2 pieces
+    (13 s in all, taken up at depth 18)
+    CUT OFF after 10.0 s, 30954496 fills, 0 whole programs, 0 right
+job 5: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 130 bits open, 4 holes, 3 pieces
+    (13 s in all, taken up at depth 20)
+    CUT OFF after 10.0 s, 27284480 fills, 0 whole programs, 0 right
+job 6: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 132 bits open, 1 holes, 2 pieces
+    (13 s in all, taken up at depth 16)
+    CUT OFF after 10.0 s, 29827072 fills, 0 whole programs, 0 right
+job 7: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 142 bits open, 4 holes, 3 pieces
+    (13 s in all, taken up at depth 21)
+    CUT OFF after 10.0 s, 27421697 fills, 0 whole programs, 0 right
+job 8: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 150 bits open, 1 holes, 2 pieces
+    (13 s in all, taken up at depth 19)
+    CUT OFF after 10.0 s, 31994880 fills, 0 whole programs, 0 right
+job 9: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 153 bits open, 3 holes, 4 pieces
+    (13 s in all, taken up at depth 19)
+    CUT OFF after 10.0 s, 29645824 fills, 4 whole programs, 0 right
+job 10: up 2 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 2 holes, 3 pieces
+    (13 s in all, taken up at depth 24)
+    CUT OFF after 10.0 s, 28430337 fills, 0 whole programs, 0 right
+job 11: up 4 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 3 holes, 5 pieces
+    (13 s in all, taken up at depth 24)
+    CUT OFF after 10.0 s, 29211648 fills, 0 whole programs, 0 right
+job 12: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 178 bits open, 1 holes, 1 pieces
+    (13 s in all, taken up at depth 20)
+    CUT OFF after 10.0 s, 30816256 fills, 0 whole programs, 0 right
+job 13: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 185 bits open, 3 holes, 4 pieces
+    (13 s in all, taken up at depth 29)
+    CUT OFF after 10.0 s, 29826048 fills, 0 whole programs, 0 right
+job 14: up 3 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 191 bits open, 2 holes, 4 pieces
+    (13 s in all, taken up at depth 16)
+    CUT OFF after 10.0 s, 32884736 fills, 0 whole programs, 0 right
+job 15: up 2 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 209 bits open, 2 holes, 4 pieces
+    (13 s in all, taken up at depth 20)
+    CUT OFF after 10.0 s, 30398464 fills, 4 whole programs, 0 right
+job 16: up 4 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 210 bits open, 1 holes, 4 pieces
+    (13 s in all, taken up at depth 19)
+    CUT OFF after 10.0 s, 27583488 fills, 0 whole programs, 0 right
+job 17: up 3 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 228 bits open, 1 holes, 4 pieces
+    (13 s in all, taken up at depth 22)
+    CUT OFF after 10.0 s, 29845504 fills, 0 whole programs, 0 right
+job 18: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 238 bits open, 2 holes, 4 pieces
+    (8 s in all, taken up at depth 26)
+    CUT OFF after 5.0 s, 15406080 fills, 0 whole programs, 0 right
+turn over at job 19 of the round up to 13 s
+in all: 2 of 21 jobs finished, 0 have had every round, 0 never started
+best 1000000000.00; 2 jobs finished, 36 cut off, 0 of the finished ones lost the start
+exit 0, 15:15:59
+== turn 2 queued 15:15:59
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 18: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 238 bits open, 2 holes, 4 pieces
+    (13 s in all, taken up at depth 21)
+    CUT OFF after 5.0 s, 17690624 fills, 0 whole programs, 0 right
+job 19: up 2 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 256 bits open, 1 holes, 3 pieces
+    (13 s in all, taken up at depth 21)
+    CUT OFF after 10.0 s, 33290240 fills, 0 whole programs, 0 right
+job 20: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 284 bits open, 1 holes, 2 pieces
+    (13 s in all, taken up at depth 26)
+    CUT OFF after 10.0 s, 33273856 fills, 0 whole programs, 0 right
+job 2: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 109 bits open, 3 holes, 2 pieces
+    (43 s in all, taken up at depth 14)
+    CUT OFF after 30.0 s, 94372864 fills, 0 whole programs, 0 right
+job 3: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 113 bits open, 2 holes, 2 pieces
+    (43 s in all, taken up at depth 15)
+    CUT OFF after 30.0 s, 119569408 fills, 0 whole programs, 0 right
+job 4: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 128 bits open, 2 holes, 2 pieces
+    (43 s in all, taken up at depth 17)
+    CUT OFF after 30.0 s, 108498944 fills, 0 whole programs, 0 right
+job 5: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 130 bits open, 4 holes, 3 pieces
+    (43 s in all, taken up at depth 17)
+    CUT OFF after 30.0 s, 107454465 fills, 0 whole programs, 0 right
+job 6: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 132 bits open, 1 holes, 2 pieces
+    (43 s in all, taken up at depth 19)
+    CUT OFF after 30.0 s, 102131713 fills, 0 whole programs, 0 right
+job 7: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 142 bits open, 4 holes, 3 pieces
+    (43 s in all, taken up at depth 20)
+    CUT OFF after 30.0 s, 94049280 fills, 0 whole programs, 0 right
+job 8: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 150 bits open, 1 holes, 2 pieces
+    (32 s in all, taken up at depth 18)
+    CUT OFF after 19.4 s, 70134784 fills, 0 whole programs, 0 right
+turn over at job 9 of the round up to 43 s
+in all: 2 of 21 jobs finished, 0 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 10 cut off, 0 of the finished ones lost the start
+exit 0, 15:28:03
+== turn 3 queued 15:28:03
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 8: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 150 bits open, 1 holes, 2 pieces
+    (43 s in all, taken up at depth 19)
+    CUT OFF after 10.6 s, 38927360 fills, 0 whole programs, 0 right
+job 9: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 153 bits open, 3 holes, 4 pieces
+    (43 s in all, taken up at depth 33)
+    CUT OFF after 30.0 s, 158799872 fills, 0 whole programs, 0 right
+job 10: up 2 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 2 holes, 3 pieces
+    (43 s in all, taken up at depth 24)
+    CUT OFF after 30.0 s, 92361728 fills, 0 whole programs, 0 right
+job 11: up 4 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 3 holes, 5 pieces
+    (43 s in all, taken up at depth 24)
+    CUT OFF after 30.0 s, 96442368 fills, 33 whole programs, 0 right
+job 12: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 178 bits open, 1 holes, 1 pieces
+    (43 s in all, taken up at depth 23)
+    CUT OFF after 30.0 s, 122591232 fills, 0 whole programs, 0 right
+job 13: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 185 bits open, 3 holes, 4 pieces
+    (43 s in all, taken up at depth 28)
+    CUT OFF after 30.0 s, 101523456 fills, 0 whole programs, 0 right
+job 14: up 3 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 191 bits open, 2 holes, 4 pieces
+    (43 s in all, taken up at depth 19)
+    CUT OFF after 30.0 s, 92734464 fills, 0 whole programs, 0 right
+job 15: up 2 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 209 bits open, 2 holes, 4 pieces
+    (43 s in all, taken up at depth 21)
+    CUT OFF after 30.0 s, 125088768 fills, 0 whole programs, 0 right
+job 16: up 4 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 210 bits open, 1 holes, 4 pieces
+    (17 s in all, taken up at depth 22)
+    CUT OFF after 3.8 s, 15089664 fills, 0 whole programs, 0 right
+turn over at job 17 of the round up to 43 s
+in all: 2 of 21 jobs finished, 0 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 9 cut off, 0 of the finished ones lost the start
+exit 0, 15:41:07
+== turn 4 queued 15:41:07
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 16: up 4 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 210 bits open, 1 holes, 4 pieces
+    (43 s in all, taken up at depth 22)
+    CUT OFF after 26.2 s, 81321985 fills, 0 whole programs, 0 right
+job 17: up 3 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 228 bits open, 1 holes, 4 pieces
+    (43 s in all, taken up at depth 23)
+    CUT OFF after 30.0 s, 97862656 fills, 0 whole programs, 0 right
+job 18: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 238 bits open, 2 holes, 4 pieces
+    (43 s in all, taken up at depth 23)
+    CUT OFF after 30.0 s, 99854336 fills, 0 whole programs, 0 right
+job 19: up 2 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 256 bits open, 1 holes, 3 pieces
+    (43 s in all, taken up at depth 23)
+    CUT OFF after 30.0 s, 98960384 fills, 0 whole programs, 0 right
+job 20: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 284 bits open, 1 holes, 2 pieces
+    (43 s in all, taken up at depth 27)
+    CUT OFF after 30.0 s, 93453312 fills, 0 whole programs, 0 right
+job 2: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 109 bits open, 3 holes, 2 pieces
+    (57 s in all, taken up at depth 15)
+    finished after 14.0 s, 41663453 fills, 0 whole programs, 0 right
+job 3: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 113 bits open, 2 holes, 2 pieces
+    (107 s in all, taken up at depth 14)
+    CUT OFF after 64.1 s, 253116416 fills, 0 whole programs, 0 right
+turn over at job 4 of the round up to 133 s
+in all: 3 of 21 jobs finished, 0 have had every round, 0 never started
+best 1000000000.00; 1 jobs finished, 6 cut off, 0 of the finished ones lost the start
+exit 0, 15:55:17
+== turn 5 queued 15:55:17
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 3: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 113 bits open, 2 holes, 2 pieces
+    (133 s in all, taken up at depth 15)
+    CUT OFF after 25.9 s, 101721088 fills, 0 whole programs, 0 right
+job 4: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 128 bits open, 2 holes, 2 pieces
+    (133 s in all, taken up at depth 17)
+    CUT OFF after 90.0 s, 350415872 fills, 0 whole programs, 0 right
+job 5: up 2 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 130 bits open, 4 holes, 3 pieces
+    (133 s in all, taken up at depth 17)
+    CUT OFF after 90.0 s, 299721728 fills, 0 whole programs, 0 right
+job 6: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 132 bits open, 1 holes, 2 pieces
+    (62 s in all, taken up at depth 17)
+    CUT OFF after 18.5 s, 77969408 fills, 0 whole programs, 0 right
+turn over at job 7 of the round up to 133 s
+in all: 3 of 21 jobs finished, 3 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 4 cut off, 0 of the finished ones lost the start
+exit 0, 16:05:45
+== turn 6 queued 16:05:45
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 6: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 132 bits open, 1 holes, 2 pieces
+    (133 s in all, taken up at depth 12)
+    CUT OFF after 71.5 s, 302014464 fills, 0 whole programs, 0 right
+job 7: up 1 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 142 bits open, 4 holes, 3 pieces
+    (133 s in all, taken up at depth 21)
+    CUT OFF after 90.0 s, 311302144 fills, 0 whole programs, 0 right
+job 8: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 150 bits open, 1 holes, 2 pieces
+    (106 s in all, taken up at depth 22)
+    CUT OFF after 63.0 s, 303401984 fills, 0 whole programs, 0 right
+turn over at job 9 of the round up to 133 s
+in all: 3 of 21 jobs finished, 5 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 3 cut off, 0 of the finished ones lost the start
+exit 0, 16:23:21
+== turn 7 queued 16:23:21
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 8: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 150 bits open, 1 holes, 2 pieces
+    (133 s in all, taken up at depth 21)
+    CUT OFF after 27.0 s, 133093376 fills, 0 whole programs, 0 right
+job 9: up 3 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 153 bits open, 3 holes, 4 pieces
+    (133 s in all, taken up at depth 33)
+    CUT OFF after 90.0 s, 598187008 fills, 0 whole programs, 0 right
+job 10: up 2 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 2 holes, 3 pieces
+    (133 s in all, taken up at depth 21)
+    CUT OFF after 90.0 s, 397756416 fills, 0 whole programs, 0 right
+job 11: up 4 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 3 holes, 5 pieces
+    (60 s in all, taken up at depth 26)
+    CUT OFF after 17.5 s, 85697536 fills, 0 whole programs, 0 right
+turn over at job 12 of the round up to 133 s
+in all: 3 of 21 jobs finished, 8 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 4 cut off, 0 of the finished ones lost the start
+exit 0, 16:31:51
+== turn 8 queued 16:31:51
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 11: up 4 down 0, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 172 bits open, 3 holes, 5 pieces
+    (133 s in all, taken up at depth 23)
+    CUT OFF after 72.5 s, 307323904 fills, 3 whole programs, 0 right
+job 12: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1] held by {10, 11}: 178 bits open, 1 holes, 1 pieces
+    (133 s in all, taken up at depth 19)
+    CUT OFF after 90.0 s, 439599104 fills, 0 whole programs, 0 right
+job 13: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 185 bits open, 3 holes, 4 pieces
+    (105 s in all, taken up at depth 27)
+    CUT OFF after 62.1 s, 306727936 fills, 0 whole programs, 0 right
+turn over at job 14 of the round up to 133 s
+in all: 3 of 21 jobs finished, 10 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 3 cut off, 0 of the finished ones lost the start
+exit 0, 16:40:38
+== turn 9 queued 16:40:38
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 13: up 1 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 185 bits open, 3 holes, 4 pieces
+    (133 s in all, taken up at depth 27)
+    CUT OFF after 27.9 s, 120691712 fills, 0 whole programs, 0 right
+job 14: up 3 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 191 bits open, 2 holes, 4 pieces
+    (133 s in all, taken up at depth 18)
+    CUT OFF after 90.0 s, 365793280 fills, 184 whole programs, 0 right
+job 15: up 2 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 209 bits open, 2 holes, 4 pieces
+    (133 s in all, taken up at depth 23)
+    CUT OFF after 90.0 s, 420163584 fills, 212 whole programs, 0 right
+job 16: up 4 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 210 bits open, 1 holes, 4 pieces
+    (60 s in all, taken up at depth 20)
+    CUT OFF after 16.5 s, 61370368 fills, 0 whole programs, 0 right
+turn over at job 17 of the round up to 133 s
+in all: 3 of 21 jobs finished, 13 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 4 cut off, 0 of the finished ones lost the start
+exit 0, 16:50:06
+== turn 10 queued 16:50:06
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 16: up 4 down 1, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 210 bits open, 1 holes, 4 pieces
+    (133 s in all, taken up at depth 21)
+    CUT OFF after 73.5 s, 237550592 fills, 0 whole programs, 0 right
+job 17: up 3 down 2, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 228 bits open, 1 holes, 4 pieces
+    (133 s in all, taken up at depth 22)
+    CUT OFF after 90.0 s, 288891904 fills, 0 whole programs, 0 right
+job 18: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 238 bits open, 2 holes, 4 pieces
+    (104 s in all, taken up at depth 25)
+    CUT OFF after 61.0 s, 204340224 fills, 0 whole programs, 0 right
+turn over at job 19 of the round up to 133 s
+in all: 3 of 21 jobs finished, 15 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 3 cut off, 0 of the finished ones lost the start
+exit 0, 16:56:25
+== turn 11 queued 16:56:25
+start 5115.33 710 bits, 0 wrong of 10003
+21 jobs
+job 18: up 1 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 238 bits open, 2 holes, 4 pieces
+    (133 s in all, taken up at depth 23)
+    CUT OFF after 29.1 s, 120908800 fills, 0 whole programs, 0 right
+job 19: up 2 down 3, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 256 bits open, 1 holes, 3 pieces
+    (133 s in all, taken up at depth 25)
+    CUT OFF after 90.0 s, 301775872 fills, 0 whole programs, 0 right
+job 20: up 1 down 4, the function at [0, 1, 0, 0, 0, 0, 1] held by {4, 7}: 284 bits open, 1 holes, 2 pieces
+    (133 s in all, taken up at depth 25)
+    CUT OFF after 90.0 s, 279939072 fills, 0 whole programs, 0 right
+ALL ROUNDS DONE
+in all: 3 of 21 jobs finished, 18 have had every round, 0 never started
+best 1000000000.00; 0 jobs finished, 3 cut off, 0 of the finished ones lost the start
+exit 0, 17:03:50
+CHAIN OVER 17:03:50

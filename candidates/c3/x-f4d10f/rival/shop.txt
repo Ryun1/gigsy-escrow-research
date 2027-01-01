@@ -1,0 +1,7 @@
+== shop
+shop-8231804688.hex: 6294  109 bytes (850 bits, 6 spare)  16404 mem  7640598 cpu  158.5 steps
+shop-8231582297.hex: 6218  106 bytes (826 bits, 6 spare)  17136 mem  7830346 cpu  165.5 steps
+shop-8231938977.hex: 6153  105 bytes (822 bits, 2 spare)  16836 mem  7783800 cpu  162.5 steps
+shop-8231021783.hex: 6528  113 bytes (883 bits, 5 spare)  17746 mem  7367586 cpu  171.5 steps
+shop-8231839215.hex: 6197  106 bytes (824 bits, 8 spare)  16836 mem  7782346 cpu  162.5 steps
+7011 runs; differ from the reference: [('shop-8231804688.hex', 0, None), ('shop-8231582297.hex', 0, None), ('shop-8231938977.hex', 0, None), ('shop-8231021783.hex', 0, None), ('shop-8231839215.hex', 0, None)]

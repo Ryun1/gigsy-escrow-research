@@ -1,0 +1,14 @@
+; as l5, item helper opened by hand in the loop
+(\ ctx
+ (let (H #headList I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [H [#dropList 8 T]]]] error
+    (let (W (\ key V [(\ z [z z]) (\ z k l (case l (\ h t (case [#unConstrData h] (\ _ f (case f (\ a r [z z (case [#equalsData a key] k (case r [k V])) t]))))) k))]))
+     [(case [I [H [#tailList q]]] W)
+       (\ S o _ [(case [I o] W)
+          (\ V v D
+            (case [#equalsData v [H V]] error
+             (case [#subtractInteger [#unIData [H [I [H D]]]] [#unIData [H [I [H S]]]]] error unit)))
+          [#unListData [H [#tailList T]]]])
+       [#unListData ins]]))))))))

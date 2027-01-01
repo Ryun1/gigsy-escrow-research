@@ -1,0 +1,3 @@
+start 7733.426, 974 bits, 1 free, 0 wrong of 10002; target 7733
+6559 micro changes, 512 whole moves
+candidates/c3/x-f4d10f/slot.sh: line 7: 12302 Terminated: 15          nice -n 10 "$@"

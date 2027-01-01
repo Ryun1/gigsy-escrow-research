@@ -1,0 +1,4 @@
+[(\ J [(\ W [J [J (\ ins T q [(case [#tailList q] [W [J (\ n _ _ r _ 
+ [(case r [W (\ val _ r2 (case [#subtractInteger [#unIData [J (case [#unMapData [#headList [#dropList 8 T]]] (\ _ #chooseList)) (case r2 (\ v (case [#equalsData v val] error #headList)))]] [#unIData n]] error (case r [W unit])))]) [#unListData (case T (\ _ #headList))]])]]) [#unListData ins]])]])
+ (\ k [J (\ key V [(\ z [z z]) (\ z _ l (case l [J (\ a (case [#equalsData a key] [z z] (case V k)))] k))])])])
+ (\ k x (case [#unConstrData x] (\ _ f (case f k))))]

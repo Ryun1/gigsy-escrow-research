@@ -1,0 +1,5 @@
+## m1-lets1 0/1 19586031 choices, 19.9s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## m1-control 0/2 11075376 choices, 12.7s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5110.87 core 373 bits strangers 6395/1.20M 6395/1.20M 0/0.00M run 651.200 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y11 [(\ u unit) [(case [(case SIGNERS y11) y11] y11) y11]]) (case KEYS [y1 y1])]) (\ y2 (\ y3 (\ y4 (\ y5 (case [#equalsByteString [#unBData y3] [#unBData y5]] [(case y4 [y2 y2] (\ y6 (\ y7 (\ y8 [(case y7 y8) y8])))) y5] (\ y9 (\ y10 y9)))))))]
+## m1-control 1/2 10829822 choices, 16.3s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## m1-lets2 0/2 83069823 choices, 132.6s, finished: 0 right, 0 that open too much, 0 too dear for strangers

@@ -1,0 +1,11 @@
+best-7905 starts from 1280 allowed transactions
+19737 different transactions, 9725 allowed by theirs, differences {}, 0 changes not made; dearer than theirs in 0, worst ratio mem 0.57 cpu 0.56; 48s
+341 one-node changes: 310 open none of 40 allowed transactions, 25 caught, 6 not told apart; 56s
+  same? branch copied into a second (case v4 (lam v5  =>  (case v4 (lam v5 (force (builtin headList))) (lam v5
+  same? branch copied into a second 8)] v3]]] (lam v16  =>  8)] v3]]] (lam v16 (force (force (builtin chooseList)))) (lam v16
+  same? branch copied into a second (force (builtin headList))))]]) [v1  =>  (force (builtin headList))) (lam v12 (force (builtin headList))))]]) [v1
+  same? branch copied into a second (case v2 v3)))))] v3)))])))]])  =>  (case v2 v3) (case v2 v3)))))] v3)))])))]])
+  same? branch copied into a second (case v2 v3)))))] v3)))])))]])  =>  (case v2 v3 v3)))))] v3)))])))]])
+  same? branch copied into a second (case v3 v0))))))]  =>  (case v3 v0 v0))))))]
+best-7905 12000 on scalus, allowed 5897 | theirs and ours differ 0 | engine differs 0
+{}

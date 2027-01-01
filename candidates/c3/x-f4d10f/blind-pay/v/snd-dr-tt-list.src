@@ -1,0 +1,4 @@
+(\ c (let (u (\ l [#sndPair [#unConstrData [#headList l]]])) (case [#unConstrData c] (\ z f
+ (case [u [u [#tailList [u [#dropList 2 f]]]]] (\ s p
+ (case [#tailList [#tailList [u f]]] (\ outs t
+ (case [#tailList [#unMapData [#headList [#dropList 6 t]]]] error [(\ g [g g [#unListData outs]]) (\ g l (case [#lessThanEqualsInteger [#unIData [#headList p]] (case [u l] (\ a w (case [#equalsData a s] z [#lookupCoin $ $ [#unValueData [#headList w]]])))] [g g [#tailList l]] unit))])))))))))

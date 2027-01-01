@@ -1,0 +1,36 @@
+== ctl-t7756-endk: --w w_vr --end-k --no-kend --beat 7774.9 --show 12
+Wed 30 Dec 2026 23:38:49 GMT
+form w_vr: 358 bits fixed, bound for the rest 5630.46, lower bound at the start 5411.81
+bound 5630.5: 896160 states, 2343733 solved, 4 answers, 32.4s
+7746.03 977 bits linear 5568.59 [J [J (\ insd tf1 c1 (case [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ (case [[#subtractInteger [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))] (\ _ #headList))]] [#unIData n]] error fo))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]] error unit))]]
+7756.55 976 bits linear 5573.61 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo (case [[#subtractInteger [#unIData (case [#unConstrData (case [[fo (\ val _ nf1 (case nf1 (\ vv (case [[#equalsData vv] val] error fo))))] [#unListData (case tf1 (\ _ #headList))]] (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList)))] (\ _ #headList))]] [#unIData n]] error unit)) (case r1 W)])]] [#unListData insd]])]]
+7774.86 969 bits linear 5597.42 [J [J (\ insd tf1 c1 [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [[#subtractInteger [#unIData [[J (case [#unMapData [#headList [[#dropList 8] tf1]]] (\ _ #chooseList))] (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))]]] [#unIData n]] error [fo unit]))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]])]]
+7789.11 984 bits linear 5606.18 [J [J (\ insd tf1 c1 (case (case [[#dropList 8] tf1] (\ redd _ [[(case [#tailList c1] W) [J (\ n _ _ r1 _ [(\ fo [[fo (\ val _ nf1 (case [#unMapData redd] (\ _ (case [[#subtractInteger [#unIData (case [#unConstrData (case nf1 (\ vv (case [[#equalsData vv] val] error #headList)))] (\ _ #headList))]] [#unIData n]] error fo))))] [#unListData (case tf1 (\ _ #headList))]]) (case r1 W)])]] [#unListData insd]])) error unit))]]
+  333455 3639.9 names {INSD OUTSD REDD} waiting [K OUTSL' TF3 TF2 RT JUNK] facts 7 want DIFF (finder)
+  252364 482.1 names {INSD REDD} waiting [INSL' RT JUNK] facts 1 want A2OUT (k)
+  250054 766.0 names {TF1 INSD} waiting [TF3 TF3 TF3] facts 0 want A2OUT *
+  221102 780.1 names {C1 TF1 INSD N1} waiting [A2INFO' JUNK] facts 1 want DIFF (take)
+  182547 2409.8 names {TF1 R1} waiting [OUTSL' OF1] facts 7 want DF0 (k)
+   61166 1122.9 names {TF1 OUT NF1 T2} waiting [OUT' TF3 JUNK] facts 3 want DF0 (take)
+   46273 1504.9 names {C1 TF1 INSD N1} waiting [REDD JUNK C2 JUNK] facts 9 want UNIT (pop)
+   34752 395.9 names {REDD NF2} waiting [JUNK JUNK JUNK] facts 1 want DF0 (pop)
+   33456 1134.3 names {TF1 INSD} waiting [N1 JUNK] facts 0 want DIFF (pop)
+   30772 1714.9 names {C1 TF1 INSD N1} waiting [OUTSD TF3] facts 8 want RT (pop)
+   29202 606.3 names {TF1 TF2 INSD} waiting [INSL' TF3] facts 1 want SF0 (k)
+   25740 148.7 names {TF1 OUT} waiting [JUNK RT DF0] facts 1 want N1 *
+   25342 3843.6 names {INSD OUTSD REDD} waiting [OUTSL' TF3 RT JUNK] facts 14 want RT (k)
+   24666 4146.9 names {TF1 INSD REDD} waiting [K INSL' RT JUNK C1] facts 15 want UNIT (finder)
+   24188 491.4 names {REDD VAL NF2 VV} waiting [DAT JUNK RT JUNK] facts 5 want DF0 (pop)
+   22070 3920.2 names {TF2 INSD} waiting [TF2] facts 6 want DIFF *
+   21169 2532.3 names {TF1 OUTSD N OUT} waiting [OUT' TF3 JUNK RT] facts 11 want EQ (take)
+   20952 708.1 names {TF1 INSD} waiting [INSL' TF3 TF2] facts 0 want A2N (k)
+   19949 355.7 names {TF1 R1} waiting [TF2 RT DF0] facts 1 want N1I *
+   19193 1649.8 names {TF1 OUT FO} waiting [OUT' K OUTSL' RT] facts 3 want A6N1 (take)
+   18601 618.5 names {OUTSD R1 NF1} waiting [DAT' T2] facts 2 want DF0 (take)
+   17646 290.9 names {TF1 REDD R1} waiting [RT TF2 JUNK DF0] facts 0 want A2N1 *
+   16562 172.1 names {TF1} waiting [JUNK TF3 JUNK JUNK RT] facts 1 want UNIT (take)
+   15526 327.2 names {TF1 REDD} waiting [TF2 RT RT] facts 1 want OUTSL *
+   14606 1353.4 names {OUTSD R1 FO} waiting [OUT' JUNK K OUTSL'] facts 6 want DF0 (take)
+exit 0
+Wed 30 Dec 2026 23:39:22 GMT
+finished

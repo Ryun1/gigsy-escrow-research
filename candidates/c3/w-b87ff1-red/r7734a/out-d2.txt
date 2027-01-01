@@ -1,0 +1,100 @@
+sha256 of the hex text, no newline: 8df2c09b9e6123db62e30789b6be3f93ea948e425afc6b5c14153843e6246a89 124 bytes with the CBOR head
+DIFFERENT stack: an info with other fields (impossible) (0, 0, 0) (1, 23285, 10597874) d8799fd8799f9fd8799fd8799f5820646464646464646464646464646464646464646464646464646464646464646400ffd8799fd8799fd87a9f581c0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162ffd8799fd8799fd8799f581c043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0effffffffa340a1401a001e8480581c55555555555555555555555555555555555555555555555555555555a145746f6b656e1832581c55555555555555555555555555555555555555555555555555555556a14007d87b9f04ffd87a80ffffd8799fd8799f5820c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c8c803ffd8799fd8799fd8799f581c8d65fcf7d4880cd5224b36c33e43617cc519fc6514f79759f65fb571ffd87a80ffa140a1401a000493e0d87980d87a80ffffff809fd8799fd8799fd87a9f581c0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162ffd8799fd8799fd8799f581c043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0effffffffa340a1401a001e8480581c55555555555555555555555555555555555555555555555555555555a145746f6b656e1832581c55555555555555555555555555555555555555555555555555555556a14007d87b9f05ffd87a80ffff1a000493e0a080a0d8799fd8799fd87980d87a80ffd8799fd87b80d87a80ffff80a1d87a9fd8799f5820646464646464646464646464646464646464646464646464646464646464646400ffff00a058201b5b9ccb3e8d006a5230de9bda23ff91edc794d4f56410560830b418528e446ca080d87a80d87a80ff00d8799fd8799f5820646464646464646464646464646464646464646464646464646464646464646400ffd8799f04ffffff
+group: contexts, allowed, differences
+  rows, one redeemer                                 156 6 0
+  rows, no redeemers (impossible)                    156 0 0
+  rows, two redeemers                                1560 0 0
+  rows, three                                        156 0 0
+  rows, six                                          156 0 0
+  a second output to us, later                       484 0 0
+  value x datum x script                             480 2 0
+  the same, two redeemers                            960 0 0
+  the same, others round it                          480 2 0
+  a second output to us, after                       480 0 0
+  a second output to us, before                      480 0 0
+  each purpose beside ours                           1264 0 0
+  one redeemer, not ours (impossible)                336 126 0
+  many redeemers                                     32 0 0
+  any redeemer                                       160 60 0
+  address x address                                  76 38 0
+  count + k                                          273 21 0
+  count + k, two redeemers                           273 0 0
+  our datum not a number                             10 0 0
+  other purposes, alone                              1554 0 0
+  another purpose beside a spend                     777 0 0
+  datum of our coin                                  11 5 0
+  place of our coin                                  25 16 0
+  several of our coins, one redeemer (impossible)    18 12 0
+  several locks                                      18 0 0
+  stack: a second output to us                       10784 0 0
+  stack: the same, two redeemers                     861 0 0
+  stack: misses before and after                     426 426 0
+  stack: only misses                                 416 0 0
+  stack: each miss                                   183 140 0
+  stack: rows of four                                621 4 0
+  stack: other coins                                 1446 723 0
+  stack: other coins, more redeemers                 2166 0 0
+  stack: coins at our address, one redeemer (impossible) 720 360 0
+  stack: our coin isn't there (impossible)           9 0 0
+  stack: an info with other fields (impossible)      18 1 1
+  stack: no datum                                    3 0 0
+  new: rows, two redeemers                           360 0 0
+  new: rows, three redeemers                         51 0 0
+  new: rows of matches                               2661 85 0
+  new: two matches in nine                           396 0 0
+  new: three matches                                 35 0 0
+  new: the same, three                               396 0 0
+  new: the same, two                                 389 0 0
+  new: datum x script x place                        288 5 0
+  new: huge numbers                                  24 8 0
+  new: random rows                                   3541 1116 0
+  random                                             11958 4536 0
+total 48127 7692 1
+  mutant no redeemers check                                 caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant one or two redeemers                               caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant one or three redeemers                             caught, first by: rows, three | right ones it allows: 3, looked at 350
+  mutant no redeemers accepted too, none checked            caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant no value check                                     caught, first by: rows, one redeemer | right ones it allows: 3, looked at 352
+  mutant only the value's ADA compared                      caught, first by: rows, one redeemer | right ones it allows: 3, looked at 352
+  mutant value differing gives up searching for more        caught, first by: rows, one redeemer | right ones it allows: 1, looked at 105
+  mutant a first match with another value is skipped        caught, first by: rows, one redeemer | right ones it allows: 4, looked at 989
+  mutant the value compared with the datum's place          caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant a value mismatch opens like a match                caught, first by: rows, one redeemer | right ones it allows: 3, looked at 352
+  mutant our coin's new datum read from its old one         caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant a second match allowed                             caught, first by: rows, one redeemer | right ones it allows: 1, looked at 105
+  mutant only the next output looked at for a second        caught, first by: rows, one redeemer | right ones it allows: 3, looked at 690
+  mutant the next output isn't looked at                    caught, first by: rows, one redeemer | right ones it allows: 1, looked at 105
+  mutant the last output isn't looked at                    caught, first by: rows, one redeemer | right ones it allows: 1, looked at 105
+  mutant a second match with another value allowed          caught, first by: rows, one redeemer | right ones it allows: 3, looked at 521
+  mutant a second match with the same value allowed         caught, first by: rows, one redeemer | right ones it allows: 1, looked at 118
+  mutant n+1 or n+2                                         caught, first by: value x datum x script | right ones it allows: 10, looked at 2123
+  mutant n or n+1                                           caught, first by: rows, one redeemer | right ones it allows: 3, looked at 365
+  mutant n+1 or n+3                                         caught, first by: value x datum x script | right ones it allows: 10, looked at 2144
+  mutant n+1 or n-1                                         caught, first by: count + k | right ones it allows: 111, looked at 6985
+  mutant n+1 modulo 2^64                                    caught, first by: value x datum x script | right ones it allows: 10, looked at 2522
+  mutant n+1 modulo 2^32                                    caught, first by: value x datum x script | right ones it allows: 10, looked at 2480
+  mutant no datum accepted                                  caught, first by: rows, one redeemer | right ones it allows: 3, looked at 378
+  mutant any datum hash accepted                            caught, first by: value x datum x script | right ones it allows: 10, looked at 2066
+  mutant a list round the number accepted                   caught, first by: value x datum x script | right ones it allows: 10, looked at 2270
+  mutant no output at our address accepted                  caught, first by: rows, one redeemer | right ones it allows: 3, looked at 391
+  mutant a reference script refused                         caught, first by: value x datum x script | right ones it allows: 6, looked at 2037
+  mutant a miss is an error                                 caught, first by: rows, one redeemer | right ones it allows: 1, looked at 716
+  mutant a miss ends the search as if at the end            caught, first by: rows, one redeemer | right ones it allows: 2, looked at 677
+  mutant a miss drops the next output too                   caught, first by: rows, one redeemer | right ones it allows: 2, looked at 677
+  mutant the end of a list gives unit                       caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant the first coin taken for ours                      caught, first by: place of our coin | right ones it allows: 138, looked at 9839
+  mutant both searches compare the first field only         caught, first by: rows, one redeemer | right ones it allows: 1, looked at 339
+  mutant opens for any mint                                 caught, first by: other purposes, alone | right ones it allows: 129, looked at 7483
+  mutant opens for any withdrawal                           caught, first by: other purposes, alone | right ones it allows: 129, looked at 7609
+  mutant opens for any certificate                          caught, first by: other purposes, alone | right ones it allows: 129, looked at 7735
+  mutant opens for any vote                                 caught, first by: other purposes, alone | right ones it allows: 129, looked at 9436
+  mutant opens for any proposal                             caught, first by: other purposes, alone | right ones it allows: 129, looked at 9562
+at most, of the organiser's mem and cpu, over the allowed: 0.5646200520080902 0.5655691112430985
+budget, % of 16.5M mem and 10G cpu: organiser, ours
+  440 outputs elsewhere, ours last           1 16.6 15.9   1 7.1 8.4  
+  440 outputs elsewhere, ours first          1 16.6 15.9   1 7.1 8.4  
+  300 elsewhere with a datum and a script, ours last 1 11.4 10.9   1 4.9 5.8  
+  100 inputs of 100 tokens                   1 2.6 2.8   1 1.7 1.9  
+  440 inputs, ours last                      1 10.6 11.5   1 7.1 8.0  
+  200 and 200                                1 12.4 12.5   1 6.5 7.5  
+  a value of 1,250 tokens                    1 4.0 7.2   1 1.7 5.4  

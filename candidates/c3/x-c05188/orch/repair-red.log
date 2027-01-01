@@ -1,0 +1,12 @@
+c051-swap-live-red-w c051-swap-live-red-w: base price 5579.416 bits 744 steps 143.0 wrong Some(Ok(0)) in 42.125µs repair: the start is wrong on 988, to beat 6229.1  49 regions tried, 49 complete, 1.859908167s
+c051-swap-live-red-k c051-swap-live-red-k: base price 5579.416 bits 744 steps 143.0 wrong Some(Ok(0)) in 50.417µs repair: the start is wrong on 988, to beat 6229.1  59 regions tried, 59 complete, 6.285839834s
+c051-swap-loop-red-w c051-swap-loop-red-w: base price 5579.416 bits 744 steps 143.0 wrong Some(Ok(0)) in 62.916µs repair: the start is wrong on 988, to beat 6229.1  49 regions tried, 49 complete, 2.886931791s
+c051-swap-loop-red-k c051-swap-loop-red-k: base price 5579.416 bits 744 steps 143.0 wrong Some(Ok(0)) in 89.083µs repair: the start is wrong on 988, to beat 6229.1  59 regions tried, 59 complete, 7.265592791s
+c051-swap-info-red-w c051-swap-info-red-w: base price 5579.523 bits 744 steps 143.0 wrong Some(Ok(0)) in 42.542µs repair: the start is wrong on 988, to beat 6229.1  49 regions tried, 49 complete, 2.014321542s
+c051-swap-info-red-k c051-swap-info-red-k: base price 5579.523 bits 744 steps 143.0 wrong Some(Ok(0)) in 54.333µs repair: the start is wrong on 988, to beat 6229.1  55 regions tried, 55 complete, 5.253118833s
+c051-swap-value-red-w c051-swap-value-red-w: base price 5579.416 bits 744 steps 143.0 wrong Some(Ok(0)) in 54.541µs repair: the start is wrong on 988, to beat 6229.1  48 regions tried, 48 complete, 2.281249208s
+c051-swap-value-red-k c051-swap-value-red-k: base price 5579.416 bits 744 steps 143.0 wrong Some(Ok(0)) in 49.5µs repair: the start is wrong on 988, to beat 6229.1  65 regions tried, 65 complete, 7.515342292s
+c051-shop-live-red-w c051-shop-live-red-w: base price 5240.923 bits 685 steps 143.0 wrong Some(Ok(0)) in 39µs repair: the start is wrong on 1083, to beat 5934.6  42 regions tried, 42 complete, 1.948137208s
+c051-shop-live-red-k c051-shop-live-red-k: base price 5240.923 bits 685 steps 143.0 wrong Some(Ok(0)) in 38.5µs repair: the start is wrong on 1083, to beat 5934.6  49 regions tried, 48 complete, 5.397120458s
+c051-shop-value-red-w c051-shop-value-red-w: base price 5240.923 bits 685 steps 143.0 wrong Some(Ok(0)) in 38.625µs repair: the start is wrong on 1083, to beat 5934.6  42 regions tried, 42 complete, 1.896924041s
+c051-shop-value-red-k c051-shop-value-red-k: base price 5240.923 bits 685 steps 143.0 wrong Some(Ok(0)) in 46.625µs repair: the start is wrong on 1083, to beat 5934.6  50 regions tried, 49 complete, 5.177425542s

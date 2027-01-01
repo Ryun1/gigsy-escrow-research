@@ -1,0 +1,6 @@
+start 5086.734, 686 bits, 1 free, 0 wrong of 10003; target 5086
+4224 micro changes, 611 whole moves
+182 programs opened, 0 waiting
+made 849586, cheap enough and allowed 19957, right 182; complete in 19 s
+5086.734 (+0.000) 686 bits [] (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 (case (case [#unConstrData v4] (\ v6 [#dropList 8])) (\ v7 v8 [(\ v9 [(\ v10 unit) [(case [(case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v5 (\ v11 #headList))] #dropList)]] (\ v12 #headList))] v9) v9] v9) v9]]) (\ v13 v14 v15 [(\ v16 [(case [#unListData v7] v16) v16]) (\ v17 v18 v19 (case [#equalsByteString [#unBData v13] [#unBData v17]] [(case v18 v19 (case v14 v15)) v19] v14))])])))))
+5088.456 (+1.722) 681 bits [ part@6] (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData v2] (\ v4 [#dropList 8])) (\ v5 v6 [(\ v7 [(\ v8 unit) [(case [(case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v9 #headList))] #dropList)]] (\ v10 #headList))] v7) v7] v7) v7]]) (\ v11 v12 v13 [(\ v14 [(case [#unListData v5] v14) v14]) (\ v15 v16 v17 (case [#equalsByteString [#unBData v11] [#unBData v15]] [(case v16 v17 (case v12 v13)) v17] v12))])])))))

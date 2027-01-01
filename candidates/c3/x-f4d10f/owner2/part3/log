@@ -1,0 +1,32 @@
+base price 3349.6 bits 485 steps 62.0 wrong None in 16.982625ms
+1193 mutants, 0 exact, 0 cheaper; 6 sharp cases (4 allowed) in 132.896ms
+28 regions
+#0 region 12 bits, searched to 20 COMPLETE 0.0s tests 48 tabs 1 sols 1 sharp 6 | v0 | keep 
+#1 region 12 bits, searched to 20 COMPLETE 0.0s tests 52 tabs 1 sols 1 sharp 6 | v2 | keep 
+#2 region 12 bits, searched to 20 COMPLETE 0.0s tests 58 tabs 1 sols 1 sharp 6 | v1 | keep 
+#3 region 12 bits, searched to 20 COMPLETE 0.0s tests 130 tabs 4 sols 1 sharp 6 | v5 | keep 
+#4 region 12 bits, searched to 20 COMPLETE 0.0s tests 133 tabs 4 sols 1 sharp 6 | v5 | keep 
+#5 region 12 bits, searched to 20 COMPLETE 0.0s tests 62 tabs 1 sols 1 sharp 6 | v6 | keep 
+#6 region 12 bits, searched to 20 COMPLETE 0.0s tests 62 tabs 1 sols 1 sharp 6 | v3 | keep 
+#7 region 12 bits, searched to 20 COMPLETE 0.0s tests 62 tabs 1 sols 1 sharp 6 | v7 | keep 
+#8 region 12 bits, searched to 20 COMPLETE 0.0s tests 140 tabs 4 sols 1 sharp 6 | v5 | keep 
+#9 region 12 bits, searched to 20 COMPLETE 0.0s tests 143 tabs 4 sols 1 sharp 6 | v5 | keep 
+#10 region 15 bits, searched to 23 COMPLETE 0.0s tests 158 tabs 3 sols 3 sharp 6 | #dropList | keep 
+#11 region 15 bits, searched to 23 COMPLETE 0.0s tests 134 tabs 2 sols 1 sharp 6 | #headList | keep 
+#12 region 15 bits, searched to 23 COMPLETE 0.0s tests 169 tabs 3 sols 2 sharp 6 | #dropList | keep 
+#13 region 15 bits, searched to 23 COMPLETE 0.0s tests 142 tabs 2 sols 1 sharp 6 | #headList | keep 
+#14 region 15 bits, searched to 23 COMPLETE 0.0s tests 186 tabs 3 sols 1 sharp 6 | #dropList | keep 
+#15 region 15 bits, searched to 23 COMPLETE 0.0s tests 152 tabs 2 sols 1 sharp 6 | #headList | keep 
+#16 region 18 bits, searched to 26 COMPLETE 0.0s tests 253 tabs 1 sols 1 sharp 6 | 8 | keep 
+#17 region 19 bits, searched to 27 COMPLETE 0.0s tests 465 tabs 3 sols 1 sharp 6 | (\ v3 #headList) | keep 
+#18 region 19 bits, searched to 27 COMPLETE 0.0s tests 568 tabs 3 sols 1 sharp 6 | (\ v8 #headList) | keep 
+#19 region 27 bits, searched to 35 COMPLETE 0.0s tests 2329 tabs 1 sols 1 sharp 6 | [#unConstrData v0] | keep 
+#20 region 27 bits, searched to 35 COMPLETE 0.0s tests 3258 tabs 1 sols 1 sharp 6 | [#unConstrData v1] | keep 
+#21 region 27 bits, searched to 35 COMPLETE 0.0s tests 5137 tabs 2 sols 1 sharp 6 | [#equalsData v6] | keep 
+#22 region 27 bits, searched to 35 COMPLETE 0.0s tests 3626 tabs 1 sols 1 sharp 6 | [#unConstrData v3] | keep 
+#23 region 28 bits, searched to 36 COMPLETE 0.0s tests 5364 tabs 3 sols 1 sharp 6 | [v5 v5] | keep 
+#24 region 28 bits, searched to 36 COMPLETE 0.0s tests 6083 tabs 3 sols 1 sharp 6 | [v5 v5] | keep 
+#25 region 37 bits, searched to 45 COMPLETE 0.0s tests 25323 tabs 1 sols 1 sharp 6 | (case v2 (\ v3 #headList)) | keep 
+#26 region 37 bits, searched to 45 COMPLETE 0.0s tests 43211 tabs 2 sols 1 sharp 6 | [#dropList 8] | keep 
+#27 region 41 bits, searched to 49 COMPLETE 0.0s tests 138783 tabs 3 sols 1 sharp 6 | (\ v6 [#dropList 8]) | keep 
+28 regions tried, 28 complete, 586.47075ms

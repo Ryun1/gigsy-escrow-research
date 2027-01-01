@@ -1,0 +1,3 @@
+; award alone: NoDatum built from the redeemer's own tag and leftovers, [None] a constant
+(let (W (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))])) O (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+[O [O (\ ins tx cr (case cr (\ red more (case more [O (\ own opt _ (case opt [O [O (\ cre _ _ _ (case [#dropList 7 tx] (\ u (case (case u [W [#equalsData cre]]) (\ M (case [#unConstrData red] (\ tag fs (case fs [O x]))))))))]]))]))))]])

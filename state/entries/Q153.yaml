@@ -1,0 +1,59 @@
+id: Q153
+track: research
+title: 'C3 H9 (counter): Searching whole programs from nothing finds a counter below 7,774.86'
+status: refuted
+created: '2026-12-30T22:29:00+00:00'
+updated: '2026-12-31T02:00:40+00:00'
+hypothesis: Searching whole programs from nothing finds a counter below 7,774.86
+prediction: 'An exact program cheaper than the best for: counter'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-count-synth
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/count-synth/memo.md
+  at: '2026-12-31T02:00:40+00:00'
+  session: x398-H9
+  summary: 'Search from nothing over 30 forms of the counter''s shared search: it finds 7,721, 7,734,
+    7,752 and 7,775 by itself and nothing at 7,720 or less. Best new layout 7,746.03 at 977 bits. For
+    five forms ''none'' rests on the first lower bound alone, and the looser-bound reruns were cut off
+    by the Mac sleeping.'
+  closure_kind: slope
+  reopen_condition: Two bits off e7746-tail-returned (977 bits, 7,746.03), or a loop form outside the
+    30 searched, such as a hit without a restart
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-count-synth
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:00+00:00'
+  kind: queued->in-progress
+  who: x398-H9
+  detail: 'C3 H9 (counter): Searching whole programs from nothing finds a counter below 7,774.86'
+  snapshot: {}
+- at: '2026-12-31T02:00:40+00:00'
+  kind: in-progress->refuted
+  who: x398-H9
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,7 @@
+== r7720-xrv: --w xrv --beat 7720
+Wed 30 Dec 2026 23:37:11 GMT
+form xrv: 382 bits fixed, bound for the rest 5443.56, lower bound at the start 5465.46
+bound 5443.6: 0 states, 0 solved, 0 answers, 0.0s
+exit 0
+Wed 30 Dec 2026 23:37:11 GMT
+finished

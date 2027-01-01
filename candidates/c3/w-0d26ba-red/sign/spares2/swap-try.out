@@ -1,0 +1,54 @@
+sha256 of the hex text, no newline: 4a5e950fb153d7b71b67e61e211271fe8154d1d17a17e82c28bcbb42d080c3b3 110 bytes with the CBOR head
+group: contexts, allowed, differences
+  rows, one redeemer                 85 45 0
+  rows, no redeemers (impossible)    85 0 0
+  rows, two redeemers                850 0 0
+  rows, three                        85 0 0
+  rows, six                          85 0 0
+  each purpose beside ours           1106 0 0
+  one redeemer, not ours (impossible) 294 210 0
+  many redeemers                     14 0 0
+  two redeemers, amount 0, -1, 1     105 0 0
+  any redeemer                       140 100 0
+  amounts, policies, names           5669 1431 0
+  the same, two redeemers            1865 0 0
+  ADA asked                          13 9 0
+  what follows the value             393 195 0
+  address x address                  568 30 0
+  other purposes, alone              1554 0 0
+  another purpose beside a spend     777 0 0
+  datum of our coin                  7 3 0
+  place of our coin, two locks       14 8 0
+  random                             400 73 0
+total 14109 2104 0
+  mutant no redeemers check                                 caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant one or two redeemers                               caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant any address                                        caught, first by: rows, one redeemer | right ones it allows: 1, looked at 53
+  mutant credential only                                    caught, first by: rows, one redeemer | right ones it allows: 7, looked at 209
+  mutant more than, not at least                            caught, first by: rows, one redeemer | right ones it allows: 1, looked at 2471
+  mutant amount ignored                                     caught, first by: rows, one redeemer | right ones it allows: 6, looked at 131
+  mutant name for policy                                    caught, first by: rows, one redeemer | right ones it allows: 1, looked at 2471
+  mutant always ADA                                         caught, first by: rows, one redeemer | right ones it allows: 6, looked at 131
+  mutant empty name                                         caught, first by: rows, one redeemer | right ones it allows: 1, looked at 2471
+  mutant first output only                                  caught, first by: rows, one redeemer | right ones it allows: 5, looked at 222
+  mutant no hit at all opens                                caught, first by: rows, one redeemer | right ones it allows: 1, looked at 40
+  mutant last output only                                   caught, first by: rows, one redeemer | right ones it allows: 2, looked at 105
+  mutant first output skipped                               caught, first by: rows, one redeemer | right ones it allows: 1, looked at 92
+  mutant opener ignores tags                                caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant opens for any mint                                 caught, first by: other purposes, alone | right ones it allows: 1810, looked at 10981
+  mutant opens for any withdrawal                           caught, first by: other purposes, alone | right ones it allows: 1810, looked at 11107
+  mutant opens for any certificate                          caught, first by: other purposes, alone | right ones it allows: 1810, looked at 11233
+  mutant opens for any vote                                 caught, first by: other purposes, alone | right ones it allows: 1810, looked at 12934
+  mutant opens for any proposal                             caught, first by: other purposes, alone | right ones it allows: 1810, looked at 13060
+impossible on the ledger, notes: an output with 1, 2, 3, 5 fields
+  fields 1 one redeemer 0 0 two 0 0
+  fields 2 one redeemer 1 1 two 0 0
+  fields 3 one redeemer 1 1 two 0 0
+  fields 5 one redeemer 1 1 two 0 0
+budget, % of 16.5M mem and 10G cpu: organiser, ours
+  440 to the maker, ADA only, last right     1 40.4 29.0   1 28.3 19.3  
+  440 elsewhere, last right                  1 12.5 12.7   1 28.3 19.3  
+  225 of one token                           1 26.2 17.5   1 14.5 10.8  
+  3 values of 1,250 tokens                   1 0.6 0.3   1 0.7 7.6  
+  3 values of 145 policies                   1 7.5 3.7   1 0.3 1.3  
+  60 values of 60 tokens                     1 7.1 4.8   1 4.4 9.6  

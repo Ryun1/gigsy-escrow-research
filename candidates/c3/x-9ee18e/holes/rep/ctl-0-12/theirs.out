@@ -1,0 +1,6 @@
+base price 5002.515 bits 666 steps 118.0 wrong Some(Ok(10)) in 58.292µs
+1676 mutants, 0 exact, 0 cheaper; 7 sharp cases (4 allowed) in 13.111333ms
+repair: the start is wrong on 1297, to beat 5011
+14 regions
+#10 region 51 bits, searched to 53 COMPLETE 17.3s tests 2624345 tabs 11 sols 0 sharp 20 | (case v6 [v4 v4] (\ v8 v9 [v3 v4 v9])) | keep [v4 v4] ~ [v3 v4]
+1 regions tried, 1 complete, 18.351052292s

@@ -6,9 +6,9 @@
 > lands here. Rendered from the entry records: edit the record,
 > then re-run `ar render` — never this file.
 
-**146 files read: 110 cited by an entry, 36 not referenced by any entry.**
+**158 files read: 119 cited by an entry, 39 not referenced by any entry.**
 
-## Cited by an entry (110)
+## Cited by an entry (119)
 
 | Memo | Entries |
 |---|---|
@@ -31,6 +31,14 @@
 | `Q116-118-fresh2.md` | Q116 (refuted), Q117 (refuted), Q118 (refuted) |
 | `Q119-x18.md` | Q119 (refuted) |
 | `Q12-n1-automaton.md` | Q12 (refuted) |
+| `Q120-c3-owner.md` | Q120 (confirmed) |
+| `Q121-c3-secret.md` | Q121 (refuted) |
+| `Q122-c3-two-of-three.md` | Q122 (confirmed) |
+| `Q123-c3-time-lock.md` | Q123 (confirmed) |
+| `Q124-c3-swap.md` | Q124 (confirmed) |
+| `Q125-c3-shop.md` | Q125 (confirmed) |
+| `Q126-c3-counter.md` | Q126 (confirmed) |
+| `Q127-c3-escrow.md` | Q127 (refuted) |
 | `Q13-fewest-steps.md` | Q13 (refuted) |
 | `Q14-n1-fusion.md` | Q14 (refuted) |
 | `Q15-n1-symmetry.md` | Q15 (refuted) |
@@ -120,10 +128,11 @@
 | `Q96-w14.md` | Q96 (refuted) |
 | `Q97-w15.md` | Q97 (refuted) |
 | `Q98-w16.md` | Q98 (refuted), Q115 (refuted) |
+| `c3-handover.md` | Q120 (confirmed), Q121 (refuted), Q122 (confirmed), Q123 (confirmed), Q124 (confirmed), Q125 (confirmed), Q126 (confirmed), Q127 (refuted) |
 | `round2-second-review.md` | Q34 (confirmed) |
 | `x15-triple.md` | Q114 (refuted) |
 
-## Not referenced by any entry (36)
+## Not referenced by any entry (39)
 
 - `HANDOFF-w-ideas.md`
 - `Q60-y8-payment.md`
@@ -133,7 +142,10 @@
 - `Q93-w12.md`
 - `Q95-y11.md`
 - `Q99-w17.md`
-- `c3-handover.md`
+- `c3-agent-brief.md`
+- `c3-handover-30dec.md`
+- `c3-handover-31dec-morning.md`
+- `c3-mining.md`
 - `entry-12701-draft.md`
 - `exact-entry-2-draft.md`
 - `exact-entry-3-draft.md`

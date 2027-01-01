@@ -1,0 +1,36 @@
+start 3597.6 494 bits, smooth 3498.6, 0 wrong of 10002
+  FOUND 3595.65 505 bits: (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 [(\ c3 (case [#unListData [c3 (case [#unConstrData v2] (\ v4 [#dropList 8]))]] [(\ v5 [v5 v5]) (\ v6 v7 v8 v9 (case [#equalsData v7 (case [#unConstrData [c3 (case [#unConstrData (case v9 (\ v10 c3))] #dropList)]] (\ v11 c3))] [(case v8 [v6 v6]) v9] unit))])) #headList])))
+    level 1, 0 s, by share
+  FOUND 3573.69 501 bits: (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 (case [#unListData [#headList (case [#unConstrData v2] (\ v3 [#dropList 8]))]] [(\ v4 [v4 v4]) (\ v5 v6 v7 v8 (case [#equalsData v6 (case [#unConstrData (case (case [#unConstrData (case v8 (\ v9 #headList))] #dropList) (\ h10 t11 h10))] (\ v12 #headList))] [(case v7 [v5 v5]) v8] unit))]))))
+    level 1, 0 s, by local
+level 1: opened 1 of 1, 25 priced, kept 22 right [5, 4, 7, 6] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 0 s
+level 2: opened 25 of 25, 258 priced, kept 38 right [2, 12, 12, 12] and 4 not yet, left 72; best 3573.7, smooth 3469.1; 2 s
+level 3: opened 42 of 42, 400 priced, kept 38 right [2, 12, 12, 12] and 5 not yet, left 240; best 3573.7, smooth 3469.1; 4 s
+level 4: opened 43 of 43, 559 priced, kept 40 right [4, 12, 12, 12] and 6 not yet, left 217; best 3573.7, smooth 3469.1; 6 s
+round 2 from 3 programs, width 90
+level 5: opened 3 of 3, 51 priced, kept 48 right [3, 10, 17, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 6 s
+level 6: opened 51 of 51, 368 priced, kept 55 right [2, 17, 18, 18] and 4 not yet, left 169; best 3573.7, smooth 3469.1; 9 s
+level 7: opened 59 of 59, 470 priced, kept 53 right [1, 16, 18, 18] and 5 not yet, left 285; best 3573.7, smooth 3469.1; 12 s
+round 3 from 3 programs, width 135
+level 8: opened 3 of 3, 51 priced, kept 48 right [3, 9, 18, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 13 s
+level 9: opened 51 of 51, 356 priced, kept 71 right [2, 15, 27, 27] and 4 not yet, left 142; best 3573.7, smooth 3469.1; 15 s
+level 10: opened 75 of 75, 484 priced, kept 70 right [1, 15, 27, 27] and 5 not yet, left 260; best 3573.7, smooth 3469.1; 18 s
+round 4 from 3 programs, width 202
+level 11: opened 3 of 3, 51 priced, kept 48 right [3, 9, 18, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 19 s
+level 12: opened 51 of 51, 354 priced, kept 97 right [2, 15, 40, 40] and 4 not yet, left 115; best 3573.7, smooth 3469.1; 21 s
+level 13: opened 101 of 101, 524 priced, kept 96 right [1, 15, 40, 40] and 5 not yet, left 266; best 3573.7, smooth 3469.1; 25 s
+round 5 from 3 programs, width 303
+level 14: opened 3 of 3, 51 priced, kept 48 right [3, 9, 18, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 26 s
+level 15: opened 51 of 51, 360 priced, kept 129 right [2, 16, 51, 60] and 4 not yet, left 88; best 3573.7, smooth 3469.1; 28 s
+level 16: opened 133 of 133, 587 priced, kept 139 right [1, 18, 60, 60] and 5 not yet, left 273; best 3573.7, smooth 3469.1; 35 s
+round 6 from 3 programs, width 454
+level 17: opened 3 of 3, 51 priced, kept 48 right [3, 10, 17, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 35 s
+level 18: opened 51 of 51, 367 priced, kept 164 right [2, 17, 55, 90] and 4 not yet, left 59; best 3573.7, smooth 3469.1; 38 s
+level 19: opened 168 of 168, 647 priced, kept 185 right [1, 18, 76, 90] and 5 not yet, left 256; best 3573.7, smooth 3469.1; 46 s
+round 7 from 3 programs, width 681
+level 20: opened 3 of 3, 51 priced, kept 48 right [3, 9, 18, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 47 s
+level 21: opened 51 of 51, 362 priced, kept 167 right [2, 17, 49, 99] and 4 not yet, left 49; best 3573.7, smooth 3469.1; 49 s
+level 22: opened 128 of 171, 463 priced, kept 217 right [1, 17, 63, 136] and 5 not yet, left 181; best 3573.7, smooth 3469.1; 56 s
+round 8 from 3 programs, width 1021
+level 23: opened 3 of 3, 52 priced, kept 49 right [3, 9, 19, 18] and 3 not yet, left 0; best 3573.7, smooth 3469.1; 56 s
+end (time): made 579822, repeats 333333, priced 6942, tested 4270, right 1918; 3597.6 -> 3573.7; moves that helped {"local": 1, "share": 1}

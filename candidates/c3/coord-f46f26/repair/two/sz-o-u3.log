@@ -1,0 +1,20 @@
+  FOUND 5073.752 681 bits: (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 [(\ v5 unit) [v4 [v4 [#unListData [#headList (case [#unConstrData v2] (\ v6 [#dropList 8]))]]]]]) (case (case [#unConstrData (case v3 (\ v7 #headList))] #dropList) (\ v8 [(\ v9 [v9 (\ v10 v11 v12 v13 (case [#equalsByteString [#unBData v10] [#unBData v13]] [(case v11 v12 v9) v12 v13] (\ v14 v14)))]) (\ v15 v16 v17 (case v17 [(case [#unListData (case [#unConstrData v8] (\ v18 #headList))] v15) v15]))]))])))
+    0 s, by idiom
+  FOUND 5072.030 686 bits: (\ v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) (\ v4 v5 [(\ v6 [(\ v7 unit) [v6 [v6 [#unListData [#headList (case [#unConstrData v4] (\ v8 [#dropList 8]))]]]]]) (case (case [#unConstrData (case v5 (\ v9 #headList))] #dropList) (\ v10 [(\ v11 [v11 (\ v12 v13 v14 v15 (case [#equalsByteString [#unBData v12] [#unBData v15]] [(case v13 v14 v11) v14 v15] (\ v16 v16)))]) (\ v17 v18 v19 (case v19 [(case [#unListData (case [#unConstrData v10] (\ v20 #headList))] v17) v17]))]))])))
+    0 s, by idiom inner tail
+every program within 60 of the front was opened
+the front (bits, run cost, price):
+  real 651 pad 0 run 1378.17 price 5074.17 kept 3
+  real 653 pad 0 run 1388.53 price 5084.53 kept 3
+  real 655 pad 0 run 1384.04 price 5080.04 kept 3
+  real 656 pad 0 run 1376.45 price 5116.45 kept 7
+  real 658 pad 0 run 1377.25 price 5117.25 kept 33
+  real 681 pad 0 run 1201.75 price 5073.75 kept 3
+  real 683 pad 0 run 1212.11 price 5084.11 kept 3
+  real 685 pad 0 run 1207.62 price 5079.62 kept 3
+  real 686 pad 0 run 1200.03 price 5072.03 kept 7
+  real 687 pad 0 run 1217.99 price 5089.99 kept 3
+  real 688 pad 0 run 1200.83 price 5116.83 kept 33
+  real 690 pad 0 run 1205.90 price 5121.90 kept 40
+  real 708 pad 0 run 1102.57 price 5106.57 kept 66
+end: opened 207, priced 6015, right 206; 5074.170 -> 5072.030

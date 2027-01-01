@@ -1,0 +1,5 @@
+sizes with a gap, signers 14 to 118
+fewest locks 16 locks 112 signers 15584 bytes; theirs mem, cpu [14641904, 4245426304] ours [16544528, 3696684960] | scalus whole transaction True [14641904, 4245426304, 16544528, 3696684960] datum places [56, 111, 'last']
+fewest signers 130 locks 14 signers 8666 bytes; theirs mem, cpu [16426670, 4910072440] ours [16593850, 3698184880] | scalus whole transaction True [16426670, 4910072440, 16593850, 3698184880] datum places ['last', 0, 13]
+smallest 69 locks 26 signers 7068 bytes; theirs mem, cpu [13902051, 4101571140] ours [16500453, 3681184776] | scalus whole transaction True [13902051, 4101571140, 16500453, 3681184776] datum places ['last', 0, 25]
+class, theirs, 5116, 5001 open: {('imp', False, True, True): 105, ('odd', True, False, False): 914, ('odd', False, True, True): 36, ('imp', True, False, False): 45}

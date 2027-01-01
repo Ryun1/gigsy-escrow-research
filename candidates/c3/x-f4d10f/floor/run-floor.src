@@ -1,0 +1,3 @@
+; secret: the least to run. Both one-element leftovers are opened with `case` instead of #headList: a step more each, 7.8 less to run
+(\ c (case (case [#unConstrData c] (\ t #tailList)) (\ red r (case r (\ info n (case (case [#unConstrData info] #dropList) (\ some m
+  (case [#equalsByteString [#sha2_256 [#unBData red]] [#unBData (case [#unConstrData some] (\ t #headList))]] error unit))))))))

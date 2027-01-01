@@ -1,0 +1,80 @@
+OK-xm-ynsx | [(\ h [(\ g ?) (\ x m ?)]) (\ y n s x (case (T x y) ?34:n ?8))] | --glue 4 --first 16 --lam 0 --ts 13 --vs 8 --lits 0
+OK-xmz-ynsx | [(\ h [(\ g ?) (\ x m z ?)]) (\ y n s x (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 0 --ts 13 --vs 8 --lits 0
+OK-zxm-ynsx | [(\ h [(\ g ?) (\ z x m ?)]) (\ y n s x (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 0 --ts 13 --vs 8 --lits 0
+OK-xm-xyns | [(\ h [(\ g ?) (\ x m ?)]) (\ x y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 16 --lam 2 --ts 13 --vs 8 --lits 0
+OK-xmz-xyns | [(\ h [(\ g ?) (\ x m z ?)]) (\ x y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 13 --vs 8 --lits 0
+OK-zxm-xyns | [(\ h [(\ g ?) (\ z x m ?)]) (\ x y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 13 --vs 8 --lits 0
+OK-xm-xsyn | [(\ h [(\ g ?) (\ x m ?)]) (\ x s y n (case (T x y) ?34:n ?8))] | --glue 4 --first 16 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xmz-xsyn | [(\ h [(\ g ?) (\ x m z ?)]) (\ x s y n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 13 --vs 8 --lits 0
+OK-zxm-xsyn | [(\ h [(\ g ?) (\ z x m ?)]) (\ x s y n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xm-sxyn | [(\ h [(\ g ?) (\ x m ?)]) (\ s x y n (case (T x y) ?34:n ?8))] | --glue 4 --first 16 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xmz-sxyn | [(\ h [(\ g ?) (\ x m z ?)]) (\ s x y n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 13 --vs 8 --lits 0
+OK-zxm-sxyn | [(\ h [(\ g ?) (\ z x m ?)]) (\ s x y n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xm-ynsxc | [(\ h [(\ g ?) (\ x m ?)]) (\ y n s x c (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xmz-ynsxc | [(\ h [(\ g ?) (\ x m z ?)]) (\ y n s x c (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 13 --vs 8 --lits 0
+OK-zxm-ynsxc | [(\ h [(\ g ?) (\ z x m ?)]) (\ y n s x c (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xm-xcyns | [(\ h [(\ g ?) (\ x m ?)]) (\ x c y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 13 --vs 8 --lits 0
+OK-xmz-xcyns | [(\ h [(\ g ?) (\ x m z ?)]) (\ x c y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 13 --vs 8 --lits 0
+OK-zxm-xcyns | [(\ h [(\ g ?) (\ z x m ?)]) (\ x c y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 13 --vs 8 --lits 0
+OK-xm-sxcyn | [(\ h [(\ g ?) (\ x m ?)]) (\ s x c y n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xmz-sxcyn | [(\ h [(\ g ?) (\ x m z ?)]) (\ s x c y n (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 13 --vs 8 --lits 0
+OK-zxm-sxcyn | [(\ h [(\ g ?) (\ z x m ?)]) (\ s x c y n (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 13 --vs 8 --lits 0
+OK-xm-cxyns | [(\ h [(\ g ?) (\ x m ?)]) (\ c x y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 13 --vs 8 --lits 0
+OK-xmz-cxyns | [(\ h [(\ g ?) (\ x m z ?)]) (\ c x y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 13 --vs 8 --lits 0
+OK-zxm-cxyns | [(\ h [(\ g ?) (\ z x m ?)]) (\ c x y n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 13 --vs 8 --lits 0
+FK-xmyns | [(\ f ?) (\ x m y n s (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 13 --lam 2 --ts 13 --vs 8 --lits 0
+FK-xmynsz | [(\ f ?) (\ x m y n s z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 3 --ts 13 --vs 8 --lits 0
+FK-ynxms | [(\ f ?) (\ y n x m s (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 13 --lam 2 --ts 13 --vs 8 --lits 0
+FK-ynxmsz | [(\ f ?) (\ y n x m s z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 3 --ts 13 --vs 8 --lits 0
+FK-sxmyn | [(\ f ?) (\ s x m y n (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 13 --vs 8 --lits 0
+FK-sxmynz | [(\ f ?) (\ s x m y n z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 13 --vs 8 --lits 0
+FK-synxm | [(\ f ?) (\ s y n x m (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 13 --vs 8 --lits 0
+FK-synxmz | [(\ f ?) (\ s y n x m z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 13 --vs 8 --lits 0
+FK-xmsyn | [(\ f ?) (\ x m s y n (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 13 --vs 8 --lits 0
+FK-xmsynz | [(\ f ?) (\ x m s y n z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 13 --vs 8 --lits 0
+FK-ynsxm | [(\ f ?) (\ y n s x m (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 13 --vs 8 --lits 0
+FK-ynsxmz | [(\ f ?) (\ y n s x m z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 13 --vs 8 --lits 0
+FK-ynsmx | [(\ f ?) (\ y n s m x (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 0 --ts 13 --vs 8 --lits 0
+FK-ynsmxz | [(\ f ?) (\ y n s m x z (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 14 --lam 1 --ts 13 --vs 8 --lits 0
+FK-xmsny | [(\ f ?) (\ x m s n y (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 0 --ts 13 --vs 8 --lits 0
+FK-xmsnyz | [(\ f ?) (\ x m s n y z (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 14 --lam 1 --ts 13 --vs 8 --lits 0
+OS-ym-xnsy | [(\ h [(\ g ?) (\ y m ?)]) (\ x n s y (case (T x y) ?34:n ?8))] | --glue 4 --first 16 --lam 0 --ts 12 --vk 6 --lits 0
+OS-ymz-xnsy | [(\ h [(\ g ?) (\ y m z ?)]) (\ x n s y (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 0 --ts 12 --vk 6 --lits 0
+OS-zym-xnsy | [(\ h [(\ g ?) (\ z y m ?)]) (\ x n s y (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 0 --ts 12 --vk 6 --lits 0
+OS-ym-yxns | [(\ h [(\ g ?) (\ y m ?)]) (\ y x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 16 --lam 2 --ts 12 --vk 6 --lits 0
+OS-ymz-yxns | [(\ h [(\ g ?) (\ y m z ?)]) (\ y x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 12 --vk 6 --lits 0
+OS-zym-yxns | [(\ h [(\ g ?) (\ z y m ?)]) (\ y x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 12 --vk 6 --lits 0
+OS-ym-ysxn | [(\ h [(\ g ?) (\ y m ?)]) (\ y s x n (case (T x y) ?34:n ?8))] | --glue 4 --first 16 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ymz-ysxn | [(\ h [(\ g ?) (\ y m z ?)]) (\ y s x n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 12 --vk 6 --lits 0
+OS-zym-ysxn | [(\ h [(\ g ?) (\ z y m ?)]) (\ y s x n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ym-syxn | [(\ h [(\ g ?) (\ y m ?)]) (\ s y x n (case (T x y) ?34:n ?8))] | --glue 4 --first 16 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ymz-syxn | [(\ h [(\ g ?) (\ y m z ?)]) (\ s y x n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 12 --vk 6 --lits 0
+OS-zym-syxn | [(\ h [(\ g ?) (\ z y m ?)]) (\ s y x n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ym-xnsyc | [(\ h [(\ g ?) (\ y m ?)]) (\ x n s y c (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ymz-xnsyc | [(\ h [(\ g ?) (\ y m z ?)]) (\ x n s y c (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 12 --vk 6 --lits 0
+OS-zym-xnsyc | [(\ h [(\ g ?) (\ z y m ?)]) (\ x n s y c (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ym-ycxns | [(\ h [(\ g ?) (\ y m ?)]) (\ y c x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 12 --vk 6 --lits 0
+OS-ymz-ycxns | [(\ h [(\ g ?) (\ y m z ?)]) (\ y c x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 12 --vk 6 --lits 0
+OS-zym-ycxns | [(\ h [(\ g ?) (\ z y m ?)]) (\ y c x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 12 --vk 6 --lits 0
+OS-ym-sycxn | [(\ h [(\ g ?) (\ y m ?)]) (\ s y c x n (case (T x y) ?34:n ?8))] | --glue 4 --first 19 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ymz-sycxn | [(\ h [(\ g ?) (\ y m z ?)]) (\ s y c x n (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 12 --vk 6 --lits 0
+OS-zym-sycxn | [(\ h [(\ g ?) (\ z y m ?)]) (\ s y c x n (case (T x y) ?34:n ?8))] | --glue 4 --first 22 --lam 1 --ts 12 --vk 6 --lits 0
+OS-ym-cyxns | [(\ h [(\ g ?) (\ y m ?)]) (\ c y x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 19 --lam 2 --ts 12 --vk 6 --lits 0
+OS-ymz-cyxns | [(\ h [(\ g ?) (\ y m z ?)]) (\ c y x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 12 --vk 6 --lits 0
+OS-zym-cyxns | [(\ h [(\ g ?) (\ z y m ?)]) (\ c y x n s (case (T x y) ?34:n ?8))] | --glue 6 --first 22 --lam 2 --ts 12 --vk 6 --lits 0
+FS-ymxns | [(\ f ?) (\ y m x n s (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 13 --lam 2 --ts 12 --vk 6 --lits 0
+FS-ymxnsz | [(\ f ?) (\ y m x n s z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 3 --ts 12 --vk 6 --lits 0
+FS-xnyms | [(\ f ?) (\ x n y m s (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 13 --lam 2 --ts 12 --vk 6 --lits 0
+FS-xnymsz | [(\ f ?) (\ x n y m s z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 3 --ts 12 --vk 6 --lits 0
+FS-symxn | [(\ f ?) (\ s y m x n (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 12 --vk 6 --lits 0
+FS-symxnz | [(\ f ?) (\ s y m x n z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 12 --vk 6 --lits 0
+FS-sxnym | [(\ f ?) (\ s x n y m (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 12 --vk 6 --lits 0
+FS-sxnymz | [(\ f ?) (\ s x n y m z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 12 --vk 6 --lits 0
+FS-ymsxn | [(\ f ?) (\ y m s x n (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 12 --vk 6 --lits 0
+FS-ymsxnz | [(\ f ?) (\ y m s x n z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 12 --vk 6 --lits 0
+FS-xnsym | [(\ f ?) (\ x n s y m (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 1 --ts 12 --vk 6 --lits 0
+FS-xnsymz | [(\ f ?) (\ x n s y m z (case (T x y) ?46:n,m ?12:m))] | --glue 6 --first 14 --lam 2 --ts 12 --vk 6 --lits 0
+FS-xnsmy | [(\ f ?) (\ x n s m y (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 0 --ts 12 --vk 6 --lits 0
+FS-xnsmyz | [(\ f ?) (\ x n s m y z (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 14 --lam 1 --ts 12 --vk 6 --lits 0
+FS-ymsnx | [(\ f ?) (\ y m s n x (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 13 --lam 0 --ts 12 --vk 6 --lits 0
+FS-ymsnxz | [(\ f ?) (\ y m s n x z (case (T x y) ?46:n,m ?12:m))] | --glue 4 --first 14 --lam 1 --ts 12 --vk 6 --lits 0

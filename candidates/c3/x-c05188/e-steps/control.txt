@@ -1,0 +1,1 @@
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-sndpair.c05188-st-control.96982: 3 regions tried, 1 complete, 49.483412709s

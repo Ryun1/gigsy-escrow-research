@@ -1,0 +1,10 @@
+=== /Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/escrow/w-0d26ba/skelB.src
+  ok    price           award 11650  198 bytes (1565 bits, 3 spare)  33140 mem  14223773 cpu  321.8 steps  refund 10138
+  ok    fast.sh         0 WRONG      candidates/c3/escrow/w-0d26ba/skelB.src: approx 11649.7 bits 1565 steps 321.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 0 
+  ok    trap2           reference [0, 0, 0]; skelB.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; skelB.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run

@@ -1,0 +1,21 @@
+2 | UNSAFE-shop-2-contains.src | 6205.04 | 822 | 1585.0 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, the amount written into the value itself
+2 | UNSAFE-shop-2-contains-empty.src | 6288.72 | 839 | 1580.7 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, against a Value of one entry
+2 | UNSAFE-shop-2-contains-once.src | 6441.49 | 859 | 1601.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | that Value built once, before the loop
+2 | UNSAFE-shop-2-contains-scale.src | 6469.65 | 859 | 1629.6 | 860 cases on the judge's machine: lets out 0, refuses 0 | the empty Value as 0 times the output's
+2 | UNSAFE-swap-2-contains.src | 6548.67 | 883 | 1576.7 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, the amount written into the value itself
+2 | UNSAFE-swap-2-contains-empty.src | 6670.75 | 904 | 1566.7 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, against a Value of one entry
+2 | UNSAFE-swap-2-contains-once.src | 6779.52 | 924 | 1587.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | that Value built once, before the loop
+2 | UNSAFE-swap-2-contains-scale.src | 6839.51 | 920 | 1647.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | the empty Value as 0 times the output's
+5 | UNSAFE-shop-5-drop.src | 6259.99 | 832 | 1552.0 | 0 of 10002 wrong: lets out 0, refuses 0 | hole: dropList costs by the size of the number, also a negative one: more than 5.1 ADA off, either way, is over the budget
+6 | UNSAFE-shop-6-slice.src | 8227.49 | 848 | 3431.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | hole: an address whose bytes are the end of the seller's, if there is one. One comparison for both
+6 | UNSAFE-swap-6-slice.src | 7762.47 | 908 | 2658.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | the same
+7 | shop-7-join-leftover.src | 5934.79 | 786 | 1490.8 | 0 of 10002 wrong: lets out 0, refuses 0 | address and amount joined by a leftover empty list: 1 bit more than a constant
+7 | shop-7-join-true.src | 5934.79 | 786 | 1490.8 | 0 of 10002 wrong: lets out 0, refuses 0 | address and amount joined by `true`, the test turned round (control)
+7 | shop-7-join-unit.src | refuses a scored transaction: ['Case on unit requires exactly 1 branch, but 2 provided'] | None | None | 818 of 10002 wrong: lets out 0, refuses 818 | address and amount joined by unit
+7 | shop-7-z-base.src | 5965.84 | 791 | 1521.8 | 0 of 10002 wrong: lets out 0, refuses 0 | the counter's search with one test (control: stack/z1)
+7 | shop-7-z-shared.src | 6248.15 | 830 | 1584.2 | 0 of 10002 wrong: lets out 0, refuses 0 | both misses and the hit share [z z]; the hit sends it an empty list, whose end takes the rest and gives unit
+7 | swap-7-join-leftover.src | 6273.28 | 848 | 1477.3 | 0 of 10002 wrong: lets out 0, refuses 0 | address and amount joined by a leftover empty list: 1 bit more than a constant
+7 | swap-7-join-true.src | 6229.28 | 847 | 1477.3 | 0 of 10002 wrong: lets out 0, refuses 0 | address and amount joined by `true`, the test turned round (control)
+7 | swap-7-join-unit.src | 6229.28 | 846 | 1477.3 | 488 of 10002 wrong: lets out 0, refuses 488 | address and amount joined by unit
+7 | swap-7-z-base.src | 6293.95 | 849 | 1497.9 | 0 of 10002 wrong: lets out 0, refuses 0 | the counter's search with one test (control: stack/z1)
+7 | swap-7-z-shared.src | 6576.26 | 891 | 1560.3 | 0 of 10002 wrong: lets out 0, refuses 0 | both misses and the hit share [z z]; the hit sends it an empty list, whose end takes the rest and gives unit

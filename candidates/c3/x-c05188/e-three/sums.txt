@@ -1,0 +1,16 @@
+d6b start 10182.0 sums 3074
+  10185.1 1463 bits 2045.1  map tail by case under the tag
+  10202.8 1459 bits 2062.8  name (\ _ #headList), four uses
+  10205.9 1462 bits 2065.9  name (\ _ #headList), four uses + map tail by case under the tag
+  10212.7 1460 bits 2072.7  start as first field by O
+  10215.8 1463 bits 2075.8  map tail by case under the tag + start as first field by O
+  10216.6 1459 bits 2076.6  winner from the redeemer's fields
+  10219.7 1462 bits 2079.7  winner from the redeemer's fields + map tail by case under the tag
+two-a start 10209.7 sums 1628
+  10213.2 1463 bits 2073.2  name [#constrData kt]
+  10221.9 1458 bits 2081.9  map's tail named (two-t)
+  10223.5 1463 bits 2083.5  name [#equalsData cre]
+  10225.4 1463 bits 2085.4  name [#constrData kt] + map's tail named (two-t)
+  10235.7 1463 bits 2095.7  name [#equalsData cre] + map's tail named (two-t)
+  10240.4 1458 bits 2100.4  start as first field by O
+  10243.9 1463 bits 2103.9  name [#constrData kt] + start as first field by O

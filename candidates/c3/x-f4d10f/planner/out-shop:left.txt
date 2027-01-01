@@ -1,0 +1,6 @@
+shop:left {'cpu': 4.0, 'sets': 341, 'full': True, 'w': {'1': 1, 'k': 1.5, 'm': 1.0}, 'fixed': 2507.6}
+   6044 803 model 5928.2 real 5928.2 ((), (), ('openG',))
+   6132 816 model 5988.9 real 5999.9 ((), ('hd',), ('openG',))
+   6108 820 model 5994.1 real 5997.5 ((), ('drop',), ('openG',))
+   6139 818 model 6012.2 real 6017.7 ((), ('tl',), ('openG',))
+      [(\ hopenG [hopenG [hopenG (\ _ n0 n1 (case [#tailList n1] [hopenG [hopenG [hopenG (\ n2 n3 _ _ _ (case [#tailList [#unMapData [#headList (case [#tailList n0] (\ n4 (case [#unListData n4] [(\ f [f f]) (\ s [hopenG (\ n5 n6 l (case (case [#equalsData n5 n2] false [#lessThanEqualsInteger [#unIData [#headList n3]] [#lookupCoin $ $ [#unValueData [#headList n6]]]]) (case l [s s]) [#dropList 6]))])])))]]] error unit))]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

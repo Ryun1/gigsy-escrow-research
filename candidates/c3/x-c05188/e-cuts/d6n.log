@@ -1,0 +1,26 @@
+piece: a a b constrData v 22 v 21
+c051-e-d6b-n3-ctl: base price 9990.435 bits 1429 steps 237.5 wrong Some(Ok(358)) in 11.734958ms repair: the start is wrong on 224, to beat 10182.1  79 regions tried, 79 complete, 1.822551708s
+  FOUND 10182.004 1460 bits: [(\ v0 [(\ v1 [v1 [v1 (\ v2 v3 v4 (case v4 (\ v5 (case [#unConstrData v5] (\ v6 v7 v8 (case v8 [v1 (\ v9 v10 v11 (case v10 [v1 [v1 (\ v12 v13 v14 v15 (case [#dropList 6 v3] [v1 [v1 (\ v16 v17 v18 v19 (case [(case v7 (\ v20 v21 [#eq
+#42 region 12 bits, searched to 36 COMPLETE 0.0s tests 10390 tabs 2 sols 0 sharp 22 | v17 | keep 
+d6b-n4 w1 under 10173.0: 100 regions tried, 100 complete, 8.984134708s 
+d6b-n3 w1 under 10173.0: 98 regions tried, 98 complete, 7.734364834s 
+d-single w1 under 10173.0: 96 regions tried, 96 complete, 5.964478875s 
+d6b-n4 k1 under 10173.0: 109 regions tried, 109 complete, 23.368451083s 
+d6b-n3 k1 under 10173.0: 110 regions tried, 110 complete, 47.460252s 
+d-single k1 under 10173.0: 110 regions tried, 110 complete, 26.434261875s 
+d6b-n4 t1 under 10173.0: 56 regions tried, 56 complete, 57.321238291s 
+d6b-n3 t1 under 10173.0: 59 regions tried, 59 complete, 49.860669792s 
+d-single t1 under 10173.0: 60 regions tried, 60 complete, 38.02467075s 
+d6b-n4 w2 under 10173.0: 6 regions tried, 5 complete, 72.463609083s 
+d6b-n3 w2 under 10173.0: 6 regions tried, 5 complete, 64.250089125s 
+d-single w2 under 10173.0: 6 regions tried, 4 complete, 67.382914458s 
+d6b-n4 k2 under 10173.0: 5 regions tried, 3 complete, 61.994362458s 
+d6b-n3 k2 under 10173.0: 5 regions tried, 3 complete, 63.063884s 
+d-single k2 under 10173.0: 5 regions tried, 3 complete, 62.422249792s 
+d6b-n4 k3 under 10173.0: 3 regions tried, 2 complete, 71.573492458s 
+d6b-n3 k3 under 10173.0: 4 regions tried, 2 complete, 81.910771542s 
+d-single k3 under 10173.0: 4 regions tried, 2 complete, 68.347154542s 
+d6b-n4 t2 under 10173.0: 17 regions tried, 16 complete, 59.348444875s 
+d6b-n3 t2 under 10173.0: 17 regions tried, 16 complete, 57.78316325s 
+d-single t2 under 10173.0: 16 regions tried, 15 complete, 57.835754375s 
+DONE

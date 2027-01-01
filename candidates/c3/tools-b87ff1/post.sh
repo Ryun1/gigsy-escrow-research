@@ -1,0 +1,5 @@
+#!/bin/bash
+# post.sh DIR N-NAME:COST:SHA8 ..  DIR is candidates/c3/posts/NUMBER. Only for files with a full check and an independent CLEAR; refuses a wrong sha or a contract already on the thread
+cd /Users/xxxx/auto-research/gigsy-escrow-research || exit 1; P=$1; shift; B=$(mktemp); for p in $(seq 1 12); do gh api "repos/Ennyw/Gigsy/issues/78/comments?per_page=100&page=$p" --jq '.[].body' >> $B || exit 1; done; [ $(wc -c < $B) -gt 100000 ] || { echo "thread looks empty"; exit 1; }
+for x in "$@"; do IFS=: read -r f c s <<< "$x"; h=$(cat $P/$f.hex); [ "$h" = "$(tail -1 $P/$f.md)" ] && [ "$(printf %s "$h" | shasum -a 256 | cut -c1-8)" = "$s" ] || { echo "$f isn't the cleared file"; exit 1; }; grep -qF "$h" $B && { echo "$f already on the thread"; exit 1; }; done
+for x in "$@"; do IFS=: read -r f c s <<< "$x"; u=$(gh issue comment 78 --repo Ennyw/Gigsy --body-file $P/$f.md) && { echo "$f $u" | tee -a $P/posted.txt; printf '%s\t%s\t%s\n' ${f#*-} $c ${u##*-} >> candidates/c3/posted.tsv; }; done; date -u

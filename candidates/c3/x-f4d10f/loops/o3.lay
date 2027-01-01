@@ -1,0 +1,2 @@
+main = [(\ g c [(\ k (case [#unListData [#headList (case [g [#unConstrData c]] (\ _ [#dropList 8]))]] [k k])) (\ s x r (case [#equalsData x @D] (case r [s s]) unit))]) (\ p [#unConstrData (case p (\ _ #headList))])]
+D = (case (case [g (case [#unConstrData c] (\ _ #tailList))] (\ _ g)) (\ _ #headList))

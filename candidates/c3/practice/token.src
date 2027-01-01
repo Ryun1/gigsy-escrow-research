@@ -1,0 +1,2 @@
+(\ c (case [#unConstrData c] (\ t f (case f (\ tx g (case g (\ red h (case [#unConstrData [#headList h]] (\ p i (case p error (case [#unConstrData [#headList [#tailList i]]] (\ s d
+ (let (go (\ self l (case l (\ x r (case [#lessThanEqualsInteger 1 [#lookupCoin [#unBData [#headList d]] (bytes 746f6b656e) [#unValueData [#headList [#tailList [#sndPair [#unConstrData x]]]]]]] [self self r] unit))))) [go go [#unListData [#headList [#dropList 2 [#sndPair [#unConstrData tx]]]]]])))))))))))))

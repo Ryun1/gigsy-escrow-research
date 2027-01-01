@@ -1,0 +1,15 @@
+(let (F (\ d (case [#unConstrData d] #dropList))
+      P (\ d [#headList [F d]])
+      S (\ d u f [(\ r [r r [#unListData d]]) (\ r l (case l (\ h (case [f h] [r r] (\ _ h)))))]))
+(\ c (case [F c] (\ tx r (case r (\ red i (case i (\ info _
+ (let (z [F tx])
+ (case [#dropList 7 z] (\ time r2
+ (case [F [P [P info]]] (\ cr q
+ (case [#equalsData [(case r2 S) [#equalsData cr]]
+   (case [#unConstrData red] (\ tag fs (case fs
+     (\ w t (case t error (case [#tailList [#unMapData [#headList [#tailList r2]]]] error
+        [P [P [P [(case [#tailList [#tailList z]] S) [#equalsData [#constrData tag [#mkCons w [#mkCons
+            (case [F (case [F [(case z S) (\ i [#equalsData (case [#unConstrData info] (\ _ #headList)) [P i]])]] (\ _ #headList))] (\ _ #headList))
+            [#unListData (data 82d87980d87a80)]]]]]]]]])))
+     (case tag error (case [#lessThanEqualsInteger [#unIData (case [#unConstrData [P [P time]]] (\ _ #headList))] [#unIData [#headList q]]] red)))))]
+  unit))))))))))))))

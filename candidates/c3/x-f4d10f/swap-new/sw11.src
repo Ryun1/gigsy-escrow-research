@@ -1,0 +1,3 @@
+[(\ o [o [o (\ _ t ri (case (case [#tailList [#unMapData [#headList [#dropList 8 t]]]] error [#tailList ri]) [o [o [o (\ maker rest (case rest (\ pol rest (case rest (\ name rest
+  [(\ s (\ _ _ [(case [#unListData (case t (\ _ #headList))] s) s]))
+   [o (\ addr val r s (case (case [#equalsData addr maker] true [#lessThanInteger [#lookupCoin [#unBData pol] [#unBData name] [#unValueData [#headList val]]] [#unIData [#headList rest]]]) (\ _ unit) [(case r s) s]))]])))))]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

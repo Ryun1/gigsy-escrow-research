@@ -1,0 +1,701 @@
+8844 parts of its own, 0 from others
+44 recipients, 130 donors, 8844 parts; best 5934.713, smooth 5769.71; target 5934; 1 s
+  8 useful changes in different places: frame@47 +17 bits -7.84; frame@66 +17 bits -7.84
+  11 sets add up to the target + 8, 11 built (0 overlap, 0 open), 11 right and new
+table for shop-5935-quant-1-tom.src, 785 bits, run 1490.713: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@40]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) -0.918 [head@74]
+   +8 (mod 4: 0) -0.918 [head@57]
+   +9 (mod 4: 1) +20.771 [bind2@0]
+   +10 (mod 4: 2) +20.771 [bind@13]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) -1.836 [combo:head@57+frame@47]
+   +15 (mod 4: 3) -1.836 [combo:head@57+head@74]
+   +16 (mod 4: 0) -1.729 [combo:tail@10+head@57]
+   +18 (mod 4: 2) +10.385 [frame@77]
+   +19 (mod 4: 3) +0.000 [constr@66]
+   +20 (mod 4: 0) -24.233 [bind@0]
+   +21 (mod 4: 1) -7.842 [frame@47]
+   +22 (mod 4: 2) -7.842 [frame@47]
+   +24 (mod 4: 0) +10.385 [frame@32]
+1: opened 5769.71 smooth, 785 bits, gen 0 [shop-5935-quant-1-tom.src]: 104 new right, 83 new parts, pool 148, 3 s
+  6 useful changes in different places: part@58 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for q7.src, 788 bits, run 1490.713: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +20.771 [bind2@0]
+   +7 (mod 4: 3) -0.918 [head@71]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +10 (mod 4: 2) +11.064 [part@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@58]
+   +13 (mod 4: 1) +0.000 [constr@73]
+   +14 (mod 4: 2) -7.842 [part@58]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +18 (mod 4: 2) +20.771 [frame@2]
+   +19 (mod 4: 3) +10.253 [part@58]
+   +20 (mod 4: 0) +0.000 [frame@84]
+   +21 (mod 4: 1) +11.064 [frame@64]
+   +24 (mod 4: 0) +10.385 [frame@35]
+2: opened 5769.71 smooth, 788 bits, gen 0 [q7.src]: 84 new right, 48 new parts, pool 232, 5 s
+  7 useful changes in different places: frame@48 +17 bits -7.84; frame@67 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-base785-1.src, 789 bits, run 1490.713: change in bits, in run, by
+   -1 (mod 4: 3) +0.000 [frame@48]
+   +0 (mod 4: 0) +0.000 [compare@41]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [frame@48]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +8 (mod 4: 0) -0.918 [head@58]
+   +9 (mod 4: 1) +31.156 [bind@41]
+   +10 (mod 4: 2) +12.643 [frame@67]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +6.924 [bind@0]
+   +13 (mod 4: 1) -7.842 [frame@48]
+   +14 (mod 4: 2) -7.842 [frame@48]
+   +16 (mod 4: 0) +0.000 [constr@42]
+   +18 (mod 4: 2) +10.385 [frame@78]
+   +20 (mod 4: 0) -24.233 [bind@0]
+3: opened 5769.71 smooth, 789 bits, gen 0 [shop-base785-1.src]: 79 new right, 69 new parts, pool 311, 6 s
+  9 useful changes in different places: constr@55 +10 bits -6.92; part@55 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-late.src, 792 bits, run 1490.713: change in bits, in run, by
+   +0 (mod 4: 0) -0.918 [head@52]
+   +1 (mod 4: 1) -0.918 [frame@40]
+   +2 (mod 4: 2) +31.156 [bind@40]
+   +5 (mod 4: 1) -0.918 [part@55]
+   +6 (mod 4: 2) +0.000 [constr@47]
+   +7 (mod 4: 3) -6.924 [constr@55]
+   +8 (mod 4: 0) +0.000 [nilunit@24]
+   +10 (mod 4: 2) +11.064 [part@55]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@55]
+   +13 (mod 4: 1) +0.000 [constr@70]
+   +14 (mod 4: 2) -7.842 [part@55]
+   +16 (mod 4: 0) +10.385 [frame@32]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +18 (mod 4: 2) +10.385 [frame@77]
+   +19 (mod 4: 3) +10.253 [part@55]
+   +20 (mod 4: 0) +0.000 [frame@81]
+   +21 (mod 4: 1) +11.064 [frame@61]
+4: opened 5769.71 smooth, 792 bits, gen 0 [shop-late.src]: 78 new right, 98 new parts, pool 389, 8 s
+  8 useful changes in different places: constr@52 +10 bits -6.92; part@52 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-best-5990.log, 790 bits, run 1490.818: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@42]
+   +4 (mod 4: 0) +20.771 [bind2@0]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [part@52]
+   +7 (mod 4: 3) -6.924 [constr@52]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +6.924 [bind@0]
+   +10 (mod 4: 2) +20.771 [bind@0]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +13 (mod 4: 1) -7.842 [part@52]
+   +14 (mod 4: 2) -7.842 [part@52]
+   +15 (mod 4: 3) +0.000 [constr@49]
+   +16 (mod 4: 0) +10.385 [frame@34]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +18 (mod 4: 2) +10.385 [frame@81]
+   +20 (mod 4: 0) +0.000 [frame@85]
+5: opened 5769.82 smooth, 790 bits, gen 0 [shop-best-5990.log]: 97 new right, 80 new parts, pool 486, 10 s
+  9 useful changes in different places: leaf@49 -1 bits +0.00; constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  18 sets add up to the target + 8, 18 built (0 overlap, 0 open), 18 right and new
+table for shop-h5-false.src, 786 bits, run 1490.818: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [lamswap@21]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +6.783 [drop@68]
+   +7 (mod 4: 3) -0.918 [head@66]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +20.771 [bind@13]
+   +10 (mod 4: 2) +11.064 [part@53]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +31.156 [bind@43]
+   +13 (mod 4: 1) -1.729 [combo:tail@10+leaf@49+part@53]
+   +14 (mod 4: 2) -1.836 [combo:leaf@49+head@66+head@77]
+   +15 (mod 4: 3) -6.924 [constr@53]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +18 (mod 4: 2) +20.771 [frame@2]
+   +20 (mod 4: 0) -1.836 [combo:leaf@49+part@53+head@77]
+   +22 (mod 4: 2) -7.842 [part@53]
+   +24 (mod 4: 0) +10.385 [frame@35]
+6: opened 5775.32 smooth, 786 bits, gen 0 [shop-h5-false.src]: 111 new right, 47 new parts, pool 597, 12 s
+  9 useful changes in different places: constr@58 +10 bits -6.92; part@58 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g00-v-as-let-le.src, 788 bits, run 1501.099: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [local]
+   +1 (mod 4: 1) +0.000 [hoist]
+   +5 (mod 4: 1) -0.918 [part@58]
+   +6 (mod 4: 2) +6.783 [drop@73]
+   +7 (mod 4: 3) -6.924 [constr@58]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +9 (mod 4: 1) -0.918 [frame@43]
+   +10 (mod 4: 2) +11.064 [part@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@58]
+   +13 (mod 4: 1) +0.000 [constr@73]
+   +14 (mod 4: 2) -7.842 [part@58]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +0.000 [frame@82]
+7: opened 5780.10 smooth, 788 bits, gen 0 [g00-v-as-let-le.src]: 88 new right, 34 new parts, pool 685, 13 s
+  9 useful changes in different places: constr@58 +10 bits -6.92; part@58 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g02-v-as-case-le.src, 789 bits, run 1501.099: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [wait]
+   +5 (mod 4: 1) -0.918 [part@58]
+   +6 (mod 4: 2) +6.783 [drop@73]
+   +7 (mod 4: 3) -6.924 [constr@58]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +9 (mod 4: 1) -0.918 [frame@43]
+   +10 (mod 4: 2) +11.064 [part@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@58]
+   +13 (mod 4: 1) +0.000 [constr@73]
+   +14 (mod 4: 2) -7.842 [part@58]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +0.000 [frame@82]
+8: opened 5780.10 smooth, 789 bits, gen 0 [g02-v-as-case-le.src]: 74 new right, 24 new parts, pool 759, 15 s
+  10 useful changes in different places: frame@50 +17 bits -7.84; constr@69 +10 bits -6.92; frame@69 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g10-p-as-case-le.src, 790 bits, run 1501.099: change in bits, in run, by
+   -1 (mod 4: 3) +0.000 [frame@21]
+   +0 (mod 4: 0) +0.000 [hoist]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [frame@50]
+   +7 (mod 4: 3) -6.924 [constr@69]
+   +8 (mod 4: 0) -0.918 [head@60]
+   +9 (mod 4: 1) +31.156 [bind@43]
+   +10 (mod 4: 2) +20.771 [bind@0]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) -24.233 [bind@0]
+   +13 (mod 4: 1) -7.842 [frame@50]
+   +14 (mod 4: 2) -7.842 [frame@50]
+   +16 (mod 4: 0) +0.000 [miss]
+   +17 (mod 4: 1) +0.000 [miss]
+   +20 (mod 4: 0) +0.000 [frame@82]
+9: opened 5780.10 smooth, 790 bits, gen 0 [g10-p-as-case-le.src]: 70 new right, 27 new parts, pool 829, 16 s
+  8 useful changes in different places: constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g01-v-as-let-lt.src, 786 bits, run 1501.204: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [leaf@49]
+   +1 (mod 4: 1) +0.000 [hoist]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +6.783 [drop@68]
+   +7 (mod 4: 3) -0.918 [head@66]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +20.771 [bind@13]
+   +10 (mod 4: 2) +11.064 [part@53]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [miss]
+   +13 (mod 4: 1) -0.918 [part@53]
+   +14 (mod 4: 2) +0.000 [constr@54]
+   +15 (mod 4: 3) -6.924 [constr@53]
+   +16 (mod 4: 0) +0.000 [nilunit@26]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +0.000 [constr@53]
+   +22 (mod 4: 2) -7.842 [part@53]
+10: opened 5780.20 smooth, 786 bits, gen 0 [g01-v-as-let-lt.src]: 93 new right, 30 new parts, pool 922, 18 s
+  8 useful changes in different places: constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g03-v-as-case-lt.src, 787 bits, run 1501.204: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [leaf@49]
+   +5 (mod 4: 1) -0.918 [part@53]
+   +6 (mod 4: 2) +6.783 [drop@68]
+   +7 (mod 4: 3) -6.924 [constr@53]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +20.771 [bind@31]
+   +10 (mod 4: 2) +11.064 [part@53]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@53]
+   +13 (mod 4: 1) +0.000 [constr@68]
+   +14 (mod 4: 2) -7.842 [part@53]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +0.000 [frame@83]
+11: opened 5780.20 smooth, 787 bits, gen 0 [g03-v-as-case-lt.src]: 77 new right, 12 new parts, pool 999, 20 s
+  6 useful changes in different places: frame@49 +17 bits -7.84; frame@68 +17 bits -7.84
+  5 sets add up to the target + 8, 5 built (0 overlap, 0 open), 5 right and new
+table for shop-base785-2.src, 785 bits, run 1490.713: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@42]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) +0.000 [frame@49]
+   +8 (mod 4: 0) -0.918 [head@59]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) -1.836 [combo:head@59+frame@49]
+   +15 (mod 4: 3) +20.771 [bind@0]
+   +16 (mod 4: 0) -1.729 [combo:tail@10+head@59]
+   +18 (mod 4: 2) +10.385 [frame@79]
+   +19 (mod 4: 3) +0.000 [constr@68]
+   +20 (mod 4: 0) -24.233 [bind@0]
+   +21 (mod 4: 1) -7.842 [frame@49]
+   +22 (mod 4: 2) -7.842 [frame@49]
+   +24 (mod 4: 0) +20.771 [frame@25]
+12: opened 5769.71 smooth, 785 bits, gen 0 [shop-base785-2.src]: 56 new right, 60 new parts, pool 1055, 21 s
+  8 useful changes in different places: frame@50 +17 bits -7.84; frame@69 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for p1.src, 789 bits, run 1490.713: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [frame@50]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +8 (mod 4: 0) -0.918 [head@60]
+   +9 (mod 4: 1) +31.156 [bind@43]
+   +10 (mod 4: 2) +12.643 [frame@69]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +13 (mod 4: 1) -7.842 [frame@50]
+   +14 (mod 4: 2) -7.842 [frame@50]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +18 (mod 4: 2) +20.771 [frame@2]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  8 useful changes in different places: constr@52 +10 bits -6.92; part@52 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for control-shop.src, 790 bits, run 1490.818: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@42]
+   +3 (mod 4: 3) +20.771 [bind@50]
+   +5 (mod 4: 1) -0.918 [part@52]
+   +6 (mod 4: 2) +6.783 [drop@67]
+   +7 (mod 4: 3) -6.924 [constr@52]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +12.643 [part@52]
+   +10 (mod 4: 2) +11.064 [part@52]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@52]
+   +13 (mod 4: 1) +0.000 [constr@67]
+   +14 (mod 4: 2) -7.842 [part@52]
+   +15 (mod 4: 3) +0.000 [constr@49]
+   +16 (mod 4: 0) +10.385 [frame@34]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +18 (mod 4: 2) +10.385 [frame@81]
+   +19 (mod 4: 3) +10.253 [part@52]
+   +20 (mod 4: 0) +0.000 [frame@85]
+   +21 (mod 4: 1) +11.064 [frame@58]
+  7 useful changes in different places: leaf@49 -1 bits +0.00; constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  10 sets add up to the target + 8, 10 built (0 overlap, 0 open), 8 right and new
+table for shop-h5f-price.src, 786 bits, run 1490.818: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [lamswap@21]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [combo:leaf@49+part@53]
+   +7 (mod 4: 3) -0.918 [head@61]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +10 (mod 4: 2) +20.771 [bind@51]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +31.156 [bind@43]
+   +13 (mod 4: 1) -1.836 [combo:leaf@49+part@53+head@71]
+   +14 (mod 4: 2) -1.836 [combo:leaf@49+head@61+head@71]
+   +15 (mod 4: 3) -6.924 [constr@53]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +18 (mod 4: 2) +20.771 [frame@2]
+   +19 (mod 4: 3) +0.000 [constr@53]
+   +20 (mod 4: 0) +0.000 [frame@85]
+   +21 (mod 4: 1) -7.842 [part@53]
+   +22 (mod 4: 2) -7.842 [part@53]
+   +24 (mod 4: 0) +13.992 [wrap@49]
+  9 useful changes in different places: constr@58 +10 bits -6.92; part@58 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g04-v-sa-let-le.src, 788 bits, run 1501.099: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [local]
+   +1 (mod 4: 1) +0.000 [hoist]
+   +5 (mod 4: 1) -0.918 [part@58]
+   +6 (mod 4: 2) +6.783 [drop@73]
+   +7 (mod 4: 3) -6.924 [constr@58]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +9 (mod 4: 1) -0.918 [frame@50]
+   +10 (mod 4: 2) +11.064 [part@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@58]
+   +13 (mod 4: 1) +21.582 [idiom]
+   +14 (mod 4: 2) -7.842 [part@58]
+   +16 (mod 4: 0) +21.582 [idiom]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +0.000 [frame@82]
+  9 useful changes in different places: constr@58 +10 bits -6.92; part@58 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g06-v-sa-case-le.src, 789 bits, run 1501.099: change in bits, in run, by
+   +5 (mod 4: 1) -0.918 [part@58]
+   +6 (mod 4: 2) +6.783 [drop@73]
+   +7 (mod 4: 3) -6.924 [constr@58]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +9 (mod 4: 1) -0.918 [frame@50]
+   +10 (mod 4: 2) +11.064 [part@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +13 (mod 4: 1) +21.582 [idiom]
+   +14 (mod 4: 2) -7.842 [part@58]
+   +16 (mod 4: 0) +21.582 [idiom]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +13.847 [bind@31]
+  10 useful changes in different places: frame@50 +17 bits -7.84; constr@69 +10 bits -6.92; frame@69 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g14-p-sa-case-le.src, 790 bits, run 1501.099: change in bits, in run, by
+   -1 (mod 4: 3) +0.000 [frame@21]
+   +0 (mod 4: 0) +0.000 [hoist]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [frame@50]
+   +7 (mod 4: 3) -6.924 [constr@69]
+   +8 (mod 4: 0) -0.918 [head@60]
+   +9 (mod 4: 1) +31.156 [bind@43]
+   +10 (mod 4: 2) +20.771 [bind@0]
+   +12 (mod 4: 0) -24.233 [bind@0]
+   +13 (mod 4: 1) -7.842 [frame@50]
+   +14 (mod 4: 2) -7.842 [frame@50]
+   +16 (mod 4: 0) +0.000 [miss]
+   +17 (mod 4: 1) +0.000 [miss]
+   +20 (mod 4: 0) +0.000 [frame@82]
+  8 useful changes in different places: constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g05-v-sa-let-lt.src, 786 bits, run 1501.204: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [leaf@49]
+   +1 (mod 4: 1) +0.000 [hoist]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +6.783 [drop@68]
+   +7 (mod 4: 3) -0.918 [head@66]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +31.156 [bind@37]
+   +10 (mod 4: 2) +11.064 [part@53]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [miss]
+   +13 (mod 4: 1) -0.918 [part@53]
+   +14 (mod 4: 2) +0.000 [constr@54]
+   +15 (mod 4: 3) -6.924 [constr@53]
+   +16 (mod 4: 0) +21.582 [idiom]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +22 (mod 4: 2) -7.842 [part@53]
+  8 useful changes in different places: constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for g07-v-sa-case-lt.src, 787 bits, run 1501.204: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [leaf@49]
+   +5 (mod 4: 1) -0.918 [part@53]
+   +6 (mod 4: 2) +6.783 [drop@68]
+   +7 (mod 4: 3) -6.924 [constr@53]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) +20.771 [bind@31]
+   +10 (mod 4: 2) +11.064 [part@53]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +31.156 [bind@43]
+   +13 (mod 4: 1) +0.000 [constr@68]
+   +14 (mod 4: 2) -7.842 [part@53]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +17 (mod 4: 1) -24.233 [bind@0]
+   +20 (mod 4: 0) +0.000 [frame@83]
+20: opened 5780.20 smooth, 787 bits, gen 0 [g07-v-sa-case-lt.src]: 53 new right, 12 new parts, pool 1456, 33 s
+  4 useful changes in different places: constr@68 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-in-2.src, 792 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@42]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) +13.847 [hoist]
+   +8 (mod 4: 0) -0.918 [head@59]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) +0.000 [constr@49]
+   +15 (mod 4: 3) -6.924 [constr@68]
+   +16 (mod 4: 0) +0.000 [nilunit@26]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  4 useful changes in different places: constr@66 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-793.src, 793 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +2 (mod 4: 2) +0.000 [lower]
+   +8 (mod 4: 0) -0.918 [idiom]
+   +9 (mod 4: 1) -0.918 [frame@43]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) +0.000 [constr@50]
+   +15 (mod 4: 3) -6.924 [constr@66]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  6 useful changes in different places: constr@58 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-rest-skipped.src, 795 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +2 (mod 4: 2) +0.000 [frame@50]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +6.783 [drop@69]
+   +7 (mod 4: 3) -6.924 [constr@58]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +9 (mod 4: 1) -0.918 [frame@43]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +13 (mod 4: 1) +0.000 [constr@58]
+   +14 (mod 4: 2) +0.000 [constr@50]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +17 (mod 4: 1) -24.233 [bind@0]
+  5 useful changes in different places: constr@67 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-in-1.src, 796 bits, run 1489.796: change in bits, in run, by
+   -1 (mod 4: 3) +13.847 [hoist]
+   +0 (mod 4: 0) +0.000 [compare@41]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) -6.924 [constr@67]
+   +8 (mod 4: 0) -0.918 [head@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@67]
+   +14 (mod 4: 2) +0.000 [constr@48]
+   +16 (mod 4: 0) +0.000 [constr@42]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  5 useful changes in different places: constr@60 +10 bits -6.92; part@60 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-797.src, 797 bits, run 1489.796: change in bits, in run, by
+   -1 (mod 4: 3) +0.000 [lower]
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +6.783 [drop@75]
+   +7 (mod 4: 3) -6.924 [constr@60]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +10 (mod 4: 2) +11.064 [part@60]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@60]
+   +13 (mod 4: 1) +0.000 [constr@75]
+   +14 (mod 4: 2) -7.842 [part@60]
+   +17 (mod 4: 1) -24.233 [bind@0]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-le-2.src, 799 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) -0.918 [head@63]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +0.000 [constr@53]
+   +8 (mod 4: 0) +0.000 [nilunit@26]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) -24.233 [bind@0]
+  6 useful changes in different places: constr@58 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-794.src, 794 bits, run 1497.496: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +0.000 [constr@58]
+   +7 (mod 4: 3) -6.924 [constr@58]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +6.924 [bind@0]
+   +14 (mod 4: 2) +0.000 [constr@50]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +17 (mod 4: 1) -24.233 [bind@0]
+  11 useful changes in different places: constr@60 +10 bits -6.92; part@60 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-z1.src, 791 bits, run 1521.870: change in bits, in run, by
+   -4 (mod 4: 0) +0.000 [wait]
+   +0 (mod 4: 0) +0.000 [compare@45]
+   +5 (mod 4: 1) -0.918 [part@60]
+   +6 (mod 4: 2) +6.783 [drop@75]
+   +7 (mod 4: 3) -6.924 [constr@60]
+   +8 (mod 4: 0) -0.918 [head@57]
+   +9 (mod 4: 1) -0.918 [frame@45]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [constr@60]
+   +13 (mod 4: 1) +0.000 [constr@75]
+   +14 (mod 4: 2) -7.842 [part@60]
+   +16 (mod 4: 0) +0.000 [constr@26]
+   +17 (mod 4: 1) -24.233 [bind@0]
+  12 useful changes in different places: caseloop@24 +2 bits -20.77; frame@52 +17 bits -7.84; constr@71 +10 bits -6.92; frame@71 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-counter-loop-6010.src, 792 bits, run 1521.870: change in bits, in run, by
+   -4 (mod 4: 0) +0.000 [wait]
+   -3 (mod 4: 1) -20.771 [caseloop]
+   +0 (mod 4: 0) +0.000 [compare@45]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) -0.918 [frame@52]
+   +7 (mod 4: 3) -6.924 [constr@71]
+   +8 (mod 4: 0) -0.918 [head@62]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) +0.000 [frame@19]
+   +13 (mod 4: 1) -7.842 [frame@52]
+   +14 (mod 4: 2) -7.842 [frame@52]
+  5 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-795.src, 795 bits, run 1483.790: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +13 (mod 4: 1) +0.000 [constr@71]
+   +14 (mod 4: 2) +0.000 [constr@50]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +17 (mod 4: 1) -24.233 [bind@0]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-constr-1.src, 796 bits, run 1483.790: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@41]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +8 (mod 4: 0) -0.918 [head@58]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) +0.000 [constr@48]
+   +16 (mod 4: 0) +0.000 [nilunit@25]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-constr-2.src, 800 bits, run 1483.790: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@42]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +8 (mod 4: 0) -0.918 [head@59]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) -24.233 [bind@0]
+   +14 (mod 4: 2) +0.000 [constr@49]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-unv-2.src, 792 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@42]
+   +8 (mod 4: 0) -0.918 [head@59]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) +0.000 [constr@49]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-le-1.src, 795 bits, run 1489.796: change in bits, in run, by
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +0.000 [constr@71]
+   +8 (mod 4: 0) -0.918 [head@62]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) +0.000 [constr@52]
+   +16 (mod 4: 0) +0.000 [constr@42]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  5 useful changes in different places: constr@69 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-in-l0.src, 796 bits, run 1489.796: change in bits, in run, by
+   -1 (mod 4: 3) +13.847 [hoist]
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) -6.924 [constr@69]
+   +8 (mod 4: 0) -0.918 [head@60]
+   +14 (mod 4: 2) +0.000 [constr@50]
+   +16 (mod 4: 0) +0.000 [constr@44]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-le-h0.src, 799 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) -0.918 [head@61]
+   +6 (mod 4: 2) +0.000 [constr@51]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) -24.233 [bind@0]
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-constr-l0.src, 796 bits, run 1483.790: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +8 (mod 4: 0) -0.918 [head@60]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +14 (mod 4: 2) +0.000 [constr@50]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+   +20 (mod 4: 0) -24.233 [bind@0]
+  5 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-constr-h0.src, 800 bits, run 1483.790: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@40]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +7 (mod 4: 3) -0.918 [head@72]
+   +8 (mod 4: 0) -0.918 [head@57]
+   +11 (mod 4: 3) +0.000 [nilunit@9]
+   +12 (mod 4: 0) -24.233 [bind@0]
+   +14 (mod 4: 2) +0.000 [constr@47]
+  7 useful changes in different places: part@58 +10 bits -6.92; constr@66 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-798.tok, 798 bits, run 1489.796: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +2 (mod 4: 2) +0.000 [lower]
+   +3 (mod 4: 3) +21.689 [part@58]
+   +4 (mod 4: 0) +0.000 [lam@88]
+   +5 (mod 4: 1) +11.982 [part@58]
+   +7 (mod 4: 3) +0.000 [leaf@88]
+   +8 (mod 4: 0) -0.918 [head@55]
+   +9 (mod 4: 1) -6.924 [part@58]
+   +11 (mod 4: 3) +0.000 [nilunit@58]
+   +15 (mod 4: 3) -6.924 [constr@66]
+   +16 (mod 4: 0) +0.000 [nilunit@27]
+  11 useful changes in different places: local@39 -1 bits +6.92; constr@55 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-m.src, 792 bits, run 1525.331: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@39]
+   +1 (mod 4: 1) +0.000 [frame@47]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +6 (mod 4: 2) +0.105 [compare@46]
+   +7 (mod 4: 3) -0.918 [head@68]
+   +8 (mod 4: 0) -0.918 [head@52]
+   +9 (mod 4: 1) -0.918 [frame@47]
+   +13 (mod 4: 1) -0.918 [part@55]
+   +15 (mod 4: 3) -6.924 [constr@55]
+40: opened 5842.83 smooth, 792 bits, gen 0 [shop-m.src]: 19 new right, 2 new parts, pool 2003, 62 s
+  11 useful changes in different places: frame@39 +1 bits -6.92; constr@55 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-792.src, 792 bits, run 1532.255: change in bits, in run, by
+   +0 (mod 4: 0) -6.924 [frame@35]
+   +1 (mod 4: 1) +0.000 [frame@47]
+   +5 (mod 4: 1) +0.000 [frame@3]
+   +6 (mod 4: 2) +6.783 [drop@70]
+   +7 (mod 4: 3) -0.918 [head@68]
+   +8 (mod 4: 0) -0.918 [head@52]
+   +9 (mod 4: 1) -0.918 [frame@40]
+   +13 (mod 4: 1) -0.918 [part@55]
+   +15 (mod 4: 3) -6.924 [constr@55]
+  3 useful changes in different places: part@60 +10 bits -6.92; constr@68 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-801.src, 801 bits, run 1488.878: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +1 (mod 4: 1) +0.000 [hoist]
+   +2 (mod 4: 2) +0.000 [lower]
+   +5 (mod 4: 1) +11.982 [part@60]
+   +7 (mod 4: 3) -6.924 [constr@68]
+   +8 (mod 4: 0) -0.811 [tail@10]
+   +9 (mod 4: 1) -6.924 [part@60]
+  6 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-constr-v-1.src, 802 bits, run 1482.872: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@41]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +8 (mod 4: 0) -0.918 [head@58]
+  6 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for shop-constr-v-l0.src, 802 bits, run 1482.872: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@43]
+   +5 (mod 4: 1) +0.000 [frame@1]
+   +8 (mod 4: 0) -0.918 [head@60]
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: constr@55 +10 bits -6.92; part@55 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  8 useful changes in different places: frame@46 +17 bits -7.84; frame@65 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@57 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: frame@47 +17 bits -7.84; frame@66 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: frame@67 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: constr@57 +10 bits -6.92
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: constr@52 +10 bits -6.92; part@52 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: part@53 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: frame@47 +17 bits -7.84; frame@66 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  7 useful changes in different places: frame@48 +17 bits -7.84; frame@67 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: constr@55 +10 bits -6.92; part@55 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  9 useful changes in different places: constr@52 +10 bits -6.92; part@52 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  9 useful changes in different places: constr@57 +10 bits -6.92; part@57 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  10 useful changes in different places: constr@52 +10 bits -6.92; part@52 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+60: opened 5802.20 smooth, 794 bits, gen 1 [g01-v-as-let-lt.src/wait]: 39 new right, 33 new parts, pool 2802, 106 s
+  10 useful changes in different places: constr@52 +10 bits -6.92; part@52 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  9 useful changes in different places: constr@53 +10 bits -6.92; part@53 +17 bits -7.84
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+63 opened, made 18631578, past the first transaction 1529691, new right 2862; 5934.713 -> 5934.713; from {"bind": 732, "bind2": 32, "caseloop": 1, "combo:head": 4, "combo:idiom+frame": 2, "combo:idiom+head": 1, "combo:idiom+idiom": 1, "combo:leaf": 16, "combo:tail": 18, "compare": 38, "constr": 240, "drop": 57, "frame": 497, "head": 80, "helper": 1, "helper2": 2, "hoist": 86, "idiom": 161, "inner tail": 2, "lam": 7, "lamswap": 2, "leaf": 133, "lift": 2, "local": 57, "lower": 8, "miss": 101, "name": 1, "nilunit": 268, "part": 181, "pass": 5, "swap": 3, "tail": 60, "wait": 61, "wrap": 2}
+  785 bits, run 1490.713, price 5934.713 (+0.713), 2 over [shop-5935-quant-1-tom.src]
+  792 bits, run 1489.796, price 5977.796 (+43.796), 1 over [shop-in-2.src]
+  795 bits, run 1483.790, price 5971.790 (+37.790), 4 over [shop-795.src]
+  802 bits, run 1476.866, price 6008.866 (+74.866), 3 over [g10-p-as-case-le.src/bind@0]
+  803 bits, run 1466.586, price 5998.586 (+64.586), 4 over [shop-h5-false.src/bind@0]
+  805 bits, run 1466.481, price 5998.481 (+64.481), 6 over [shop-5935-quant-1-tom.src/bind@0]
+  811 bits, run 1465.563, price 6041.563 (+107.563), 4 over [shop-le-2.src/bind@0]
+  812 bits, run 1459.557, price 6035.557 (+101.557), 5 over [shop-795.src/bind@0]

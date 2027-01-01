@@ -1,0 +1,12 @@
+start 5989.85 799 bits, smooth 5896.35, right
+1500 breaks, 3 looked at, 3 of them only accept more
+  BEST 5934.79 790 bits, smooth 5835.79, weight 33, 3 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 [(\ v6 v7 v8 [(case [#unListData (case v2 (\ v9 #headList))] v6) v6]) [v0 (\ v6 v7 v8 v9 (case (case [#equalsData v6 v4] true [#lessThanInteger [#lookupCoin $ $ [#unValueData (case v7 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v10 #chooseList)))]] [#unIData [#headList v5]]]) (\ v10 unit) [(case v8 v9) v9]))]])]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    broke: (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [#.. -> [#tailList v3]
+    mended: [#headList v11] -> (case v11 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v255 #chooseList)))
+  find 5934.79 790 bits, smooth 5835.79, weight 33, 3 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 [(\ v6 v7 v8 [(case [#unListData (case v2 (\ v9 #headList))] v6) v6]) [v0 (\ v6 v7 v8 v9 (case (case [#equalsData v6 v4] true [#lessThanInteger [#lookupCoin $ $ [#unValueData [#headList v7]]] [#unIData (case v5 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v10 #chooseList)))]]) (\ v10 unit) [(case v8 v9) v9]))]])]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    broke: (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [#.. -> [#tailList v3]
+    mended: [#headList v5] -> (case v5 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v255 #chooseList)))
+ 112 bits saved, wrong on 0 allowed and 64 refused, 57 places, 2 finds: (case [#tailList [#unMapData [#headList [#dropList 8 v2]]]] error [#.. -> [#tailList v3]
+  57 bits saved, wrong on 0 allowed and 53 refused, 64 places, 0 finds: (case [#equalsData v10 v4] true [#lessThanInteger [#lookupCoin $ $ [.. -> [#lessThanInteger [#lookupCoin $ $ [#unValueData [#headList v11]]] [..
+  56 bits saved, wrong on 0 allowed and 406 refused, 5 places, 0 finds: (case (case [#unConstrData v16] #dropList) v15) -> unit
+end: 3 of 3 breaks, 203 pairs, 77 ruled out by angelic runs, 0 cut short, 9982877 terms, 424 whole checks, 5 s; start 5989.85, best 5934.79

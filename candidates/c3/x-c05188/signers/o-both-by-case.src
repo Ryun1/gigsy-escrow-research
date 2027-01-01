@@ -1,0 +1,1 @@
+(\ c (case (case [#unConstrData c] #dropList) (\ tx rest (case (case [#unConstrData tx] (\ _ [#dropList 8])) (\ sg _ [(\ g (case [#unListData sg] [g g])) (case (case [#unConstrData (case rest (\ _ #headList))] #dropList) (\ d _ s x r (case [#equalsData x (case [#unConstrData d] (\ _ #headList))] (case r [s s]) unit)))])))))

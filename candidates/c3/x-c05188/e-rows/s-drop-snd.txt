@@ -1,0 +1,2 @@
+drop-snd: start 10397.149; red 9, refund 6, datum 4, sign 1, pay 11 within 150, 62 others, 0 fail alone (); 2486 programs priced; 0 sets that could come within 60 of 10,173.78 (0 don't build), 25470 nodes; guess off by 0.00 to 0.00; 0.1 + 1.2 + 0.3 s
+nothing at 10,173.78 or less

@@ -1,0 +1,58 @@
+id: Q139
+track: research
+title: 'C3 B2 blind design: two of three'
+status: refuted
+created: '2026-12-30T18:14:42+00:00'
+updated: '2026-12-30T18:55:52+00:00'
+hypothesis: A designer who hasn't seen ours finds another way to count to two
+prediction: Under 5,446
+confidence: 0.15
+impact: 0.04
+cost: 1.0
+mechanisms:
+- c3-blind-two
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/c3/x-f4d10f/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/c3/x-f4d10f/blind-two/memo.md
+  at: '2026-12-30T18:55:52+00:00'
+  session: x-blind-two
+  summary: 'Ten counting schemes from nothing, best exact 5,594 (any.sh 0) against 5,446 then and 5,116
+    now. Best ideas: never name the signer tail; one header function as a case branch.'
+  closure_kind: cell
+  reopen_condition: another blind designer, or force and delay in the searches
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-blind-two
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:42+00:00'
+  kind: queued->in-progress
+  who: x-blind-two
+  detail: Challenge 3 idea agent
+  snapshot: {}
+- at: '2026-12-30T18:55:52+00:00'
+  kind: in-progress->refuted
+  who: x-blind-two
+  detail: ''
+  snapshot: {}

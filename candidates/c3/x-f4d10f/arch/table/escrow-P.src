@@ -1,0 +1,1 @@
+(case (constr 0 @o) (\ J (case (constr 0 @F) (\ F [J [J (\ ins T q (case q (\ red inf (case inf [J (\ own some _ (case some [J [J (\ cr dls _ _ (case [#dropList 6 T] [J (\ lb _ r3 [(\ outs @ebody) (case T (\ _ #headList))])]))]]))]))))]]))))

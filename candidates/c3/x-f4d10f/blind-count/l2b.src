@@ -1,0 +1,14 @@
+; as l2, z z loop with key passed
+(\ ctx
+ (let (P (\ l (case [#unConstrData [#headList l]] (\ _ f f))))
+  (case [#unConstrData ctx] (\ _ F
+  (case [P F] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W (\ z key k l (case l (\ h t (case [P l] (\ a r [z z key (case [#equalsData a key] k [k r]) t]))) k)))
+     (case [P [#tailList [#tailList F]]] (\ ref S [W W ref
+       (\ r (case [P r] (\ addr V [W W addr
+          (\ r (case r (\ v D
+            (case [#equalsData v [#headList V]] error
+             (case [#subtractInteger [#unIData [#headList [P D]]] [#unIData [#headList [P S]]]] error unit)))))
+          [#unListData [#headList [#tailList T]]]])))
+       [#unListData ins]]))))))))))

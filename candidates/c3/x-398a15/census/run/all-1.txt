@@ -1,0 +1,5 @@
+counter.u0 k1 12-56: 96 of 97 complete; 97 regions tried, 96 complete, 168.296091083s   FOUND 7817.1 972 bits: [(\ v0 [v0 [v0 
+two-of-three k1 12-56: 48 of 52 complete; 52 regions tried, 48 complete, 138.925033375s   FOUND 5088.5 681 bits: (\ v0 (case (ca
+time-lock k1 12-56: 41 of 47 complete; 47 regions tried, 41 complete, 146.061934s 
+shop k1 12-56: 77 of 77 complete; 77 regions tried, 77 complete, 53.402377333s 
+time is up before swap k1

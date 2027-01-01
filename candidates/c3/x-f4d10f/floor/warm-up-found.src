@@ -1,0 +1,1 @@
+(\ x8 (case (case [#unConstrData x8] (\ x8000 #tailList)) (\ x4 (\ x21 (case (case [#unConstrData [#headList x21]] #dropList) (\ x6 (\ x9 (case [[#equalsData (case [#unConstrData x6] (\ x8000 #headList))] x4] error unit))))))))

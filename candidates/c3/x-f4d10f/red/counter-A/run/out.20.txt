@@ -1,0 +1,105 @@
+sha256 a2178ffb5815fce5fa42971db18e95b2cdacd47a491bda816d50a098d7cf4c74 part 20 of 24 seed b
+group: contexts, allowed, differences
+  rows, two redeemers                                          65 0 0
+  rows, no redeemers (impossible)                              13 0 0
+  rows, six                                                    13 0 0
+  a second output to us, before                                21 0 0
+  the same, two redeemers                                      40 0 0
+  a second output to us, after                                 20 0 0
+  value x datum x script                                       20 0 0
+  the same, others round it                                    20 0 0
+  a second output to us, later                                 20 0 0
+  each purpose beside ours                                     54 0 0
+  one redeemer, not ours (impossible)                          16 6 0
+  any redeemer                                                 6 2 0
+  many redeemers                                               2 0 0
+  address x address                                            4 3 0
+  count + k, two redeemers                                     22 0 0
+  our datum not a number                                       1 0 0
+  other purposes, alone                                        97 0 0
+  place of our coin                                            2 2 0
+  several locks                                                1 0 0
+  several of our coins, one redeemer (impossible)              1 1 0
+  stack: only misses                                           40 0 0
+  stack: a second output to us                                 460 0 0
+  stack: the same, two redeemers                               40 0 0
+  stack: each miss                                             8 8 0
+  stack: rows of four                                          26 0 0
+  stack: other coins                                           121 0 0
+  stack: coins at our address, one redeemer (impossible)       60 0 0
+  stack: an info with other fields (impossible)                1 0 0
+  new: rows of matches                                         136 10 0
+  new: two matches in nine                                     18 0 0
+  new: three matches                                           1 0 0
+  new: the same, two                                           50 0 0
+  new: huge numbers                                            1 1 0
+  new: random rows                                             108 38 0
+  random                                                       333 140 0
+  new: other purposes, a lock's look                           221 0 0
+  new: one field                                               40 5 0
+  new: two fields                                              139 42 0
+  new: all fields                                              167 36 0
+  new: shaped datums                                           102 1 0
+  new: shaped datums, both                                     25 0 0
+  new: value x value x address                                 23 0 0
+total possible 2467 288 0 | impossible 91 7 0
+  mutant no redeemers check                                 caught, first by: rows, two redeemers | right ones it allows: 1, looked at 227
+  mutant one or two redeemers                               caught, first by: rows, two redeemers | right ones it allows: 1, looked at 227
+  mutant one or three redeemers                             caught, first by: each purpose beside ours | right ones it allows: 1, looked at 227
+  mutant one withdrawal, not redeemer                       caught, first by: each purpose beside ours | right ones it allows: 1, looked at 1436
+  mutant one mint policy, not redeemer                      caught, first by: any redeemer | right ones it allows: 1, looked at 1450
+  mutant one datum, not redeemer                            caught, first by: any redeemer | right ones it allows: 1, looked at 1526
+  mutant one voter, not redeemer                            caught, first by: any redeemer | right ones it allows: 1, looked at 1975
+  mutant no value check                                     caught, first by: the same, others round it | right ones it allows: 2, looked at 258
+  mutant only ADA compared                                  caught, first by: value x datum x script | right ones it allows: 34, looked at 1332
+  mutant only tokens compared                               caught, first by: the same, others round it | right ones it allows: 149, looked at 1628
+  mutant later outputs aren't looked at                     caught, first by: a second output to us, before | right ones it allows: 1, looked at 227
+  mutant the next output isn't looked at                    caught, first by: a second output to us, before | right ones it allows: 1, looked at 227
+  mutant only the next output is looked at                  caught, first by: a second output to us, later | right ones it allows: 1, looked at 227
+  mutant a single last output isn't looked at               caught, first by: a second output to us, before | right ones it allows: 1, looked at 227
+  mutant a second match with another value allowed          caught, first by: a second output to us, later | right ones it allows: 1, looked at 227
+  mutant a second match with the same value allowed         caught, first by: a second output to us, before | right ones it allows: 1, looked at 227
+  mutant n+1 or n+2                                         caught, first by: the same, others round it | right ones it allows: 133, looked at 1586
+  mutant n or n+1                                           caught, first by: value x datum x script | right ones it allows: 73, looked at 1445
+  mutant n+1 or n+3                                         MISSED | right ones it allows: 288, looked at 2467
+  mutant n, not n+1                                         caught, first by: value x datum x script | right ones it allows: 0, looked at 2467
+  mutant n+1 or n-1                                         caught, first by: random | right ones it allows: 147, looked at 1621
+  mutant modulo 2^64                                        caught, first by: random | right ones it allows: 288, looked at 2467
+  mutant modulo 2^32                                        caught, first by: value x datum x script | right ones it allows: 67, looked at 1429
+  mutant no datum accepted                                  caught, first by: stack: rows of four | right ones it allows: 15, looked at 1104
+  mutant a datum hash accepted                              caught, first by: random | right ones it allows: 100, looked at 1513
+  mutant a list round the number accepted                   caught, first by: value x datum x script | right ones it allows: 287, looked at 2364
+  mutant a record round it accepted                         caught, first by: the same, others round it | right ones it allows: 17, looked at 1110
+  mutant a record's second field accepted                   caught, first by: value x datum x script | right ones it allows: 287, looked at 2349
+  mutant a map round it accepted                            caught, first by: random | right ones it allows: 100, looked at 1506
+  mutant bytes for the number accepted                      caught, first by: random | right ones it allows: 100, looked at 1513
+  mutant a miss is an error                                 caught, first by: any redeemer | right ones it allows: 1, looked at 283
+  mutant a miss ends the search                             caught, first by: a second output to us, later | right ones it allows: 1, looked at 227
+  mutant a miss skips one more                              caught, first by: address x address | right ones it allows: 2, looked at 285
+  mutant first field only                                   caught, first by: any redeemer | right ones it allows: 3, looked at 406
+  mutant second field only                                  caught, first by: place of our coin | right ones it allows: 10, looked at 954
+  mutant index ignored                                      caught, first by: random | right ones it allows: 190, looked at 1727
+  mutant staking part ignored                               caught, first by: any redeemer | right ones it allows: 3, looked at 406
+  mutant transaction id ignored                             caught, first by: place of our coin | right ones it allows: 287, looked at 2467
+  mutant payment part ignored                               caught, first by: stack: each miss | right ones it allows: 26, looked at 1317
+  mutant key or script credential alike                     caught, first by: random | right ones it allows: 76, looked at 1452
+  mutant the count read from our coin, not the info         caught, first by: random | right ones it allows: 159, looked at 1660
+  mutant a script on the new output refused                 caught, first by: new: rows of matches | right ones it allows: 16, looked at 1132
+  mutant a script on our coin refused                       caught, first by: random | right ones it allows: 101, looked at 1518
+  mutant only the first input                               caught, first by: place of our coin | right ones it allows: 28, looked at 1320
+  mutant first input isn't looked at unless alone           caught, first by: any redeemer | right ones it allows: 1, looked at 407
+  mutant nothing at our address accepted                    caught, first by: any redeemer | right ones it allows: 7, looked at 428
+  mutant negative counts refused                            caught, first by: new: huge numbers | right ones it allows: 65, looked at 1431
+  mutant counts from 2^64 refused                           caught, first by: random | right ones it allows: 81, looked at 1470
+  mutant redeemer has to be a number                        caught, first by: any redeemer | right ones it allows: 67, looked at 1436
+  mutant a mint refused                                     caught, first by: random | right ones it allows: 87, looked at 1484
+  mutant a certificate refused                              caught, first by: random | right ones it allows: 153, looked at 1641
+  mutant a treasury donation refused                        caught, first by: new: one field | right ones it allows: 211, looked at 1981
+  mutant a reference input refused                          caught, first by: random | right ones it allows: 115, looked at 1545
+  mutant opens for any mint                                 caught, first by: other purposes, alone | right ones it allows: 5, looked at 311
+  mutant opens for any withdrawal                           caught, first by: other purposes, alone | right ones it allows: 5, looked at 316
+  mutant opens for any certificate                          caught, first by: other purposes, alone | right ones it allows: 5, looked at 321
+  mutant opens for any vote                                 caught, first by: other purposes, alone | right ones it allows: 5, looked at 392
+  mutant opens for any proposal                             caught, first by: other purposes, alone | right ones it allows: 5, looked at 397
+mutants 58 caught 57
+most of the reference's mem and cpu: 0.5373144704369286 0.5450983303443184

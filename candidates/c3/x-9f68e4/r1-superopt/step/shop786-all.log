@@ -1,0 +1,9 @@
+start 5934.79 786 bits, smooth 5813.79, right
+2151 breaks, 652 looked at, 8 of them only accept more
+  BEST 5934.79 786 bits, smooth 5813.79, weight 17, 1 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 v6 v7 v8 [(\ v9 [(case [#unListData (case v2 (\ v10 #headList))] v9) v9]) [v0 (\ v9 v10 v11 v12 (case (case [#equalsData v9 v4] v6 [#lessThanInteger [#lookupCoin $ $ [#unValueData (case v10 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v13 #chooseList)))]] [#unIData [#headList v5]]]) unit [(case v11 v12) v12]))]])]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    broke: [#unMapData [#headList [#dropList 8 v2]]] -> v5
+    mended: (case v5 (\ v15 #chooseList)) -> (case [#unMapData [#headList [#dropList 8 v2]]] (\ v15 #chooseList))
+  find 5934.79 786 bits, smooth 5813.79, weight 6, 1 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [#tailList v3] [v0 [v0 [v0 (\ v4 v5 v6 v7 v8 [(\ v9 [(case [#unListData (case v2 (\ v10 #headList))] v9) v9]) [v0 (\ v9 v10 v11 v12 (case (case [#equalsData v9 v4] v6 [#lessThanInteger [#lookupCoin $ $ [#unValueData (case v10 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v13 #chooseList)))]] [#unIData [#headList v5]]]) unit [(case v11 v12) v12]))]])]]]))]]) (\ v0 v1 (case (case [#unConstrData v1] #dropList) v0))]
+    broke: [#unMapData [#headList [#dropList 8 v2]]] -> v5
+    mended: v5 -> [#unMapData [#headList [#dropList 8 v2]]]
+end: 652 of 652 breaks, 40446 pairs, 16554 ruled out by angelic runs, 0 cut short, 87206480 terms, 29453 whole checks, 37 s; start 5934.79, best 5934.79

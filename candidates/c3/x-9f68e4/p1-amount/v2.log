@@ -1,0 +1,29 @@
+4 | shop-4-choose-int.src | refuses a scored transaction: ['Case on list requires 1 or 2 branches (cons, nil), but 3 provided'] | None | None | 846 of 10002 wrong: lets out 0, refuses 846 | the test chooses the next list, a hit chooses the number 2: third branch
+4 | shop-4-choose-constr.src | refuses a scored transaction: ['Case on list requires 1 or 2 branches (cons, nil), but 3 provided'] | None | None | 846 of 10002 wrong: lets out 0, refuses 846 | the same with an empty constr 2
+4 | shop-4-choose-join.src | refuses a scored transaction: ['Case on list requires 1 or 2 branches (cons, nil), but 3 provided'] | None | None | 846 of 10002 wrong: lets out 0, refuses 846 | one bool, then the list or constr 2
+4 | shop-4-choose-id.src | 6152.23 | 823 | 1532.2 | 0 of 10002 wrong: lets out 0, refuses 0 | an empty list gives a function, a hit gives it unit
+4 | shop-4-fold.src | 6726.36 | 843 | 1974.4 | 0 of 10002 wrong: lets out 0, refuses 0 | the search of the rest is a value, named: a miss gives it back
+4 | shop-4-fold-bool.src | 6108.23 | 815 | 1532.2 | 0 of 10002 wrong: lets out 0, refuses 0 | control for the fold: the end of the list a value, no name
+4 | swap-4-choose-int.src | 6419.03 | 872 | 1491.0 | 534 of 10002 wrong: lets out 0, refuses 534 | the test chooses the next list, a hit chooses the number 2: third branch
+4 | swap-4-choose-constr.src | 6375.03 | 867 | 1491.0 | 534 of 10002 wrong: lets out 0, refuses 534 | the same with an empty constr 2
+4 | swap-4-choose-join.src | 6375.03 | 866 | 1491.0 | 534 of 10002 wrong: lets out 0, refuses 534 | one bool, then the list or constr 2
+4 | swap-4-choose-id.src | 6432.87 | 879 | 1504.9 | 0 of 10002 wrong: lets out 0, refuses 0 | an empty list gives a function, a hit gives it unit
+4 | swap-4-fold.src | 6996.62 | 898 | 1936.6 | 0 of 10002 wrong: lets out 0, refuses 0 | the search of the rest is a value, named: a miss gives it back
+4 | swap-4-fold-bool.src | 6425.95 | 877 | 1497.9 | 0 of 10002 wrong: lets out 0, refuses 0 | control for the fold: the end of the list a value, no name
+5 | UNSAFE-shop-5-drop.src | 6259.99 | 832 | 1552.0 | 0 of 10002 wrong: lets out 0, refuses 0 | hole: a million lovelace too few costs more cpu than there is, so a good payment after it isn't found
+5 | shop-5-slice.src | 6759.96 | 927 | 1568.0 | 860 cases on the judge's machine: lets out 0, refuses 0 | sliceByteString for dropList: its cost doesn't grow with the number
+6 | shop-6-pick.src | 6103.51 | 790 | 1659.5 | 0 of 10002 wrong: lets out 0, refuses 0 | h15a again: the wrong amount compares with the inputs
+6 | shop-6-rebuild.src | refuses a scored transaction: ['Non-functional application: VCon(Unit)'] | None | None | 3100 of 10002 wrong: lets out 0, refuses 3100 | the datum rebuilt from the output's address and compared whole; too little breaks it
+6 | swap-6-pick.src | 6273.18 | 848 | 1477.2 | 0 of 10002 wrong: lets out 0, refuses 0 | h15a again: the wrong amount compares with the inputs
+6 | swap-6-rebuild.src | refuses a scored transaction: ['Non-functional application: VCon(Unit)'] | None | None | 3154 of 10002 wrong: lets out 0, refuses 3154 | the datum rebuilt from the output's address and compared whole; too little breaks it
+6 | UNSAFE-shop-6-key.src | 6279.51 | 819 | 1659.5 | 0 of 10002 wrong: lets out 0, refuses 0 | hole: a price of 0 or less. A wrong address looks up a token nobody has
+6 | UNSAFE-shop-6-zero.src | 6017.04 | 796 | 1529.0 | 0 of 10002 wrong: lets out 0, refuses 0 | hole: a price of 0 or less
+6 | UNSAFE-swap-6-key.src | 6273.18 | 855 | 1477.2 | 0 of 10002 wrong: lets out 0, refuses 0 | hole: an amount of 0 or less. A wrong address looks among the ADA (whose token name is empty)
+3 | shop-3-n-list.src | 6515.02 | 864 | 1631.0 | 0 of 10002 wrong: lets out 0, refuses 0 | `q n l`, field n of a list: outputs and redeemers
+3 | shop-3-n-list-one.src | 6349.0 | 848 | 1553.0 | 0 of 10002 wrong: lets out 0, refuses 0 | the same for the redeemers only
+3 | shop-3-n-record.src | 7844.77 | 1049 | 1948.8 | 0 of 10002 wrong: lets out 0, refuses 0 | `q n x`, field n of a record, for every field but the output's
+3 | shop-3-oo.src | 6129.0 | 812 | 1553.0 | 0 of 10002 wrong: lets out 0, refuses 0 | `z k = o (o k)`: two openings in one name, used twice
+3 | swap-3-n-list.src | 6809.51 | 920 | 1617.5 | 0 of 10002 wrong: lets out 0, refuses 0 | `q n l`, field n of a list: outputs and redeemers
+3 | swap-3-n-list-one.src | 6643.49 | 907 | 1539.5 | 0 of 10002 wrong: lets out 0, refuses 0 | the same for the redeemers only
+3 | swap-3-n-record.src | 8415.45 | 1135 | 2079.5 | 0 of 10002 wrong: lets out 0, refuses 0 | `q n x`, field n of a record, for every field but the output's
+3 | swap-3-oo.src | 6423.49 | 871 | 1539.5 | 0 of 10002 wrong: lets out 0, refuses 0 | `z k = o (o k)`: two openings in one name, used twice

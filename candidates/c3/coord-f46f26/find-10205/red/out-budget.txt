@@ -1,0 +1,5 @@
+1295 accepted runs; 58 repeated on the judge's machine, 0 disagreements, 0 over the limits
+award highest target/theirs: mem 0.504, cpu 0.992 | target dearer in mem or cpu: 0 | largest (('award', 'policies', 350, 60, 130, 1), (2459391, 6103709387), (1231244, 5579304310))
+   smallest saving (mem, cpu): [(38447, ('award', 'ada', 0, 0, 0, 0)), (15458947, ('award', 'ada', 0, 0, 0, 0))]
+refund highest target/theirs: mem 0.493, cpu 0.728 | target dearer in mem or cpu: 0 | largest (('refund', 130, 41, False, 0), (330045, 237401083), (162584, 172778636))
+   smallest saving (mem, cpu): [(29011, ('refund', 0, 0, False, 0)), (12510387, ('refund', 0, 0, False, 0))]

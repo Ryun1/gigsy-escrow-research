@@ -1,0 +1,2 @@
+; fields=g6
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r (case (case [g (case [g r] (\ _ g))] #dropList) (\ owner q [(\ s [(case [#unListData [(\ w (case [#lessThanInteger [#unIData (case [g [g [g w]]] (\ _ #headList))] [#unIData [#headList q]]] [#headList [#dropList 2 w]])) (case [#unConstrData tx] (\ _ [#dropList 6]))]] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s] unit))]))))) (\ p [#unConstrData (case p (\ _ #headList))])])

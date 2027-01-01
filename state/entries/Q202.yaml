@@ -1,0 +1,57 @@
+id: Q202
+track: research
+title: 'Escrow d6b: another proof that there''s one redeemer'
+status: refuted
+created: '2026-12-31T15:59:50+00:00'
+updated: '2026-12-31T15:59:51+00:00'
+hypothesis: One redeemer can be proved in 33 bits on UNSAFE-d-single
+prediction: a right program under 10,173.0
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- one-redeemer
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/oneredeemer/memo.md
+  at: '2026-12-31T15:59:51+00:00'
+  session: x9ee-oneredeemer
+  summary: Cheapest right proof 36 bits (w-address-pick, 10,209.74, 1,458 bits). (case MAP [#ifThenElse
+    SAME]) is 1.1 of run cheaper than the live ending but costs a refund 14 bits
+  closure_kind: slope
+  reopen_condition: a value that a case can open on a refund for nothing, so that ifThenElse on the map
+    can end the award, or a proof beside the winner's address 3 bits cheaper
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - one-redeemer
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T15:59:50+00:00'
+  kind: queued->in-progress
+  who: x9ee-oneredeemer
+  detail: 'Escrow d6b: another proof that there''s one redeemer'
+  snapshot: {}
+- at: '2026-12-31T15:59:51+00:00'
+  kind: in-progress->refuted
+  who: x9ee-oneredeemer
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,2 @@
+; kind=head
+[(\ o [o (\ tx r [[o [o [o (\ owner q _ _ [(\ s (case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanInteger [#unIData (case [#unConstrData [#headList (case [#unConstrData [#headList (case [#unConstrData range] #dropList)]] #dropList)]] (\ _ #headList))] [#unIData [#headList q]]] #headList)))] [s s])) (\ s x r (case [#equalsData x owner] (case r [s s]) unit))])]]] (case r (\ _ #headList))])]) (\ k x (case (case [#unConstrData x] #dropList) k))]

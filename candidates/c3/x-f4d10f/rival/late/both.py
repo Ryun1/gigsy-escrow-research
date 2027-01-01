@@ -1,0 +1,1 @@
+s=open("t57.src").read(); a=s.replace("(case [#tailList v5] v2)","(case v5 (\\ q1 q2 (case q2 v2)))"); b=a.replace("[#headList [#dropList 8 v4]]","(case [#dropList 8 v4] (\\ h1 h2 h1))"); assert a!=s and b!=a; open("both.src","w").write(b)

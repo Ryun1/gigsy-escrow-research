@@ -1,0 +1,6 @@
+[(\ F [(\ J (\ c [(\ s [s s]) (\ s ts k xs (case ts (\ t r [#chooseData t
+    (\ _ (case [#unConstrData t] (\ n cs (case [#dropList n xs] (\ h [s s r [s s cs k (case [#unConstrData h] (\ _ f f))]])))))
+    unit unit
+    (\ _ (case [#dropList [#unIData t] xs] (\ h [s s r [k h]])))
+    unit unit]) [k xs]))
+  [#unListData (data 83d879830001d87d810000d8798200d87981d8798100)] (\ ins outs lb _ r3 red own cr dls _ _ _ @ebody) (case [#unConstrData c] (\ _ f f))])) @o]) @F]

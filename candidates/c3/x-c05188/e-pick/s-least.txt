@@ -1,0 +1,41 @@
+frames {'d6': 36, 'pick': 62, 'swap': 137, 'open': 3, 'two-a': 221, 'two-b': 221}
+least: start 10182.004; frame 680, time 3, red 3, datum 3, sign 1, pay 5, search 7 within 130, 60 others, 1 fail alone (opener=drop); 42917 programs priced; 5573 sets that could come within 60 of 10,173.78 (0 don't build), 1384536 nodes; guess off by -0.01 to 0.00; 4.9 + 21.3 + 150.3 s
+  1453 bits: least run 2232.926, 10328.926 | names=FO; opener=snd
+  1454 bits: least run 2196.186, 10292.186 | names=I; opener=snd
+  1455 bits: least run 2172.452, 10268.452 | frame=two-a, map=m, one=pick, winner=o; opener=snd
+  1456 bits: least run 2124.170, 10264.170 | names=FO
+  1457 bits: least run 2093.472, 10233.472 | names=I
+  1458 bits: least run 2069.738, 10209.738 | frame=two-a, map=m, one=pick, winner=o
+  1459 bits: least run 2062.775, 10202.775 | names=N
+  1460 bits: least run 2042.004, 10182.004 | as now
+  1461 bits: least run 2042.004, 10182.004 | slot=miss
+  1462 bits: least run 2065.831, 10205.831 | map=list-case; names=N
+  1463 bits: least run 2045.061, 10185.061 | map=list-case
+  1464 bits: least run 2045.061, 10229.061 | map=list-case, slot=miss
+  1465 bits: least run 2045.466, 10229.466 | cname=yes
+  1466 bits: least run 2045.466, 10229.466 | slot=miss; cname=yes
+  1467 bits: least run 2041.545, 10225.545 | value=inside
+  1468 bits: least run 2041.545, 10225.545 | slot=miss; value=inside
+  1469 bits: least run 2042.004, 10226.004 | slot=miss; names=H
+  1470 bits: least run 2044.602, 10228.602 | map=list-case; value=inside
+ 0 10182.004 1460 2042.004 as now  (4 alike)
+ 1 10182.004 1461 2042.004 slot=miss  (2 alike)
+ 2 10185.061 1463 2045.061 map=list-case  (6 alike)
+ 3 10202.775 1459 2062.775 names=N  (4 alike)
+ 4 10202.775 1460 2062.775 slot=miss; names=N  (2 alike)
+ 5 10205.831 1462 2065.831 map=list-case; names=N  (6 alike)
+ 6 10205.831 1463 2065.831 map=list-case, slot=miss; names=N  (3 alike)
+ 7 10209.738 1462 2069.738 frame=pick, map=m, one=pick, winner=o  (4 alike)
+ 8 10209.738 1463 2069.738 frame=pick, map=m, one=pick, winner=o, slot=miss  (2 alike)
+ 9 10209.738 1458 2069.738 frame=two-a, map=m, one=pick, winner=o  (4 alike)
+10 10209.738 1459 2069.738 frame=two-a, map=m, one=pick, winner=o, slot=miss  (2 alike)
+11 10212.701 1460 2072.701 start=o  (8 alike)
+12 10212.701 1461 2072.701 winner=o, slot=miss  (4 alike)
+13 10213.200 1463 2073.200 frame=two-a, map=m, one=pick, winner=o; cname=yes  (2 alike)
+14 10215.758 1463 2075.758 map=list-case, winner=o  (12 alike)
+15 10216.622 1459 2076.622 winner=fsplain  (4 alike)
+16 10216.622 1460 2076.622 winner=fsplain, slot=miss  (2 alike)
+17 10218.473 1462 2078.473 frame=swap, map=early, one=pick, winner=o  (2 alike)
+18 10218.473 1463 2078.473 frame=swap, map=early, one=pick, winner=o, slot=miss
+19 10218.473 1458 2078.473 frame=two-a, map=early, one=pick, winner=o  (4 alike)
+nothing at 10,173.78 or less

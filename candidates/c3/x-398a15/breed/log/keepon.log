@@ -1,0 +1,1 @@
+./batch.sh: line 7: 11257 Terminated: 15          $B/crate/target3/release/breed breed lab/c3/work/$c.cases $B/lib/$r $B/lib/$d $t $B/out/$n.tsv --secs $s $o > $B/log/$n.log 2>&1

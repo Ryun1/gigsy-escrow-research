@@ -1,0 +1,23 @@
+xfar: start 10757.714; red 13, refund 20, datum 18, sign 1, pay 18 within 250, 58 others, 4 fail alone (opener=drop; opener=all; elem=twice; pairs=eat); 5129 programs priced; 18 sets that could come within 60 of 10,173.78 (0 don't build), 29789 nodes; guess off by 0.00 to 0.00; 0.1 + 4.1 + 4.1 s
+  1462 bits: least run 2054.552, 10194.552 | refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=N; value=o
+  1463 bits: least run 2033.781, 10173.781 | refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no; value=o
+  1467 bits: least run 2058.014, 10242.014 | refund=number, dl=b; eqname=no; winner=named; infov=case; names=N; value=o
+  1468 bits: least run 2030.319, 10214.319 | refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=H; value=o
+  1469 bits: least run 2054.093, 10238.093 | refund=number; eqname=no; winner=named, cname=no; infov=case; names=N; value=o
+  1470 bits: least run 2033.322, 10217.322 | refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no
+  1473 bits: least run 2033.781, 10261.781 | refund=number, dl=b; eqname=no; winner=named; infov=case; names=H; value=o
+ 0 10173.781 1463 2033.781 refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no; value=o
+ 1 10194.552 1462 2054.552 refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=N; value=o
+ 2 10204.478 1463 2064.478 refund=number, dl=b; eqname=no; cname=no; infov=case; names=no; value=o  (3 alike)
+ 3 10208.399 1462 2068.399 refund=number, dl=b; eqname=no; winner=fs, cname=no; infov=case; names=no; value=o
+ 4 10214.319 1468 2030.319 refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=H; value=o
+ 5 10217.322 1470 2033.322 refund=number, dl=b; eqname=no; winner=named, cname=no; infov=case; names=no  (2 alike)
+ 6 10221.243 1468 2037.243 refund=number, dl=b; eqname=no; winner=named; infov=case; names=no; value=o
+ 7 10231.628 1468 2047.628 refund=number, dl=b; winner=named, cname=no; infov=case; names=no; value=o
+ 8 10238.093 1469 2054.093 refund=number; eqname=no; winner=named, cname=no; infov=case; names=N; value=o
+ 9 10239.096 1462 2099.096 refund=number, start=o, dl=b; eqname=no; winner=fs, cname=no; infov=case; names=no; value=o  (2 alike)
+10 10242.014 1467 2058.014 refund=number, dl=b; eqname=no; winner=named; infov=case; names=N; value=o
+11 10248.937 1467 2064.937 refund=number, dl=b; eqname=no; winner=fs, cname=no; infov=case; names=H; value=o
+12 10252.399 1467 2068.399 refund=number, dl=b; winner=named, cname=no; infov=case; names=N; value=o
+13 10261.781 1473 2033.781 refund=number, dl=b; eqname=no; winner=named; infov=case; names=H; value=o
+nothing at 10,173.78 or less

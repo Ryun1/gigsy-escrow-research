@@ -1,0 +1,74 @@
+only-drop: start 8084.443; 16 frames and 42 ways of working within 120, 36 others, 2 fail alone (tx=late; elem=rest-open); 4217 programs priced; 2770 sets that could come within 390 of 7,720.39 (0 don't build), 9513 nodes; guess off by -0.00 to 0.00; 1.1 + 1.7 + 1.7 s
+  1012 bits: least run 2369.981, 8045.981 | who=W:snd; search=twice
+  1013 bits: least run 2362.140, 8038.140 | pick=end-number, work=number; who=W:snd; search=twice
+  1014 bits: least run 2278.119, 7954.119 | who=W:snd
+  1015 bits: least run 2270.277, 7946.277 | pick=end-number, work=number; who=W:snd
+  1016 bits: least run 2259.760, 7979.760 | pick=state, work=hit; who=W:snd
+  1017 bits: least run 2253.951, 7973.951 | who=W:pair
+  1018 bits: least run 2246.109, 7966.109 | pick=end-number, work=number; who=W:pair
+  1019 bits: least run 2235.592, 7955.592 | pick=state, work=hit; who=W:pair
+  1020 bits: least run 2284.901, 8004.901 | who=W:snd; map=case7
+  1021 bits: least run 2277.060, 7997.060 | pick=end-number, work=number; who=W:snd; map=case7
+  1022 bits: least run 2266.542, 7986.542 | pick=state, work=hit; who=W:snd; map=case7
+  1023 bits: least run 2258.842, 7978.842 | pick=state, work=hit; who=W:snd; map=case8
+  1024 bits: least run 2252.892, 8016.892 | pick=end-number, work=number; who=W:pair; map=case7
+  1025 bits: least run 2242.374, 8006.374 | pick=state, work=hit; who=W:pair; map=case7
+  1026 bits: least run 2234.674, 7998.674 | pick=state, work=hit; who=W:pair; map=case8
+  1027 bits: least run 2259.760, 8023.760 | pick=state, work=hit; who=W:snd; hname=yes
+  1028 bits: least run 2253.951, 8017.951 | who=W:pair; hname=yes
+  1029 bits: least run 2265.732, 8029.732 | pick=state, work=hit; who=W:snd, ilist=case; map=case7
+  1030 bits: least run 2235.592, 7999.592 | pick=state, work=hit; who=W:pair; hname=yes
+  1031 bits: least run 2249.506, 8013.506 | pick=end-number, work=number; who=W:snd; search=karg
+  1032 bits: least run 2238.989, 8046.989 | pick=state, work=hit; who=W:snd; search=karg
+  1033 bits: least run 2233.180, 8041.180 | who=W:pair; search=karg
+  1034 bits: least run 2225.338, 8033.338 | pick=end-number, work=number; who=W:pair; search=karg
+  1035 bits: least run 2214.821, 8022.821 | pick=state, work=hit; who=W:pair; search=karg
+  1036 bits: least run 2217.414, 8025.414 | pick=state, work=hit, option=late; who=W:snd
+  1037 bits: least run 2211.605, 8019.605 | option=late; who=W:pair
+  1038 bits: least run 2203.763, 8011.763 | pick=end-number, work=number, option=late; who=W:pair
+  1039 bits: least run 2193.246, 8001.246 | pick=state, work=hit, option=late; who=W:pair
+  1040 bits: least run 2232.121, 8084.121 | pick=end-number, work=number; who=W:pair; map=case7; search=karg
+  1041 bits: least run 2221.603, 8073.603 | pick=state, work=hit; who=W:pair; map=case7; search=karg
+  1042 bits: least run 2213.903, 8065.903 | pick=state, work=hit; who=W:pair; map=case8; search=karg
+  1043 bits: least run 2216.496, 8068.496 | pick=state, work=hit, option=late; who=W:snd; map=case8
+  1044 bits: least run 2210.490, 8062.490 | pick=state, work=hit, option=late; who=W:snd; hname=yes
+  1045 bits: least run 2200.029, 8052.029 | pick=state, work=hit, option=late; who=W:pair; map=case7
+  1046 bits: least run 2192.328, 8044.328 | pick=state, work=hit, option=late; who=W:pair; map=case8
+  1047 bits: least run 2186.322, 8038.322 | pick=state, work=hit, option=late; who=W:pair; hname=yes
+  1048 bits: least run 2220.793, 8116.793 | pick=state, work=hit; who=W:pair, ilist=case; map=case7; search=karg
+  1049 bits: least run 2203.763, 8099.763 | pick=end-number, work=number, option=late; who=W:pair; hname=yes
+  1050 bits: least run 2215.002, 8111.002 | option=late; who=W:snd; search=karg
+  1051 bits: least run 2207.161, 8103.161 | pick=end-number, work=number, option=late; who=W:snd; search=karg
+  1052 bits: least run 2196.643, 8092.643 | pick=state, work=hit, option=late; who=W:snd; search=karg
+  1053 bits: least run 2190.834, 8086.834 | option=late; who=W:pair; search=karg
+  1054 bits: least run 2182.993, 8078.993 | pick=end-number, work=number, option=late; who=W:pair; search=karg
+  1055 bits: least run 2172.475, 8068.475 | pick=state, work=hit, option=late; who=W:pair; search=karg
+  1056 bits: least run 2202.953, 8142.953 | pick=end-number, work=number, option=late; who=W:pair, ilist=case; hname=yes
+  1057 bits: least run 2192.328, 8132.328 | pick=state, work=hit, option=late; who=W:pair; hname=yes; map=case8
+  1058 bits: least run 2197.447, 8137.447 | pick=state, work=hit; who=W:snd; elem=drop
+  1059 bits: least run 2191.638, 8131.638 | who=W:pair; elem=drop
+  1060 bits: least run 2183.797, 8123.797 | pick=end-number, work=number; who=W:pair; elem=drop
+  1061 bits: least run 2173.279, 8113.279 | pick=state, work=hit; who=W:pair; elem=drop
+  1062 bits: least run 2171.557, 8111.557 | pick=state, work=hit, option=late; who=W:pair; map=case8; search=karg
+  1063 bits: least run 2165.552, 8105.552 | pick=state, work=hit, option=late; who=W:pair; hname=yes; search=karg
+ 0 7946.277 1015 2270.277 pick=end-number, work=number; who=W:snd  (6 alike)
+ 1 7954.119 1014 2278.119 who=W:snd  (2 alike)
+ 2 7955.592 1019 2235.592 pick=state, work=hit; who=W:pair  (4 alike)
+ 3 7966.109 1018 2246.109 pick=end-number, work=number; who=W:pair  (6 alike)
+ 4 7973.951 1017 2253.951 who=W:pair  (2 alike)
+ 5 7978.842 1023 2258.842 pick=state, work=hit; who=W:snd; map=case8  (4 alike)
+ 6 7978.949 1023 2258.949 pick=state, work=hit; who=W:snd, ilist=case  (4 alike)
+ 7 7979.760 1016 2259.760 pick=state, work=hit; who=W:snd  (4 alike)
+ 8 7980.733 1023 2260.733 who=W:pair; map=case7  (2 alike)
+ 9 7986.542 1022 2266.542 pick=state, work=hit; who=W:snd; map=case7  (4 alike)
+10 7989.359 1022 2269.359 pick=end-number, work=number; who=W:snd; map=case8  (6 alike)
+11 7989.466 1022 2269.466 pick=end-number, work=number; who=W:snd, ilist=case  (6 alike)
+12 7997.060 1021 2277.060 pick=end-number, work=number; who=W:snd; map=case7  (6 alike)
+13 7997.201 1021 2277.201 who=W:snd; map=case8  (2 alike)
+14 7997.308 1021 2277.308 who=W:snd, ilist=case  (2 alike)
+15 7998.674 1026 2234.674 pick=state, work=hit; who=W:pair; map=case8  (4 alike)
+16 7998.781 1026 2234.781 pick=state, work=hit; who=W:pair, ilist=case  (4 alike)
+17 7999.592 1030 2235.592 pick=state, work=hit; who=W:pair; hname=yes  (4 alike)
+18 8001.246 1039 2193.246 pick=state, work=hit, option=late; who=W:pair  (4 alike)
+19 8004.901 1020 2284.901 who=W:snd; map=case7  (2 alike)
+nothing at 7,720 or less

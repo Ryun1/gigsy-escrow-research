@@ -1,0 +1,3 @@
+; refund alone: the context's fields kept whole, so "second as a record" opens the redeemer, then the purpose
+(\ c [(\ g (case [#unConstrData c] (\ _ f (case (case [g (case (case f (\ _ g)) (\ _ g))] #dropList) (\ owner r9 [(\ s [(case [#unListData (case (case [#unConstrData [#headList f]] (\ _ [#dropList 7])) (\ range (case [#lessThanEqualsInteger [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))] [#unIData [#headList r9]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s]
+ (case [g f] (\ t n (case t error (case n error unit))))))]))))) (\ p [#unConstrData (case p (\ _ #headList))])])

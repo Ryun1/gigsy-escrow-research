@@ -1,0 +1,1 @@
+(\ c (case [#sndPair [#unConstrData c]] (\ a5 r6 (case [#unConstrData (case r6 (\ _ #headList))] (\ t1 f2 (case t1 error (let (g1 (\ g1 l1 (case l1 (\ x r1 (case [#equalsData x (case [#unConstrData (case f2 (\ _ #headList))] (\ _ #headList))] [g1 g1 r1] unit))))) [g1 g1 [#unListData [#headList (case [#unConstrData a5] (\ _ [#dropList 8]))]]])))))))

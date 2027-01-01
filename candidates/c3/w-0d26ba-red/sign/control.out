@@ -1,0 +1,23 @@
+   CONTROL owner 3307, size not counted, mem: a batch that just fits theirs takes at most 101.0% of the limit with ours (weight 1.0 on their mem), worst run: ('owner 3307', '123 before the owner of 124', 404017, 117123526, 407996, 252551013)
+   CONTROL owner 3307, size not counted, cpu: a batch that just fits theirs takes at most 103.1% of the limit with ours (weight 1.0 on their mem), worst run: ('owner 3307', '123 before the owner of 124', 404017, 117123526, 407996, 252551013)
+48 locks, 105 signers, scalus: theirs all open True mem 16497566 cpu 4786605223
+48 locks, 105 signers, scalus: 3307 all open True mem 16563683 cpu 10245000174
+48 locks, 105 signers, scalus: 3350 all open True mem 10094247 cpu 7744529650
+
+== secret secret/best-2234.src: 7641 contexts, 6330 the ledger allows (42 opened by theirs). HOLES: 0. Notes (impossible or odd datum) that differ: 8. engine.py against scalus: 0 different
+  note theirs 0 ours 1 signers [] info Constr0(Constr0(#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855))
+  note theirs 0 ours 1 signers [] info Constr2(0, 0, Constr0(#e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855))
+  note theirs 0 ours 1 signers [] info Constr0(Constr0(#41ef4bb0b23661e66301aac36066912dac037827b4ae63a7b1165a5aa93ed4eb))
+  note theirs 0 ours 1 signers [] info Constr2(0, 0, Constr0(#41ef4bb0b23661e66301aac36066912dac037827b4ae63a7b1165a5aa93ed4eb))
+  note theirs 0 ours 1 signers [] info Constr0(Constr0(#303a5a134db4ffcf7f4c3138563cdcbd96cc4357efa906d2ee4820b429374264))
+  note theirs 0 ours 1 signers [] info Constr2(0, 0, Constr0(#303a5a134db4ffcf7f4c3138563cdcbd96cc4357efa906d2ee4820b429374264))
+  mutant caught: answers swapped: 903 possible contexts, 18 notes; opens wrongly on 861
+Traceback (most recent call last):
+  File "<stdin>", line 15, in <module>
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/attack.py", line 167, in answers
+    for name, m in mutants(n):
+                   ^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/sign/attack.py", line 148, in mutants
+    assert m != s, name
+           ^^^^^^
+AssertionError: the hash itself is the word

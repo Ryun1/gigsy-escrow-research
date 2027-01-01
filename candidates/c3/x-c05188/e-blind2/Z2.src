@@ -1,0 +1,4 @@
+(let (o (\ k x (case [#unConstrData x] (\ _ l (case l k)))) G (\ t d [(\ g (case [#unListData d] [g g])) (\ s x r (case [t x] (case r [s s]) #headList))]) )
+ [o [o (\ ins tr ri (case ri (\ red inf (case inf [o (\ ref sm _ (case sm [o [o (\ c d _ _
+  (case [#dropList 6 tr] [o [o (\ ext cl _ sr (case [#unMapData (case sr [G [#equalsData c]])] (\ p zm
+   (case (case [#unConstrData red] (\ t f (case f (\ w e (case [#equalsData c [G [o (\ j res (case [#equalsData j ref] false (constr 1 (case [#unConstrData (case [#unConstrData w] (\ _ [G [#equalsData [#constrData t [#mkCons w [#mkCons [o (\ _ #headList) [#headList res]] [#mkCons [#constrData t e] cl]]]]] (case tr (\ _ #headList))]))] #dropList))))] ins]] zm)) (case [#lessThanEqualsInteger [#unIData (case [#unConstrData ext] (\ _ #headList))] [#unIData [#headList d]]] t)))) error unit))))]]))]]))]))))]])

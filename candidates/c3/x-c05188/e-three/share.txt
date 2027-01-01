@@ -1,0 +1,87 @@
+== d6b spellings up to + 25 cap 60 parameters 3
+spellings {'W': 3, 'O': 2, 'ctx': 4, 'red': 5, 'info': 5, 'dat': 5, 'rng': 6, 'sig': 6, 'val': 18, 'pay': 20, 'end': 2, 'aw': 23, 'ls': 27, 'right': 7} bits of all parts 1432
+pieces 659
+patterns 1190
+pairs 780
+1 -4 5 [O (\ a b a)] [#constrData kt]
+2 -3 5 (\ a b [#unIData a]) [#constrData kt]
+4 -4 8 [O (\ a b a)] [O [O ?0]]
+5 -3 8 (\ a b [#unIData a]) [O [O ?0]]
+13 5 8 [#constrData kt] [O [O ?0]]
+16 -4 -3 [O (\ a b a)] (\ a b [#unIData a])
+16 -4 20 [O (\ a b a)] (\ a [a a])
+16 -4 20 [O (\ a b a)] (\ a b (case [#equalsData own a] false (constr 1 b)))
+16 -4 20 [O (\ a b a)] (\ a b (case [#unListData b] [(\ c [c c]) (\ c d e (case [a d] (case e [c c]) #headList))]))
+16 -4 20 [O (\ a b a)] (case [(case tag #tailList (\ a dl)) [#unMapData @Sig]] (\ a b [#unIData a]) cre)
+16 -4 20 [O (\ a b a)] (case g [W [#equalsData cre]])
+16 -4 20 [O (\ a b a)] (case tag #tailList (\ a dl))
+-4 [O (\ a b a)] [('aw', -24), ('ls', -24)]
+-3 (\ a b [#unIData a]) [('ls', -23), ('right', -23)]
+5 [#constrData kt] [('pay', -30)]
+8 [O [O ?0]] [('ctx', -16), ('dat', -16), ('rng', -16)]
+../../../../.venv/bin/python go.py $n 25 60 3 8 40  4.49s user 0.02s system 81% cpu 5.566 total
+== two spellings up to + 25 cap 60 parameters 3
+spellings {'W': 3, 'O': 2, 'ctx': 4, 'red': 5, 'info': 5, 'dat': 5, 'rng': 6, 'sig': 6, 'val': 18, 'pay': 20, 'end': 6, 'ls': 27, 'dl': 5, 'aw': 15} bits of all parts 1430
+pieces 646
+patterns 1218
+pairs 780
+9 4 5 (\ a b [#unIData a]) [#constrData kt]
+9 4 5 (\ a b [#unIData a]) [#equalsData cre]
+10 5 5 [#constrData kt] [#equalsData cre]
+12 4 8 (\ a b [#unIData a]) [O [O ?0]]
+13 5 8 [#constrData kt] [O [O ?0]]
+13 5 8 [#equalsData cre] [O [O ?0]]
+24 4 20 (\ a b [#unIData a]) (\ a [O [#chooseList a]])
+24 4 20 (\ a b [#unIData a]) (\ a [a a])
+24 4 20 (\ a b [#unIData a]) (\ a b (case [#equalsData a own] false (constr 1 b)))
+24 4 20 (\ a b [#unIData a]) (\ a b (case [#equalsData own a] false (constr 1 b)))
+24 4 20 (\ a b [#unIData a]) (\ a b (case [#unListData b] [(\ c [c c]) (\ c d e (case [a d] (case e [c c]) #headList))]))
+24 4 20 (\ a b [#unIData a]) (case [#unMapData m] (\ a #chooseList))
+4 (\ a b [#unIData a]) [('ls', -23), ('dl', -16)]
+5 [#constrData kt] [('pay', -30)]
+5 [#equalsData cre] [('sig', -15), ('end', -15)]
+8 [O [O ?0]] [('ctx', -16), ('dat', -16), ('rng', -16)]
+../../../../.venv/bin/python go.py $n 25 60 3 8 40  4.45s user 0.02s system 81% cpu 5.505 total
+== twob spellings up to + 25 cap 60 parameters 3
+spellings {'W': 3, 'O': 2, 'ctx': 4, 'red': 5, 'info': 5, 'dat': 5, 'rng': 6, 'sig': 6, 'val': 18, 'pay': 20, 'end': 1, 'ls': 27, 'dl': 5, 'aw': 20} bits of all parts 1430
+pieces 653
+patterns 1245
+pairs 780
+9 4 5 (\ a b [#unIData a]) [#constrData kt]
+12 4 8 (\ a b [#unIData a]) [O [O ?0]]
+13 5 8 [#constrData kt] [O [O ?0]]
+24 4 20 (\ a b [#unIData a]) (\ a [a a])
+24 4 20 (\ a b [#unIData a]) (\ a b (case [#equalsData a own] false (constr 1 b)))
+24 4 20 (\ a b [#unIData a]) (\ a b (case [#equalsData own a] false (constr 1 b)))
+24 4 20 (\ a b [#unIData a]) (\ a b (case [#unConstrData b] (\ c d (case d a))))
+24 4 20 (\ a b [#unIData a]) (case [#unMapData m] (\ a #chooseList))
+24 4 20 (\ a b [#unIData a]) (case [#unMapData m] (\ a [O [#chooseList a]]))
+24 4 20 (\ a b [#unIData a]) (case g [W [#equalsData cre]])
+24 4 20 (\ a b [#unIData a]) (case tag cre @Dl)
+24 4 20 (\ a b [#unIData a]) (case tx (\ a #headList))
+4 (\ a b [#unIData a]) [('ls', -23), ('dl', -16)]
+5 [#constrData kt] [('pay', -30)]
+8 [O [O ?0]] [('ctx', -16), ('dat', -16), ('rng', -16)]
+../../../../.venv/bin/python go.py $n 25 60 3 8 40  4.56s user 0.02s system 84% cpu 5.411 total
+== inside spellings up to + 25 cap 60 parameters 3
+spellings {'W': 3, 'O': 2, 'ctx': 4, 'red': 5, 'info': 2, 'dat': 3, 'rng': 6, 'sig': 6, 'val': 18, 'pay': 20, 'end': 2, 'aw': 23, 'ls': 27, 'right': 7} bits of all parts 1432
+pieces 640
+patterns 1211
+pairs 780
+1 -4 5 [O (\ a b a)] [#constrData kt]
+2 -3 5 (\ a b [#unIData a]) [#constrData kt]
+4 -4 8 [O (\ a b a)] [O [O ?0]]
+5 -3 8 (\ a b [#unIData a]) [O [O ?0]]
+13 5 8 [#constrData kt] [O [O ?0]]
+16 -4 -3 [O (\ a b a)] (\ a b [#unIData a])
+16 -4 20 [O (\ a b a)] (\ a [a a])
+16 -4 20 [O (\ a b a)] (case [(case tag #tailList (\ a dl)) [#unMapData @Sig]] (\ a b [#unIData a]) cre)
+16 -4 20 [O (\ a b a)] (case g [W [#equalsData cre]])
+16 -4 20 [O (\ a b a)] (case tag #tailList (\ a dl))
+16 -4 20 [O (\ a b a)] [#constrData kt [#mkCons w [#mkCons @Val [#mkCons [#constrData kt ex] closed]]]]
+16 -4 20 [O (\ a b a)] [#dropList 6 tx]
+-4 [O (\ a b a)] [('aw', -24), ('ls', -24)]
+-3 (\ a b [#unIData a]) [('ls', -23), ('right', -23)]
+5 [#constrData kt] [('pay', -30)]
+8 [O [O ?0]] [('ctx', -16), ('dat', -16), ('rng', -16)]
+../../../../.venv/bin/python go.py $n 25 60 3 8 40  3.81s user 0.02s system 98% cpu 3.894 total

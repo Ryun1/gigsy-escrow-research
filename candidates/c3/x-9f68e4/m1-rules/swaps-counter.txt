@@ -1,0 +1,28 @@
+candidates/c3/counter/best-7721.src: 975 bits, run 2264.389, price 7720.389
+11687 different programs made, 97 right on the scored transactions, 2 right on all 10002
+   +0.000 run   +0 bits      0 wrong   [#equalsData ^6 ^0]  =>  [#equalsData ^0 ^6]
+   +0.000 run   +0 bits      0 wrong   [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList  =>  [#equalsData (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList)))
+-2168.605 run  -61 bits      5 wrong   (case [#unConstrData ^0] (\ v1 (\ v2 (case v2 ^1))))  =>  unit
+-2123.444 run  -20 bits      5 wrong   (case ^0 ^3)  =>  unit
+-2022.895 run -810 bits      5 wrong   [(\ v1 [(case [#tailList ^0] v1) [^3 (\ v2 (\ v3 (\ v4 (\ v5 (\ v6 [(\ v7 (case [#subtract  =>  unit
+-1981.353 run -362 bits      5 wrong   [(case [#tailList ^1] ^0) [^4 (\ v1 (\ v2 (\ v3 (\ v4 (\ v5 [(\ v6 (case [#subtractInteger  =>  unit
+-1730.881 run -354 bits      5 wrong   (case ^0 [^9 (\ v1 (case [#equalsData ^5 v1] (\ v2 [^1 ^1]) (case ^4 ^2)))] (case ^2 (\ v3  =>  unit
+-1369.219 run -242 bits      5 wrong   [(\ v1 (case [#subtractInteger [#unIData (case [#unConstrData [v1 (\ v2 (\ v3 v1)) [#unLis  =>  unit
+-1247.899 run -204 bits      5 wrong   (case [#subtractInteger [#unIData (case [#unConstrData [^0 (\ v1 (\ v2 ^0)) [#unListData (  =>  unit
+-1234.052 run -181 bits      5 wrong   [#subtractInteger [#unIData (case [#unConstrData [^0 (\ v1 (\ v2 ^0)) [#unListData (case ^  =>  var 3
+-1234.052 run -181 bits      5 wrong   [#subtractInteger [#unIData (case [#unConstrData [^0 (\ v1 (\ v2 ^0)) [#unListData (case ^  =>  var 4
+-1234.052 run -175 bits      5 wrong   [#subtractInteger [#unIData (case [#unConstrData [^0 (\ v1 (\ v2 ^0)) [#unListData (case ^  =>  1
+-1234.052 run -182 bits      5 wrong   [#subtractInteger [#unIData (case [#unConstrData [^0 (\ v1 (\ v2 ^0)) [#unListData (case ^  =>  true
+-1234.052 run -172 bits      5 wrong   [#subtractInteger [#unIData (case [#unConstrData [^0 (\ v1 (\ v2 ^0)) [#unListData (case ^  =>  nil
+ -301.967 run -176 bits      5 wrong   (case [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #choo  =>  #headList
+ -288.119 run -153 bits      5 wrong   [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList  =>  var 1
+ -288.119 run -153 bits      5 wrong   [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList  =>  var 4
+ -288.119 run -147 bits      5 wrong   [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList  =>  1
+ -288.119 run -154 bits      5 wrong   [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList  =>  true
+ -288.119 run -144 bits      5 wrong   [#equalsData ^0 (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList  =>  nil
+ -150.374 run -122 bits      5 wrong   (case ^5 (case [#unMapData [#headList [#dropList 8 ^8]]] (\ v1 #chooseList)))  =>  var 0
+  -73.005 run  -60 bits      5 wrong   [#headList [#dropList 8 ^8]]  =>  var 0
+  -44.392 run  -41 bits      5 wrong   [#dropList 8 ^8]  =>  var 3
+  -44.392 run  -41 bits      5 wrong   [#dropList 8 ^8]  =>  var 5
+  -20.771 run  -20 bits      5 wrong   (\ v1 [^2 ^2])  =>  var 2
+0 cheaper and right

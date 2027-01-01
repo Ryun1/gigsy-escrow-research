@@ -1,0 +1,23 @@
+13539 parts of its own, 0 from others
+45 recipients, 96 donors, 13539 parts; best 7720.389, smooth 7624.55; target 7720; 4 s
+1: opened 7624.55 smooth, 976 bits, gen 0 [7-quant-1-tom-2223.tok]: 20 new right, 42 new parts, pool 65, 13 s
+2: opened 7626.89 smooth, 975 bits, gen 0 [ch-u0.tok]: 22 new right, 90 new parts, pool 87, 20 s
+3: opened 7624.55 smooth, 976 bits, gen 1 [7-quant-1-tom-2223.tok/compare@46]: 6 new right, 46 new parts, pool 93, 26 s
+4: opened 7626.89 smooth, 975 bits, gen 0 [ch-u1.tok]: 3 new right, 66 new parts, pool 96, 33 s
+5: opened 7624.55 smooth, 976 bits, gen 1 [7-quant-1-tom-2223.tok/compare@103]: 3 new right, 16 new parts, pool 99, 40 s
+6: opened 7634.43 smooth, 974 bits, gen 0 [r7734.tok]: 18 new right, 92 new parts, pool 117, 45 s
+7: opened 7626.89 smooth, 975 bits, gen 1 [ch-u0.tok/compare@79]: 2 new right, 57 new parts, pool 119, 51 s
+8: opened 7624.55 smooth, 976 bits, gen 1 [7-quant-1-tom-2223.tok/local]: 1 new right, 0 new parts, pool 120, 57 s
+9: opened 7634.43 smooth, 974 bits, gen 0 [r7734a.tok]: 4 new right, 5 new parts, pool 124, 63 s
+10: opened 7626.89 smooth, 975 bits, gen 1 [ch-u0.tok/local]: 0 new right, 0 new parts, pool 124, 69 s
+11: opened 7634.43 smooth, 974 bits, gen 1 [r7734.tok/compare@102]: 4 new right, 22 new parts, pool 128, 74 s
+12: opened 7626.89 smooth, 975 bits, gen 1 [ch-u0.tok/local]: 0 new right, 0 new parts, pool 128, 79 s
+20: opened 7650.70 smooth, 968 bits, gen 0 [ch-t0.tok]: 8 new right, 149 new parts, pool 158, 185 s
+35 opened, made 22871378, past the first transaction 269239, new right 120; 7720.389 -> 7720.389; from {"compare": 8, "constr": 3, "drop": 9, "frame": 25, "head": 7, "idiom": 5, "lam": 12, "leaf": 30, "local": 7, "lower": 3, "part": 3, "tail": 6, "wait": 2}
+  965 bits, run 2339.631, price 7751.631 (+31.631), 6 over [ch-t1.tok]
+  968 bits, run 2326.701, price 7782.701 (+62.701), 1 over [ch-t0.tok]
+  969 bits, run 2318.860, price 7774.860 (+54.860), 2 over [best-7775.src]
+  974 bits, run 2277.426, price 7733.426 (+13.426), 7 over [r7734.tok]
+  975 bits, run 2264.389, price 7720.389 (+0.389), 0 over [ch-u0.tok]
+  976 bits, run 2256.548, price 7756.548 (+36.548), 1 over [7-quant-1-tom-2223.tok]
+  983 bits, run 2255.630, price 7755.630 (+35.630), 0 over [t7756.src]

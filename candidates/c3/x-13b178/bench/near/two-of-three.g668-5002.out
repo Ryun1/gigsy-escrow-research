@@ -1,0 +1,6 @@
+start 5002.515 668 bits
+steps: at most 430 on a scored run, 1386 on a test
+35 classes, 1637 tied changes, 1166 different, 18 right by themselves; 0.8 s
+  +0.00 TakeN(0)@[30, 31] then Args@39: (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 [(\ v5 [(\ v6 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v7 [#dropList 8]))]] v5) v5)]) [v4 (\ v8 v9 v10 v11 (case [#equalsData v9 v11] [(case v10 [v8 v8] (\ v12 v13 (case v13 [v4 v8]))) v11] (\ v14 v14)))]]) (\ v15 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v16 #headList))] #dropList)]] (\ v17 #headList))] [v15 v15]))])))
+  +233.85 Wrap@[49, 56]: (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 [(\ v4 [(\ v5 [(\ v6 unit) (case (case [#unListData [#headList (case [#unConstrData v2] (\ v7 [#dropList 8]))]] v5) v5)]) [v4 (\ v8 v9 v10 v11 (case [#equalsData v11 v9] [(case v10 [v8 (\ v12 [v8 v12])] (\ v13 v14 (case v14 [v4 (\ v15 [v8 v15])]))) v11] (\ v16 v16)))]]) (\ v17 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v3 (\ v18 #headList))] #dropList)]] (\ v19 #headList))] [v17 v17]))])))
+end cut off: 594 of 1166 first changes, 1368823 second ones, 921677 run, 18 right and new, 25 s; 5002.515 -> 5000.373

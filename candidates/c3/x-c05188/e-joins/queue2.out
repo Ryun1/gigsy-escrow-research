@@ -1,0 +1,4 @@
+s-slot-o | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger SLOTS=o | complete: 2052802 terms, 481846 values, 15770358 tried, 58.8 s, 784 MB | 0 right, 0 wrong | 
+s-slot-d | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger SLOTS=d | STOPPED on time: 1906703 terms, 477395 values, 14605484 tried, 60.0 s, 738 MB | 0 right, 0 wrong | 
+s-slot-l | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger SLOTS=l | STOPPED on time: 1911406 terms, 486653 values, 14740785 tried, 60.0 s, 739 MB | 0 right, 0 wrong | 
+s-slot-w | CLASS=3 CO=80 JO=20 LIM=10173.7 ON=#lessThanInteger bnd SLOTS=w | STOPPED on terms: 3000001 terms, 894350 values, 27892866 tried, 34.7 s, 1231 MB | 0 right, 0 wrong | 

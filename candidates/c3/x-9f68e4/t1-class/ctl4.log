@@ -1,0 +1,6 @@
+## DK-xmz-h01-ours 0/1 16860137 choices, 16.2s, finished: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5086.71 core 329 bits strangers 3530/0.68M 5295/1.02M 1765/0.34M run 764.894 vk 3 vs 8 t 13/3 : [(\ y1 [(\ u unit) [(case [(case KEYS y1) y1] y1) y1]]) (\ y2 (\ y3 (\ y4 [(\ y5 [(case SIGNERS y5) y5]) (\ y6 (\ y7 (\ y8 (case [#equalsByteString [#unBData y2] [#unBData y6]] [(case y7 y8 (case y3 y4)) y8] y3))))])))]
+## NS-kgym-h10-k710 0/1 17811572 choices, 19.3s, finished: 1 right, 101 that open too much, 0 too dear for strangers
+FOUND 5115.33 core 365 bits strangers 6495/1.22M 6495/1.22M 0/0.00M run 699.665 vk 3 vs 3 t 12/3 : [(\ y10 [(\ u unit) (case (case SIGNERS [y10 y10]) [y10 y10])]) [(\ y2 (\ y3 (\ y4 (\ y5 [(\ y6 (case y2 [y6 y6])) (\ y7 (\ y8 (\ y9 (case [#equalsByteString [#unBData y8] [#unBData y4]] (case y9 [y7 y7] (case y5 [y3 y3])) y5))))])))) KEYS]]
+## ES-sxny-e716 0/1 149026970 choices, 138.9s, finished: 1 right, 1853 that open too much, 0 too dear for strangers
+FOUND 5090.10 core 371 bits strangers 6795/1.26M 6795/1.26M 0/0.00M run 630.429 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y2 [(\ y7 [(\ u unit) (case (case SIGNERS y7) y7)]) (case y1 [y2 y2])]) (\ y3 (\ y4 (\ y5 (\ y6 (case [#equalsByteString [#unBData y4] [#unBData y6]] [(case y5 [y3 y3] (\ y9 (\ y10 (case y10 (case y1 [y3 y3]))))) y6] (\ y8 y8))))))]) KEYS]

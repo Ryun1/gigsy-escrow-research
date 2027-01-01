@@ -1,0 +1,10 @@
+(\ c
+ (let (h #headList  open (\ x (case [#unConstrData x] #dropList)))
+ (let (num (\ l [#unIData (case [#unConstrData (case l (\ _ h))] (\ _ h))])
+       search (\ key k [(\ p [p p]) (\ s l (case l (\ x (case [open x] (\ a b (case [#equalsData a key] [s s] [k b])))) k))]))
+ (case [open c] (\ tx more
+ (case [#unConstrData (case more (\ _ h))] (\ _ inf
+ (case [open tx] (\ ins tr
+  (case [#tailList [#unMapData [h [#dropList 8 tr]]]] error
+   [search [h inf] (\ b _ (case [open [h b]] (\ addr ir
+       [search addr (\ o (case [#equalsData [h o] [h ir]] error (case [#subtractInteger [num o] [num inf]] error [search addr unit]))) [#unListData (case tr (\ _ h))]]))) [#unListData ins]]))))))))))

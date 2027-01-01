@@ -1,0 +1,38 @@
+110 files, 9 not priced (refuse a scored transaction, or another notation)
+10222.60	1469	2038.6	x-f4d10f/escrow-new/UNSAFE-ennyw.src
+10288.57	1471	2104.6	escrow/best-10289.src; escrow/w3-0d26ba/UNSAFE-s6-rest.src; escrow/w3-0d26ba/ref.src +2
+10290.58	1454	2194.6	escrow/w3-0d26ba/UNSAFE-w1.src
+10300.55	1471	2116.6	escrow/best-10301.src; escrow/w-0d26ba/ctx-drop.src; escrow/w-0d26ba/loop-owner.src +1
+10309.93	1472	2081.9	escrow/w-0d26ba/early-w.src; x-398a15/knots/real/escrow-early.src
+10312.82	1490	1996.8	x-9f68e4/e4-sharing/s8h.src
+10314.46	1484	2042.5	x-f4d10f/escrow-new/m5.src
+10316.28	1494	2000.3	x-9f68e4/e4-sharing/pick3.src
+10317.52	1487	2045.5	escrow/best-10318.src; escrow/r2-11124.src; x-f4d10f/escrow-new/m4.src
+10320.68	1498	1960.7	escrow/w-0d26ba/UNSAFE-ronly-const-w.src
+10332.57	1475	2104.6	x-f4d10f/escrow-new/m1c.src
+10335.23	1483	2063.2	x-f4d10f/escrow-new/m5s.src
+10339.56	1480	2067.6	escrow/w-0d26ba/v1.src
+10340.63	1472	2112.6	escrow/w-0d26ba/early-w2.src; x-f4d10f/escrow-new/l7.src
+10355.30	1498	1995.3	escrow/w-0d26ba/UNSAFE-ronly-const.src
+10363.01	1469	2179.0	x-f4d10f/escrow-new/m2.src
+10363.48	1492	2047.5	x-9f68e4/e4-sharing/eq-s8h.src
+10368.65	1469	2184.6	x-398a15/knots/real/escrow-early-snd.src
+10371.60	1511	1967.6	escrow/r2-11038.src
+10374.21	1494	2058.2	escrow/w3-0d26ba/s8.src
+10376.22	1477	2148.2	escrow/w3-0d26ba/UNSAFE-s8-w1.src
+10377.68	1490	2061.7	x-9f68e4/e4-sharing/pick2.src
+10384.10	1480	2112.1	escrow/w-0d26ba/early-a1.src
+10384.14	1495	2068.1	escrow/w-0d26ba/m1-range.src
+10397.32	1468	2213.3	x-398a15/knots/real/escrow-best-snd.src
+10397.34	1483	2125.3	x-f4d10f/escrow-new/m1d.src
+10398.15	1485	2126.2	escrow/w-0d26ba/m1-late-map.src
+10403.87	1493	2087.9	escrow/w-0d26ba/skelA2.src
+10408.44	1501	2048.4	escrow/w-0d26ba/skelC.src
+10409.32	1484	2137.3	escrow/w-0d26ba/e1-snd.src
+10412.24	1491	2096.2	escrow/w-0d26ba/dl-third.src; escrow/w-0d26ba/early-first.src
+10415.60	1515	1967.6	escrow/w-0d26ba/rc-b.src
+10415.60	1519	1967.6	escrow/w-0d26ba/rc-c.src
+10419.93	1513	1971.9	escrow/w-0d26ba/rc-a.src
+10439.48	1493	2123.5	x-f4d10f/escrow-new/l4.src
+10441.34	1491	2125.3	escrow/w-0d26ba/m1-early.src
+10448.92	1498	2088.9	escrow/w-0d26ba/UNSAFE-const-10301.src

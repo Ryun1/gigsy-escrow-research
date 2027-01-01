@@ -1,0 +1,20 @@
+2 12 worst theirs [51239, 16096516] ours [16153, 3544648] 12 locks: 1.2% mem 0.4% cpu gap from locks None
+3 42 worst theirs [60629, 18805675] ours [25444, 5619892] 12 locks: 1.9% mem 0.7% cpu gap from locks None
+4 96 worst theirs [70019, 21514834] ours [34735, 7695136] 12 locks: 2.5% mem 0.9% cpu gap from locks None
+5 174 worst theirs [79409, 24223993] ours [44026, 9770380] 12 locks: 3.2% mem 1.2% cpu gap from locks None
+6 276 worst theirs [88799, 26933152] ours [53317, 11845624] 12 locks: 3.9% mem 1.4% cpu gap from locks None
+7 402 worst theirs [98189, 29642311] ours [62608, 13920868] 12 locks: 4.6% mem 1.7% cpu gap from locks None
+8 552 worst theirs [107579, 32351470] ours [71899, 15996112] 12 locks: 5.2% mem 1.9% cpu gap from locks None
+9 726 worst theirs [116969, 35060629] ours [81190, 18071356] 12 locks: 5.9% mem 2.2% cpu gap from locks None
+10 924 worst theirs [126359, 37769788] ours [90481, 20146600] 12 locks: 6.6% mem 2.4% cpu gap from locks None
+11 1146 worst theirs [135749, 40478947] ours [99772, 22221844] 12 locks: 7.3% mem 2.7% cpu gap from locks None
+12 1392 worst theirs [145139, 43188106] ours [109063, 24297088] 12 locks: 7.9% mem 2.9% cpu gap from locks None
+20 174 worst theirs [220259, 64861378] ours [183391, 40899040] 12 locks: 13.3% mem 4.9% cpu gap from locks 90
+26 174 worst theirs [276599, 81116332] ours [239137, 53350504] 12 locks: 17.4% mem 6.4% cpu gap from locks 69
+30 174 worst theirs [314159, 91952968] ours [276301, 61651480] 12 locks: 20.1% mem 7.4% cpu gap from locks 60
+60 174 worst theirs [595859, 173227738] ours [555031, 123908800] 12 locks: 40.4% mem 14.9% cpu gap from locks 30
+123 174 worst theirs [1187429, 343904755] ours [1140364, 254649172] 12 locks: 82.9% mem 30.6% cpu gap from locks 15
+124 174 worst theirs [1196819, 346613914] ours [1149655, 256724416] 12 locks: 83.6% mem 30.8% cpu gap from locks 15
+200 174 worst theirs [1910459, 552509998] ours [1855771, 414442960] 12 locks: 135.0% mem 49.7% cpu gap from locks 9
+252 174 worst theirs [2398739, 693386266] ours [2338903, 522355648] 12 locks: 170.1% mem 62.7% cpu gap from locks 8
+worst of each size the same on scalus: True

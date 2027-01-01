@@ -1,0 +1,60 @@
+id: Q164
+track: research
+title: 'C3 H20 (escrow): a1 (2 bits to go) and m5 (5 bits) with tricks found since: picks, hits that bind
+  nothing'
+status: refuted
+created: '2026-12-30T22:29:09+00:00'
+updated: '2026-12-31T02:17:39+00:00'
+hypothesis: 'a1 (2 bits to go) and m5 (5 bits) with tricks found since: picks, hits that bind nothing'
+prediction: 'An exact program cheaper than the best for: escrow'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-escrow
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/escrow/memo.md
+  at: '2026-12-31T02:17:39+00:00'
+  session: x398-H20
+  summary: A planner over all the glue between fixed big parts, from the opened datum on, returns the
+    five known layouts and nothing cheaper than 10,288.57. The counter's end-of-list trick is right on
+    the escrow but costs 10,483.4.
+  closure_kind: slope
+  reopen_condition: A free way to prove both the redeemer's tag and that nothing follows the winner (79
+    lovelace now), or a third layout
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-escrow
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:09+00:00'
+  kind: queued->in-progress
+  who: x398-H20
+  detail: 'C3 H20 (escrow): a1 (2 bits to go) and m5 (5 bits) with tricks found since: picks, hits that
+    bind nothing'
+  snapshot: {}
+- at: '2026-12-31T02:17:39+00:00'
+  kind: in-progress->refuted
+  who: x398-H20
+  detail: ''
+  snapshot: {}

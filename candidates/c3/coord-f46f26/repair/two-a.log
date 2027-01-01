@@ -1,0 +1,8 @@
+v6-asc-w1: base price 4844.665 bits 660 steps 119.3 wrong Some(Ok(1)) in 33.708µs repair: the start is wrong on 1082, to beat 5000.38  43 regions tried, 43 complete, 2.854444083s
+   open: 0 
+v6-asc-w2: base price 4844.665 bits 660 steps 119.3 wrong Some(Ok(1)) in 58.625µs repair: the start is wrong on 1082, to beat 5000.38  8 regions tried, 8 complete, 48.699036166s
+   open: 0 
+v6-asc-k1: base price 4844.665 bits 660 steps 119.3 wrong Some(Ok(1)) in 43.875µs repair: the start is wrong on 1082, to beat 5000.38  52 regions tried, 45 complete, 220.429111917s
+   open: 7 stopped before region 52
+v6-asc-k2: base price 4844.665 bits 660 steps 119.3 wrong Some(Ok(1)) in 37.917µs repair: the start is wrong on 1082, to beat 5000.38  42 regions tried, 38 complete, 202.2339135s
+   open: 4 stopped before region 42

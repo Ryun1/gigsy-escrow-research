@@ -1,0 +1,14 @@
+start 7904.51 987 bits, smooth 7789.01, right
+3269 breaks, 8 looked at, 8 of them only accept more
+ 171 bits saved, wrong on 0 allowed and 410 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 v26 (case [#equalsData v25 v19] [v23 v23] (case.. -> unit
+ 104 bits saved, wrong on 0 allowed and 21 refused, 85 places, 0 finds: (case [#unMapData [#headList [#dropList 8 v3]]] (\ v17 #chooseList)) -> v12
+  61 bits saved, wrong on 0 allowed and 410 refused, 6 places, 0 finds: (case [#unConstrData v28] (\ v29 v30 (case v30 v27))) -> unit
+  BEST 7858.21 982 bits, smooth 7759.21, weight 28, 11 s: [(\ v0 [(\ v1 [v0 [v0 (\ v2 v3 v4 [v1 (case v4 (\ v5 #headList)) [v0 (\ v5 v6 v7 v8 v9 v10 [(\ v11 [v11 (\ v12 v13 v14 v15 (case [#subtractInteger [#unIData [v0 (case [#unMapData [#headList [#dropList 8 v3]]] (\ v16 #chooseList)) (case v15 [#ifThenElse [#equalsData v14 v12]])]] [#unIData v5]] error [v11 unit])) [#unListData (case v3 (\ v12 #headList))]]) [v1 v8]])] [#unListData v2]])]]) [v0 (\ v1 v2 v3 [(\ v4 [v4 v4]) (\ v4 v5 (case v5 [v0 (\ v6 v7 (case [#equalsData v6 v1] [v4 v4] (case v7 (case v2 v3))))] v3))])]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: (case [#equalsData v15 v13] error (case [#subtractInteger [#unIData .. -> (case [#subtractInteger [#unIData [v0 (case [#unMapData [#headList [..
+    mended: [#headList v16] -> (case v16 [#ifThenElse [#equalsData v15 v13]])
+  54 bits saved, wrong on 0 allowed and 12 refused, 89 places, 1 finds: (case [#equalsData v15 v13] error (case [#subtractInteger [#unIData .. -> (case [#subtractInteger [#unIData [v0 (case [#unMapData [#headList [..
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 0 finds: [#equalsData v15 v13] -> v7
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 0 finds: [#equalsData v15 v13] -> v8
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 0 finds: [#equalsData v15 v13] -> v10
+  20 bits saved, wrong on 0 allowed and 410 refused, 12 places, 0 finds: (case v30 v27) -> unit
+end: 8 of 8 breaks, 716 pairs, 218 ruled out by angelic runs, 0 cut short, 19397521 terms, 8018 whole checks, 16 s; start 7904.51, best 7858.21

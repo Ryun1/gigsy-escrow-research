@@ -1,0 +1,18 @@
+start 6293.9 849 bits, smooth 6167.4, 0 wrong of 10002
+  FOUND 6273.18 851 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 (case [#tailList v4] [v1 [v1 [v1 (\ v5 v6 v7 v8 v9 [(\ v10 (case [#unListData (case v3 (\ v11 #headList))] [v10 v10])) (\ v12 [v1 (\ v13 v14 (case (case [#equalsData v13 v5] false (case v6 (\ v15 v16 [#lessThanEqualsInteger [#unIData (case v16 (\ v17 #headList))] [#lookupCoin [#unBData v15] [#unBData [#headList v16]] [#unValueData (case v14 (case [#unMapData [#headList [#dropList 8 v3]]] (\ v18 #chooseList)))]]]))) (\ v19 (case v19 [v12 v12])) (\ v20 unit)))])])]]]))]]) (\ v21 v22 (case (case [#unConstrData v22] #dropList) v21))]
+    level 1, 0 s, by caseloop
+level 1: opened 1 of 1, 63 priced, kept 24 right [6, 7, 4, 7] and 6 not yet, left 16; best 6273.2, smooth 6157.7; 0 s
+  FOUND 6265.34 852 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 (case [#tailList v4] [v1 [v1 [v1 (\ v5 v6 v7 v8 v9 [(\ v10 (case [#unListData (case v3 (\ v11 #headList))] [v10 v10])) (\ v12 [v1 (\ v13 v14 (case (case [#equalsData v13 v5] false (case v6 (\ v15 v16 (case v16 (\ v17 v18 [#lessThanEqualsInteger [#unIData [#headList v18]] [#lookupCoin [#unBData v15] [#unBData v17] [#unValueData (case v14 (case [#unMapData [#headList [#dropList 8 v3]]] (\ v19 #chooseList)))]]]))))) (\ v20 (case v20 [v12 v12])) (\ v21 unit)))])])]]]))]]) (\ v22 v23 (case (case [#unConstrData v23] #dropList) v22))]
+    level 2, 4 s, by caseloop merge
+level 2: opened 30 of 30, 2792 priced, kept 37 right [13, 8, 8, 8] and 10 not yet, left 640; best 6265.3, smooth 6155.3; 4 s
+  FOUND 6229.18 847 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 (case [#tailList v4] [v1 [v1 [v1 (\ v5 v6 v7 v8 [(\ v9 v10 (case [#unListData (case v3 (\ v11 #headList))] [v9 v9])) (\ v12 [v1 (\ v13 v14 v15 (case (case [#equalsData v13 v5] false (case v6 (\ v16 v17 [#lessThanEqualsInteger [#unIData (case v17 (\ v18 #headList))] [#lookupCoin [#unBData v16] [#unBData [#headList v17]] [#unValueData (case v14 (case [#unMapData [#headList [#dropList 8 v3]]] (\ v19 #chooseList)))]]]))) (case v15 [v12 v12]) unit))])])]]]))]]) (\ v20 v21 (case (case [#unConstrData v21] #dropList) v20))]
+    level 3, 10 s, by caseloop local local
+level 3: opened 47 of 47, 3472 priced, kept 37 right [13, 8, 8, 8] and 12 not yet, left 1173; best 6229.2, smooth 6135.7; 10 s
+level 4: opened 49 of 49, 3181 priced, kept 29 right [5, 8, 8, 8] and 15 not yet, left 1114; best 6229.2, smooth 6133.3; 16 s
+level 5: opened 44 of 44, 3226 priced, kept 32 right [8, 8, 8, 8] and 12 not yet, left 1267; best 6229.2, smooth 6133.3; 24 s
+level 6: opened 44 of 44, 3264 priced, kept 32 right [8, 8, 8, 8] and 14 not yet, left 1282; best 6229.2, smooth 6133.3; 31 s
+level 7: opened 35 of 46, 2235 priced, kept 28 right [4, 8, 8, 8] and 16 not yet, left 1130; best 6229.2, smooth 6133.3; 38 s
+round 2 from 5 programs, width 60
+level 8: opened 5 of 5, 368 priced, kept 44 right [8, 12, 12, 12] and 12 not yet, left 200; best 6229.2, smooth 6133.3; 39 s
+level 9: opened 14 of 56, 1016 priced, kept 44 right [8, 12, 12, 12] and 12 not yet, left 656; best 6229.2, smooth 6133.3; 42 s
+end (time): made 679600, repeats 391983, priced 19617, tested 12139, right 307; 6293.9 -> 6229.2; moves that helped {"caseloop": 3, "local": 2, "merge": 1}

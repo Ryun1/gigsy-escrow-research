@@ -1,0 +1,44 @@
+== loose-wvr: --w wvr --beat 7720.3 --round 25 --show 12
+Thu 31 Dec 2026 08:48:10 GMT
+form wvr: 342 bits fixed, bound for the rest 5663.86, lower bound at the start 5426.38
+BOUND TOO HIGH by 28.92: names {NF1} waiting [DAT] facts 0 want PDAT (pop) costs 71.04: #unConstrData
+BOUND TOO HIGH by 28.92: names {NF1} waiting [DAT] facts 0 want PDAT (pop) costs 71.04: #unConstrData
+BOUND TOO HIGH by 28.92: names {NF1} waiting [DAT] facts 0 want PDAT * costs 71.04: #unConstrData
+BOUND TOO HIGH by 2.16: names {N1I} waiting [N1] facts 0 want N1I * costs 70.77: #unIData
+BOUND TOO HIGH by 28.92: names {NF2} waiting [DAT] facts 0 want PDAT (pop) costs 71.04: #unConstrData
+BOUND TOO HIGH by 28.92: names {NF2} waiting [DAT] facts 0 want PDAT * costs 71.04: #unConstrData
+BOUND TOO HIGH by 28.92: names {NF1} waiting [DAT] facts 0 want PDAT (pop) costs 71.04: #unConstrData
+BOUND TOO HIGH by 28.92: names {DAT} waiting [DAT] facts 0 want PDAT * costs 71.04: #unConstrData
+BOUND TOO HIGH by 28.92: names {NF1} waiting [DAT] facts 0 want PDAT * costs 71.04: #unConstrData
+BOUND TOO HIGH by 99.97: names {OUTSD FO DAT} waiting [PDAT' T2] facts 2 want PDAT (finder) costs 495.94: {fo pdat pdat}
+BOUND TOO HIGH by 99.97: names {TF2 FO DAT} waiting [PDAT' T2] facts 2 want PDAT (finder) costs 495.94: {fo pdat pdat}
+bound 5663.9: 32166487 states, 52109056 solved, 0 answers, 520.1s OVER THE LIMIT
+14731405 819.8 names {REDD VAL NF1 NF2} waiting [] facts 5 want DF0
+ 3699019 881.5 names {REDD OF1 N1 KN} waiting [N1I' REDD' JUNK RT] facts 5 want DIFF (args)
+ 3486676 1352.0 names {REDD VAL KN} waiting [VAL' RT' UNIT'] facts 13 want UNIT (args)
+ 3122342 378.0 names {VAL KN} waiting [VAL' A2VAL' VAL' UNIT' UNIT' JUNK] facts 4 want DF0 (args)
+ 1934586 433.6 names {REDD OF1 N1 KN} waiting [UNIT' N1' UNIT' N1I' JUNK RT] facts 5 want N1I (args)
+ 1629394 1445.4 names {REDD VAL KN} waiting [UNIT' REDD' VAL' JUNK] facts 9 want EQ (args)
+ 1335622 270.9 names {REDD DF0 KN} waiting [REDD' UNIT' N1I' UNIT' RT] facts 1 want DIFF (args)
+ 1211751 688.5 names {RT KN} waiting [NF2 JUNK] facts 9 want UNIT *
+ 1118758 819.8 names {REDD VAL KN} waiting [VAL' JUNK] facts 5 want N1 (args)
+ 1062460 1019.9 names {REDD OF1 KN} waiting [UNIT' REDD'] facts 1 want A6N1 (args)
+  672059 468.0 names {TF0 TF1 OF1 KN} waiting [UNIT' TF8' JUNK JUNK] facts 4 want TF8 (args)
+  547632 1248.3 names {T TF1 VAL KN} waiting [T' VAL' TF2 JUNK JUNK JUNK] facts 12 want TF8 (args)
+  522158 885.5 names {RT OF1 KN} waiting [VAL JUNK] facts 4 want A2N1 (pop)
+  517559 846.2 names {N VAL VV DAT} waiting [NI' JUNK DF0 JUNK] facts 4 want DIFF (finder)
+  498072 833.2 names {VAL FO NF1 VV T2} waiting [DF0] facts 6 want DF0
+  490589 376.1 names {DF0 KN} waiting [N1' JUNK DF0'] facts 0 want DIFF (args)
+  486241 588.2 names {REDD KN} waiting [UNIT' UNIT' REDM' UNIT'] facts 1 want N1 (args)
+  448707 81.3 names {REDD DAT} waiting [NF2 UNIT N1I JUNK RT] facts 1 want N1I *
+  432518 767.0 names {REDD N1 KN} waiting [JUNK RT] facts 9 want VV (pop)
+  426214 1218.9 names {T TF1 INSD INFO N1} waiting [TF0] facts 8 want TF8 *
+  382443 943.3 names {REDD VAL FO NF2 VV T2} waiting [K T2' RT NF2 JUNK JUNK] facts 7 want DF0 (finder)
+  338593 706.6 names {RT VAL KN} waiting [] facts 5 want PDAT *
+  326779 631.7 names {VAL NF1 DAT DF0} waiting [VV NF2 OF0] facts 0 want A6N1 (pop)
+  324392 408.0 names {VAL DF0 KN} waiting [A2N1' UNIT' VAL' JUNK] facts 4 want N1I (args)
+  320035 327.3 names {TF0 TF1 TF2} waiting [JUNK TF3 JUNK TF2 TF0 JUNK] facts 0 want TF8 (pop)
+332 states where the bound was too high
+100 times a third continuation was refused
+exit 0
+Thu 31 Dec 2026 10:32:16 GMT

@@ -1,0 +1,6 @@
+== two-of-three
+two-of-three-8231803366.hex: 5404  96 bytes (746 bits, 6 spare)  11524 mem  7142284 cpu  111.7 steps
+two-of-three-8231585003.hex: 5382  95 bytes (741 bits, 3 spare)  11953 mem  7094906 cpu  116.0 steps
+two-of-three-8232006540.hex: 5349  94 bytes (735 bits, 1 spare)  11991 mem  7216951 cpu  116.3 steps
+two-of-three-8231049994.hex: 5425  96 bytes (748 bits, 4 spare)  12021 mem  7027756 cpu  117.0 steps
+6986 runs; differ from the reference: [('two-of-three-8231803366.hex', 0, None), ('two-of-three-8231585003.hex', 0, None), ('two-of-three-8232006540.hex', 0, None), ('two-of-three-8231049994.hex', 0, None)]

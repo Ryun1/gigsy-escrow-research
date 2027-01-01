@@ -1,0 +1,63 @@
+== G under 5002.53, 25 s, as run.sh 
+5150208 choices, 25.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5000.005, 25 s, as run.sh 
+5596160 choices, 25.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== H under 5000.005, 25 s, as run.sh 
+5422080 choices, 25.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== Y under 5000.005, 25 s, as run.sh 
+4185856 choices, 25.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5002.53, 20 s, as run.sh STEP=(\ q (case KEYS [q q])) 
+3254016 choices, 20.0s, CUT OFF: 1 right, 8 that open too much, 0 too dear for strangers
+FOUND 5002.52 core 323 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 806.847 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [y1 (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 [y1 y5])))) y8] (\ y9 y9))))))]]) (\ y10 (case KEYS [y10 y10]))]
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 20 s, as run.sh STEP=(\ q (case KEYS [q q])) 
+3628032 choices, 20.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== H under 5000.005, 15 s, as run.sh STEP=(\ h j m (case m [(case KEYS h) h])) 
+526140 choices, 2.5s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== H under 5101.95, 15 s, as run.sh STEP=(\ h j m (case m [(case KEYS h) h])) 
+4057856 choices, 15.0s, CUT OFF: 1 right, 0 that open too much, 0 too dear for strangers
+FOUND 5101.90 core 333 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 862.236 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [[[y1 (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y5 y8] [[(case y6 y7 y1) y7] y8] (\ y9 y9))))))] (\ y13 error)] unit]]) (\ y10 (\ y11 (\ y12 (case y12 [(case KEYS y10) y10]))))]
+== Y under 5000.005, 15 s, as run.sh STEP=(\ h m (case m [(case KEYS h) h])) 
+683562 choices, 1.9s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5000.005, 15 s, as run.sh START=[p b] 
+4334336 choices, 15.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5000.005, 25 s, as run.sh STEP=(\ q (case KEYS [q q])) START=?12:b END=?12
+7878400 choices, 25.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 10 s, --lets 1 --lits 0 STEP=(\ q (case KEYS [q q])) START=?12:b END=?12
+3454464 choices, 10.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 10 s, --lets 1 STEP=(\ q (case KEYS [q q])) START=?12:b END=?12
+3592448 choices, 10.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 10 s, --lets 2 --lits 0 STEP=(\ q (case KEYS [q q])) START=?12:b END=?12
+4005120 choices, 10.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5002.53, 40 s, as run.sh STEP=(\ q (case KEYS [q q])) START=?28:b,p END=?12:p
+14675456 choices, 40.0s, CUT OFF: 1 right, 8 that open too much, 0 too dear for strangers
+FOUND 5002.52 core 323 bits strangers 8593/5.08M 8593/5.08M 0/0.00M run 806.847 vk 3 vs 3 t 12/3 : [(\ y1 [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [y1 (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 [y1 y5])))) y8] (\ y9 y9))))))]]) (\ y10 (case KEYS [y10 y10]))]
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 45 s, as run.sh STEP=(\ q (case KEYS [q q])) START=?28:b,p END=?12:p
+15549952 choices, 45.0s, CUT OFF: 0 right, 9 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 30 s, as run.sh STEP=(\ q (case KEYS [q q])) START=?40:b,p,p END=?12
+9815741 choices, 25.9s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5000.005, 20 s, --lits 0 --lets 1 STEP=(\ q (case KEYS [q q])) START=?28:b,p END=?12:p
+7002368 choices, 20.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 20 s, --lits 0 --lets 1 --par 12 --aref 8 STEP=(\ q (case KEYS [q q])) START=?28:b,p END=?12:p
+6104064 choices, 20.0s, CUT OFF: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 20 s, as run.sh STEP=(\ q (case KEYS [q q])) START=?28:b,p END=?30:p
+2394741 choices, 7.1s, finished: 0 right, 8 that open too much, 0 too dear for strangers
+wrong 4937.74 core 317 bits strangers 0/0.00M 5403/4.21M 0/0.00M run 786.076 vk 3 vs 3 t 12/3 : [(\ y3 [(\ u unit) (case (case SIGNERS y3) y3)]) [(\ y10 (case KEYS [y10 y10])) (\ y5 (\ y6 (\ y7 (\ y8 (case [#equalsData y6 y8] [(case y7 [y5 y5] (\ y11 (\ y12 (case y12 (case y12 [y5 (\ y13 error)]))))) y8] (\ y9 y9))))))]]   OPENS [1, 4, 5]
+== G under 5000.005, 55 s, --hist STEP=?18 START=?28:b,p END=?30:p
+17344768 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+[1, 1, 1, 3, 7, 21, 51, 135, 339, 921, 2462, 6795, 18888, 53452, 147674, 389093, 935216, 1945868, 3217056, 3984391, 3468074, 1933198, 659570, 235309, 169809, 111021, 50203, 13143, 2065]
+== G under 5002.53, 55 s, as run.sh STEP=?38 START=?28:b,p END=?30:p
+21585152 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5000.005, 55 s, as run.sh STEP=?38 START=?28:b,p END=?30:p
+21929984 choices, 55.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers
+== G under 5000.005, 30 s, as run.sh STEP=?22 START=?44:b,b,p END=?46:p,s,s
+9995776 choices, 30.0s, CUT OFF: 0 right, 3 that open too much, 0 too dear for strangers

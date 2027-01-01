@@ -1,0 +1,38 @@
+id: Q151
+track: research
+title: 'C3 H7 (the five near misses): One bit comes from odd-sized changes made two or three at a time,
+  padding at constants inc'
+status: queued
+created: '2026-12-30T22:28:58+00:00'
+updated: '2026-12-31T12:59:36+00:00'
+hypothesis: One bit comes from odd-sized changes made two or three at a time, padding at constants included
+prediction: 'An exact program cheaper than the best for: the five near misses'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-breed
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T22:28:58+00:00'
+  kind: queued->in-progress
+  who: x398-H7
+  detail: 'C3 H7 (the five near misses): One bit comes from odd-sized changes made two or three at a time,
+    padding at constants inc'
+  snapshot: {}
+- at: '2026-12-31T12:59:36+00:00'
+  kind: in-progress->queued
+  who: x398-H7
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}
+- at: '2026-12-31T12:59:36.608124+00:00'
+  kind: released
+  who: x398-H7
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}

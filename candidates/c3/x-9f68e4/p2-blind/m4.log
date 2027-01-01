@@ -1,0 +1,20 @@
+start 6430.0 875 bits, smooth 6314.5, 0 wrong of 10002
+  FOUND 6320.40 862 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 [(\ v5 (case [#unListData (case v3 (\ v6 #headList))] [v5 v5])) (\ v7 [v1 (\ v8 v9 v10 (case [#tailList v4] [v1 [v1 [v1 (\ v11 v12 v13 v14 v15 (case (case v12 (\ v16 v17 (case v17 (\ v18 v19 (case [#equalsData v8 v11] false [#lessThanEqualsInteger [#unIData [#headList v19]] [#lookupCoin [#unBData v16] [#unBData v18] [#unValueData [#headList v9]]]]))))) (case v10 [v7 v7]) (case [#tailList [#unMapData [#headList [#dropList 8 v3]]]] error unit)))]]]))])])]]) (\ v20 v21 (case (case [#unConstrData v21] #dropList) v20))]
+    level 1, 0 s, by idiom
+level 1: opened 1 of 1, 170 priced, kept 30 right [6, 8, 8, 8] and 8 not yet, left 90; best 6320.4, smooth 6221.4; 0 s
+level 2: opened 38 of 38, 4621 priced, kept 28 right [4, 8, 8, 8] and 11 not yet, left 150; best 6320.4, smooth 6221.4; 7 s
+level 3: opened 39 of 39, 4074 priced, kept 28 right [4, 8, 8, 8] and 14 not yet, left 934; best 6320.4, smooth 6221.4; 10 s
+level 4: opened 42 of 42, 3184 priced, kept 28 right [4, 8, 8, 8] and 14 not yet, left 1036; best 6320.4, smooth 6221.4; 14 s
+round 2 from 2 programs, width 60
+level 5: opened 2 of 2, 160 priced, kept 37 right [4, 9, 12, 12] and 12 not yet, left 56; best 6320.4, smooth 6221.4; 14 s
+level 6: opened 49 of 49, 4163 priced, kept 40 right [4, 12, 12, 12] and 14 not yet, left 1058; best 6320.4, smooth 6221.4; 19 s
+level 7: opened 54 of 54, 3716 priced, kept 40 right [4, 12, 12, 12] and 14 not yet, left 1335; best 6320.4, smooth 6221.4; 25 s
+round 3 from 2 programs, width 90
+level 8: opened 2 of 2, 160 priced, kept 39 right [4, 9, 12, 14] and 13 not yet, left 53; best 6320.4, smooth 6221.4; 26 s
+level 9: opened 52 of 52, 4228 priced, kept 58 right [4, 18, 18, 18] and 15 not yet, left 1077; best 6320.4, smooth 6221.4; 33 s
+level 10: opened 66 of 73, 2996 priced, kept 58 right [4, 18, 18, 18] and 14 not yet, left 1752; best 6320.4, smooth 6221.4; 45 s
+round 4 from 2 programs, width 135
+level 11: opened 2 of 2, 161 priced, kept 39 right [4, 9, 12, 14] and 13 not yet, left 54; best 6320.4, smooth 6221.4; 46 s
+level 12: opened 43 of 52, 2881 priced, kept 78 right [4, 20, 27, 27] and 18 not yet, left 982; best 6320.4, smooth 6221.4; 52 s
+level 13: opened 33 of 96, 1786 priced, kept 78 right [4, 20, 27, 27] and 18 not yet, left 1018; best 6320.4, smooth 6221.4; 56 s
+end (time): made 2346910, repeats 1315663, priced 32300, tested 22705, right 581; 6430.0 -> 6320.4; moves that helped {"idiom": 1}

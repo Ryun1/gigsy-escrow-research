@@ -1,0 +1,62 @@
+id: Q194
+track: research
+title: 'C3 S8 (all): inline every helper, then try every way to share with up to k names'
+status: refuted
+created: '2026-12-31T14:00:55+00:00'
+updated: '2026-12-31T16:48:31+00:00'
+hypothesis: Sharing chosen all at once beats our one-step join and outline moves on a right program we
+  hold
+prediction: It finds a held-out known improvement, then a program under a live price
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- exhaustive-sharing
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/letopt/memo.md
+  at: '2026-12-31T16:48:31+00:00'
+  session: x13b-letopt
+  summary: 'Sharing search on the escrow: no find. All four sharing controls passed. 10,174 with up to
+    4 names finished, nothing under 10,173.78; about 1,280 other right programs with up to 3 names finished,
+    nothing under it. A fault that hid 71 programs was found on review and those were redone. The search
+    that changes the program first failed both controls, so it says little.'
+  closure_kind: cell
+  reopen_condition: 'a new escrow layout within about 100 of the live price written after 15:40 UTC on
+    31 December, or a kind of sharing the tool leaves out: separate headList and tailList uses turned
+    into one case, helpers passed through their own self argument, more than 3 holes, delayed arguments;
+    or a real run on another contract'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - exhaustive-sharing
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T14:00:55+00:00'
+  kind: queued->in-progress
+  who: x13b-letopt
+  detail: 'C3 S8 (all): inline every helper, then try every way to share with up to k names'
+  snapshot: {}
+- at: '2026-12-31T16:48:31+00:00'
+  kind: in-progress->refuted
+  who: x13b-letopt
+  detail: ''
+  snapshot: {}

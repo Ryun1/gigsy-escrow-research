@@ -1,0 +1,16 @@
+start: 5167.5 726 bits, 0 wrong of 10002
+read in: 79 values
+the goal is wrong on 0 transactions
+round 0: 127 values, 176 forms, 0 wrong; 0 s
+round 1: 129 values, 190 forms, 0 wrong; 0 s
+round 2: 129 values, 190 forms, 0 wrong; 0 s
+1 goals
+helper [headList [sndPair [unConstrData [headList s6]]]] for 7
+helper [tailList [sndPair [unConstrData [headList s6]]]] for 7
+helper [tailList [tailList [tailList [tailList [tailList s6]]]]] for 5
+round 0: 236 values, 332 forms, 6 wrong; 0 s
+round 1: 236 values, 332 forms, 6 wrong; 1 s
+8 searches; 1 s so far
+pass 2.5,0.05,0.002,12: 0 with a program, best 0.0 (was 1000000000.0); 1 s
+pass 2,0.2,0.01,2: 0 with a program, best 0.0 (was 1000000000.0); 2 s
+done

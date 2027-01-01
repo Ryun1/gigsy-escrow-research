@@ -1,0 +1,1 @@
+(\ v0 v1 (case (case [#unConstrData v0] #dropList) (\ v1 v2 (case (case [#unConstrData v1] #dropList) (\ a b (case (case [#unConstrData v2] #dropList) (\ c d (case (case [#unConstrData a] #dropList) (\ e f (case (case [#unConstrData c] #dropList) (\ g h [g h a b c d e f])))))))))))

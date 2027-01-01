@@ -1,0 +1,2 @@
+(\ ctx (case (case [#unConstrData ctx] #dropList) (\ tx r
+  (let (d (case [#unConstrData [#headList (case [#unConstrData [#headList [#tailList r]]] #dropList)]] (\ z #headList)) s (\ s h t (case [#equalsData h d] (case t [s s]) unit))) (case [#unListData [#headList (case [#unConstrData tx] (\ z [#dropList 8]))]] [s s])))))

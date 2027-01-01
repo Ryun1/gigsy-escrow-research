@@ -1,0 +1,4 @@
+-- A main fixed, bodies open | 5086.72 --lits 0 --ts 12 --kinds s:1,n:2 --par 8 --aref 4 : 4655724 choices, 4.3s, finished: 0 right, 300 that open too much, 0 too dear for strangers
+-- A2 the last two t's open | 5086.72 --lits 0 --ts 12 --kinds s:1,n:2 --par 8 --aref 4 : 50750464 choices, 60.0s, CUT OFF: 0 right, 3 that open too much, 0 too dear for strangers
+-- C b87, main fixed | 5086.72 --lits 0 --ts 12 --kinds s:1,n:2 --par 8 --aref 4 : 52480000 choices, 60.0s, CUT OFF: 0 right, 30 that open too much, 0 too dear for strangers
+-- B main open | 5086.72 --lits 0 --ts 12 --par 8 --aref 4 : 51222784 choices, 60.0s, CUT OFF: 0 right, 0 that open too much, 0 too dear for strangers

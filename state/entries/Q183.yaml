@@ -1,0 +1,59 @@
+id: Q183
+track: research
+title: 'C3 S7 (all): protocol 11 builtins and constant case, by type, in ways not in BLOCKS.md'
+status: refuted
+created: '2026-12-31T13:09:50+00:00'
+updated: '2026-12-31T13:25:11+00:00'
+hypothesis: A builtin or constant type replaces a part for less
+prediction: A program that passes keep.sh at a lower unrounded price than the live one
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- builtin-uses
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/builtins/memo.md
+  at: '2026-12-31T13:25:11+00:00'
+  session: x13b-builtins
+  summary: 'Builtin and constant uses found in other people''s code replace no part for less. Built: one
+    #valueContains (shop 6,091.19, swap 6,377.38), one pair constant for both strings (shop 6,008.84),
+    keys as a Value (two-of-three 5,695.76). New tool builtins/run.py prices any builtin or constant on
+    the judge''s machine.'
+  closure_kind: cell
+  reopen_condition: 'protocol 12 (case on Data, #policies, #keepPolicies), or a layout where a Value is
+    already in hand'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - builtin-uses
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:50+00:00'
+  kind: queued->in-progress
+  who: x13b-builtins
+  detail: 'C3 S7 (all): protocol 11 builtins and constant case, by type, in ways not in BLOCKS.md'
+  snapshot: {}
+- at: '2026-12-31T13:25:11+00:00'
+  kind: in-progress->refuted
+  who: x13b-builtins
+  detail: ''
+  snapshot: {}

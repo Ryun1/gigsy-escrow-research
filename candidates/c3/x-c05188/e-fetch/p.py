@@ -1,0 +1,5 @@
+s=open("plan.py").read()
+s=s.replace("        for n in pool:\n","        for n in (() if st else pool):      # a value written out is opened only on an empty stack: popping first costs the same\n",1)
+s=s.replace("    # by hand\n","    if st: return out\n    # by hand\n")
+s=s.replace("heapq.heappush(q, (d + c, next(n), z))","heapq.heappush(q, (d + c + gs[z], next(n), z))")
+open("plan.py","w").write(s)

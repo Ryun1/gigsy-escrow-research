@@ -1,0 +1,3 @@
+; r9 with the map opened, as every merged program does
+(let (W (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))])) O (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+[O [O (\ _ tx cr (case cr (\ red i (case i [O (\ _ opt _ (case opt [O [O (\ cre dl _ _ (case [#dropList 6 tx] [O [O [O (\ s _ _ _ (\ u (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dl]]] (case [#unMapData (case u [W [#equalsData cre]])] (\ _ _ (case [#unConstrData red] (\ t n (case t error (case n error unit)))))))))]]]))]]))]))))]])

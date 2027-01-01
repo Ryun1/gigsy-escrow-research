@@ -1,0 +1,51 @@
+sha256 of the hex text, no newline: 150024f8723aefe3e1c39f5d83da96819f58fb4d8159a52161074b9f0020772f 126 bytes with the CBOR head
+group: contexts, allowed, differences
+  rows, one redeemer                                 156 6 0
+  rows, no redeemers (impossible)                    156 0 0
+  rows, two redeemers                                1560 0 0
+  rows, three                                        156 0 0
+  rows, six                                          156 0 0
+  a second output to us, later                       484 0 0
+  value x datum x script                             480 2 0
+  the same, two redeemers                            960 0 0
+  the same, others round it                          480 2 0
+  a second output to us, after                       480 0 0
+  a second output to us, before                      480 0 0
+  each purpose beside ours                           1264 0 0
+  one redeemer, not ours (impossible)                336 126 0
+  many redeemers                                     32 0 0
+  any redeemer                                       160 60 0
+  address x address                                  76 38 0
+  count + k                                          273 21 0
+  count + k, two redeemers                           273 0 0
+  our datum not a number                             10 0 0
+  other purposes, alone                              1554 0 0
+  another purpose beside a spend                     777 0 0
+  datum of our coin                                  11 5 0
+  place of our coin                                  25 16 0
+  several of our coins, one redeemer (impossible)    18 12 0
+  several locks                                      18 0 0
+  random                                             5991 2331 0
+total 16366 2619 0
+  mutant no redeemers check                                 caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant one or two redeemers                               caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant no value check                                     caught, first by: rows, one redeemer | right ones it allows: 3, looked at 352
+  mutant only the value's ADA compared                      caught, first by: rows, one redeemer | right ones it allows: 3, looked at 352
+  mutant n+1 or n+2                                         caught, first by: value x datum x script | right ones it allows: 10, looked at 2123
+  mutant n or n+1                                           caught, first by: rows, one redeemer | right ones it allows: 3, looked at 365
+  mutant n+1 or n+3                                         caught, first by: value x datum x script | right ones it allows: 10, looked at 2144
+  mutant a second output to us allowed                      caught, first by: rows, one redeemer | right ones it allows: 1, looked at 105
+  mutant only the next output looked at for a second        caught, first by: rows, one redeemer | right ones it allows: 3, looked at 690
+  mutant the first coin taken for ours                      caught, first by: place of our coin | right ones it allows: 138, looked at 9839
+  mutant both searches compare the first field only         caught, first by: rows, one redeemer | right ones it allows: 1, looked at 339
+  mutant opens for any mint                                 caught, first by: other purposes, alone | right ones it allows: 129, looked at 7483
+  mutant opens for any withdrawal                           caught, first by: other purposes, alone | right ones it allows: 129, looked at 7609
+  mutant opens for any certificate                          caught, first by: other purposes, alone | right ones it allows: 129, looked at 7735
+  mutant opens for any vote                                 caught, first by: other purposes, alone | right ones it allows: 129, looked at 9436
+  mutant opens for any proposal                             caught, first by: other purposes, alone | right ones it allows: 129, looked at 9562
+budget, % of 16.5M mem and 10G cpu: organiser, ours
+  440 outputs elsewhere, ours last           1 16.6 15.9   1 7.2 8.4  
+  440 outputs elsewhere, ours first          1 16.6 15.9   1 7.2 8.4  
+  440 inputs, ours last                      1 10.6 11.5   1 7.2 8.0  
+  200 and 200                                1 12.4 12.5   1 6.5 7.5  
+  a value of 1,250 tokens                    1 4.0 7.2   1 1.7 5.4  

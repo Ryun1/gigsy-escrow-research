@@ -1,0 +1,14 @@
+  FOUND 5578.606 751 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 (case (case v4 (\ h5 t6 t6)) [v1 [v1 [v1 (\ v7 v8 v9 v10 v11 [(\ v12 (case [#unListData (case v3 (\ v13 #headList))] [v12 v12])) (\ v14 [v1 (\ v15 v16 v17 (case (case [#equalsData v15 v7] false (case v8 (\ v18 v19 [#lessThanEqualsInteger [#unIData (case v19 (\ v20 #headList))] [#lookupCoin [#unBData v18] [#unBData [#headList v19]] [#unValueData [#headList v16]]]]))) (case v17 [v14 v14]) unit))])])]]]))]]) (\ v21 v22 (case (case [#unConstrData v22] #dropList) v21))]
+    0 s, by local
+  FOUND 5578.498 751 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 (case [#tailList v4] [v1 [v1 [v1 (\ v5 v6 v7 v8 v9 [(\ v10 (case [#unListData (case v3 (\ v11 #headList))] [v10 v10])) (\ v12 [v1 (\ v13 v14 v15 (case (case [#equalsData v13 v5] false (case v6 (\ v16 v17 [#lessThanEqualsInteger [#unIData (case v17 (\ v18 #headList))] [#lookupCoin [#unBData v16] [#unBData (case v17 (\ h19 t20 h19))] [#unValueData [#headList v14]]]]))) (case v15 [v12 v12]) unit))])])]]]))]]) (\ v21 v22 (case (case [#unConstrData v22] #dropList) v21))]
+    0 s, by local
+  FOUND 5571.575 745 bits: [(\ v1 [v1 [v1 (\ v2 v3 v4 (case [#tailList v4] [v1 [v1 [v1 (\ v5 v6 v7 v8 v9 [(\ v10 (case [#unListData (case v3 (\ v11 #headList))] [v10 v10])) (\ v12 [v1 (\ v13 v14 v15 (case (case [#equalsData v13 v5] false (case v6 (\ v16 v17 (case v17 (\ v18 v19 [#lessThanEqualsInteger [#unIData [#headList v19]] [#lookupCoin [#unBData v16] [#unBData v18] [#unValueData [#headList v14]]]]))))) (case v15 [v12 v12]) unit))])])]]]))]]) (\ v20 v21 (case (case [#unConstrData v21] #dropList) v20))]
+    1 s, by merge
+the front (bits, run cost, price):
+  real 744 pad 0 run 1355.42 price 5579.42 kept 12
+  real 745 pad 0 run 1347.57 price 5571.57 kept 12
+  real 748 pad 0 run 1355.42 price 5579.42 kept 12
+  real 749 pad 0 run 1347.57 price 5571.57 kept 12
+  real 751 pad 0 run 1354.50 price 5578.50 kept 12
+  real 752 pad 0 run 1346.66 price 5614.66 kept 12
+end: opened 64, priced 4983, right 78; 5579.416 -> 5571.575

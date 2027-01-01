@@ -1,0 +1,14 @@
+8674 parts of its own, 719 from others
+132 recipients, 132 donors, 9393 parts; best 5989.882, smooth 5857.49; target 5945.2; 3 s
+1: opened 5857.49 smooth, 800 bits, gen 0 [near-5990.src]: 35 new right, 125 new parts, pool 167, 3 s
+2: opened 5857.88 smooth, 799 bits, gen 0 [h0.src]: 25 new right, 67 new parts, pool 192, 4 s
+3: opened 4900.54 smooth, 759 bits, gen 1 [h0.src/frame@37]: 11 new right, 0 new parts, pool 203, 65 s
+4: opened 5857.88 smooth, 800 bits, gen 1 [h0.src/local]: 18 new right, 23 new parts, pool 221, 66 s
+5: opened 5867.77 smooth, 799 bits, gen 0 [g0.src]: 22 new right, 36 new parts, pool 243, 67 s
+6: opened 5020.84 smooth, 776 bits, gen 1 [near-5990.src/part@34]: 7 new right, 0 new parts, pool 250, 130 s
+6 opened, made 3601030, past the first transaction 2068427, new right 79; 5989.882 -> 5989.882; from {"compare": 4, "constr": 4, "drop": 2, "frame": 4, "head": 11, "hoist": 1, "idiom": 8, "lam": 2, "leaf": 23, "local": 3, "part": 3, "tail": 10, "wait": 4}
+  799 bits, run 1501.882, price 5989.882 (+44.682), 0 over [h0.src]
+  800 bits, run 1501.493, price 6033.493 (+88.293), 1 over [near-5990.src]
+  806 bits, run 1500.575, price 6032.575 (+87.375), 7 over [near-5990.src/head@14]
+  814 bits, run 1494.959, price 6070.959 (+125.759), 7 over [h0.src/constr@65]
+  815 bits, run 1494.569, price 6070.569 (+125.369), 0 over [near-5990.src/constr@62]

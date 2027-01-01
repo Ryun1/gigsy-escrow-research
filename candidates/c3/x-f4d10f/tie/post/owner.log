@@ -1,0 +1,5 @@
+reference.hex: 9630  184 bytes (1453 bits, 3 spare)  19027 mem  6048007 cpu  179.0 steps
+owner.hex: 3350  63 bytes (485 bits, 3 spare)  6469 mem  2833961 cpu  62.0 steps
+reference.hex: other uses all refused, of 6878
+owner.hex: other uses all refused, of 6878
+{"file":"candidates/c3/x-f4d10f/tie/post/owner.hex","ok":true,"mem":6469,"cpu":2833961,"bytes":63,"cost":3350,"par":9630,"checks":20002,"hard":20000,"extra":20000,"allowed":15203}

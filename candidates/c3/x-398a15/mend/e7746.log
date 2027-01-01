@@ -1,0 +1,833 @@
+start 7746.03 977 bits, smooth 7619.53, right
+3109 breaks, 11 looked at, 11 of them only accept more
+  BEST 7746.03 977 bits, smooth 7619.53, weight 6, 5 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v6
+    mended: v6 -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v16 #headList))] [#unIData v5]]
+ 180 bits saved, wrong on 0 allowed and 42 refused, 77 places, 1 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v6
+  find 7746.03 977 bits, smooth 7619.53, weight 6, 9 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v7
+    mended: v7 -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v16 #headList))] [#unIData v5]]
+ 180 bits saved, wrong on 0 allowed and 42 refused, 77 places, 1 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v7
+ 151 bits saved, wrong on 0 allowed and 410 refused, 37 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v20
+ 149 bits saved, wrong on 0 allowed and 42 refused, 81 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v11
+ 120 bits saved, wrong on 0 allowed and 410 refused, 41 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v18
+  75 bits saved, wrong on 0 allowed and 21 refused, 84 places, 0 finds: [#unMapData [#headList [#dropList 8 v2]]] -> v8
+  61 bits saved, wrong on 0 allowed and 410 refused, 5 places, 0 finds: (case [#unConstrData v28] (\ v29 v30 (case v30 v27))) -> unit
+  find 7746.03 981 bits, smooth 7641.53, weight 27, 24 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] (\ v16 error) #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: (case [#equalsData v15 v11] error #headList) -> #headList
+    mended: #headList -> (case [#equalsData v15 v11] (\ v255 error) #headList)
+  find 7746.03 983 bits, smooth 7652.53, weight 28, 24 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] unit #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: (case [#equalsData v15 v11] error #headList) -> #headList
+    mended: #headList -> (case [#equalsData v15 v11] unit #headList)
+  54 bits saved, wrong on 0 allowed and 12 refused, 88 places, 2 finds: (case [#equalsData v15 v11] error #headList) -> #headList
+  find 7746.03 981 bits, smooth 7641.53, weight 27, 24 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] (\ v16 error) #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: [#equalsData v15 v11] -> v6
+    mended: (case v6 error #headList) -> (case [#equalsData v15 v11] (\ v255 error) #headList)
+  find 7746.03 983 bits, smooth 7652.53, weight 28, 24 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] unit #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: [#equalsData v15 v11] -> v6
+    mended: (case v6 error #headList) -> (case [#equalsData v15 v11] unit #headList)
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 2 finds: [#equalsData v15 v11] -> v6
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 0 finds: [#equalsData v15 v11] -> v7
+  20 bits saved, wrong on 0 allowed and 410 refused, 11 places, 0 finds: (case v30 v27) -> unit
+end: 11 of 11 breaks, 954 pairs, 273 ruled out by angelic runs, 2 cut short, 26345754 terms, 7029 whole checks, 24 s; start 7746.03, best 7746.03
+start 7746.03 977 bits, smooth 7619.53, right
+3109 breaks, 1747 looked at, 11 of them only accept more
+  BEST 7746.03 977 bits, smooth 7619.53, weight 6, 2 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v6
+    mended: v6 -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v16 #headList))] [#unIData v5]]
+ 180 bits saved, wrong on 0 allowed and 42 refused, 77 places, 1 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v6
+  find 7746.03 977 bits, smooth 7619.53, weight 6, 2 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    broke: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v7
+    mended: v7 -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v16 #headList))] [#unIData v5]]
+ 180 bits saved, wrong on 0 allowed and 42 refused, 77 places, 1 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v7
+ 151 bits saved, wrong on 0 allowed and 410 refused, 37 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v20
+ 149 bits saved, wrong on 0 allowed and 42 refused, 81 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v11
+ 120 bits saved, wrong on 0 allowed and 410 refused, 41 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v18
+  75 bits saved, wrong on 0 allowed and 21 refused, 84 places, 0 finds: [#unMapData [#headList [#dropList 8 v2]]] -> v8
+  61 bits saved, wrong on 0 allowed and 410 refused, 5 places, 0 finds: (case [#unConstrData v28] (\ v29 v30 (case v30 v27))) -> unit
+  54 bits saved, wrong on 0 allowed and 12 refused, 88 places, 0 finds: (case [#equalsData v15 v11] error #headList) -> #headList
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 0 finds: [#equalsData v15 v11] -> v6
+  31 bits saved, wrong on 0 allowed and 12 refused, 90 places, 0 finds: [#equalsData v15 v11] -> v7
+  20 bits saved, wrong on 0 allowed and 410 refused, 11 places, 0 finds: (case v30 v27) -> unit
+ 200 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (\ v16 #headList)
+ 200 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> #equalsData
+ 199 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v0
+ 199 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v1
+ 199 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v2
+ 199 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v3
+ 199 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v18
+ 199 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v19
+ 199 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> v22 with v22=v20
+ 197 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> unit
+ 196 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (\ v16 #headList)
+ 196 bits saved, wrong on 24 allowed and 0 refused, 23 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [#equalsData v25] with v25=v0
+ 196 bits saved, wrong on 24 allowed and 0 refused, 23 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [#equalsData v25] with v25=v1
+ 196 bits saved, wrong on 24 allowed and 0 refused, 23 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [#equalsData v25] with v25=v2
+ 196 bits saved, wrong on 24 allowed and 0 refused, 23 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [#equalsData v25] with v25=v3
+ 196 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> #equalsData
+ 195 bits saved, wrong on 24 allowed and 0 refused, 23 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [v22 v22] with v22=v0
+ 195 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [v22 v22] with v22=v1
+ 195 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [v22 v22] with v22=v2
+ 195 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> [v22 v22] with v22=v3
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v0
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v1
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v2
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v3
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v18
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v19
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v20
+ 195 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> v22 with v22=v21
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v0
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v1
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v2
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v3
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v4
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v5
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v6
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v7
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v8
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v9
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v10
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v11
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v12
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15] with v15=v13
+ 192 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#unIData v5]
+ 192 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25] with v25=v0
+ 192 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25] with v25=v1
+ 192 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25] with v25=v2
+ 192 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25] with v25=v3
+ 192 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25] with v25=v18
+ 191 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> (\ v22 [v22 v22])
+ 191 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> (\ v26 [v23 v23]) with v23=v0
+ 191 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> (\ v26 [v23 v23]) with v23=v1
+ 191 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> (\ v26 [v23 v23]) with v23=v2
+ 191 bits saved, wrong on 24 allowed and 0 refused, 24 places, 0 finds: (\ v18 v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v2.. -> (\ v26 [v23 v23]) with v23=v3
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v0
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v1
+ 189 bits saved, wrong on 24 allowed and 0 refused, 68 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v2
+ 189 bits saved, wrong on 24 allowed and 0 refused, 68 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v3
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v4
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v5
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v6
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v7
+ 189 bits saved, wrong on 24 allowed and 0 refused, 68 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v8
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v9
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v10
+ 189 bits saved, wrong on 24 allowed and 0 refused, 60 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v11
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v0
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v1
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v2
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v3
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v4
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v5
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v6
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v7
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v8
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v9
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v10
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v11
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v12
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v13
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15] with v15=v14
+ 188 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#unIData v5]
+ 188 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> error
+ 188 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25] with v25=v0
+ 188 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25] with v25=v1
+ 188 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25] with v25=v2
+ 188 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25] with v25=v3
+ 188 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25] with v25=v18
+ 188 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25] with v25=v19
+ 187 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> (\ v22 [v22 v22])
+ 187 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> (\ v26 [v23 v23]) with v23=v0
+ 187 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> (\ v26 [v23 v23]) with v23=v1
+ 187 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> (\ v26 [v23 v23]) with v23=v2
+ 187 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> (\ v26 [v23 v23]) with v23=v3
+ 187 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> (\ v26 [v23 v23]) with v23=v18
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v0
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v1
+ 185 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v2
+ 185 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v3
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v4
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v5
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v6
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v7
+ 185 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v8
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v9
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v10
+ 185 bits saved, wrong on 24 allowed and 0 refused, 61 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v11
+ 185 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. with v13=v12
+ 185 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (case v19 v21) with v21=v0
+ 185 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (case v19 v21) with v21=v1
+ 185 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (case v19 v21) with v21=v2
+ 185 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (case v19 v21) with v21=v3
+ 185 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (case v19 v21) with v21=v18
+ 185 bits saved, wrong on 24 allowed and 0 refused, 25 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (case v19 v21) with v21=v19
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v0
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v1
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v2
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v3
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v18
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v19
+ 184 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25] with v25=v20
+ 183 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v22 [v22 v22])
+ 183 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v26 [v23 v23]) with v23=v0
+ 183 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v26 [v23 v23]) with v23=v1
+ 183 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v26 [v23 v23]) with v23=v2
+ 183 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v26 [v23 v23]) with v23=v3
+ 183 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v26 [v23 v23]) with v23=v18
+ 183 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> (\ v26 [v23 v23]) with v23=v19
+ 182 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> unit
+ 181 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtr.. -> (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er..
+ 181 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #subtractInteger
+ 181 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #unIData
+ 181 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #unConstrData
+ 181 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #equalsData
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v0
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v1
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v2
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v3
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v18
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v19
+ 181 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (case v19 v21) with v21=v20
+ 180 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v13
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v0
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v1
+ 180 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v2
+ 180 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v3
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v4
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v5
+ 180 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v8
+ 180 bits saved, wrong on 16 allowed and 18 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v9
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v10
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v11
+ 180 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v12
+ 180 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v14
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v0
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v1
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v2
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v3
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v18
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v19
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v20
+ 180 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25] with v25=v21
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v22 [v22 v22])
+ 179 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v0
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v1
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v2
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v3
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v18
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v19
+ 179 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> (\ v26 [v23 v23]) with v23=v20
+ 177 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #headList
+ 177 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (case v19 v21)
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v0
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v1
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v2
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v3
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v4
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v5
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v6
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v7
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v8
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v9
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v10
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v11
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v12
+ 176 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#equalsData v15 v11] with v15=v13
+ 176 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25 v18] with v25=v0
+ 176 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25 v18] with v25=v1
+ 176 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25 v18] with v25=v2
+ 176 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25 v18] with v25=v3
+ 176 bits saved, wrong on 24 allowed and 0 refused, 26 places, 0 finds: (\ v19 v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (c.. -> [#equalsData v25 v18] with v25=v18
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v22 [v22 v22])
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v0
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v1
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v2
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v3
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v18
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v19
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v20
+ 175 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> (\ v26 [v23 v23]) with v23=v21
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v0
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v1
+ 174 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v2
+ 174 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v3
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v4
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v5
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v6
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v7
+ 174 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v8
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v9
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v10
+ 174 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v11
+ 173 bits saved, wrong on 24 allowed and 0 refused, 70 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (\ v16 #headList)
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v0
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v1
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v2
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v3
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v4
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v5
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v6
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v7
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v8
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v9
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v10
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v11
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v12
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v13
+ 172 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#equalsData v15 v11] with v15=v14
+ 172 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25 v18] with v25=v0
+ 172 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25 v18] with v25=v1
+ 172 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25 v18] with v25=v2
+ 172 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25 v18] with v25=v3
+ 172 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25 v18] with v25=v18
+ 172 bits saved, wrong on 24 allowed and 0 refused, 27 places, 0 finds: (\ v20 v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case .. -> [#equalsData v25 v18] with v25=v19
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v0
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v1
+ 170 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v2
+ 170 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v3
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v4
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v5
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v6
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v7
+ 170 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v8
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v9
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v10
+ 170 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v11
+ 170 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. with v13=v12
+ 168 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v0
+ 168 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v1
+ 168 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v2
+ 168 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v3
+ 168 bits saved, wrong on 24 allowed and 0 refused, 29 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v18
+ 168 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v19
+ 168 bits saved, wrong on 24 allowed and 0 refused, 28 places, 0 finds: (\ v21 [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#eq.. -> [#equalsData v25 v18] with v25=v20
+ 166 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtr.. -> [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v..
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v0
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v1
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v2
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v3
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v4
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v5
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v6
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v7
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v8
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v9
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v10
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v11
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v12
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v13
+ 165 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v14
+ 165 bits saved, wrong on 20 allowed and 6 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#unIData v5]
+ 164 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v0
+ 164 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v1
+ 164 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v2
+ 164 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v3
+ 164 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v18
+ 164 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v19
+ 164 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v20
+ 164 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: [(\ v22 [v22 v22]) (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsDat.. -> [#equalsData v25 v18] with v25=v21
+ 161 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> unit
+ 160 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> #equalsData
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v0
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v1
+ 159 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v2
+ 159 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v3
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v4
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v5
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v6
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v7
+ 159 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v8
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v9
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v10
+ 159 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v11
+ 159 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v0
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v1
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v2
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v3
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v18
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v19
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v20
+ 159 bits saved, wrong on 24 allowed and 0 refused, 31 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> v24 with v24=v21
+ 157 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> error
+ 157 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> unit
+ 156 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> #equalsData
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v0
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v1
+ 155 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v2
+ 155 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v3
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v4
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v5
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v6
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v7
+ 155 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v8
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v9
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v10
+ 155 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v11
+ 155 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v12
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v0
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v1
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v2
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v3
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v18
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v19
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v20
+ 155 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v21
+ 155 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> v24 with v24=v23
+ 153 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> unit
+ 152 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> #equalsData
+ 151 bits saved, wrong on 24 allowed and 0 refused, 76 places, 0 finds: (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtr.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c..
+ 151 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> unit
+ 151 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v24
+ 151 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v0
+ 151 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v1
+ 151 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v2
+ 151 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v3
+ 151 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v18
+ 151 bits saved, wrong on 24 allowed and 30 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v19
+ 151 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v21
+ 151 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> v25 with v25=v23
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v0
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v1
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v2
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v3
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v4
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v5
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v6
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v7
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v8
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v9
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v10
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v11
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v12
+ 150 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case [#equalsData v15 v11] error #headList) with v15=v13
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #subtractInteger
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #unIData
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #unConstrData
+ 150 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #equalsData
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v0
+ 149 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v1
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v2
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v3
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v4
+ 149 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v5
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v6
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v7
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v8
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v9
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v10
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v12
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v13
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v14
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v13
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v0
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v1
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v2
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v3
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v4
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v5
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v6
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v7
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v8
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v9
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v10
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v11
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v12
+ 149 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> v15 with v15=v14
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (\ v15 (case [#equalsData v15 v11] error #headList))
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v0
+ 146 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v1
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v2
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v3
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v4
+ 146 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v5
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v6
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v7
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v8
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v9
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v10
+ 146 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v11
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v12
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case [#equalsData v15 v11] error #headList) with v15=v13
+ 146 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> #headList
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v0
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v1
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v2
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v3
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v18
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v19
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v20
+ 144 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25] with v25=v21
+ 143 bits saved, wrong on 24 allowed and 0 refused, 33 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v0
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v1
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v2
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v3
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v18
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v19
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v20
+ 143 bits saved, wrong on 24 allowed and 0 refused, 30 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [v23 v23] with v23=v21
+ 142 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (\ v15 (case [#equalsData v15 v11] error #headList))
+ 142 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (\ v16 #headList)
+ 142 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> error
+ 141 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (case v19 v21)
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v0
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v1
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v2
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v3
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v18
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v19
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v20
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v21
+ 140 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25] with v25=v23
+ 139 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v0
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v1
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v2
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v3
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v18
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v19
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v20
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> (\ v26 [v23 v23]) with v23=v21
+ 139 bits saved, wrong on 24 allowed and 0 refused, 34 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [v23 v23]
+ 137 bits saved, wrong on 24 allowed and 0 refused, 37 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> (case v19 v21)
+ 136 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> unit
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v0
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v1
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v2
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v3
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v18
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v19
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v20
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v21
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v23
+ 136 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25] with v25=v24
+ 135 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> #unIData
+ 135 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> #unConstrData
+ 135 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> #equalsData
+ 135 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> (\ v26 [v23 v23])
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v0
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v1
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v2
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v3
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v4
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v5
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v6
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v7
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v8
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v9
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v10
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v11
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v12
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v13
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15] with v15=v14
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v13
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v0
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v1
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v2
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v3
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v4
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v5
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v6
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v7
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v8
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v9
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v10
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v11
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v12
+ 134 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> v15 with v15=v14
+ 133 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> (case v19 v21)
+ 131 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> #headList
+ 131 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> (\ v26 [v23 v23])
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v0
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v1
+ 128 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v2
+ 128 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v3
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v4
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v5
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v6
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v7
+ 128 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v8
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v9
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v10
+ 128 bits saved, wrong on 24 allowed and 0 refused, 64 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v11
+ 128 bits saved, wrong on 24 allowed and 0 refused, 76 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))
+ 128 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v0
+ 128 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v1
+ 128 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v2
+ 128 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v3
+ 128 bits saved, wrong on 24 allowed and 0 refused, 35 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v18
+ 128 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v19
+ 128 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v20
+ 128 bits saved, wrong on 24 allowed and 0 refused, 32 places, 0 finds: (\ v23 v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [.. -> [#equalsData v25 v18] with v25=v21
+ 127 bits saved, wrong on 24 allowed and 0 refused, 15 places, 0 finds: (\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (.. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v0
+ 127 bits saved, wrong on 24 allowed and 0 refused, 15 places, 0 finds: (\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (.. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v1
+ 127 bits saved, wrong on 24 allowed and 0 refused, 15 places, 0 finds: (\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (.. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v2
+ 127 bits saved, wrong on 24 allowed and 0 refused, 15 places, 0 finds: (\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (.. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v3
+ 127 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> (\ v16 #headList)
+ 127 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> error
+ 126 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v0
+ 126 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v1
+ 126 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v2
+ 126 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v3
+ 126 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v4
+ 126 bits saved, wrong on 24 allowed and 0 refused, 69 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v5
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v0
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v1
+ 124 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v2
+ 124 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v3
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v4
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v5
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v6
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v7
+ 124 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v8
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v9
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v10
+ 124 bits saved, wrong on 24 allowed and 0 refused, 65 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v11
+ 124 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (\ v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case .. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. with v13=v12
+ 124 bits saved, wrong on 24 allowed and 0 refused, 77 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v0
+ 124 bits saved, wrong on 24 allowed and 0 refused, 39 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v1
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v2
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v3
+ 124 bits saved, wrong on 24 allowed and 0 refused, 39 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v18
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v19
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v20
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v21
+ 124 bits saved, wrong on 24 allowed and 0 refused, 36 places, 0 finds: (\ v24 (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 .. -> [#equalsData v25 v18] with v25=v23
+ 123 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 .. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v0
+ 123 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 .. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v1
+ 123 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 .. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v2
+ 123 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 .. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v3
+ 123 bits saved, wrong on 24 allowed and 0 refused, 18 places, 0 finds: [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 .. -> (\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8.. with v5=v4
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v0
+ 123 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v1
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v2
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v3
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v4
+ 123 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v5
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v6
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v7
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v8
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v9
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v10
+ 123 bits saved, wrong on 24 allowed and 0 refused, 74 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v11
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v12
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v13
+ 123 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (case [#equalsData v15 v11] error #headList) with v15=v14
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v0
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v1
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v2
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v3
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v4
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v5
+ 122 bits saved, wrong on 24 allowed and 0 refused, 62 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v6
+ 122 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> unit
+ 121 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> unit
+ 121 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> #equalsData
+ 120 bits saved, wrong on 24 allowed and 0 refused, 78 places, 0 finds: (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtr.. -> [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c..
+ 120 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> #unConstrData
+ 120 bits saved, wrong on 24 allowed and 0 refused, 73 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> #equalsData
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v0
+ 120 bits saved, wrong on 24 allowed and 0 refused, 41 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v1
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v2
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v3
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v19
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v20
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v21
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v23
+ 120 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (case v24 [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (.. -> [#equalsData v25 v18] with v25=v24
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v0
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v1
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v2
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v3
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v18
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v19
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v20
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v21
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v23
+ 120 bits saved, wrong on 24 allowed and 0 refused, 38 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> v25 with v25=v24
+ 119 bits saved, wrong on 24 allowed and 0 refused, 67 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> (\ v15 (case [#equalsData v15 v11] error #headList))
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v0
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v1
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v2
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v3
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v4
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v5
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v6
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v7
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v8
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v9
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v10
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v11
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v12
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v13
+ 119 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15] with v15=v14
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v13
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v0
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v1
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v2
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v3
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v4
+ 119 bits saved, wrong on 24 allowed and 0 refused, 76 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v5
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v6
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v7
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v8
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v9
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v10
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v11
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v12
+ 119 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> v15 with v15=v14
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v0
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v1
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v2
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v3
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v4
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v5
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v6
+ 118 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v7
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v0
+ 118 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v1
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v2
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v3
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v4
+ 118 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v5
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v6
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v7
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v8
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v9
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v10
+ 118 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v11
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v12
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v13
+ 118 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (c.. -> [#equalsData v15 v11] with v15=v14
+ 116 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> #headList
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v0
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v1
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v2
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v3
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v4
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v5
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v6
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v7
+ 114 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: (\ v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dro.. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v8
+ 113 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case .. -> [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #h..
+ 112 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> (\ v16 #headList)
+ 110 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v0
+ 110 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v1
+ 110 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v2
+ 110 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v3
+ 110 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v4
+ 110 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headL.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v5
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v0
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v1
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v2
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v3
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v4
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v5
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v6
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v7
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v8
+ 110 bits saved, wrong on 24 allowed and 0 refused, 43 places, 0 finds: [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList .. -> (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v1.. with v10=v9
+ 109 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #h..
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v0
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v1
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v2
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v3
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v4
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v5
+ 106 bits saved, wrong on 24 allowed and 0 refused, 44 places, 0 finds: (\ v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList.. -> [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] .. with v10=v6
+ 106 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> unit
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v0
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v1
+ 105 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v2
+ 105 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v3
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v4
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v5
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v6
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v7
+ 105 bits saved, wrong on 24 allowed and 0 refused, 71 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v8
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v9
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v10
+ 105 bits saved, wrong on 24 allowed and 0 refused, 63 places, 0 finds: (\ v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (c.. -> (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. with v13=v11
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v0
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v1
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v2
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v3
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v18
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v19
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v20
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v21
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v23
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [#equalsData v25] with v25=v24
+ 105 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> #equalsData
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v0
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v1
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v2
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v3
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v4
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v5
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v6
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v7
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v8
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v9
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v10
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v11
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v12
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v13
+ 104 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] er.. -> [#equalsData v15] with v15=v14
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: [v0 (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v.. -> [v23 v23]
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v0
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v1
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v2
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v3
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v18
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v19
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v20
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v21
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v23
+ 104 bits saved, wrong on 24 allowed and 0 refused, 40 places, 0 finds: (\ v25 (case [#equalsData v25 v18] (\ v26 [v23 v23]) (case v19 v21))) -> v25 with v25=v24
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v0
+ 103 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v1
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v2
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v3
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v4
+ 103 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v5
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v6
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v7
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v8
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v9
+ 103 bits saved, wrong on 24 allowed and 0 refused, 72 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v10
+ 103 bits saved, wrong on 24 allowed and 0 refused, 75 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v11
+ 103 bits saved, wrong on 24 allowed and 0 refused, 56 places, 0 finds: [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v.. -> [#equalsData v15 v11] with v15=v12
+end: 760 of 1747 breaks, 62369 pairs, 20773 ruled out by angelic runs, 1 cut short, 202687905 terms, 311218 whole checks, 110 s; start 7746.03, best 7746.03
+start 7746.03 977 bits (977 before the constant), smooth 7619.53, right
+names worked out again: 5 right programs, 3 s; 572 names, 151 ruled out, 0 cut short, 57941903 terms
+    7793.41 997 bits, smooth 7688.91: without the name v5 of [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData .., worked out as (case [#unConstrData v6] (\ v16 #headList))
+    7793.41 997 bits, smooth 7688.91: without the name v5 of [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData .., worked out as (case [#unConstrData v6] (\ v17 #headList))
+    7798.70 974 bits, smooth 7699.70: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as [#sndPair [#unConstrData v28]]
+    7798.70 974 bits, smooth 7699.70: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as [#sndPair [#unConstrData v28]]
+    7746.03 977 bits, smooth 7619.53: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as (case [#unConstrData v28] (\ v255 v240 v240))
+one mend: 1928 breaks, 169343 pairs, 0 cut short; 5 right programs in all, 25 s
+  BEST 7746.03 977 bits (977 before the constant), smooth 7619.53, 25 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) v0))]
+    first: (one step)
+    then: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as (case [#unConstrData v28] (\ v255 v240 v240))
+  find 7746.03 977 bits (977 before the constant), smooth 7619.53, 47 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    first: (one step)
+    then: broke (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> v15 with v15=v10; mended (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 v10)) -> (case [#unMapData [#headList [#dropList 8 v2]]] (\ v255 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v16 #headList))] [#unIData v5]] error v10)))
+dropped checks from the start: 5 breaks, 343 pairs, 2 cut short, 47 s
+end: second step from 5 (dropped checks) and 0 (every break) of 5 programs, 57 breaks, 4866 pairs, 1364 ruled out by angelic runs, 2 cut short, 28367492 terms, 106798 whole checks, 54 s; start 7746.03, best 7746.03
+start 7746.03 977 bits (977 before the constant), smooth 7619.53, right
+names worked out again: 5 right programs, 3 s; 572 names, 151 ruled out, 0 cut short, 57941903 terms
+    7793.41 997 bits, smooth 7688.91: without the name v5 of [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData .., worked out as (case [#unConstrData v6] (\ v16 #headList))
+    7793.41 997 bits, smooth 7688.91: without the name v5 of [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData .., worked out as (case [#unConstrData v6] (\ v17 #headList))
+    7798.70 974 bits, smooth 7699.70: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as [#sndPair [#unConstrData v28]]
+    7798.70 974 bits, smooth 7699.70: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as [#sndPair [#unConstrData v28]]
+    7746.03 977 bits, smooth 7619.53: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as (case [#unConstrData v28] (\ v255 v240 v240))
+one mend: 1928 breaks, 169343 pairs, 0 cut short; 5 right programs in all, 25 s
+  BEST 7746.03 977 bits (977 before the constant), smooth 7619.53, 25 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case (case [#unConstrData v1] (\ v2 v3 v3)) v0))]
+    first: (one step)
+    then: without the name v30 of (case [#unConstrData v28] (\ v29 v30 (case v30 v27))), worked out as (case [#unConstrData v28] (\ v255 v240 v240))
+  find 7746.03 977 bits (977 before the constant), smooth 7619.53, 47 s: [(\ v0 [v0 [v0 (\ v1 v2 v3 (case [(\ v4 [(case [#tailList v3] v4) [v0 (\ v5 v6 v7 v8 v9 [(\ v10 [v10 (\ v11 v12 v13 (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v15 #headList))] [#unIData v5]] error v10)))) [#unListData (case v2 (\ v11 #headList))]]) (case v8 v4)])]]) [v0 (\ v4 v5 v6 v7 [(\ v8 [v8 v8]) (\ v8 v9 (case v9 [v0 (\ v10 (case [#equalsData v10 v4] (\ v11 [v8 v8]) (case v5 v7)))] v7))])] [#unListData v1]] error unit))]]) (\ v0 v1 (case [#unConstrData v1] (\ v2 v3 (case v3 v0))))]
+    first: (one step)
+    then: broke (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ .. -> v15 with v15=v10; mended (case [#unMapData [#headList [#dropList 8 v2]]] (\ v14 v10)) -> (case [#unMapData [#headList [#dropList 8 v2]]] (\ v255 (case [#subtractInteger [#unIData (case [#unConstrData (case v13 (\ v15 (case [#equalsData v15 v11] error #headList)))] (\ v16 #headList))] [#unIData v5]] error v10)))
+dropped checks from the start: 6 breaks, 469 pairs, 3 cut short, 47 s
+end: second step from 5 (dropped checks) and 5 (every break) of 5 programs, 9536 breaks, 842149 pairs, 332039 ruled out by angelic runs, 3 cut short, 96551387 terms, 524591 whole checks, 99 s; start 7746.03, best 7746.03

@@ -1,0 +1,10 @@
+Wed 30 Dec 2026 21:53:37 GMT
+ok     3306.51 478 bits wanted 3306.51 | owner --beat 3307
+ok     3349.59 485 bits wanted 3349.59 | owner --beat 3349.6 --miss 3252,1980467
+ok     3397.11 485 bits wanted 3397.11 | owner --beat 3400 --bodies 2
+ok     3474.91 483 bits wanted 3474.91 | owner --beat 3480 --bodies 0 --openers 2
+ok     5238.73 764 bits wanted 5349.22 | time-lock --beat 5360
+ok     4995.64 699 bits wanted 4995.64 | time-lock --beat 4995.7 --bodies 2
+ok     5028.60 687 bits wanted 5028.60 | time-lock --beat 5029 --bodies 0 --openers 2
+ok     5934.68 789 bits wanted 5934.68 | shop --beat 5935 --bodies 0 --openers 2
+ok     6229.18 847 bits wanted 6229.18 | swap --beat 6229.2 --bodies 0 --openers 2

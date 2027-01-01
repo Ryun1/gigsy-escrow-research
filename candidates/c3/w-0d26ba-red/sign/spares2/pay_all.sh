@@ -1,0 +1,1 @@
+cd /Users/xxxx/auto-research/gigsy-escrow-research; O=candidates/c3/w-0d26ba-red/sign/spares2; for n in swap shop counter; do .venv/bin/python $O/pay_run.py $n > $O/$n.out 2>&1; node --no-warnings --import ./third_party/Gigsy-round3/scripts/ts-hooks.mjs $O/scalus.mjs $PWD/$O/$n/cases.txt > $O/$n-scalus.out 2>&1; done

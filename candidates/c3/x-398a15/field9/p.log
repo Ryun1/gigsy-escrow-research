@@ -1,0 +1,52 @@
+counter-array-late.src: 7749.551 = 124 bytes (975 bits) + 2293.55 run, 0 wrong of 6002
+counter-array.src: 7899.208 = 127 bytes (992 bits) + 2311.21 run, 0 wrong of 6002
+counter-base.src: 7720.389 = 124 bytes (975 bits) + 2264.39 run, 0 wrong of 6002
+program 0: approx 7720.39 975 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter-number-helper.src: 8039.183 = 129 bytes (1012 bits) + 2363.18 run, 0 wrong of 6002
+program 0: approx 8039.18 1012 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter-one-walk.src: 7872.770 = 127 bytes (995 bits) + 2284.77 run, 0 wrong of 6002
+program 0: approx 7872.77 995 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter-outs-picked.src: 7829.971 = 126 bytes (988 bits) + 2285.97 run, 0 wrong of 6002
+program 0: approx 7829.97 988 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter-rest-refuses.src: 7873.160 = 127 bytes (995 bits) + 2285.16 run, 0 wrong of 6002
+program 0: approx 7873.16 995 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter-rest-skipped.src: 7763.471 = 125 bytes (982 bits) + 2263.47 run, 0 wrong of 6002
+program 0: approx 7763.47 982 bits | 0 of 10002 wrong: lets out 0, refuses 0
+counter-tail-named.src: 7873.019 = 127 bytes (995 bits) + 2285.02 run, 0 wrong of 6002
+program 0: approx 7873.02 995 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-array-late.src: 5963.847 = 101 bytes (788 bits) + 1519.85 run, 0 wrong of 6002
+shop-array.src: 6113.503 = 104 bytes (808 bits) + 1537.50 run, 0 wrong of 6002
+shop-base.src: 5934.685 = 101 bytes (788 bits) + 1490.68 run, 0 wrong of 6002
+program 0: approx 5934.68 788 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-number-helper.src: 6253.478 = 106 bytes (828 bits) + 1589.48 run, 0 wrong of 6002
+program 0: approx 6253.48 828 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-one-walk.src: 6043.066 = 103 bytes (805 bits) + 1511.07 run, 0 wrong of 6002
+program 0: approx 6043.07 805 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-opener.src: 6098.065 = 103 bytes (805 bits) + 1566.07 run, 0 wrong of 6002
+program 0: approx 6098.07 805 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-outs-picked.src: 6044.266 = 103 bytes (805 bits) + 1512.27 run, 0 wrong of 6002
+program 0: approx 6044.27 805 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-rest-refuses.src: 6087.455 = 104 bytes (808 bits) + 1511.46 run, 0 wrong of 6002
+program 0: approx 6087.46 808 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-rest-skipped.src: 5977.767 = 102 bytes (795 bits) + 1489.77 run, 0 wrong of 6002
+program 0: approx 5977.77 795 bits | 0 of 10002 wrong: lets out 0, refuses 0
+shop-tail-named.src: 6043.314 = 103 bytes (805 bits) + 1511.31 run, 0 wrong of 6002
+program 0: approx 6043.31 805 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-array-late.src: 6258.340 = 108 bytes (847 bits) + 1506.34 run, 0 wrong of 6002
+swap-array.src: 6407.997 = 111 bytes (864 bits) + 1524.00 run, 0 wrong of 6002
+swap-base.src: 6229.178 = 108 bytes (847 bits) + 1477.18 run, 0 wrong of 6002
+program 0: approx 6229.18 847 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-number-helper.src: 6547.972 = 113 bytes (884 bits) + 1575.97 run, 0 wrong of 6002
+program 0: approx 6547.97 884 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-one-walk.src: 6381.560 = 111 bytes (867 bits) + 1497.56 run, 0 wrong of 6002
+program 0: approx 6381.56 867 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-opener.src: 6436.559 = 111 bytes (864 bits) + 1552.56 run, 0 wrong of 6002
+program 0: approx 6436.56 864 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-outs-picked.src: 6338.760 = 110 bytes (860 bits) + 1498.76 run, 0 wrong of 6002
+program 0: approx 6338.76 860 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-rest-refuses.src: 6381.949 = 111 bytes (867 bits) + 1497.95 run, 0 wrong of 6002
+program 0: approx 6381.95 867 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-rest-skipped.src: 6272.260 = 109 bytes (854 bits) + 1476.26 run, 0 wrong of 6002
+program 0: approx 6272.26 854 bits | 0 of 10002 wrong: lets out 0, refuses 0
+swap-tail-named.src: 6381.808 = 111 bytes (867 bits) + 1497.81 run, 0 wrong of 6002
+program 0: approx 6381.81 867 bits | 0 of 10002 wrong: lets out 0, refuses 0

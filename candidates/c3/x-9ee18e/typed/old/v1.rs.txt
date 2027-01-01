@@ -1,0 +1,382 @@
+//! typed: two-of-three skeletons from templates with holes, pruned by the kind of every value. See memo.md.
+//! A program is run on small cases with keys as numbers. A hole is filled only when a case that must open gets there AND something looks at its value:
+//! an argument stays undecided until it's applied, taken apart, compared or handed out, so what it may be is known from what's done with it.
+//! Pieces with fixed price: FLD (fields of tx from 8 on), OPT (the option as a list [o]), (HL e) #headList, (UL e) #unListData, (KO e) the keys of o, (eq x y miss hit).
+use std::sync::{atomic::*, Arc, Mutex};
+use std::time::Instant;
+const NO: u16 = u16::MAX;
+const NIL: u32 = u32::MAX;
+const ST: f32 = 6.9236;
+// heads
+const UND: u8 = 0; const VAR: u8 = 1; const LAM: u8 = 2; const UNIT: u8 = 3; const HOPT: u8 = 4; const HFLD: u8 = 5; const HEQ: u8 = 6; const HERR: u8 = 7;
+// elims
+const OPEN: u8 = 0; const SHUT: u8 = 1; const APP: u8 = 2; const CASE: u8 = 3; const WHL: u8 = 4; const WUL: u8 = 5; const WKO: u8 = 6;
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum V { U, Key(u8), Sig(u8), KL(u8), SL(u8), OL(u8), FL(u8), RL(u8), RO, SF, J, B(bool), Clo(u16, u32), Th(u32), X }
+#[derive(Clone, Copy, Debug)]
+struct Pos { h: u8, lv: u8, d: u8, min: u8, a: u16, b: u16, el: u16, sc: u16, up: u8 } // up: 1 = argument of a let, 2 = body of a lambda
+#[derive(Clone, Copy, Debug)]
+struct El { k: u8, d: u8, a: u16, b: u16, nx: u16, sc: u16, own: u16, first: bool }
+#[derive(Clone, Copy)]
+struct Sc { lam: u16, up: u16 }
+#[derive(Clone, Copy)]
+struct Lam { uses: u8, need: u8 }
+#[derive(Clone, Copy)]
+struct Th { p: u16, env: u32, v: V, prev: u32 }
+#[derive(Clone, Copy)]
+struct Kf { t: u8, v: V, el: u16, env: u32, nx: u32 } // t: 0 Arg v, 1 El el env, 2 Force v=Th, 3 Case el env, 4 HL, 5 UL, 6 KO, 7 EqX pos=el env, 8 EqY v=key
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum S { Eval(u16, u32), Elim(V, u16, u32), Ret(V), BranchB(u16, u32), Acc, Dead, Fin }
+#[derive(Clone, Copy)]
+struct Run { s: S, blk: bool, k: u32, tl: u32, cost: f32, steps: u16, hits: u8, miss: u8, f: u8, case: u16 }
+enum Tr { P(u16, Pos), E(u16, El), T(u32, V), L(u16, Lam) }
+#[derive(Clone)]
+struct Case { seq: Vec<u8>, ok: bool, scored: bool }
+#[derive(Clone, Copy)]
+struct Sv { np: usize, ne: usize, ns: usize, nen: usize, nk: usize, nt: usize, tr: usize, bits: i32, mins: i32, holes: i32, u: i32, fl: bool, op: bool, eq: bool, ul: bool, ko: bool }
+struct W {
+    p: Vec<Pos>, e: Vec<El>, sc: Vec<Sc>, lam: Vec<Lam>, env: Vec<(V, u32)>, k: Vec<Kf>, t: Vec<Th>, tr: Vec<Tr>, runs: Vec<Run>, cases: Arc<Vec<Case>>,
+    s: Sv, lim: f32, base: f32, fin: bool, nodes: u64, sh: Arc<Sh>, o: O, stack: Vec<Run>, depth: usize, leaf: usize, id: usize, hist: Vec<u64>,
+}
+#[derive(Clone, Copy)]
+struct O { split: usize, tx: bool, wrap: bool, show: usize, sub: bool, maxsteps: u16, noeq2: bool, sample: u64 }
+struct Sh { stop: AtomicBool, claimed: Vec<AtomicU8>, leaves: AtomicUsize, done: AtomicUsize, found: Mutex<Vec<(f32, i32, String)>>, bad: Mutex<Vec<(usize, String)>>, nbad: AtomicU64, t0: Instant, secs: f64, full: Vec<Case>, nodes: AtomicU64 }
+
+fn price(bits: i32, run: f32) -> f32 { 44.0 * (((bits + 1 + 7) / 8 + 2) as f32) + run }
+const C_FLD: f32 = 9.0 * ST + 3.62 + 9.65; const C_OPT: f32 = 10.0 * ST + 3.62 + 7.84 + 8.78; const C_HL: f32 = 3.0 * ST + 7.843; const C_UL: f32 = 2.0 * ST + 3.715; const C_KO: f32 = 8.0 * ST + 3.62 + 7.843 + 3.715; const C_EQ: f32 = 3.0 * ST + 80.55;
+impl W {
+    fn setp(&mut self, i: u16, n: Pos) { self.tr.push(Tr::P(i, self.p[i as usize])); self.p[i as usize] = n; }
+    fn sete(&mut self, i: u16, n: El) { self.tr.push(Tr::E(i, self.e[i as usize])); self.e[i as usize] = n; }
+    fn sett(&mut self, i: u32, v: V) { self.tr.push(Tr::T(i, self.t[i as usize].v)); self.t[i as usize].v = v; }
+    fn setl(&mut self, i: u16, l: Lam) { self.tr.push(Tr::L(i, self.lam[i as usize])); self.lam[i as usize] = l; }
+    fn newp(&mut self, d: u8, sc: u16, min: u8, up: u8) -> u16 {
+        self.p.push(Pos { h: UND, lv: 0, d, min, a: NO, b: NO, el: NO, sc, up }); self.lam.push(Lam { uses: 0, need: 0 }); self.s.mins += min as i32; self.s.holes += 1; (self.p.len() - 1) as u16
+    }
+    fn newe(&mut self, k: u8, d: u8, sc: u16, own: u16, first: bool) -> u16 { self.e.push(El { k, d, a: NO, b: NO, nx: NO, sc, own, first }); (self.e.len() - 1) as u16 }
+    fn save(&mut self) -> Sv { let mut s = self.s; s.np = self.p.len(); s.ne = self.e.len(); s.ns = self.sc.len(); s.nen = self.env.len(); s.nk = self.k.len(); s.nt = self.t.len(); s.tr = self.tr.len(); self.stack.extend_from_slice(&self.runs); s }
+    fn undo(&mut self, s: &Sv, keep: bool) {
+        while self.tr.len() > s.tr { match self.tr.pop().unwrap() { Tr::P(i, p) => self.p[i as usize] = p, Tr::E(i, e) => self.e[i as usize] = e, Tr::T(i, v) => self.t[i as usize].v = v, Tr::L(i, l) => self.lam[i as usize] = l } }
+        self.p.truncate(s.np); self.lam.truncate(s.np); self.e.truncate(s.ne); self.sc.truncate(s.ns); self.env.truncate(s.nen); self.k.truncate(s.nk); self.t.truncate(s.nt); self.s = *s;
+        let n = self.runs.len(); let b = self.stack.len() - n; self.runs.copy_from_slice(&self.stack[b..]); if !keep { self.stack.truncate(b); }
+    }
+    #[inline] fn look(&self, mut env: u32, d: u8, lv: u8) -> V { for _ in 0..(d - 1 - lv) { env = self.env[env as usize].1; } self.res(self.env[env as usize].0) }
+    #[inline] fn res(&self, mut v: V) -> V { while let V::Th(t) = v { let w = self.t[t as usize].v; if w == V::X { break; } v = w; } v }
+    fn undecided(&self, v: V) -> bool { if let V::Th(t) = v { self.p[self.t[t as usize].p as usize].h == UND } else { false } }
+    #[inline] fn pushk(&mut self, r: &mut Run, t: u8, v: V, el: u16, env: u32) { self.k.push(Kf { t, v, el, env, nx: r.k }); r.k = (self.k.len() - 1) as u32; }
+    fn list(&self, c: usize, v: V) -> Option<Option<(V, V)>> { // None: not a list; Some(None): empty
+        let q = &self.cases[c].seq;
+        match v {
+            V::KL(i) => Some(if i < 3 { Some((V::Key(i), V::KL(i + 1))) } else { None }),
+            V::SL(i) => Some(if (i as usize) < q.len() { Some((V::Sig(q[i as usize]), V::SL(i + 1))) } else { None }),
+            V::OL(i) => Some(if i == 0 { Some((V::RO, V::OL(1))) } else { None }),
+            V::FL(i) => Some(if i < 8 { Some((if i == 0 { V::SF } else { V::J }, V::FL(i + 1))) } else { None }),
+            V::RL(i) => Some(if i < 2 { Some((V::J, V::RL(i + 1))) } else { None }),
+            _ => None,
+        }
+    }
+    /// goes on with run i until it stops at something undecided, ends or fails
+    fn go(&mut self, i: usize) {
+        let mut r = self.runs[i]; r.blk = false;
+        loop {
+            r.steps += 1; if r.steps > self.o.maxsteps { r.s = S::Dead; break; }
+            match r.s {
+                S::Eval(p, env) => {
+                    let n = self.p[p as usize];
+                    match n.h {
+                        UND => { if self.fin { r.s = S::Dead; } else { r.blk = true; } break; }
+                        VAR => { r.cost += ST; let v = self.look(env, n.d, n.lv); r.s = S::Elim(v, n.el, env); }
+                        LAM => { r.cost += ST; r.s = S::Elim(V::Clo(n.a, env), n.el, env); }
+                        UNIT => { r.cost += ST; r.s = S::Elim(V::U, n.el, env); }
+                        HOPT => { r.cost += C_OPT; r.f |= 1; r.s = S::Elim(V::OL(0), n.el, env); }
+                        HFLD => { r.cost += C_FLD; r.f |= 2; r.s = S::Elim(V::FL(0), n.el, env); }
+                        HEQ => { r.cost += C_EQ; self.pushk(&mut r, 1, V::X, n.el, env); self.pushk(&mut r, 7, V::X, n.b, env); r.s = S::Eval(n.a, env); }
+                        _ => { r.s = S::Dead; break; }
+                    }
+                }
+                S::Elim(v, el, env) => {
+                    let v = self.res(v); let e = self.e[el as usize];
+                    match e.k {
+                        OPEN => {
+                            if let V::Th(t) = v { if !self.undecided(v) { let th = self.t[t as usize]; self.pushk(&mut r, 1, V::X, el, env); self.pushk(&mut r, 2, v, 0, 0); r.s = S::Eval(th.p, th.env); continue; } }
+                            if self.fin { r.s = S::Ret(v); continue; }
+                            r.s = S::Elim(v, el, env); r.blk = true; break;
+                        }
+                        SHUT => r.s = S::Ret(v),
+                        APP => {
+                            r.cost += ST; if self.e[e.nx as usize].k != SHUT { self.pushk(&mut r, 1, V::X, e.nx, env); }
+                            let a = self.p[e.a as usize]; let sh = a.h != UND && a.el != NO && self.e[a.el as usize].k == SHUT;
+                            r.cost += ST;
+                            let x = if sh && a.h == VAR { self.look(env, a.d, a.lv) } else if sh && a.h == LAM { V::Clo(a.a, env) } else if sh && a.h == UNIT { V::U } else {
+                                r.cost -= ST; if a.h == UND { r.cost += ST; }
+                                self.t.push(Th { p: e.a, env, v: V::X, prev: r.tl }); r.tl = (self.t.len() - 1) as u32; V::Th(r.tl) };
+                            self.pushk(&mut r, 0, x, 0, 0); r.s = S::Ret(v);
+                        }
+                        CASE => { r.cost += ST; if self.e[e.nx as usize].k != SHUT { self.pushk(&mut r, 1, V::X, e.nx, env); } self.pushk(&mut r, 3, V::X, el, env); r.s = S::Ret(v); }
+                        w => { if self.e[e.nx as usize].k != SHUT { self.pushk(&mut r, 1, V::X, e.nx, env); } self.pushk(&mut r, w, V::X, 0, 0); r.s = S::Ret(v); }
+                    }
+                }
+                S::BranchB(el, env) => { let b = self.e[el as usize].b; if b == NO { if self.fin { r.s = S::Dead; } else { r.blk = true; } break; } r.s = S::Eval(b, env); }
+                S::Ret(v) => {
+                    let v = self.res(v);
+                    if r.k == NIL { r.s = S::Fin; if !self.o.wrap && v != V::U { r.s = S::Dead; break; } continue; }
+                    let f = self.k[r.k as usize];
+                    if let V::Th(t) = v {
+                        if f.t != 1 && f.t != 2 { let th = self.t[t as usize]; self.pushk(&mut r, 2, v, 0, 0); if self.p[th.p as usize].h == UND { r.cost -= ST; } r.s = S::Eval(th.p, th.env); continue; }
+                    }
+                    r.k = f.nx;
+                    match f.t {
+                        0 => if let V::Clo(b, e) = v { self.env.push((f.v, e)); r.s = S::Eval(b, (self.env.len() - 1) as u32); } else { r.s = S::Dead; break; },
+                        1 => r.s = S::Elim(v, f.el, f.env),
+                        2 => { if let V::Th(t) = f.v { if self.t[t as usize].v == V::X && v != f.v { self.sett(t, v); } else if v == f.v { r.s = S::Dead; break; } } r.s = S::Ret(v); }
+                        3 => {
+                            let e = self.e[f.el as usize];
+                            match v {
+                                V::U => { if e.b != NO { r.s = S::Dead; break; } r.s = S::Eval(e.a, f.env); }
+                                V::B(b) => { if b { r.s = S::BranchB(f.el, f.env); } else { r.s = S::Eval(e.a, f.env); } }
+                                _ => match self.list(r.case as usize, v) {
+                                    None => { r.s = S::Dead; break; }
+                                    Some(None) => r.s = S::BranchB(f.el, f.env),
+                                    Some(Some((h, t))) => { self.pushk(&mut r, 0, t, 0, 0); self.pushk(&mut r, 0, h, 0, 0); r.s = S::Eval(e.a, f.env); }
+                                },
+                            }
+                        }
+                        4 => { if let Some(Some((h, _))) = self.list(r.case as usize, v) { r.cost += C_HL; r.s = S::Ret(h); } else { r.s = S::Dead; break; } }
+                        5 => { if v == V::SF { r.cost += C_UL; r.f |= 4; r.s = S::Ret(V::SL(0)); } else { r.s = S::Dead; break; } }
+                        6 => { if v == V::RO { r.cost += C_KO; r.f |= 8; r.s = S::Ret(V::KL(0)); } else { r.s = S::Dead; break; } }
+                        7 => { if let V::Key(_) = v { self.pushk(&mut r, 8, v, 0, 0); r.s = S::Eval(f.el, f.env); } else { r.s = S::Dead; break; } }
+                        _ => { if let (V::Key(a), V::Sig(b)) = (f.v, v) { if a == b { r.hits += 1; } else { r.miss += 1; } r.s = S::Ret(V::B(a == b)); } else { r.s = S::Dead; break; } }
+                    }
+                }
+                S::Fin => { // what was handed over and never looked at is run too: its price counts, and it may fail
+                    if r.tl == NIL { r.s = S::Acc; break; }
+                    let t = r.tl; let th = self.t[t as usize]; r.tl = th.prev;
+                    if th.v == V::X { if self.p[th.p as usize].h == UND { if !self.cases[r.case as usize].ok && !self.fin { r.f |= 16; } } else { self.pushk(&mut r, 9, V::X, 0, 0); self.pushk(&mut r, 2, V::Th(t), 0, 0); r.s = S::Eval(th.p, th.env); } }
+                }
+                S::Acc | S::Dead => break,
+            }
+            if let S::Ret(_) = r.s { if r.k != NIL && self.k[r.k as usize].t == 9 { r.k = NIL; r.s = S::Fin; } }
+        }
+        self.runs[i] = r;
+    }
+    fn lb(&self) -> f32 {
+        let s = &self.s; let mut b = s.bits + s.mins; let mut items = 0;
+        if !s.fl { b += 108 - 12; items += 1; } else if !s.ul { b += 15; }
+        if !s.op { b += 147 - 12; items += 1; } else if !s.ko { b += 55; }
+        if !s.eq { b += 70 - 12; items += 4; }
+        b += 16 * (s.u - s.holes - items).max(0);
+        let (mut c, mut done, mut need) = (0.0, 0, 0);
+        for r in &self.runs { if self.cases[r.case as usize].scored { c += r.cost; done += (r.hits + r.miss) as i32; need += r.miss as i32 + (r.hits as i32).max(2);
+            if r.f & 1 == 0 { c += C_OPT; } if r.f & 2 == 0 { c += C_FLD; } if r.f & 4 == 0 { c += C_UL; } if r.f & 8 == 0 { c += C_KO; } } }
+        c += (need.max(8) - done).max(0) as f32 * (C_EQ + 6.0 * ST);
+        price(b, self.base + c / 3.0)
+    }
+    /// what the top of the stack wants: 0 anything, 1 a function, 2 a list or unit, 3 a list, 4 SF, 5 RO, 6 key, 7 signer
+    fn want(&self, mut k: u32) -> u8 {
+        while k != NIL { let f = self.k[k as usize]; match f.t { 2 => k = f.nx, 0 => return 1, 1 | 9 => return 0, 3 => return 2, 4 => return 3, 5 => return 4, 6 => return 5, 7 => return 6, _ => return 7 } }
+        if self.o.wrap { 0 } else { 8 }
+    }
+    fn fits(&self, v: V, w: u8) -> bool { // can v, or something made from it, be what's wanted
+        match v { V::Key(_) => w == 0 || w == 6, V::Sig(_) => w == 0 || w == 7, V::J => w == 0, _ => true }
+    }
+    fn isfit(&self, v: V, w: u8) -> bool { // v itself
+        if w == 0 { return true; }
+        match v { V::Key(_) => w == 6, V::Sig(_) => w == 7, V::J => false, V::Clo(..) => w == 1, V::U => w == 2 || w == 8, V::RO => w == 5, V::SF => w == 4, V::Th(_) | V::X => true, V::B(_) => false, _ => w == 2 || w == 3 }
+    }
+    fn dec(&mut self, p: u16) { let m = self.p[p as usize].min as i32; self.s.mins -= m; self.s.holes -= 1; }
+    fn step(&mut self) {
+        for i in 0..self.runs.len() {
+            let r = self.runs[i]; if r.s == S::Acc || r.s == S::Dead { continue; }
+            if r.blk { let rdy = match r.s { S::Eval(p, _) => self.p[p as usize].h != UND, S::Elim(_, e, _) => self.e[e as usize].k != OPEN, S::BranchB(e, _) => self.e[e as usize].b != NO, _ => true }; if !rdy { continue; } }
+            self.go(i); let r = self.runs[i]; let ok = self.cases[r.case as usize].ok;
+            if r.s == S::Dead && ok { return; }
+            if r.s == S::Acc && !ok && r.f & 16 == 0 { return; }
+        }
+        if self.lb() > self.lim { return; }
+        self.nodes += 1;
+        if self.o.sample > 0 && self.nodes % self.o.sample == 0 && self.id == 0 { println!("S {} {} b{} {}", self.depth, self.lb(), self.s.bits, self.text(0, &mut vec![])); }
+        if self.nodes & 4095 == 0 { if self.sh.stop.load(Ordering::Relaxed) || self.sh.t0.elapsed().as_secs_f64() > self.sh.secs { self.sh.stop.store(true, Ordering::Relaxed); } }
+        if self.sh.stop.load(Ordering::Relaxed) { return; }
+        if self.depth == self.o.split {
+            let l = self.leaf; self.leaf += 1; if l >= self.sh.claimed.len() { panic!("too many parts"); }
+            if self.sh.claimed[l].swap(1, Ordering::Relaxed) != 0 { return; }
+            self.depth += 1; self.pick(); self.depth -= 1; if !self.sh.stop.load(Ordering::Relaxed) { self.sh.done.fetch_add(1, Ordering::Relaxed); } return;
+        }
+        self.depth += 1; let d = self.depth; if d < 200 { self.hist[d] += 1; } self.pick(); self.depth -= 1;
+    }
+    fn pick(&mut self) {
+        let mut site = usize::MAX; let mut best = 99;
+        for (i, r) in self.runs.iter().enumerate() { if r.blk && self.cases[r.case as usize].ok {
+            let c = match r.s { S::BranchB(..) => 0, S::Eval(..) => { let w = self.want(r.k); if w >= 3 { 1 } else if w > 0 { 2 } else { 4 } } _ => 3 };
+            if c < best { best = c; site = i; } } }
+        if site == usize::MAX { self.solved(); return; }
+        let r = self.runs[site]; let s = self.save();
+        match r.s {
+            S::BranchB(el, _) => { let e = self.e[el as usize]; let b = self.newp(e.d, e.sc, 10, 0); let mut n = e; n.b = b; self.sete(el, n); self.s.bits += 1; self.step(); self.undo(&s, true); }
+            S::Eval(p, env) => {
+                let n = self.p[p as usize]; let w = self.want(r.k);
+                // variables
+                let mut sc = n.sc; let mut lv = n.d;
+                let mut vars = [(0u8, 0u16); 32]; let mut nv = 0; while sc != NO { lv -= 1; vars[nv] = (lv, self.sc[sc as usize].lam); nv += 1; sc = self.sc[sc as usize].up; }
+                for &(lv, lam) in &vars[..nv] {
+                    let v = self.look(env, n.d, lv); if !self.fits(v, w) { continue; }
+                    if let V::Th(t) = v { if self.t[t as usize].p == p { continue; } }
+                    self.dec(p); self.s.bits += 12; let el = self.newe(OPEN, n.d, n.sc, p, true); let mut m = n; m.h = VAR; m.lv = lv; m.el = el; self.setp(p, m);
+                    if lam != NO { let l = self.lam[lam as usize]; if l.uses < l.need { self.s.u -= 1; } self.setl(lam, Lam { uses: l.uses + 1, need: l.need }); }
+                    self.step(); self.undo(&s, true);
+                }
+                if w <= 2 || w == 8 { // a lambda, as it is or as a let
+                    self.dec(p); self.s.bits += 4; self.sc.push(Sc { lam: p, up: n.sc }); let sc = (self.sc.len() - 1) as u16; let b = self.newp(n.d + 1, sc, 4, 2); let el = self.newe(OPEN, n.d, n.sc, p, true);
+                    let mut m = n; m.h = LAM; m.a = b; m.el = el; self.setp(p, m); self.step(); self.undo(&s, true);
+                }
+                if (w == 2 || w == 0 || w == 8) && n.up != 1 { self.dec(p); self.s.bits += 10; let el = self.newe(SHUT, n.d, n.sc, p, true); let mut m = n; m.h = UNIT; m.el = el; self.setp(p, m); self.step(); self.undo(&s, true); }
+                if !self.s.op && w != 7 { self.dec(p); self.s.bits += 73; self.s.op = true; let el = self.newe(OPEN, n.d, n.sc, p, true); let mut m = n; m.h = HOPT; m.el = el; self.setp(p, m); self.step(); self.undo(&s, true); }
+                if !self.s.fl && w != 6 { self.dec(p); self.s.bits += 74; self.s.fl = true; let el = self.newe(OPEN, n.d, n.sc, p, true); let mut m = n; m.h = HFLD; m.el = el; self.setp(p, m); self.step(); self.undo(&s, true); }
+                if !self.s.eq {
+                    self.dec(p); self.s.bits += 26; self.s.eq = true; let x = self.newp(n.d, n.sc, 12, 0); let y = self.newp(n.d, n.sc, 12, 0); let a = self.newp(n.d, n.sc, 10, 0); let b = self.newp(n.d, n.sc, 10, 0);
+                    let nx = self.newe(OPEN, n.d, n.sc, p, false); let el = self.newe(CASE, n.d, n.sc, p, true); let e = &mut self.e[el as usize]; e.a = a; e.b = b; e.nx = nx;
+                    let mut m = n; m.h = HEQ; m.a = x; m.b = y; m.el = el; self.setp(p, m); self.step(); self.undo(&s, true);
+                }
+            }
+            S::Elim(v, el, _) => {
+                let e = self.e[el as usize]; let o = self.p[e.own as usize]; let w = self.want(r.k); let v = self.res(v); let th = matches!(v, V::Th(_));
+                let ll = self.list(r.case as usize, v); let (isl, nil) = match ll { Some(x) => (true, x.is_none()), _ => (false, false) };
+                // that's all
+                if self.isfit(v, w) && !(e.first && o.up == 1 && o.h == VAR) {
+                    let mut n = e; n.k = SHUT; self.sete(el, n);
+                    if e.first && o.up == 1 && o.h == LAM { let l = self.sc_let(e.own); if let Some(q) = l { let y = self.lam[q as usize]; if y.uses < 2 { self.s.u += 1; } self.setl(q, Lam { uses: y.uses, need: 2 }); } }
+                    self.step(); self.undo(&s, true);
+                }
+                if th || matches!(v, V::Clo(..)) {
+                    let nlet = e.first && o.h == LAM; self.s.bits += 4; let a = self.newp(e.d, e.sc, 8, if nlet { 1 } else { 0 }); let nx = self.newe(OPEN, e.d, e.sc, e.own, false); let mut n = e; n.k = APP; n.a = a; n.nx = nx; self.sete(el, n);
+                    if nlet { self.p[a as usize].b = e.own; let l = self.lam[e.own as usize]; self.s.u += 1; self.setl(e.own, Lam { uses: l.uses, need: 1 }); }
+                    self.step(); self.undo(&s, true);
+                }
+                if th || isl || v == V::U {
+                    self.s.bits += 6; let b = self.newp(e.d, e.sc, if nil { 4 } else if isl { 12 } else { 10 }, 0); let nx = self.newe(OPEN, e.d, e.sc, e.own, false); let mut n = e; n.k = CASE; n.a = b; n.nx = nx; self.sete(el, n); self.step(); self.undo(&s, true);
+                }
+                if th || (isl && !nil) { self.wrap(el, WHL, 19); self.undo(&s, true); }
+                if th || v == V::SF { self.s.ul = true; self.wrap(el, WUL, 15); self.undo(&s, true); }
+                if th || v == V::RO { self.s.ko = true; self.wrap(el, WKO, 55); self.undo(&s, true); }
+            }
+            _ => unreachable!(),
+        }
+        let n = self.stack.len() - self.runs.len(); self.stack.truncate(n);
+    }
+    fn sc_let(&self, arg: u16) -> Option<u16> { let b = self.p[arg as usize].b; if b == NO { None } else { Some(b) } }
+    fn wrap(&mut self, el: u16, w: u8, bits: i32) { let e = self.e[el as usize]; self.s.bits += bits; let nx = self.newe(OPEN, e.d, e.sc, e.own, false); let mut n = e; n.k = w; n.nx = nx; self.sete(el, n); self.step(); }
+    /// every must-open case ended well and no must-refuse case got out: the whole program on every case
+    fn solved(&mut self) {
+        let s = self.save(); let keep = self.cases.clone(); let kr = self.runs.clone(); self.fin = true;
+        self.cases = Arc::new(self.sh.full.clone()); let mut bad = None; let mut run = 0.0;
+        for c in 0..self.cases.len() { self.runs[0] = Run { s: S::Eval(0, NIL), blk: false, k: NIL, tl: NIL, cost: 0.0, steps: 0, hits: 0, miss: 0, f: 0, case: c as u16 };
+            for t in self.t.iter_mut().skip(s.nt) { t.v = V::X; }
+            self.go(0); let r = self.runs[0]; if (r.s == S::Acc) != self.cases[c].ok { bad = Some(c); break; } if self.cases[c].scored { run += r.cost; } }
+        self.fin = false; self.cases = keep; self.runs = kr; let bits = self.s.bits + self.s.mins; self.undo(&s, false);
+        let p = price(bits, self.base + run / 3.0);
+        match bad {
+            None => { if p <= self.lim && (self.depth > self.o.split || self.id == 0) { let t = self.text(0, &mut vec![]); let mut f = self.sh.found.lock().unwrap(); if f.len() < 500 { if f.len() < self.o.show { println!("FOUND {:.2} {} bits run {:.1} {:.0}s {}", p, bits, p - price(bits, 0.0), self.sh.t0.elapsed().as_secs_f64(), t); } f.push((p, bits, t)); } } }
+            Some(c) => { self.sh.nbad.fetch_add(1, Ordering::Relaxed); let mut b = self.sh.bad.lock().unwrap(); if !b.iter().any(|x| x.0 == c) { let t = self.text(0, &mut vec![]); b.push((c, t)); } }
+        }
+    }
+    fn text(&self, p: u16, sc: &mut Vec<u16>) -> String {
+        let n = self.p[p as usize]; let mut dum = false;
+        let mut t = match n.h {
+            UND => { if self.o.sample > 0 { "?".into() } else if n.min == 8 { "(\\ _ error)".into() } else { "error".to_string() } }
+            VAR => if (n.lv as usize) < sc.len() { let l = sc[n.lv as usize]; format!("v{}", l) } else { "??".into() },
+            LAM => { sc.push(p); let b = self.text(n.a, sc); sc.pop(); format!("(\\ v{} {})", p, b) }
+            UNIT => "unit".into(), HOPT => "OPT".into(), HFLD => "FLD".into(), HEQ => { dum = true; format!("[#equalsData {} {}]", self.text(n.a, sc), self.text(n.b, sc)) } _ => "error".into(),
+        }; let _ = dum;
+        let mut el = n.el;
+        while el != NO { let e = self.e[el as usize]; match e.k {
+            APP => t = format!("[{} {}]", t, self.text(e.a, sc)),
+            CASE => { t = format!("(case {} {}", t, self.text(e.a, sc)); if e.b != NO { t += " "; t += &self.text(e.b, sc); } t += ")"; }
+            WHL => t = format!("[#headList {}]", t), WUL => t = format!("[#unListData {}]", t), WKO => t = format!("(KO {})", t), OPEN => { if self.o.sample > 0 { t += "~"; } break } _ => break } el = e.nx; }
+        t
+    }
+    /// reads a template
+    fn read(&mut self, ts: &[String], i: &mut usize, names: &mut Vec<String>, sc: u16, up: u8, min: u8) -> u16 {
+        let p = self.newp(names.len() as u8, sc, min, up); self.fill(p, ts, i, names, sc); p
+    }
+    fn fill(&mut self, p: u16, ts: &[String], i: &mut usize, names: &mut Vec<String>, sc: u16) {
+        let mut ops: Vec<(u8, usize, usize)> = vec![]; // elims from the outside in, as token places
+        // find the head: walk in
+        fn skip(ts: &[String], mut i: usize) -> usize { let mut d = 0; loop { match ts[i].as_str() { "(" | "[" => d += 1, ")" | "]" => d -= 1, _ => {} } i += 1; if d == 0 { return i; } } }
+        let start = *i; *i = skip(ts, start); let mut at = start; let d = names.len() as u8;
+        loop {
+            if ts[at] == "[" { // [f a b ..] : args from the last to the first
+                let mut parts = vec![]; let mut j = at + 1; while ts[j] != "]" { parts.push(j); j = skip(ts, j); }
+                for &a in parts[1..].iter().rev() { ops.push((APP, a, 0)); } at = parts[0];
+            } else if ts[at] == "(" && ts[at + 1] == "case" { let v = at + 2; let b0 = skip(ts, v); let e = skip(ts, b0); ops.push((CASE, b0, if ts[e] == ")" { 0 } else { e })); at = v; }
+            else if ts[at] == "(" && ts[at + 1] == "HL" { ops.push((WHL, 0, 0)); at += 2; } else if ts[at] == "(" && ts[at + 1] == "UL" { ops.push((WUL, 0, 0)); at += 2; } else if ts[at] == "(" && ts[at + 1] == "KO" { ops.push((WKO, 0, 0)); at += 2; }
+            else { break; }
+        }
+        let mut h = self.p[p as usize]; let hole = ts[at] == "?";
+        if hole { if !ops.is_empty() { panic!("a hole can't be the head of something in a template"); } return; }
+        self.dec(p); let first; let mut els: Vec<u16> = vec![];
+        if ts[at] == "(" && ts[at + 1] == "\\" {
+            let mut q = at + 2; let mut nm = vec![]; while skip(ts, q) != skip(ts, at) - 1 { nm.push(ts[q].clone()); q += 1; }
+            // one lambda here, the others inside
+            self.s.bits += 4; self.sc.push(Sc { lam: p, up: sc }); let mut s2 = (self.sc.len() - 1) as u16; names.push(nm[0].clone()); let mut b = self.newp(names.len() as u8, s2, 4, 2); h.h = LAM; h.a = b;
+            for n in &nm[1..] { self.dec(b); self.s.bits += 4; self.sc.push(Sc { lam: b, up: s2 }); s2 = (self.sc.len() - 1) as u16; let el = self.newe(SHUT, names.len() as u8, s2, b, true); names.push(n.clone()); let c = self.newp(names.len() as u8, s2, 4, 2); let x = &mut self.p[b as usize]; x.h = LAM; x.a = c; x.el = el; b = c; }
+            let mut j = q; self.fill(b, ts, &mut j, names, s2); for _ in &nm { names.pop(); }
+            first = None;
+        } else if ts[at] == "(" && ts[at + 1] == "eq" {
+            self.s.bits += 26; self.s.eq = true; let mut j = at + 2; h.h = HEQ; h.a = self.read(ts, &mut j, names, sc, 0, 12); h.b = self.read(ts, &mut j, names, sc, 0, 12); let a = self.read(ts, &mut j, names, sc, 0, 10); let b = self.read(ts, &mut j, names, sc, 0, 10);
+            let el = self.newe(CASE, d, sc, p, true); self.e[el as usize].a = a; self.e[el as usize].b = b; first = Some(el);
+        } else { first = None; match ts[at].as_str() {
+            "OPT" => { h.h = HOPT; self.s.bits += 73; self.s.op = true; } "FLD" => { h.h = HFLD; self.s.bits += 74; self.s.fl = true; } "unit" => { h.h = UNIT; self.s.bits += 10; } "error" => { h.h = HERR; self.s.bits += 4; }
+            x => { let l = names.iter().rposition(|n| n == x).unwrap_or_else(|| panic!("no name {x}")); h.h = VAR; h.lv = l as u8; self.s.bits += 12; let mut s = sc; for _ in 0..(names.len() - 1 - l) { s = self.sc[s as usize].up; } let lam = self.sc[s as usize].lam; if lam != NO { self.lam[lam as usize].uses += 1; } } } }
+        if let Some(e) = first { els.push(e); }
+        for &(k, a, b) in ops.iter().rev() {
+            let nlet = els.is_empty() && h.h == LAM && k == APP; let el = self.newe(k, d, sc, p, els.is_empty());
+            match k { APP => { self.s.bits += 4; let mut j = a; let x = self.read(ts, &mut j, names, sc, if nlet { 1 } else { 0 }, 8); if nlet { self.p[x as usize].b = if self.p[x as usize].h == UND { p } else { self.p[x as usize].b }; } self.e[el as usize].a = x; }
+                CASE => { self.s.bits += 6; let mut j = a; let x = self.read(ts, &mut j, names, sc, 0, 10); self.e[el as usize].a = x; if b > 0 { self.s.bits += 1; j = b; let y = self.read(ts, &mut j, names, sc, 0, 10); self.e[el as usize].b = y; } }
+                WHL => self.s.bits += 19, WUL => { self.s.bits += 15; self.s.ul = true; } _ => { self.s.bits += 55; self.s.ko = true; } }
+            els.push(el);
+        }
+        let el = self.newe(SHUT, d, sc, p, els.is_empty()); els.push(el);
+        for q in 0..els.len() - 1 { self.e[els[q] as usize].nx = els[q + 1]; }
+        h.el = els[0]; self.p[p as usize] = h;
+    }
+}
+fn seqs(max: usize) -> Vec<Vec<u8>> { // every order of different signers: keys 0 1 2, strangers 3 4 .. in the order they come
+    let mut o = vec![vec![]]; let mut a = 0;
+    while a < o.len() { let q: Vec<u8> = o[a].clone(); a += 1; if q.len() == max { continue; } let s = 3 + q.iter().filter(|x| **x > 2).count() as u8; for x in [0, 1, 2, s] { if !q.contains(&x) { let mut r = q.clone(); r.push(x); o.push(r); } } }
+    o
+}
+fn mk(q: Vec<u8>) -> Case { let ok = q.iter().filter(|x| **x < 3).count() >= 2; let scored = q == [0, 1] || q == [1, 2] || q == [0, 2]; Case { seq: q, ok, scored } }
+fn main() {
+    let a: Vec<String> = std::env::args().collect(); let g = |n: &str, d: &str| a.iter().position(|x| x == n).map(|i| a[i + 1].clone()).unwrap_or(d.into()); let has = |n: &str| a.iter().any(|x| x == n);
+    let src = if std::path::Path::new(&a[1]).exists() { std::fs::read_to_string(&a[1]).unwrap() } else { a[1].clone() };
+    let mut s2 = src.clone(); for c in ["(", ")", "[", "]", "\\"] { s2 = s2.replace(c, &format!(" {c} ")); } let ts: Vec<String> = s2.split_whitespace().map(|x| x.to_string()).collect();
+    let lim: f32 = g("--under", "5000.375").parse().unwrap(); let secs: f64 = g("--secs", "50").parse().unwrap(); let par: usize = g("--par", "4").parse().unwrap();
+    let o = O { split: g("--split", "12").parse().unwrap(), tx: has("--tx"), wrap: !has("--nowrap"), show: g("--show", "8").parse().unwrap(), sub: false, maxsteps: g("--steps", "1500").parse().unwrap(), noeq2: true, sample: g("--sample", "0").parse().unwrap() };
+    let _ = (o.sub, o.noeq2, o.tx);
+    let full: Vec<Case> = seqs(5).into_iter().map(mk).collect();
+    let mut small: Vec<Vec<u8>> = vec![vec![0, 1], vec![1, 2], vec![0, 2], vec![1, 0], vec![2, 1], vec![2, 0], vec![3, 0, 1], vec![0, 3, 1], vec![2, 3, 0], vec![3, 4, 2, 5, 1], vec![0, 3, 4, 2],
+        vec![], vec![0], vec![1], vec![2], vec![3], vec![3, 4], vec![0, 3], vec![3, 1], vec![2, 3], vec![3, 2, 4]];
+    for x in g("--add", "").split('/') { if !x.is_empty() { small.push(x.chars().map(|c| c as u8 - 48).collect()); } }
+    let base: f32 = g("--base", "0").parse::<f32>().unwrap() + BASE; let wrapb = if o.wrap { 90 + 18 } else { 90 }; let base = base + if o.wrap { 3.0 * ST } else { 0.0 };
+    let t00 = Instant::now();
+    for round in 0..40 {
+        let sh = Arc::new(Sh { stop: AtomicBool::new(false), claimed: (0..4_000_000).map(|_| AtomicU8::new(0)).collect(), leaves: AtomicUsize::new(0), done: AtomicUsize::new(0), found: Mutex::new(vec![]), bad: Mutex::new(vec![]), nbad: AtomicU64::new(0), t0: Instant::now(), secs: secs - t00.elapsed().as_secs_f64(), full: full.clone(), nodes: AtomicU64::new(0) });
+        let cases = Arc::new(small.iter().map(|q| mk(q.clone())).collect::<Vec<_>>());
+        let hist = Arc::new(Mutex::new(vec![0u64; 200])); let mut hs = vec![];
+        for id in 0..par { let (sh, cases, ts, hist) = (sh.clone(), cases.clone(), ts.clone(), hist.clone());
+            hs.push(std::thread::Builder::new().stack_size(256 << 20).spawn(move || {
+                let runs = (0..cases.len()).map(|i| Run { s: S::Eval(0, NIL), blk: false, k: NIL, tl: NIL, cost: 0.0, steps: 0, hits: 0, miss: 0, f: 0, case: i as u16 }).collect();
+                let mut w = W { p: vec![], e: vec![], sc: vec![], lam: vec![], env: vec![], k: vec![], t: vec![], tr: vec![], runs, cases, lim, base, fin: false, nodes: 0, sh: sh.clone(), o, stack: vec![], depth: 0, leaf: 0, id, hist: vec![0; 200],
+                    s: Sv { np: 0, ne: 0, ns: 0, nen: 0, nk: 0, nt: 0, tr: 0, bits: wrapb, mins: 0, holes: 0, u: 0, fl: false, op: false, eq: false, ul: false, ko: false } };
+                let mut i = 0; w.read(&ts, &mut i, &mut vec![], NO, 0, 10); w.step();
+                sh.leaves.fetch_max(w.leaf, Ordering::Relaxed); sh.nodes.fetch_add(w.nodes, Ordering::Relaxed); let mut h = hist.lock().unwrap(); for d in 0..200 { h[d] += w.hist[d]; }
+            }).unwrap()); }
+        for h in hs { h.join().unwrap(); }
+        let cut = sh.stop.load(Ordering::Relaxed); let mut f = sh.found.lock().unwrap().clone(); f.sort_by(|a, b| a.0.partial_cmp(&b.0).unwrap()); let bad = sh.bad.lock().unwrap().clone();
+        println!("round {round}: {} | {} nodes, {:.1}s, parts {}/{} done, {} right, {} wrong on more cases{}", if cut { "CUT OFF" } else { "FINISHED" }, sh.nodes.load(Ordering::Relaxed), sh.t0.elapsed().as_secs_f64(), sh.done.load(Ordering::Relaxed), sh.leaves.load(Ordering::Relaxed), f.len(), sh.nbad.load(Ordering::Relaxed), f.first().map(|x| format!(", best {:.2} {} bits {}", x.0, x.1, x.2)).unwrap_or_default());
+        if has("--hist") { println!("{:?}", hist.lock().unwrap().iter().enumerate().filter(|x| *x.1 > 0).map(|x| *x.1).collect::<Vec<_>>()); }
+        let mut more = false; for (c, t) in &bad { let q = full[*c].seq.clone(); if has("--bad") { println!("  bad {:?} {}", q, t); } if !small.contains(&q) { if small.len() < 60 { small.push(q); more = true; } } }
+        if cut || !more { break; }
+        println!("  again with {} cases", small.len());
+    }
+}
+const BASE: f32 = 101.22; // from check.sh: g668, u1, u3, n1 all agree within 0.05

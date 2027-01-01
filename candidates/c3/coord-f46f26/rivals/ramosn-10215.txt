@@ -1,0 +1,291 @@
+/cheaper 8 in SPARK
+58b8010100323232300130012229001949baa0019114800cc02088a400a601660164445266af61200c00d98079807911149c806c8a4cdd780549baa93754005201848cc05cdd799ba500133574000666ae80cc0588064cc05cc0588a4cdd7801008528600600200a99aba03374a00200400d202920192ae8937106eb4c05401c7201d7572375b26ea8016402e4800cc050dd78042d4980229375400322900180204526eb00066460020024452600a00590019801801a00c2ba11
+
+Ada/SPARK policy with a disclosed handwritten UPLC ledger adapter. Local official cost is 10,215 lovelace, 186 CBOR bytes, mean memory 24,445 and mean CPU 8,596,988. This improves my hosted 10,301 fee by 86. Hosted acceptance is determined by the bot.
+
+The nine policy functions below were freshly checked with GNAT and compiled with SPARK for Cardano. The handwritten adapter checks their emitted equality operations, strict deadline operation, purpose/action tags, singleton cardinality and output metadata constants before specialization. This is not an end-to-end Ada compilation of the context decoder or a formal proof of translation correctness.
+
+The joint action/map dispatch is adapted from Ryun1's new escrow, https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8256103194. The readable Praxis presentation at https://github.com/Ennyw/Gigsy/issues/78#issuecomment-8256474790 also informed the source review. The shared search originated with Ryun1 and odinfree in https://github.com/Ennyw/Gigsy/issues/47. The underlying reference is Ennyw and Gigsy contributors' published Aiken escrow under the included MIT notice. Project-owned source carries Apache-2.0 SPDX notices.
+
+The new optimization binds the forced polymorphic headList builtin once and shares that total value across all six coexisting sites, including the generic search's success continuation. The list applications remain at their original sites, preserving empty-list failures and branch boundaries. An unmodified generated control exactly reproduced Ryun1's published bytes and 10,174 fee before this change. This program has a distinct operational structure and official fingerprint 276678c66384. No padding or envelope variation is used.
+
+The decoder assumes canonical ledger records and correctly shaped contest datums when present. Redeemers may be arbitrary Data. Creator signature and spending purpose remain required. Whole-Data reference equality selects the locked input, preserving its entire Value including tokens. An award requires exactly Constr0[winner], a different wallet credential, one transaction redeemer and a complete matching output with NoDatum and no reference script. A refund requires exactly Constr1[], a signature and a finite lower validity bound strictly after the deadline; refunds may be batched.
+
+The action tag and field-list dispatch jointly enforce exact action shape through builtin argument types. On awards, the credential kind tags both the expected complete output and its expected datum constructor. Equality with a canonical output forces credential kind0 and equality with NoDatum forces the remaining action fields empty. The non-self-payment continuation returns tailList, whose application to the decoded redeemer map followed by the final nil case enforces exactly one map entry. On refunds, deadline<start uses the compiled strict comparison. Crossed action-tag/field-list combinations fail. These checks are retained in the complete linked program below.
+
+Fresh validation used official judge pin 5fe0b1096071ce0c7c3e0a11a9adeb1fbd538816. All 20,003 official cases passed, including two scored transactions, 20,000 entry-seeded transactions and the current saved escrow counterexample. Direct comparison against the actual Aiken reference matched on 22,828 transactions and 25,967 individual script invocations. This included 20,000 transactions from seed "escrow all-challenges pass1 independent 20261231T1530Z", 1,632 labelled edges, 1,193 earlier fixtures, the scored cases and saved bug. Targeted coverage includes malformed tags/arity, script/self recipients, staking addresses, signatures, exact multi-asset values, output metadata, extra redeemers, missing/hashed datums, strict deadline boundaries and batched refunds. All 50 native Ada assertions and 49 standalone compiled-policy checks passed. Whole-program closedness was checked.
+
+The direct suite uses a separate seed while sharing the judge's generator and evaluator. Test sets overlap and are finite. They do not establish formal equivalence, a translation certificate, a GNATprove proof of the full adapter or a deployment audit.
+
+Save the twelve file blocks below using their filenames in one directory. With Python 3 and Aiken 1.1.24 on PATH, run `python3 rebuild.py`. It encodes the complete linked escrow.uplc, writes rebuilt.hex and checks the exact 186-byte CBOR SHA-256 57abb177d3588f3713ba55fa1f5398a86086472934b9b1e27019d465935fb640. AIKEN may optionally name the Aiken executable. No SPARK compiler, private compiler code, project checkout, package install or network access is required for this byte-for-byte rebuild. The Ada policies are included for review; native compilation uses the SPARK for Cardano Cardano.Data API. A clean directory populated only from these public file blocks reproduced the submitted bytes exactly.
+
+### File `authorize.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Authorize (body)
+--  Abstract: Require a spending purpose and a matching creator signature.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+
+---------------
+-- Authorize --
+---------------
+function Authorize
+  (Purpose : Big_Integer; Signed : Boolean) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Purpose = 1 and then Signed;
+end Authorize;
+```
+
+### File `is_creator.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Is_Creator (body)
+--  Abstract: A required signer must match the creator's complete payment
+--    key hash. The transaction search fails if no signer matches.
+
+with Cardano.Data; use type Cardano.Data.Value;
+
+----------------
+-- Is_Creator --
+----------------
+function Is_Creator
+  (Creator, Signer : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Creator = Signer;
+end Is_Creator;
+```
+
+### File `own_input.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Own_Input (body)
+--  Abstract: Select the deposit using its complete output reference,
+--    including both the transaction identifier and output index.
+
+with Cardano.Data; use type Cardano.Data.Value;
+
+---------------
+-- Own_Input --
+---------------
+function Own_Input
+  (Candidate, Spending_Reference : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Candidate = Spending_Reference;
+end Own_Input;
+```
+
+### File `solo.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Solo (body)
+--  Abstract: An award requires exactly one transaction redeemer.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+
+----------
+-- Solo --
+----------
+function Solo (Redeemer_Count : Big_Integer) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Redeemer_Count = 1;
+end Solo;
+```
+
+### File `is_award.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Is_Award (body)
+--  Abstract: Only an Award with the winner as its sole field can pay out.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+--------------
+-- Is_Award --
+--------------
+function Is_Award (Action, Winner : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Action = Cardano.Data.Make_Constructor
+     (0, Cardano.Data.Prepend (Winner, Cardano.Data.Empty_List));
+end Is_Award;
+```
+
+### File `is_refund.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Is_Refund (body)
+--  Abstract: Only the exact nullary Refund action selects the refund rules.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+---------------
+-- Is_Refund --
+---------------
+function Is_Refund (Action : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Action = Cardano.Data.Make_Constructor (1, Cardano.Data.Empty_List);
+end Is_Refund;
+```
+
+### File `refundable.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Refundable (body)
+--  Abstract: A refund must start strictly after the datum deadline.
+--    The ledger adapter requires a finite bound before supplying First_Time.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+
+----------------
+-- Refundable --
+----------------
+function Refundable (Deadline, First_Time : Big_Integer) return Boolean
+  with SPARK_Mode
+is
+begin
+   return First_Time > Deadline;
+end Refundable;
+```
+
+### File `wallet.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Wallet (body)
+--  Abstract: Require a verification-key credential distinct from the poster.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+------------
+-- Wallet --
+------------
+function Wallet
+  (Kind : Big_Integer; Creator, Key : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Kind = 0 and then Creator /= Key;
+end Wallet;
+```
+
+### File `qualifies.adb`
+
+```ada
+--  SPDX-License-Identifier: Apache-2.0
+--  Unit: Qualifies (body)
+--  Abstract: Match the complete payment with its exact address, full locked
+--    value, NoDatum and no reference script.
+
+with Ada.Numerics.Big_Numbers.Big_Integers;
+use Ada.Numerics.Big_Numbers.Big_Integers;
+with Cardano.Data; use type Cardano.Data.Value;
+
+---------------
+-- Qualifies --
+---------------
+function Qualifies
+  (Output, Winner, Locked_Value : Cardano.Data.Value) return Boolean
+  with SPARK_Mode
+is
+begin
+   return Output = Cardano.Data.Make_Constructor
+     (0, Cardano.Data.Prepend
+        (Winner, Cardano.Data.Prepend
+           (Locked_Value, Cardano.Data.Prepend
+              (Cardano.Data.Make_Constructor (0, Cardano.Data.Empty_List),
+               Cardano.Data.Prepend
+                 (Cardano.Data.Make_Constructor (1, Cardano.Data.Empty_List),
+                  Cardano.Data.Empty_List)))));
+end Qualifies;
+```
+
+### File `escrow.uplc`
+
+```text
+(program 1.1.0 [(lam shared_head [(lam seek [(lam read [read [read (lam inputs (lam txTail (lam ctxTail (case ctxTail (lam actionData (case [(builtin unConstrData) actionData] (lam action (lam args (lam last (case last [read (lam own (lam options (lam end (case options [read [read (lam poster (lam deadline (lam datumEnd (lam optionTail (case [[(force (builtin dropList)) (con integer 6)] txTail] [read [read (lam bound (lam closure (lam upper (lam sigs (case [(case args (lam winner (lam extra (case [[(builtin equalsData) poster] (case [(builtin unConstrData) (case [(builtin unConstrData) winner] (lam _ shared_head))] (lam kind [[seek [(builtin equalsData) [[(builtin constrData) kind] [[(force (builtin mkCons)) winner] [[(force (builtin mkCons)) [[read (lam _ shared_head)] [[seek [read (lam ref (lam output (case [[(builtin equalsData) ref] own] (con bool False) (constr 1 output))))]] inputs]]] [[(force (builtin mkCons)) [[(builtin constrData) kind] extra]] closure]]]]]] (case txTail (lam _ shared_head))]))] (force (builtin tailList))))) [(builtin lessThanInteger) [(builtin unIData) [shared_head deadline]]]) [(case action (builtin unMapData) (lam _ [(builtin unIData) (case [(builtin unConstrData) bound] (lam _ shared_head))])) (case sigs [seek [(builtin equalsData) poster]])]] (error) (con unit ()))))))]])))))]]))))]))))))))))]]) (lam k (lam obj (case [(builtin unConstrData) obj] (lam _ (lam fields (case fields k))))))]) (lam pred (lam xs (case [(builtin unListData) xs] [(lam p [p p]) (lam s (lam item (lam more (case [pred item] (case more [s s]) shared_head))))])))]) (force (builtin headList))])
+```
+
+### File `rebuild.py`
+
+```python
+# SPDX-License-Identifier: Apache-2.0
+# File: rebuild.py
+# Abstract: Encode the complete public escrow UPLC with Aiken 1.1.24 and
+#   verify the exact submitted CBOR without requiring a SPARK compiler.
+
+from hashlib import sha256
+import os
+from pathlib import Path
+import re
+import subprocess
+
+root = Path(__file__).resolve().parent
+aiken = os.environ.get('AIKEN', 'aiken')
+version = subprocess.check_output([aiken, '--version'], text=True).strip()
+if not re.search(r'\bv1\.1\.24(?:\+|\s|$)', version):
+    raise SystemExit('Use Aiken 1.1.24')
+hex_text = subprocess.check_output(
+    [aiken, 'uplc', 'encode', '--hex', '-c', root / 'escrow.uplc'],
+    text=True).strip().lower()
+digest = sha256(bytes.fromhex(hex_text)).hexdigest()
+if len(hex_text) != 372 or digest != '57abb177d3588f3713ba55fa1f5398a86086472934b9b1e27019d465935fb640':
+    raise SystemExit('Rebuilt contract differs from the submission')
+(root / 'rebuilt.hex').write_text(hex_text + '\n')
+print(version)
+print('Exact CBOR rebuilt', len(hex_text) // 2, digest)
+```
+
+### File `LICENSE.reference`
+
+```text
+MIT License
+
+Copyright (c) 2025-2026 Ennyw (github.com/Ennyw) and Gigsy contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+

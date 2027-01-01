@@ -1,0 +1,58 @@
+id: Q189
+track: research
+title: 'C3 N6 (two-of-three): blind design, running cost first, batch gap allowed'
+status: refuted
+created: '2026-12-31T13:16:21+00:00'
+updated: '2026-12-31T14:01:01+00:00'
+hypothesis: The same, starting from the fewest steps
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- blind
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/blind2/memo.md
+  at: '2026-12-31T14:01:01+00:00'
+  session: x9ee-blind2
+  summary: Working blind from the fewest steps it reached both live prices, 5,000.38 at 703 bits and 5,002.52
+    at 668, not under them. A merge of signers and keys saves about 40 of comparisons and costs about
+    97 more
+  closure_kind: slope
+  reopen_condition: 3 bits off f3.src (698 bits, run 1,042) with at most 41 more run, or 5 bits off f1.src
+    on Data
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - blind
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:21+00:00'
+  kind: queued->in-progress
+  who: x9ee-blind2
+  detail: 'C3 N6 (two-of-three): blind design, running cost first, batch gap allowed'
+  snapshot: {}
+- at: '2026-12-31T14:01:01+00:00'
+  kind: in-progress->refuted
+  who: x9ee-blind2
+  detail: ''
+  snapshot: {}

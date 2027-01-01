@@ -1,0 +1,9 @@
+pick-no-tag w1 under 10173.7: 98 regions tried, 98 complete, 5.646824125s 
+pick-no-tag k1 under 10173.7: 114 regions tried, 114 complete, 7.503462417s 
+pick-no-tag w2 under 10173.7: 4 regions tried, 4 complete, 9.867590166s 
+pick-no-tag w3 under 10173.7: 3 regions tried, 0 complete, 77.96696175s 
+pick-no-tag k2 under 10173.7: 4 regions tried, 2 complete, 80.57465175s 
+pick-no-tag k3 under 10173.7: 4 regions tried, 2 complete, 65.164667459s 
+pick-no-tag t1 under 10173.7: 65 regions tried, 65 complete, 22.960706333s 
+pick-no-tag t2 under 10173.7: 21 regions tried, 19 complete, 59.052914083s 
+DONE

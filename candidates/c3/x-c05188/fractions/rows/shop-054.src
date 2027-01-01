@@ -1,0 +1,2 @@
+; test=maker
+[(\ o [o [o (\ inp t i (case [#tailList i] [o [o [o (\ m f _ _ _ [(\ s [(case [#unListData (case t (\ _ #headList))] s) s]) [o (\ a v r s (case [#equalsData a (case [#lessThanEqualsInteger [#unIData [#headList f]] [#lookupCoin $ $ [#unValueData (case v (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))]]] inp m)] [(case r s) s] unit))]])]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

@@ -1,0 +1,86 @@
+0 | shop-base.src | 5934.68 | 788 | 1490.7 | 0 of 10002 wrong: lets out 0, refuses 0 | the best one's layout
+0 | swap-base.src | 6229.18 | 847 | 1477.2 | 0 of 10002 wrong: lets out 0, refuses 0 | the best one's layout
+2 | shop-2-walk.src | 5991.33 | 799 | 1503.3 | 0 of 10002 wrong: lets out 0, refuses 0 | ADA as the first entry of the map, twice
+2 | shop-2-walk-op.src | 6144.1 | 821 | 1524.1 | 0 of 10002 wrong: lets out 0, refuses 0 | the same, #unMapData named: three uses
+2 | shop-2-walk-help.src | 6315.18 | 835 | 1607.2 | 0 of 10002 wrong: lets out 0, refuses 0 | a helper: what the first entry of a map holds
+2 | shop-2-contains.src | 6205.04 | 822 | 1585.0 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, the amount written into the value itself
+2 | shop-2-contains-empty.src | 6288.72 | 839 | 1580.7 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, against a Value of one entry
+2 | shop-2-contains-once.src | 6441.49 | 859 | 1601.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | that Value built once, before the loop
+2 | shop-2-contains-scale.src | 6469.65 | 859 | 1629.6 | 860 cases on the judge's machine: lets out 0, refuses 0 | the empty Value as 0 times the output's
+2 | UNSAFE-shop-2-equal.src | 6480.38 | 854 | 1684.4 | 860 cases on the judge's machine: lets out 0, refuses 141 | hole: refuses who pays more; the cheapest comparison of whole Values
+2 | swap-2-contains.src | 6548.67 | 883 | 1576.7 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, the amount written into the value itself
+2 | swap-2-contains-empty.src | 6670.75 | 904 | 1566.7 | 860 cases on the judge's machine: lets out 0, refuses 0 | valueContains, against a Value of one entry
+2 | swap-2-contains-once.src | 6779.52 | 924 | 1587.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | that Value built once, before the loop
+2 | swap-2-contains-scale.src | 6839.51 | 920 | 1647.5 | 860 cases on the judge's machine: lets out 0, refuses 0 | the empty Value as 0 times the output's
+2 | UNSAFE-swap-2-equal.src | 6897.7 | 913 | 1749.7 | 860 cases on the judge's machine: lets out 0, refuses 138 | hole: refuses who pays more; the cheapest comparison of whole Values
+4 | shop-4-choose-int.src | refuses a scored transaction: ['Case on list requires 1 or 2 branches (cons, nil), but 3 provided'] | None | None | 846 of 10002 wrong: lets out 0, refuses 846 | the test chooses the next list, a hit chooses the number 2: third branch
+4 | shop-4-choose-constr.src | refuses a scored transaction: ['Case on list requires 1 or 2 branches (cons, nil), but 3 provided'] | None | None | 846 of 10002 wrong: lets out 0, refuses 846 | the same with an empty constr 2
+4 | shop-4-choose-join.src | refuses a scored transaction: ['Case on list requires 1 or 2 branches (cons, nil), but 3 provided'] | None | None | 846 of 10002 wrong: lets out 0, refuses 846 | one bool, then the list or constr 2
+Traceback (most recent call last):
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/x-9f68e4/p1-amount/mk.py", line 47, in <module>
+    try: r=price(k,f)
+           ^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/x-9f68e4/p1-amount/mk.py", line 34, in price
+    t=uplc.parse(f.read_text()); h=tool.hexof(t); R_=rows(k) if full else [x for x in rows(k) if x["scored"]]; res=iter(tool.vm([dict(hex=h,args=[c]) for x in R_ for c in x["runs"]])); m=c=0; n=0; bad=[0,0]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 80, in parse
+    ts = tokens(src); t = conv(read(ts), []); assert not ts, ts[:5]; return t
+                          ^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 58, in conv
+    t = conv(x[1], env)
+        ^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 62, in conv
+    names = x[1:-1]; t = conv(x[-1], env + names)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 62, in conv
+    names = x[1:-1]; t = conv(x[-1], env + names)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 65, in conv
+    if h == "case": return ("case", conv(x[1], env), [conv(b, env) for b in x[2:]])
+                                                      ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 62, in conv
+    names = x[1:-1]; t = conv(x[-1], env + names)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 59, in conv
+    for a in x[2:]: t = ("app", t, conv(a, env))
+                                   ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 62, in conv
+    names = x[1:-1]; t = conv(x[-1], env + names)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 58, in conv
+    t = conv(x[1], env)
+        ^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 65, in conv
+    if h == "case": return ("case", conv(x[1], env), [conv(b, env) for b in x[2:]])
+                                    ^^^^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 65, in conv
+    if h == "case": return ("case", conv(x[1], env), [conv(b, env) for b in x[2:]])
+                                                      ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 65, in conv
+    if h == "case": return ("case", conv(x[1], env), [conv(b, env) for b in x[2:]])
+                                                      ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 66, in conv
+    if h == "constr": return ("constr", int(x[1]), [conv(b, env) for b in x[2:]])
+                                                    ^^^^^^^^^^^^
+  File "/Users/xxxx/auto-research/gigsy-escrow-research/lab/uplc.py", line 56, in conv
+    h = x[0]
+        ~^^^
+IndexError: list index out of range

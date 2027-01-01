@@ -1,0 +1,13 @@
+; lockstep: one comparer E for address and value; a mismatch always walks on, and an unmatched walk returns a function, which refuses
+(\ ctx
+ (let (I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W (\ k key V [(\ e [e e]) (\ e a r (case [#equalsData a key] (\ l (case l (\ h (case [I h] [e e])) k)) (case r (case V k))))]))
+     [(case T (case [I [#headList [#tailList q]]] [W
+       (\ opt _ o _ _ (let (G (\ k (case T (case [I o] [W k])))) [G
+          [W (\ _ _ dat _
+             (case [#subtractInteger [#unIData [#headList [I dat]]] [#unIData [#headList [I opt]]]] error [G unit]))]
+          [#unListData [#headList [#tailList T]]]]))]))
+       [#unListData ins]]))))))))

@@ -1,0 +1,10 @@
+mutant 'refund with no start time': opens 12 of 12 ; theirs 0 ; target 0
+6000 whole transactions, 1585 accepted by theirs, 0 with a run answered differently {('awards', True, False): 963, ('mixed', True, False): 989, ('refunds', True, False): 938, ('refunds', False, False): 182, ('one', True, False): 1004, ('awards', False, True): 166, ('one', False, False): 159, ('mixed', False, False): 135, ('refunds', True, True): 1064, ('refunds', False, True): 236, ('one', False, True): 57, ('awards', False, False): 45, ('mixed', False, True): 43, ('one', True, True): 7, ('mixed', True, True): 12}
+refund batch, ada 0 extra signers, theirs fits about 340 locks by script budget
+refund batch, ada 0 extra signers, target fits about 395 locks by script budget
+refund batch, ada 40 extra signers, theirs fits about 115 locks by script budget
+refund batch, ada 40 extra signers, target fits about 175 locks by script budget
+refund batch, tokens 0 extra signers, theirs fits about 340 locks by script budget
+refund batch, tokens 0 extra signers, target fits about 395 locks by script budget
+refund batch, tokens 40 extra signers, theirs fits about 115 locks by script budget
+refund batch, tokens 40 extra signers, target fits about 175 locks by script budget

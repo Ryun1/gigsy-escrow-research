@@ -1,0 +1,15 @@
+g-maker starts from 1716 allowed transactions
+20625 different transactions, 13863 allowed by theirs, differences {}, 0 changes not made; dearer than theirs in 32, worst ratio mem 1.12 cpu 1.27; 59s
+294 one-node changes: 232 open none of 40 allowed transactions, 52 caught, 10 not told apart; 67s
+  same? branch copied into a second (con integer 6)]))))])]))]]] (error)  =>  (con integer 6)]))))])]) (lam v4 [(lam v5 (case [(builtin unListData) v4] [v5 v5])) (lam v5 [v0 (lam v6 (lam v7 (lam v8 (case [[(builtin equalsData) v6] [[v0 [v0 [v0 (lam v9 (lam v10 (lam v11 (lam v12 (case v10 (lam v13 (lam v14 (case v14 (lam v15 (lam v16 (case [[(builtin lessThanEqualsInteger) [(builtin unIData) [(force (builtin headList)) v16]]] [[[(builtin lookupCoin) [(builtin unBData) v13]] [(builtin unBData) v15]] [(builtin unValueData) [(force (builtin headList)) v7]]]] v13 v9)))))))))))]]] (case v3 (lam v9 (force (builtin headList))))]] (case v8 [v5 v5]) [(force (builtin dropList)) (con integer 6)]))))])]))]]] (error)
+  same? branch copied into a second unListData) v4] [v5 v5]))  =>  unListData) v4] [v5 v5] [v5 v5]))
+  same? branch copied into a second v7]]]] v13 v9)))))))))))]]] (case  =>  v7]]]] v13 v9)))))) (lam v13 (lam v14 (case v14 (lam v15 (lam v16 (case [[(builtin lessThanEqualsInteger) [(builtin unIData) [(force (builtin headList)) v16]]] [[[(builtin lookupCoin) [(builtin unBData) v13]] [(builtin unBData) v15]] [(builtin unValueData) [(force (builtin headList)) v7]]]] v13 v9)))))))))))]]] (case
+  same? branch copied into a second v7]]]] v13 v9)))))))))))]]] (case  =>  v7]]]] v13 v9))) (lam v15 (lam v16 (case [[(builtin lessThanEqualsInteger) [(builtin unIData) [(force (builtin headList)) v16]]] [[[(builtin lookupCoin) [(builtin unBData) v13]] [(builtin unBData) v15]] [(builtin unValueData) [(force (builtin headList)) v7]]]] v13 v9)))))))))))]]] (case
+  same? variable 3 -> 1 in branch 0 headList)) v7]]]] v13 v9)))))))))))]]] (case  =>  headList)) v7]]]] v15 v9)))))))))))]]] (case
+  same? variable 3 -> 12 in branch 0 headList)) v7]]]] v13 v9)))))))))))]]] (case  =>  headList)) v7]]]] v4 v9)))))))))))]]] (case
+  same? variable 3 -> 15 in branch 0 headList)) v7]]]] v13 v9)))))))))))]]] (case  =>  headList)) v7]]]] v1 v9)))))))))))]]] (case
+  same? branch copied into a second (force (builtin headList))))]] (case  =>  (force (builtin headList))) (lam v9 (force (builtin headList))))]] (case
+  same? branch copied into a second v8 [v5 v5]) [(force  =>  v8 [v5 v5] [v5 v5]) [(force
+  same? branch copied into a second (builtin dropList))) v0)))]  =>  (builtin dropList))) v0 v0)))]
+g-maker 12000 on scalus, allowed 8010 | theirs and ours differ 0 | engine differs 0
+{}

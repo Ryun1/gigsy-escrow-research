@@ -1,0 +1,3 @@
+(\ c (let (R [(\ s [s s]) (\ s p x (case p (\ n r [s s r [#headList (case [#unConstrData x] (\ _ [#dropList n]))]]) x))]
+  find (\ key k l [(\ g (case l [g g] k)) (\ s x r (case [#equalsData key [R (ints 0) x]] (case r [s s] k) [k x r]))]))
+ [find [R (ints 2 0) c] (\ i _ [(\ G [G (\ o r (case [#equalsData [R (ints 1) o] [R (ints 1 1) i]] error (case [#subtractInteger [#unIData [R (ints 2 0) o]] [#unIData [R (ints 2 1 0) c]]] error (case [#tailList [#unMapData [R (ints 0 9) c]]] error [G unit r]) )))  [#unListData [R (ints 0 2) c]]]) [find [R (ints 1 0) i]]]) [#unListData [R (ints 0 0) c]]]))

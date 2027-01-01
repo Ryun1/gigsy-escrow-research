@@ -1,0 +1,58 @@
+id: Q179
+track: research
+title: 'C3 S3 (all): real multisig, time-lock and escrow scripts in public UPLC'
+status: refuted
+created: '2026-12-31T13:09:48+00:00'
+updated: '2026-12-31T13:22:45+00:00'
+hypothesis: Public two-of-n, HTLC, vesting and escrow scripts hold a check form not in BLOCKS.md
+prediction: A program that passes keep.sh at a lower unrounded price than the live one
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- public-uplc
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/cape/memo.md
+  at: '2026-12-31T13:22:44+00:00'
+  session: x13b-cape
+  summary: Public multisig, time-lock, swap and escrow contracts hold no part cheaper than ours. Eight
+    two-of-three algorithms built, all right on 10,003 quick tests; best 5,841.56 against 5,000.38. Merge
+    walks need sorted input, which our datum doesn't promise.
+  closure_kind: cell
+  reopen_condition: a public contract from the sources not read (Minswap v2, JPG Store, Huff multisigs,
+    Helios, OpShin, plu-ts) that counts signers without sorted input or redeemer help
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - public-uplc
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:48+00:00'
+  kind: queued->in-progress
+  who: x13b-cape
+  detail: 'C3 S3 (all): real multisig, time-lock and escrow scripts in public UPLC'
+  snapshot: {}
+- at: '2026-12-31T13:22:45+00:00'
+  kind: in-progress->refuted
+  who: x13b-cape
+  detail: ''
+  snapshot: {}

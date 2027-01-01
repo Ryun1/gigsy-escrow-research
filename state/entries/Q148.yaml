@@ -1,0 +1,60 @@
+id: Q148
+track: research
+title: 'C3 H4 (all): Among all 101 builtins, half-applied as a case branch or a hit handler, there''s
+  another tr'
+status: refuted
+created: '2026-12-30T22:28:55+00:00'
+updated: '2026-12-31T01:37:56+00:00'
+hypothesis: 'Among all 101 builtins, half-applied as a case branch or a hit handler, there''s another
+  trick like #chooseList''s pick'
+prediction: 'An exact program cheaper than the best for: all'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-census
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/census/memo.md
+  at: '2026-12-31T01:37:56+00:00'
+  session: x398-H4
+  summary: 'All 101 builtins against 7 kinds of waiting value: 25 can be a branch, five can pick, and
+    none beats #chooseList''s pick for one redeemer. Best program a tie on swap (6,229.18).'
+  closure_kind: slope
+  reopen_condition: A new builtin, or a program that needs only the first part of a pair or ends on a
+    literal true
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-census
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:28:55+00:00'
+  kind: queued->in-progress
+  who: x398-H4
+  detail: 'C3 H4 (all): Among all 101 builtins, half-applied as a case branch or a hit handler, there''s
+    another tr'
+  snapshot: {}
+- at: '2026-12-31T01:37:56+00:00'
+  kind: in-progress->refuted
+  who: x398-H4
+  detail: ''
+  snapshot: {}

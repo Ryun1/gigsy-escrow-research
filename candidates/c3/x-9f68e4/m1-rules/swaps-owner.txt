@@ -1,0 +1,14 @@
+candidates/c3/owner/best-3350.src: 485 bits, run 577.590, price 3349.590
+5320 different programs made, 494 right on the scored transactions, 1 right on all 10002
+   +0.000 run   +0 bits      0 wrong   [#equalsData ^1 (case [#unConstrData ^4] (\ v1 #headList))]  =>  [#equalsData (case [#unConstrData ^4] (\ v1 #headList)) ^1]
+ -544.118 run -447 bits      5 wrong   (case (case [#unConstrData ^0] #dropList) (\ v1 (\ v2 (case (case [#unConstrData (case v2   =>  unit
+ -469.541 run -385 bits      5 wrong   (case (case [#unConstrData (case ^0 (\ v1 #headList))] #dropList) (\ v2 (\ v3 [(\ v4 (case  =>  unit
+ -359.287 run -298 bits      5 wrong   [(\ v1 (case [#unListData [#headList (case [#unConstrData ^3] (\ v2 [#dropList 8]))]] [v1   =>  unit
+ -338.516 run -132 bits      5 wrong   (case [#unListData [#headList (case [#unConstrData ^4] (\ v1 [#dropList 8]))]] [^0 ^0])  =>  unit
+ -175.093 run -136 bits      5 wrong   (case [#equalsData ^1 (case [#unConstrData ^4] (\ v1 #headList))] (case ^0 [^2 ^2]) unit)  =>  unit
+ -161.245 run  -71 bits      5 wrong   [#equalsData ^1 (case [#unConstrData ^4] (\ v1 #headList))]  =>  var 3
+ -161.245 run  -65 bits      5 wrong   [#equalsData ^1 (case [#unConstrData ^4] (\ v1 #headList))]  =>  1
+ -161.245 run  -72 bits      5 wrong   [#equalsData ^1 (case [#unConstrData ^4] (\ v1 #headList))]  =>  true
+ -161.245 run  -62 bits      5 wrong   [#equalsData ^1 (case [#unConstrData ^4] (\ v1 #headList))]  =>  nil
+  -53.002 run  -40 bits      5 wrong   (case [#unConstrData ^4] (\ v1 #headList))  =>  var 1
+0 cheaper and right

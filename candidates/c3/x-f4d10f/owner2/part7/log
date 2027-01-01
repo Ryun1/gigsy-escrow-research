@@ -1,0 +1,19 @@
+base price 3391.9 bits 490 steps 63.0 wrong None in 57.107917ms
+1430 mutants, 0 exact, 0 cheaper; 6 sharp cases (4 allowed) in 111.019542ms
+74 regions
+#0 region 53 bits, searched to 55 COMPLETE 0.3s tests 839052 tabs 7 sols 1 sharp 6 | (case [#unListData [#headList (case [#unConstrData v3] (\ v8 [#dropList 8]))]] [v7 v7]) | keep [#headList (case [#unConstrData v3] (\ v8 [#dropList 8]))]
+#1 region 56 bits, searched to 58 COMPLETE 1.3s tests 2970570 tabs 7 sols 1 sharp 6 | [#headList (case [#unConstrData v3] (\ v8 [#dropList 8]))] | keep (\ v8 [#dropList 8])
+#2 region 57 bits, searched to 59 COMPLETE 1.2s tests 2852022 tabs 17 sols 1 sharp 6 | (\ v7 (case [#unListData [#headList (case [#unConstrData v3] (\ v8 [#dropList 8]))]] [v7 v7])) | keep [#headList (case [#unConstrData v3] (\ v8 [#dropList 8]))]
+#3 region 58 bits, searched to 60 COMPLETE 2.2s tests 3535385 tabs 7 sols 1 sharp 6 | (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) | keep (\ v5 #headList)
+#4 region 60 bits, searched to 0 4.3s tests 7032930 tabs 11 sols 1 sharp 6 | [#headList (case [#unConstrData v3] (\ v8 [#dropList 8]))] | keep [#dropList 8]
+#5 region 60 bits, searched to 0 4.0s tests 5872260 tabs 7 sols 1 sharp 6 | (case [#unConstrData v3] (\ v8 [#dropList 8])) | keep 8
+#6 region 60 bits, searched to 0 5.6s tests 7925615 tabs 26 sols 1 sharp 6 | [#equalsData v8 (case [#unConstrData v5] (\ v10 #headList))] | keep [#equalsData v8]
+#7 region 60 bits, searched to 0 5.1s tests 7431128 tabs 216 sols 0 sharp 6 | [#equalsData v8 (case [#unConstrData v5] (\ v10 #headList))] | keep [#unConstrData v5]
+#8 region 63 bits, searched to 0 16.6s tests 26947259 tabs 2 sols 6 sharp 6 | (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListDa.. | keep (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v3] (\ v..
+  FOUND 3349.6 485 bits: (\ v0 (case (case [#unConstrData v0] #dropList) (\ v1 v2 (case (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) (\ v3 v4 [(\ v5 (case [#unListData [#headList (case [#unConstrData v1] (\ v6 [#dropList 8]))]] [v5 v5])) (\ v5 v6 v7 (case [#equalsData v6 (case [#unConstrData v3] (\ v8 #headList))] (case v7 [v5 v5]) unit))])))))
+  FOUND 3360.0 487 bits: (\ v0 (case [#sndPair [#unConstrData v0]] (\ v1 v2 (case (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) (\ v3 v4 [(\ v5 (case [#unListData [#headList (case [#unConstrData v1] (\ v6 [#dropList 8]))]] [v5 v5])) (\ v5 v6 v7 (case [#equalsData v6 (case [#unConstrData v3] (\ v8 #headList))] (case v7 [v5 v5]) unit))])))))
+#9 region 67 bits, searched to 0 40.0s tests 85929245 tabs 10 sols 6 sharp 6 | (\ v0 (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#un.. | keep (\ v3 v4 (case (case [#unConstrData (case v4 (\ v5 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v3] (\ v..
+  FOUND 3349.6 485 bits: (\ v0 (case (case [#unConstrData v0] #dropList) (\ v1 v2 (case (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) (\ v3 v4 [(\ v5 (case [#unListData [#headList (case [#unConstrData v1] (\ v6 [#dropList 8]))]] [v5 v5])) (\ v5 v6 v7 (case [#equalsData v6 (case [#unConstrData v3] (\ v8 #headList))] (case v7 [v5 v5]) unit))])))))
+  FOUND 3360.0 487 bits: (\ v0 (case [#sndPair [#unConstrData v0]] (\ v1 v2 (case (case [#unConstrData (case v2 (\ v3 #headList))] #dropList) (\ v3 v4 [(\ v5 (case [#unListData [#headList (case [#unConstrData v1] (\ v6 [#dropList 8]))]] [v5 v5])) (\ v5 v6 v7 (case [#equalsData v6 (case [#unConstrData v3] (\ v8 #headList))] (case v7 [v5 v5]) unit))])))))
+stopped before region 10
+10 regions tried, 4 complete, 647.24798775s

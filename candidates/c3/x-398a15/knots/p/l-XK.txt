@@ -1,0 +1,6 @@
+leaves 
+bi #headList #tailList #dropList #unConstrData #ifThenElse #chooseList
+ints 0 1
+probe hit 0 40 1 list:3 [?P X K]
+probe hit 0 40 1 list:2 [?P X K]
+probe hit 0 40 1 list:4 [?P X K]

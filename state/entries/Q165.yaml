@@ -1,0 +1,59 @@
+id: Q165
+track: research
+title: 'C3 E1 (escrow): blind design from the rules only, for the average of award and refund'
+status: refuted
+created: '2026-12-30T23:39:55+00:00'
+updated: '2026-12-31T11:37:30+00:00'
+hypothesis: A designer who has seen no escrow program finds a layout off the Round 2 line, because the
+  average of award and refund weighs them differently
+prediction: An exact escrow below 10,288.57
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-escrow-layout
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/e1-blind/memo.md
+  at: '2026-12-31T11:37:30+00:00'
+  session: x9f6-E1
+  summary: Blind design reached 10,636.17 (l10, 1,521 bits, clean on verify.sh) against 10,288.57. Its
+    three tricks (the closed bound as [None], NoDatum from the redeemer's tag, a waiting opener) were
+    all known already
+  closure_kind: cell
+  reopen_condition: 'Band: blind hand designs of the escrow to 31 December 2026, nine measured variants.
+    Reopen if the annealer takes l10 or a11 under 10,288.57'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-escrow-layout
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:39:55+00:00'
+  kind: queued->in-progress
+  who: x9f6-E1
+  detail: 'C3 E1 (escrow): blind design from the rules only, for the average of award and refund'
+  snapshot: {}
+- at: '2026-12-31T11:37:30+00:00'
+  kind: in-progress->refuted
+  who: x9f6-E1
+  detail: ''
+  snapshot: {}

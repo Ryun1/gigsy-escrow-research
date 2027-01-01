@@ -1,0 +1,58 @@
+id: Q192
+track: research
+title: 'C3 N9 (escrow): one pass over the transaction''s fields, the work chosen by data'
+status: refuted
+created: '2026-12-31T13:16:22+00:00'
+updated: '2026-12-31T13:28:46+00:00'
+hypothesis: One walk over the fields with waiting handlers replaces the separate searches and their digging
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- single-pass
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/fold/memo.md
+  at: '2026-12-31T13:28:46+00:00'
+  session: x9ee-fold
+  summary: 12 table-driven or single-walk escrows, all 0 wrong on check.sh, nearest 10,469.05 (1,514 bits)
+    against 10,288.57; a table breaks even from the 4th independent search, the escrow has three that
+    need each other's answers
+  closure_kind: slope
+  reopen_condition: An escrow-like contract with four or more independent plain searches, or a use for
+    the payment constructor slot that kt-test frees
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - single-pass
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:22+00:00'
+  kind: queued->in-progress
+  who: x9ee-fold
+  detail: 'C3 N9 (escrow): one pass over the transaction''s fields, the work chosen by data'
+  snapshot: {}
+- at: '2026-12-31T13:28:46+00:00'
+  kind: in-progress->refuted
+  who: x9ee-fold
+  detail: ''
+  snapshot: {}

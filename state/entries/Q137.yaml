@@ -1,0 +1,61 @@
+id: Q137
+track: research
+title: C3 X10 equality saturation over UPLC
+status: refuted
+created: '2026-12-30T18:14:41+00:00'
+updated: '2026-12-30T20:06:23+00:00'
+hypothesis: An e-graph holds all rewrites at once and escapes the local optima of beam search
+prediction: Finds a known best from a poor start, then beats one best
+confidence: 0.2
+impact: 0.04
+cost: 1.0
+mechanisms:
+- c3-saturate
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/c3/x-f4d10f/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/c3/x-f4d10f/saturate/memo.md
+  at: '2026-12-30T20:06:23+00:00'
+  session: x-saturate
+  summary: 'Equality saturation finds nothing new. From owner 3,958 it reaches 3,371.3, and 3,306.5 only
+    with a rule read off our own program (fails the batch budget). Owner 3,349.6 and secret 2,234 are
+    the cheapest within its rules (48 of 48 and 27 of 27 parts). Escrow 10,289: nothing in 75 of 106 finished
+    parts. The other five contracts were not searched from their bests.'
+  closure_kind: slope
+  reopen_condition: A cost bound strong enough for programs over 700 bits, or a rewrite list that includes
+    changing the loop, would reopen it
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-saturate
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:41+00:00'
+  kind: queued->in-progress
+  who: x-saturate
+  detail: Challenge 3 idea agent
+  snapshot: {}
+- at: '2026-12-30T20:06:23+00:00'
+  kind: in-progress->refuted
+  who: x-saturate
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,13 @@
+; no handlers: one function finds the single match and returns its leftovers; the state is the identity until a match, and a list after it
+(\ ctx
+ (let (I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (U (\ key [(\ z [z z (\ r r)]) (\ z k l (case l (\ h (case [I h] (\ a r [z z (case [#equalsData a key] k [k r])]))) k))]))
+     (case [I [#headList [#tailList q]]] (\ ref S
+      (case [U ref [#unListData ins]] (\ o _
+       (case [I o] (\ addr V
+        (case [U addr [#unListData [#headList [#tailList T]]]] (\ v D
+         (case [#equalsData v [#headList V]] error
+          (case [#subtractInteger [#unIData [#headList [I [#headList D]]]] [#unIData [#headList [I [#headList S]]]]] error unit))))))))))))))))))

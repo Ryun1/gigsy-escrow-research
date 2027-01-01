@@ -1,0 +1,58 @@
+id: Q177
+track: research
+title: 'C3 S1 (all): rivals'' entries after 30 Dec 20:00 UTC'
+status: refuted
+created: '2026-12-31T13:09:48+00:00'
+updated: '2026-12-31T13:40:47+00:00'
+hypothesis: Later entries on issue 78 hold a part cheaper than ours
+prediction: A program that passes keep.sh at a lower unrounded price than the live one
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- rival-mining
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-13b178/thread/memo.md
+  at: '2026-12-31T13:40:47+00:00'
+  session: x13b-thread
+  summary: '140 distinct rival programs since 30 December 19:53 UTC decoded and priced: no part cheaper
+    at its job than ours, no cross under a live price. Their large-batch gaps match ours. Seven same-price
+    programs with a different order are kept as starts in thread/starts/.'
+  closure_kind: cell
+  reopen_condition: a new entry on issue 78 after 31 December 2026 12:11 UTC under a live price, or with
+    a layout not in thread/novel.tsv
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - rival-mining
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:09:48+00:00'
+  kind: queued->in-progress
+  who: x13b-thread
+  detail: 'C3 S1 (all): rivals'' entries after 30 Dec 20:00 UTC'
+  snapshot: {}
+- at: '2026-12-31T13:40:47+00:00'
+  kind: in-progress->refuted
+  who: x13b-thread
+  detail: ''
+  snapshot: {}

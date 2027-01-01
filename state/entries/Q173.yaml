@@ -1,0 +1,59 @@
+id: Q173
+track: research
+title: 'C3 M1 (all): rules of the machine, the encoding and the ledger that no entry uses'
+status: refuted
+created: '2026-12-30T23:39:59+00:00'
+updated: '2026-12-31T02:52:48+00:00'
+hypothesis: A behaviour of the evaluator, flat, or the V3 context saves bits in some contract
+prediction: One contract below its best
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-machine-rules
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/m1-rules/memo.md
+  at: '2026-12-31T02:52:47+00:00'
+  session: x9f6-M1
+  summary: 'No unused rule of the machine, the encoding or the ledger makes a contract cheaper; single-node
+    changes on counter (11,687) and time-lock (8,639) give no exact saving. New but not paying: the shop''s
+    5 bits lost before its second empty string'
+  closure_kind: cell
+  reopen_condition: 'Band: evaluator, flat and ledger rules at protocol 11, 35 probes, single-node changes
+    on counter and time-lock. Not covered: single-node changes on the escrow, two changes at once. Reopen
+    if protocol 12 applies or a layout has a byte string in hand between the shop''s two empty strings'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-machine-rules
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:40:00+00:00'
+  kind: queued->in-progress
+  who: x9f6-M1
+  detail: 'C3 M1 (all): rules of the machine, the encoding and the ledger that no entry uses'
+  snapshot: {}
+- at: '2026-12-31T02:52:48+00:00'
+  kind: in-progress->refuted
+  who: x9f6-M1
+  detail: ''
+  snapshot: {}

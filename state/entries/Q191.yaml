@@ -1,0 +1,465 @@
+id: Q191
+track: research
+title: 'C3 N8 (escrow): the redeemer''s tag and nothing after the winner proved together'
+status: confirmed
+created: '2026-12-31T13:16:22+00:00'
+updated: '2026-12-31T14:08:20+00:00'
+hypothesis: The 1,466-bit unsafe program at about 10,219 can be closed for 5 bits and 69 of run
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- soft-spot
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: confirmed
+  memo: candidates/c3/x-9ee18e/proofs/memo.md
+  at: '2026-12-31T14:03:00+00:00'
+  session: x9ee-proofs
+  summary: 'The redeemer''s fields choose the path and its tag chooses the kind of the last argument,
+    so one case proves the tag on both paths: escrow 10,173.78 at 1,463 bits (FIND-10174.src) against
+    10,288.57. Quick checks, verify.sh and the full check passed; blind attack pending when closed'
+  closure_kind: null
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - soft-spot
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:22+00:00'
+  kind: queued->in-progress
+  who: x9ee-proofs
+  detail: 'C3 N8 (escrow): the redeemer''s tag and nothing after the winner proved together'
+  snapshot: {}
+- at: '2026-12-31T14:08:20+00:00'
+  kind: in-progress->confirmed
+  who: x9ee-proofs
+  detail: ''
+  snapshot: {}
+- at: '2026-12-31T14:08:20+00:00'
+  kind: tamper-scan
+  who: x9ee-proofs
+  detail: '[{"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10174/red/attack.py", "line":
+    202, "text": "    t0 = time.time(); K = corpus(); print(len(K), \"different contexts,\", sum(k[2]
+    for k in K), \"possible on the ledger\", f\"{time.time() - t0:.0f}s\", flush=True)"}, {"kind": "timing",
+    "path": "candidates/c3/coord-f46f26/find-10174/red/attack.py", "line": 224, "text": "    print(\"contexts
+    where the target needs more mem or cpu than theirs:\", len(dearer), \"| highest ratio (mem, cpu)\",
+    ratio, f\"{time.time() - t0:.0f}s\")"}, {"kind": "monkeypatch", "path": "candidates/c3/coord-f46f26/find-10174/red/budget.py",
+    "line": 3, "text": "sys.argv = sys.argv[:1]"}, {"kind": "monkeypatch", "path": "candidates/c3/coord-f46f26/find-10174/red/more.py",
+    "line": 3, "text": "sys.argv = sys.argv[:1]"}, {"kind": "monkeypatch", "path": "candidates/c3/coord-f46f26/find-10174/red/mutants.py",
+    "line": 5, "text": "sys.argv = sys.argv[:1]"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10174/red/mutants.py",
+    "line": 41, "text": "t0 = time.time(); K = [(f, c) for f, c, p, _ in corpus() if p]; rnd.seed(5);
+    rnd.shuffle(K); cap = collections.Counter()"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10174/red/mutants.py",
+    "line": 97, "text": "print(f\"{n} mutants: {trivial} already refuse a plain award or refund, {dead}
+    caught, {len(left)} survive {time.time() - t0:.0f}s; caught by\", dict(killers))"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/coord-f46f26/find-10174/red/purposes.py", "line": 5, "text": "sys.argv = sys.argv[:1]"},
+    {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10174/red/purposes.py", "line": 76, "text":
+    "    t0 = time.time(); K = []; seen = set()"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10174/red/purposes.py",
+    "line": 93, "text": "    print(\"accepted on a possible context by either:\", dict(opens)); print(\"target
+    against theirs, all contexts:\", len(diff), \"differences\", [x[:3] for x in diff[:5]]); [print(\"control\",
+    i, nm) for i, nm in enumerate(CONTROLS)]; print(f\"{time.time() - t0:.0f}s\")"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/coord-f46f26/find-10174/red/survivor.py", "line": 4, "text": "sys.argv = sys.argv[:1]"},
+    {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10205/red/attack.py", "line": 202, "text":
+    "    t0 = time.time(); K = corpus(); print(len(K), \"different contexts,\", sum(k[2] for k in K),
+    \"possible on the ledger\", f\"{time.time() - t0:.0f}s\", flush=True)"}, {"kind": "timing", "path":
+    "candidates/c3/coord-f46f26/find-10205/red/attack.py", "line": 224, "text": "    print(\"contexts
+    where the target needs more mem or cpu than theirs:\", len(dearer), \"| highest ratio (mem, cpu)\",
+    ratio, f\"{time.time() - t0:.0f}s\")"}, {"kind": "monkeypatch", "path": "candidates/c3/coord-f46f26/find-10205/red/budget.py",
+    "line": 3, "text": "sys.argv = sys.argv[:1]"}, {"kind": "monkeypatch", "path": "candidates/c3/coord-f46f26/find-10205/red/mutants.py",
+    "line": 5, "text": "sys.argv = sys.argv[:1]"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10205/red/mutants.py",
+    "line": 41, "text": "t0 = time.time(); K = [(f, c) for f, c, p, _ in corpus() if p]; rnd.seed(5);
+    rnd.shuffle(K); cap = collections.Counter()"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/find-10205/red/mutants.py",
+    "line": 95, "text": "print(f\"{n} mutants: {trivial} already refuse a plain award or refund, {dead}
+    caught, {len(left)} survive {time.time() - t0:.0f}s; caught by\", dict(killers))"}, {"kind": "timing",
+    "path": "candidates/c3/coord-f46f26/relax/back.py", "line": 6, "text": "F = (H / f\"relax/{n}.frames\").read_text().split(\"\\n\")[:-1];
+    t0 = time.time(); done = part = none = 0; best = []; i = a"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/relax/back.py",
+    "line": 8, "text": "    if time.time() - t0 > secs: break"}, {"kind": "timing", "path": "candidates/c3/coord-f46f26/relax/back.py",
+    "line": 14, "text": "best = sorted(set(best)); print(f\"{n} from {a} step {st}: {done} frames done,
+    {none} without a known way to the transaction, {part} parts not finished, {len(best)} finds under
+    {below}, {time.time() - t0:.0f} s, last {i} of {len(F)}\")"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g10.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g11.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g12.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g8.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g9.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w2-0d26ba/h1.py",
+    "line": 3, "text": "g.HERE=Path(__file__).resolve().parent; g.OK=g.OK[:60]"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/escrow/w-0d26ba/prof.py", "line": 7, "text": "engine.spine = lambda t: None;
+    old = engine.comp; cnt = Counter(); which = [0]; bi = Counter()"}, {"kind": "monkeypatch", "path":
+    "candidates/c3/escrow/w-0d26ba/prof.py", "line": 12, "text": "engine.comp = comp"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/shop/w-0d26ba/pad.py", "line": 9, "text": "    uplc.bits=bits; n=bits(uplc.parse(open(f).read()));
+    uplc.bits=o"}, {"kind": "test", "path": "candidates/c3/tests/mutants.py", "line": 1, "text": "#!/usr/bin/env
+    python3"}, {"kind": "test", "path": "candidates/c3/tests/wrong/counter.tok", "line": 1, "text": "l
+    a l c 2 a v 1 v 0 a l a l l l c 1 a b unConstrData c 1 v 5 l v 2 l l c 1 c 1 a b unConstrData v 4
+    b dropList l l c 2 a b tailList a b unMapData a v 2 a a b dropList ki 8 v 9 e a a v 3 l l c 1 v 11
+    l l c 1 a v 1 v 12 l l c 1 a v 1 a v 2 v 15 l l c 2 a a b equalsData v 14 a v 2 v 7 a a v 3 v 10 v
+    13 a a v 3 l l c 1 v 19 l c 1 a v 1 v 20 l l a v 3 c 1 v 22 l l c 2 a a b equalsData v 21 v 16 v 18
+    c 2 a a b equalsData v 23 a v 2 v 17 e c 2 a a b equalsData a v 2 v 24 a a b constrData ki 2 a a b
+    mkCons a b iData a a b addInteger v 6 a b unIData c 1 a b unConstrData c 1 v 7 l v 2 l v 2 kn e l
+    l c 2 v 26 l c 1 a a b equalsData c 1 a b unConstrData v 27 l v 2 v 16 a v 25 v 25 ku a b unListData
+    c 1 v 9 l v 2 a b unListData v 8 l a v 3 v 3 b headList ku l c 1 a b unConstrData v 1 l l v 3"}, {"kind":
+    "test", "path": "candidates/c3/tests/wrong/counter.txt", "line": 1, "text": "0\tempty list lets it
+    through at (case [v1 v0] [(\\ v2 [(\\ v3 v4 v5 (case [#unConstrData (case v5 (\\ v6 v2))] (\\ v6 v7
+    (case\t(\\ v0 [(\\ v1 (case [v1 v0] [(\\ v2 [(\\ v3 v4 v5 (case [#unConstrData (case v5 (\\ v6 v2))]
+    (\\ v6 v7 (case (case [#unConstrData v4] #dropList) (\\ v8 v9 (case [#tailList [#unMapData [v2 [#dropList
+    8 v9]]]] error [v3 (\\ v10 v11 (case v11 (\\ v12 v13 (case [v1 v12] (\\ v14 v15 (case [v1 [v2 v15]]
+    (\\ v16 v17 (case [#equalsData v14 [v2 v7]] [v3 v10 v13] [v3 (\\ v18 v19 (case v19 (\\ v20 (case [v1
+    v20] (\\ v21 v22 [v3 (case v22 (\\ v23 v24 (case [#equalsData v21 v16] v18 (case [#equalsData v23
+    [v2 v17]] error (case [#equalsData [v2 v24] [#constrData 2 [#mkCons [#iData [#addInteger v6 [#unIData
+    (case [#unConstrData (case v7 (\\ v25 v2))] (\\ v25 v2))]]] nil]]] error (\\ v25 v26 (case v26 (\\
+    v27 (case [#equalsData (case [#unConstrData v27] (\\ v28 v2)) v16] [v25 v25])) unit)))))))]))))) [#unListData
+    (case v9 (\\ v18 v2))]])))))))) [#unListData v8]])))))) (\\ v3 [v3 v3])]) #headList] unit)) (\\ v1
+    (case [#unConstrData v1] (\\ v2 v3 v3)))])"}, {"kind": "test", "path": "candidates/c3/tests/wrong/owner.tok",
+    "line": 1, "text": "l c 2 a b unConstrData v 0 l l c 1 v 2 l l a l a a v 5 v 5 a b unListData a b
+    headList c 1 a b unConstrData v 3 l a b dropList ki 8 l l c 1 v 6 l c 2 a a b equalsData v 7 c 1 a
+    b unConstrData a b headList c 1 a b unConstrData c 1 v 4 l b headList b dropList l b headList a v
+    5 v 5 l ku ku"}, {"kind": "test", "path": "candidates/c3/tests/wrong/owner.txt", "line": 1, "text":
+    "0\tempty list lets it through at (case [#unConstrData v0] (\\ v1 v2 (case v2 (\\ v3 v4 [(\\ v5 [v5
+    v5 [#unListData [#headList \t(\\ v0 (case [#unConstrData v0] (\\ v1 v2 (case v2 (\\ v3 v4 [(\\ v5
+    [v5 v5 [#unListData [#headList (case [#unConstrData v3] (\\ v6 [#dropList 8]))]]]) (\\ v5 v6 (case
+    v6 (\\ v7 (case [#equalsData v7 (case [#unConstrData [#headList (case [#unConstrData (case v4 (\\
+    v8 #headList))] #dropList)]] (\\ v8 #headList))] [v5 v5] (\\ v8 unit)))))]))) unit))"}, {"kind": "test",
+    "path": "candidates/c3/tests/wrong/secret.tok", "line": 1, "text": "l e"}, {"kind": "test", "path":
+    "candidates/c3/tests/wrong/secret.txt", "line": 1, "text": "0\talways branch 1 of (case (case (case
+    [#unConstrData v0] (\\ v1 #tailList)) (\\ v1 v2 [#equalsByteString [#sha2_\t(\\ v0 error)"}, {"kind":
+    "test", "path": "candidates/c3/tests/wrong/shop.tok", "line": 1, "text": "l c 2 c 1 a b unConstrData
+    v 0 b dropList l l c 1 c 1 a b unConstrData v 1 l a b dropList ki 2 l l a l c 1 a b sndPair a v 5
+    c 1 a v 5 v 2 l v 5 l l c 2 a b tailList a b unMapData a b headList a a b dropList ki 6 v 4 e a l
+    a a v 8 v 8 a b unListData v 3 l l c 1 v 9 l c 2 c 1 a b unConstrData v 10 l l c 1 v 12 l l c 2 a
+    a b equalsData v 13 v 6 kf a a b lessThanEqualsInteger a b unIData a b headList v 7 c 1 a b headList
+    c 1 a b headList a b unMapData a b headList v 14 l b unMapData l b unIData a v 8 v 8 l ku l a b unConstrData
+    c 1 v 5 l b headList ku"}, {"kind": "test", "path": "candidates/c3/tests/wrong/shop.txt", "line":
+    1, "text": "0\tempty list lets it through at (case (case [#unConstrData v0] #dropList) (\\ v1 v2 (case
+    (case [#unConstrData v1] (\\ v3 [#\t(\\ v0 (case (case [#unConstrData v0] #dropList) (\\ v1 v2 (case
+    (case [#unConstrData v1] (\\ v3 [#dropList 2])) (\\ v3 v4 [(\\ v5 (case [#sndPair [v5 (case [v5 v2]
+    (\\ v6 v5))]] (\\ v6 v7 (case [#tailList [#unMapData [#headList [#dropList 6 v4]]]] error [(\\ v8
+    [v8 v8 [#unListData v3]]) (\\ v8 v9 (case v9 (\\ v10 (case (case [#unConstrData v10] (\\ v11 v12 (case
+    v12 (\\ v13 v14 (case [#equalsData v13 v6] false [#lessThanEqualsInteger [#unIData [#headList v7]]
+    (case [#headList (case [#headList [#unMapData [#headList v14]]] (\\ v15 #unMapData))] (\\ v15 #unIData))])))))
+    [v8 v8] (\\ v11 unit)))))])))) (\\ v5 [#unConstrData (case v5 (\\ v6 #headList))])]))) unit))"}, {"kind":
+    "test", "path": "candidates/c3/tests/wrong/swap.tok", "line": 1, "text": "a l l c 2 c 1 a b unConstrData
+    v 1 b dropList l l c 1 c 1 a v 0 c 1 a v 0 v 3 l v 0 l l v 5 l l c 1 v 5 l l c 1 v 7 l l c 1 c 1 a
+    b unConstrData v 2 l a b dropList ki 2 l l c 2 a b tailList a b unMapData a b headList a a b dropList
+    ki 6 v 11 e a l a a v 12 v 12 a b unListData v 10 l l c 1 v 13 l c 2 c 1 c 1 a b unConstrData v 14
+    b dropList l l c 2 a a b equalsData v 15 v 4 kf a a b lessThanEqualsInteger a b unIData a b headList
+    v 9 a a a b lookupCoin a b unBData v 6 a b unBData v 8 a b unValueData a b headList v 16 a v 12 v
+    12 l ku ku l a b unConstrData c 1 v 0 l b headList"}, {"kind": "test", "path": "candidates/c3/tests/wrong/swap.txt",
+    "line": 1, "text": "0\tempty list lets it through at (case (case [#unConstrData v1] #dropList) (\\
+    v2 v3 (case (case [v0 (case [v0 v3] (\\ v4 v0)\t[(\\ v0 v1 (case (case [#unConstrData v1] #dropList)
+    (\\ v2 v3 (case (case [v0 (case [v0 v3] (\\ v4 v0))] (\\ v4 v5 v5)) (\\ v4 v5 (case v5 (\\ v6 v7 (case
+    v7 (\\ v8 v9 (case (case [#unConstrData v2] (\\ v10 [#dropList 2])) (\\ v10 v11 (case [#tailList [#unMapData
+    [#headList [#dropList 6 v11]]]] error [(\\ v12 [v12 v12 [#unListData v10]]) (\\ v12 v13 (case v13
+    (\\ v14 (case (case (case [#unConstrData v14] #dropList) (\\ v15 v16 (case [#equalsData v15 v4] false
+    [#lessThanEqualsInteger [#unIData [#headList v9]] [#lookupCoin [#unBData v6] [#unBData v8] [#unValueData
+    [#headList v16]]]]))) [v12 v12] (\\ v15 unit)))))])))))))))) unit)) (\\ v0 [#unConstrData (case v0
+    (\\ v1 #headList))])]"}, {"kind": "test", "path": "candidates/c3/tests/wrong/time-lock.tok", "line":
+    1, "text": "l a l c 2 c 1 a b unConstrData v 0 b dropList l l c 1 c 1 a v 1 c 1 a v 1 v 3 l v 1 l
+    l v 5 l l c 1 c 1 a b unConstrData v 2 l a b dropList ki 7 l l c 1 a a b lessThanInteger a b unIData
+    c 1 a v 1 a v 1 a b unConstrData v 6 l b headList a b unIData a b headList v 5 a l a a v 8 v 8 a b
+    unListData a b headList v 7 l l c 1 v 9 l c 2 a a b equalsData v 10 v 4 a v 8 v 8 l ku ku l a b unConstrData
+    c 1 v 1 l b headList"}, {"kind": "test", "path": "candidates/c3/tests/wrong/time-lock.txt", "line":
+    1, "text": "0\tempty list lets it through at (case (case [#unConstrData v1] #dropList) (\\ v3 v4 (case
+    (case [g2 (case [g2 v4] (\\ v5 g2)\t(\\ v1 [(\\ g2 (case (case [#unConstrData v1] #dropList) (\\ v3
+    v4 (case (case [g2 (case [g2 v4] (\\ v5 g2))] (\\ v6 v7 v7)) (\\ v8 v9 (case (case [#unConstrData
+    v3] (\\ v10 [#dropList 7])) (\\ v11 v12 (case [#lessThanInteger [#unIData (case [g2 [g2 [#unConstrData
+    v11]]] (\\ v13 #headList))] [#unIData [#headList v9]]] [(\\ v14 [v14 v14 [#unListData [#headList v12]]])
+    (\\ v15 v16 (case v16 (\\ v17 (case [#equalsData v17 v8] [v15 v15] (\\ v18 unit)))))])))))) unit))
+    (\\ p19 [#unConstrData (case p19 (\\ v20 #headList))])])"}, {"kind": "test", "path": "candidates/c3/tests/wrong/two-of-three.tok",
+    "line": 1, "text": "l c 2 c 1 a b unConstrData v 0 b dropList l l c 1 c 1 a b unConstrData v 1 l a
+    b dropList ki 8 l l a l a l ku a c 1 a c 1 a b unListData c 1 a b unConstrData a b headList c 1 a
+    b unConstrData c 1 v 2 l b headList b dropList l b headList v 5 v 5 v 5 v 5 l l l a l a c 1 a b unListData
+    v 3 v 8 v 8 l l l c 2 a a b equalsByteString a b unBData v 5 a b unBData v 8 a c 2 v 9 v 10 c 1 v
+    6 v 7 v 10 v 6 ku"}, {"kind": "test", "path": "candidates/c3/tests/wrong/two-of-three.txt", "line":
+    1, "text": "0\tempty list lets it through at (case (case [#unConstrData c] #dropList) (\\ tx r (case
+    (case [#unConstrData tx] (\\ _ [#dro\t(\\ c (case (case [#unConstrData c] #dropList) (\\ tx r (case
+    (case [#unConstrData tx] (\\ _ [#dropList 8])) (\\ s _ [(\\ g [(\\ _ unit) [(case [(case [#unListData
+    (case [#unConstrData [#headList (case [#unConstrData (case r (\\ _ #headList))] #dropList)]] (\\ _
+    #headList))] g) g] g) g]]) (\\ x m z [(\\ h [(case [#unListData s] h) h]) (\\ y n h (case [#equalsByteString
+    [#unBData x] [#unBData y]] [(case n h (case m z)) h] m))])]))) unit))"}, {"kind": "timing", "path":
+    "candidates/c3/w-0d26ba-red/escrow/attack.py", "line": 202, "text": "    t0 = time.time(); K = corpus();
+    print(len(K), \"different contexts,\", sum(k[2] for k in K), \"possible on the ledger\", f\"{time.time()
+    - t0:.0f}s\", flush=True)"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/escrow/attack.py",
+    "line": 224, "text": "    print(\"contexts where the target needs more mem or cpu than theirs:\",
+    len(dearer), \"| highest ratio (mem, cpu)\", ratio, f\"{time.time() - t0:.0f}s\")"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/w-0d26ba-red/escrow/budget.py", "line": 3, "text": "sys.argv = sys.argv[:1]"},
+    {"kind": "monkeypatch", "path": "candidates/c3/w-0d26ba-red/escrow/mutants.py", "line": 5, "text":
+    "sys.argv = sys.argv[:1]"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/escrow/mutants.py",
+    "line": 41, "text": "t0 = time.time(); K = [(f, c) for f, c, p, _ in corpus() if p]; rnd.seed(5);
+    rnd.shuffle(K); cap = collections.Counter()"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/escrow/mutants.py",
+    "line": 82, "text": "print(f\"{n} mutants: {trivial} already refuse a plain award or refund, {dead}
+    caught, {len(left)} survive {time.time() - t0:.0f}s; caught by\", dict(killers))"}, {"kind": "timing",
+    "path": "candidates/c3/w-0d26ba-red/pay/attack.py", "line": 167, "text": "        t0=time.time();
+    ref_=Program(T/n/\"ours.hex\"); ours=Program(T/n/SRC[n]); r=random.Random(f\"{n} {seed}\"); yes=diff=0;
+    wm=wc=rm=rc=0; cs=[]; kinds={}; seen=set()"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/pay/attack.py",
+    "line": 187, "text": "        print(f\"{n}: {len(seen)} different contexts, {yes} allowed, purposes
+    {dict(sorted(kinds.items()))}, {diff} differences; worst of ours mem {wm} cpu {wc}, at most {rm:.2f}x
+    the organiser''s mem and {rc:.2f}x cpu; {time.time()-t0:.0f} s\",flush=True)"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/w-0d26ba-red/sign/control.py", "line": 4, "text": "sys.argv = [''attack.py'',
+    ''none'']; sys.path.insert(0, str(Path(__file__).resolve().parent)); import attack as A"}, {"kind":
+    "timing", "path": "candidates/c3/w-0d26ba-red/sign/k5/attack5.py", "line": 55, "text": "    smp =
+    rnd.sample(end, 25); t0 = time.time(); S = scalus(hx, [R[i][1] for i in smp]); print(f''   25 endless
+    ones on scalus: opened {sum(s[1][0] for s in S)}, theirs {sum(s[0][0] for s in S)}; budget used {min(s[1][1]
+    for s in S)}..{max(s[1][1] for s in S)} mem, {min(s[1][2] for s in S)}..{max(s[1][2] for s in S)}
+    cpu; {(time.time() - t0) / 25:.2f} s each'')"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/sign/k5/attack5.py",
+    "line": 58, "text": "    p = A.prog(SRC); R = [r for r in rows() if go(p, r[1]) == ''endless'']; t0
+    = time.time(); S = scalus([ref.hex, A.tohex.tohex(SRC)], [r[1] for r in R])"}, {"kind": "timing",
+    "path": "candidates/c3/w-0d26ba-red/sign/k5/attack5.py", "line": 59, "text": "    print(f''   {len(R)}
+    endless runs on scalus: opened by ours {sum(s[1][0] for s in S)}, by theirs {sum(s[0][0] for s in
+    S)}; ours used at least {min(s[1][1] for s in S)} mem; {time.time() - t0:.0f} s'')"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/w-0d26ba-red/sign/k5/secret2234.py", "line": 4, "text": "sys.argv = [''attack.py'',
+    ''none'']; K = Path(__file__).resolve().parent; sys.path.insert(0, str(K.parent)); import attack as
+    A, engine"}, {"kind": "monkeypatch", "path": "candidates/c3/w-0d26ba-red/sign/spares/b3307c.py", "line":
+    4, "text": "sys.argv = [''x'']; import spares as Q; from spares import A, B, I, engine, num, ZERO,
+    ctx, spend, cbor, OP, LASTF"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/sign/spares2/fuzz.py",
+    "line": 79, "text": "t0 = time.time(); seen = set(); K = []; diff = collections.Counter(); opens =
+    dear = 0; worst = [0, 0]; crash = 0"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/sign/spares2/fuzz.py",
+    "line": 91, "text": "print(f''{len(K)} different transactions, {opens} allowed by theirs, differences
+    {dict(diff)}, {crash} changes not made; dearer than theirs in {dear}, worst ratio mem {worst[0]:.2f}
+    cpu {worst[1]:.2f}; {time.time() - t0:.0f}s'', flush=True)"}, {"kind": "timing", "path": "candidates/c3/w-0d26ba-red/sign/spares2/fuzz.py",
+    "line": 112, "text": "print(f''{tot} one-node changes: {triv} open none of 40 allowed transactions,
+    {tot - triv - len(left)} caught, {len(left)} not told apart; {time.time() - t0:.0f}s'')"}, {"kind":
+    "monkeypatch", "path": "candidates/c3/w-0d26ba-red/sign/spares2/pay_run.py", "line": 25, "text": "sys.argv
+    = [src] + sys.argv[1:]; sys.stdout.reconfigure(line_buffering=True); exec(compile(t, src, ''exec''),
+    {''__name__'': ''__main__'', ''__file__'': str(PAY / src), ''MUTS'': MUTS})"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/w-b87ff1-red/two-5001/attack.py", "line": 4, "text": "sys.dont_write_bytecode
+    = True"}, {"kind": "monkeypatch", "path": "candidates/c3/w-b87ff1-red/two-5001/frontier.py", "line":
+    3, "text": "sys.dont_write_bytecode = True"}, {"kind": "monkeypatch", "path": "candidates/c3/x-13b178/papers/lazy/src-v6/main.rs",
+    "line": 45, "text": "    if op.contains(at) { let h = o.nh as u8; o.nh += 1; o.roots.push(at.clone());
+    patch(t, at, op, o); return T::H(h) }"}, {"kind": "monkeypatch", "path": "candidates/c3/x-13b178/papers/lazy/src-v6/main.rs",
+    "line": 48, "text": "fn patch(t: &T, at: &mut Vec<usize>, op: &BTreeSet<Vec<usize>>, o: &mut Open)
+    {"}, {"kind": "monkeypatch", "path": "candidates/c3/x-13b178/papers/lazy/src-v6/main.rs", "line":
+    53, "text": "    for (i, k) in ks.into_iter().enumerate() { at.push(i); if op.contains(at) || kids(k).is_empty()
+    { patch(k, at, op, o) } else { let c = carve(k, at, op, o); let mut holes = vec![]; find_holes(&c,
+    &mut vec![], &mut holes); if !o.pieces.iter().any(|p| p.t == c) { let b = bits(&c, 0) as i32; o.pieces.push(Piece
+    { fv: fv(&c), t: c, id: 0, bits: b, holes }) } else { /* the same piece twice: it stays once, and
+    may be used again for its bits */ } } at.pop(); }"}, {"kind": "monkeypatch", "path": "candidates/c3/x-13b178/papers/lazy/src/main.rs",
+    "line": 45, "text": "    if op.contains(at) { let h = o.nh as u8; o.nh += 1; o.roots.push(at.clone());
+    patch(t, at, op, o); return T::H(h) }"}, {"kind": "monkeypatch", "path": "candidates/c3/x-13b178/papers/lazy/src/main.rs",
+    "line": 48, "text": "fn patch(t: &T, at: &mut Vec<usize>, op: &BTreeSet<Vec<usize>>, o: &mut Open)
+    {"}, {"kind": "monkeypatch", "path": "candidates/c3/x-13b178/papers/lazy/src/main.rs", "line": 53,
+    "text": "    for (i, k) in ks.into_iter().enumerate() { at.push(i); if op.contains(at) || kids(k).is_empty()
+    { patch(k, at, op, o) } else { let c = carve(k, at, op, o); let mut holes = vec![]; find_holes(&c,
+    &mut vec![], &mut holes); if !o.pieces.iter().any(|p| p.t == c) { let b = bits(&c, 0) as i32; o.pieces.push(Piece
+    { fv: fv(&c), t: c, id: 0, bits: b, holes }) } else { /* the same piece twice: it stays once, and
+    may be used again for its bits */ } } at.pop(); }"}, {"kind": "timing", "path": "candidates/c3/x-398a15/census/float.py",
+    "line": 47, "text": "    log = out / \"log.txt\"; done = {l.split(\"|\")[0].strip() for l in log.read_text().splitlines()}
+    if log.exists() else set(); t0 = time.time(); n = 0; pl = []"}, {"kind": "timing", "path": "candidates/c3/x-398a15/census/float.py",
+    "line": 54, "text": "        if time.time() - t0 > opt(\"--total\", 500): print(f\"stopped at {key}\");
+    break"}, {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/first1.py", "line": 2, "text":
+    "g.NAMED=False; g.FIRST=True; g.WHERE=\"after\""}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue.py",
+    "line": 352, "text": "        MEMO.clear(); MV.clear(); HM.clear(); HC.clear(); frag.cache_clear();
+    cost.cache_clear(); best_of.cache_clear(); t0=time.time(); b=float(sys.argv[3]) if len(sys.argv)>3
+    and sys.argv[3][0].isdigit() else h(BEGIN)+50"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue.py",
+    "line": 356, "text": "            b=max(b+25,v); print(''  bound'',round(b,1),len(MV),round(time.time()-t0),''s'',flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue.py", "line": 358, "text": "        print(\"snd
+    named\" if NAMED else \"snd inline\",\"least\",round(v,2),\"states\",len(MV),round(time.time()-t0,1),\"s\",flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue.py", "line": 361, "text": "        print(n,\"plans
+    within\",slack,round(time.time()-t0,1),\"s\",flush=True)"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue2.py",
+    "line": 361, "text": "        MEMO.clear(); MV.clear(); HM.clear(); HC.clear(); frag.cache_clear();
+    cost.cache_clear(); best_of.cache_clear(); t0=time.time(); b=float(sys.argv[3]) if len(sys.argv)>3
+    and sys.argv[3][0].isdigit() else h(BEGIN)+50"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue2.py",
+    "line": 365, "text": "            b=max(b+25,v); print(''  bound'',round(b,1),len(MV),round(time.time()-t0),''s'',flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue2.py", "line": 367, "text": "        print(\"snd
+    named\" if NAMED else \"snd inline\",\"least\",round(v,2),\"states\",len(MV),round(time.time()-t0,1),\"s\",flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue2.py", "line": 370, "text": "        print(n,\"plans
+    within\",slack,round(time.time()-t0,1),\"s\",flush=True)"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue3.py",
+    "line": 378, "text": "        MEMO.clear(); MV.clear(); HM.clear(); HC.clear(); frag.cache_clear();
+    cost.cache_clear(); best_of.cache_clear(); t0=time.time(); b=float(sys.argv[3]) if len(sys.argv)>3
+    and sys.argv[3][0].isdigit() else h(BEGIN)+50"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue3.py",
+    "line": 382, "text": "            b=max(b+25,v); print(''  bound'',round(b,1),len(MV),round(time.time()-t0),''s'',flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue3.py", "line": 384, "text": "        print(\"snd
+    named\" if NAMED else \"snd inline\",\"least\",round(v,2),\"states\",len(MV),round(time.time()-t0,1),\"s\",flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue3.py", "line": 387, "text": "        print(n,\"plans
+    within\",slack,round(time.time()-t0,1),\"s\",flush=True)"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue4.py",
+    "line": 382, "text": "        BEGIN,o,_=WRAP[WHERE]; o=o(); MEMO.clear(); MV.clear(); HC.clear();
+    t0=time.time()"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/glue4.py", "line": 384,
+    "text": "        room=top+slack-o-extra; v=solve(BEGIN,room); print(sys.argv[4],WHERE,\"offset\",round(o,1),\"least\",round(v+o+extra,2)
+    if v<=room else f\"over {top+slack}\",\"against early-w''s\",top,\"states\",len(MV),round(time.time()-t0,1),\"s\",flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/relax.py", "line": 4, "text": "g.NAMED=g.FIRST=False;
+    g.WHERE=\"after\"; S=g.AFTER; b=float(os.environ.get(\"FROM\",\"6190\")); t=time.time()"}, {"kind":
+    "monkeypatch", "path": "candidates/c3/x-398a15/escrow/relax.py", "line": 4, "text": "g.NAMED=g.FIRST=False;
+    g.WHERE=\"after\"; S=g.AFTER; b=float(os.environ.get(\"FROM\",\"6190\")); t=time.time()"}, {"kind":
+    "timing", "path": "candidates/c3/x-398a15/escrow/relax.py", "line": 7, "text": "    if v<=b or time.time()-t>45:
+    break"}, {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/snd1.py", "line": 2, "text":
+    "g.NAMED=True; g.FIRST=False; g.WHERE=\"after\""}, {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t1.py",
+    "line": 2, "text": "glue.NAMED=False"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/t1.py",
+    "line": 3, "text": "S=glue.AFTER; t=time.time(); b=glue.h(S)+50"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/t1.py",
+    "line": 5, "text": "while time.time()-t<20:"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/t1.py",
+    "line": 6, "text": "    v=glue.solve(S,b); print(round(b),round(v,1),len(glue.MV),round(time.time()-t,1),flush=True)"},
+    {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t1c.py", "line": 2, "text": "glue.NAMED=False"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/t1c.py", "line": 3, "text": "S=glue.START;
+    t=time.time(); b=glue.h(S)+50"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/t1c.py",
+    "line": 5, "text": "while time.time()-t<20:"}, {"kind": "timing", "path": "candidates/c3/x-398a15/escrow/t1c.py",
+    "line": 6, "text": "    v=glue.solve(S,b); print(round(b),round(v,1),len(glue.MV),round(time.time()-t,1),flush=True)"},
+    {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t2.py", "line": 2, "text": "g.NAMED=False"},
+    {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t2b.py", "line": 2, "text": "g.NAMED=False;
+    g.FIRST=False"}, {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t2c.py", "line": 2,
+    "text": "g.NAMED=False; g.FIRST=False"}, {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t4.py",
+    "line": 5, "text": "    g.WHERE=k; p=g.program(\"unit\"); print(k,round(o(),1),uplc.bits(uplc.parse(p)),st[1])"},
+    {"kind": "monkeypatch", "path": "candidates/c3/x-398a15/escrow/t5.py", "line": 4, "text": "    g.NAMED=n"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/knots/helpers.py", "line": 7, "text": "here = os.path.dirname(os.path.abspath(__file__));
+    os.chdir(here); T0 = time.time(); LIM = float(sys.argv[1]) if len(sys.argv) > 1 else 480"}, {"kind":
+    "timing", "path": "candidates/c3/x-398a15/knots/helpers.py", "line": 41, "text": "        if time.time()
+    - T0 > LIM: save(); sys.exit(print(\"time is up, run again\"))"}, {"kind": "timing", "path": "candidates/c3/x-398a15/knots/table.py",
+    "line": 7, "text": "S = sys.argv[1] if len(sys.argv) > 1 else \"20\"; T = float(sys.argv[2]) if len(sys.argv)
+    > 2 else 500; t0 = time.time()"}, {"kind": "timing", "path": "candidates/c3/x-398a15/knots/table.py",
+    "line": 21, "text": "        if time.time() - t0 > T: sys.exit(print(\"time is up, run again\"))"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/knots/turn.py", "line": 4, "text": "os.chdir(os.path.dirname(os.path.abspath(__file__)));
+    T0 = time.time(); LIM = float(sys.argv[1]) if len(sys.argv) > 1 else 500"}, {"kind": "timing", "path":
+    "candidates/c3/x-398a15/knots/turn.py", "line": 9, "text": "    left = LIM - (time.time() - T0)"},
+    {"kind": "timing", "path": "candidates/c3/x-398a15/knots/turn.py", "line": 11, "text": "    s = min(int(secs),
+    int(left)); t = time.time()"}, {"kind": "timing", "path": "candidates/c3/x-398a15/knots/turn.py",
+    "line": 14, "text": "    print(tag, f\"{time.time() - t:.0f}s\", open(out).readline().strip()[:150],
+    flush=True)"}, {"kind": "timing", "path": "candidates/c3/x-9ee18e/holes/pair.py", "line": 9, "text":
+    "    tok = lambda src: cases.tok(uplc.parse(src)); src = \"\\n\".join(l for l in Path(start).read_text().split(\"\\n\")
+    if l[:1] != \"#\"); (D / \"x.tok\").write_text(tok(src) + \"\\n\"); dump = D / f\"frames.{int(time.time())}.tsv\""},
+    {"kind": "timing", "path": "candidates/c3/x-9ee18e/holes/pair.py", "line": 11, "text": "        o
+    = subprocess.run([RF, H / f\"cases/{name}-{fact}.cases\", D / \"x.tok\", \"--sharp\", D / f\"a.{time.time()}.sharp\",
+    \"--repair\", \"--below\", str(live - 20), \"--kept\", str(k), \"--lo\", \"4\", \"--hi\", \"52\",
+    \"--max\", \"52\", \"--slack\", \"8\", \"--secs\", \"2\", \"--total\", str(sa), \"--many\", \"400\",
+    \"--dump\", dump], cwd=D, capture_output=True, text=True).stdout; print(f\"A kept {k}:\", o.strip().split(\"\\n\")[-1],
+    o.count(\"COMPLETE\"), \"complete;\", re.findall(\"wrong on \\\\d+\", o))"}, {"kind": "timing", "path":
+    "candidates/c3/x-9ee18e/holes/pair.py", "line": 17, "text": "    t0 = time.time(); n = done = nreg
+    = 0; best = []"}, {"kind": "timing", "path": "candidates/c3/x-9ee18e/holes/pair.py", "line": 19, "text":
+    "        if time.time() - t0 > sb: break"}, {"kind": "timing", "path": "candidates/c3/x-9ee18e/holes/pair.py",
+    "line": 22, "text": "            o = subprocess.run([RF, full, D / \"y.tok\", \"--sharp\", D / f\"b.{time.time()}.sharp\",
+    \"--repair\", \"--below\", str(live - .004), \"--kept\", str(k), \"--lo\", \"4\", \"--hi\", str(hi),
+    \"--max\", str(mx if k == 0 else int(mx) - 8), \"--slack\", str(room), \"--secs\", \"0.5\", \"--total\",
+    \"8\"], cwd=D, capture_output=True, text=True).stdout"}, {"kind": "timing", "path": "candidates/c3/x-9ee18e/holes/pair.py",
+    "line": 26, "text": "    best.sort(); print(f\"B: {n} of {len(Fs)} frames repaired, regions {done}
+    of {nreg} complete, {len(best)} right under {live}, {time.time()-t0:.0f}s\")"}, {"kind": "timing",
+    "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/front.py", "line": 8, "text": "t0=time.process_time();
+    best={g.START:0.0}; Q=[(0.0,0,g.START)]; n=0; front={}; cut=0; tick=0; early=0; parted=0"}, {"kind":
+    "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/front.py", "line": 13, "text": "    if
+    time.process_time()-t0>SECS: early=1; break"}, {"kind": "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/front.py",
+    "line": 23, "text": "print(\"limit\",LIM,\"| finished\" if not early else \"| STOPPED EARLY, list
+    incomplete\",\"| opened\",n,\"| left in the queue\",len(Q),\"| cut by the bound\",cut,\"| parted early\",parted,\"|
+    frontier\",len(rows),\"|\",round(time.process_time()-t0,1),\"s\")"}, {"kind": "monkeypatch", "path":
+    "candidates/c3/x-9f68e4/e3-skeleton/glue/prefix.py", "line": 3, "text": "g.NAMED=False"}, {"kind":
+    "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/solve.py", "line": 4, "text": "g.NAMED=False;
+    LIM=float(sys.argv[1]); SECS=float(sys.argv[2]); t0=time.process_time()"}, {"kind": "timing", "path":
+    "candidates/c3/x-9f68e4/e3-skeleton/glue/solve.py", "line": 17, "text": "        if time.process_time()-t0>SECS:
+    why=\"out of time\"; break"}, {"kind": "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/solve.py",
+    "line": 21, "text": "        if tot is not None or k==usual: print(\"piece\",n,\"total\",tot,\"| usual
+    order\" if k==usual else \"\",k[:200],round(time.process_time()-t0,1),\"s\",flush=True)"}, {"kind":
+    "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/solve.py", "line": 24, "text": "print(why,\"|
+    solved now\",n,\"| solved in all\",len(done),\"of\",len(rows),\"| left\",left,\"| least\",min(ok)
+    if ok else None,\"| usual order\",done.get(usual,\"not solved yet\"),\"| states\",len(g.MV),\"|\",round(time.process_time()-t0,1),\"s\",flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/whole.py", "line": 378, "text":
+    "        MEMO.clear(); MV.clear(); HM.clear(); HC.clear(); frag.cache_clear(); cost.cache_clear();
+    best_of.cache_clear(); t0=time.time(); b=float(sys.argv[3]) if len(sys.argv)>3 and sys.argv[3][0].isdigit()
+    else h(BEGIN)+50"}, {"kind": "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/whole.py",
+    "line": 382, "text": "            b=max(b+25,v); print(''  bound'',round(b,1),len(MV),round(time.time()-t0),''s'',flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/whole.py", "line": 384, "text":
+    "        print(\"snd named\" if NAMED else \"snd inline\",\"least\",round(v,2),\"states\",len(MV),round(time.time()-t0,1),\"s\",flush=True)"},
+    {"kind": "timing", "path": "candidates/c3/x-9f68e4/e3-skeleton/glue/whole.py", "line": 387, "text":
+    "        print(n,\"plans within\",slack,round(time.time()-t0,1),\"s\",flush=True)"}, {"kind": "timing",
+    "path": "candidates/c3/x-c05188/c-frame/solve.py", "line": 9, "text": "GROUP = {\"frame\": [\"opener\",
+    \"who\", \"ilist\"], \"work\": [\"pick\", \"datum\", \"work\", \"V\", \"option\", \"place\"]}; JOINT
+    = sum(GROUP.values(), []); C = scored(\"counter\"); T0 = time.time(); cache = {}; N = 0"}, {"kind":
+    "timing", "path": "candidates/c3/x-c05188/c-frame/solve.py", "line": 32, "text": "T1 = time.time();
+    label = lambda o: \", \".join(f\"{a}={b}\" for a, b in o.items() if BASE[a] != b) or \"as now\"; INF
+    = 1e9"}, {"kind": "timing", "path": "candidates/c3/x-c05188/c-frame/solve.py", "line": 46, "text":
+    "T2 = time.time(); low0 = 5.5 * (b0[0] + 1) + 88 + b0[1]; bar = (7720.389 - low0 if WEIGHT == 1 else
+    0) + ROOM   # no price is under 5.5 * (bits + 1) + 88 + run"}, {"kind": "timing", "path": "candidates/c3/x-c05188/c-frame/solve.py",
+    "line": 71, "text": "print(f\"{TAG}: start {price(parts.build(BASE), C)[2]:.3f}; {len(opts[''frame''])}
+    frames and {len(opts[''work''])} ways of working within {CUT:.0f}, {sum(len(opts[k]) for k in names[2:])}
+    others, {len(LOST)} fail alone ({''; ''.join(label(o) for _, o in LOST)}); {N} programs priced; {len(found)}
+    sets that could come within {ROOM:.0f} of 7,720.39 ({bad} don''t build), {seen} nodes; guess off by
+    {min(err):.2f} to {max(err):.2f}; {T1-T0:.1f} + {T2-T1:.1f} + {time.time()-T2:.1f} s\")"}, {"kind":
+    "timing", "path": "candidates/c3/x-c05188/fractions/front.py", "line": 4, "text": "name = sys.argv[1];
+    C = scored(name); T = time.time(); best = {}; n = m = 0; seen = set()"}, {"kind": "timing", "path":
+    "candidates/c3/x-c05188/fractions/front.py", "line": 25, "text": "print(f\"{name}: {n} files, {m}
+    right on a sample of 120, {time.time() - T:.1f} s\")"}, {"kind": "monkeypatch", "path": "candidates/c3/x-c05188/fractions/rows.py",
+    "line": 3, "text": "sys.argv = [sys.argv[0], sys.argv[1], *sys.argv[2:], \"room=0\"]"}, {"kind": "timing",
+    "path": "candidates/c3/x-c05188/fractions/rows.py", "line": 7, "text": "D = S.H / \"rows\"; D.mkdir(exist_ok=True);
+    T = time.time(); n = 0; seen = {}"}, {"kind": "timing", "path": "candidates/c3/x-c05188/fractions/rows.py",
+    "line": 22, "text": "print(f\"{n} rows, {len(seen)} programs, {time.time() - T:.1f} s\", file=sys.stderr)"},
+    {"kind": "timing", "path": "candidates/c3/x-c05188/fractions/solve.py", "line": 12, "text": "C = scored(name);
+    T0 = time.time()"}, {"kind": "timing", "path": "candidates/c3/x-c05188/fractions/solve.py", "line":
+    78, "text": "go(0, 0.0, [], base1); T1 = time.time()"}, {"kind": "timing", "path": "candidates/c3/x-c05188/fractions/solve.py",
+    "line": 87, "text": "print(f\"{name}{'' from the old best'' if old else ''''}: {N} programs measured
+    for rows and pairs; {len(found)} sets within {bar:.1f} (searched {seen} nodes), {bad} of them don''t
+    build; guess off by {min(err):.2f} to {max(err):.2f}; {T1 - T0:.1f} s + {time.time() - T1:.1f} s to
+    build\")"}, {"kind": "timing", "path": "candidates/c3/x-c05188/fractions/t0.py", "line": 2, "text":
+    "C=scored(\"swap\"); print(price(pay.build(\"swap\",pay.SWAP),C), price(pay.build(\"swap\",pay.OLD),C));
+    C=scored(\"shop\"); print(price(pay.build(\"shop\",pay.SHOP),C)); t=time.time(); [price(pay.build(\"shop\",pay.SHOP),C)
+    for _ in range(100)]; print((time.time()-t)/100)"}, {"kind": "monkeypatch", "path": "candidates/c3/x-f4d10f/arch/tl695/head.py",
+    "line": 4, "text": "sys.argv=[\"x\"]; src=(Path(__file__).parents[1]/\"stack/orders.py\").read_text().split(\"out=pathlib.Path\")[0]"},
+    {"kind": "timing", "path": "candidates/c3/x-f4d10f/escrow-new/close.log", "line": 1, "text": "  timing  lab/c3/rivals.py:54  while
+    time.time() < end:"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/file-late.log", "line": 2,
+    "text": "  timing  lab/c3/rivals.py:54  while time.time() < end:"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/inversion/close.log",
+    "line": 1, "text": "  timing  lab/c3/rivals.py:54  while time.time() < end:"}, {"kind": "timing",
+    "path": "candidates/c3/x-f4d10f/planner/dbg.py", "line": 4, "text": "    t=time.time(); c=Contract(n);
+    print(n, c.w,c.fixed,time.time()-t, flush=True); sv=c.solver(); print(len(sv.vals)); r=sv.best();
+    print(sv.nodes, r, linear(n, sv.write(r[0],c.tree)), r[0][0]+c.fixed, linear(n,meas.best(n).read_text()),time.time()-t);
+    print(sv.write(r[0],c.tree))"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/fast.py",
+    "line": 184, "text": "    c = contract(key, tmpl); PL.BIT = 5.5; fixed = c.fixed; PL.BIT = bit; t0
+    = time.process_time(); res = []; full = True"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/fast.py",
+    "line": 186, "text": "        if time.process_time() - t0 > secs: full = False; break"}, {"kind":
+    "timing", "path": "candidates/c3/x-f4d10f/planner/fast.py", "line": 196, "text": "    return out,
+    dict(cpu=round(time.process_time() - t0, 1), sets=len(res), full=full, w=c.w, fixed=round(fixed or
+    0, 1))"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/go1.py", "line": 60, "text":
+    "        t0 = time.process_time(); c = Contract(n); sv = c.solver(); r = sv.best(keep=3, slack=40)"},
+    {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/go1.py", "line": 63, "text": "            x
+    = sv.write(p, c.tree); print(\"  model %.2f measured %s award %s\" % (p[0] + c.fixed, linear(n, x),
+    (meas.score(n, x) or {}).get(''award'')), sv.nodes, round(time.process_time() - t0, 2)); print(\"   \",
+    x)"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/sweep.py", "line": 13, "text": "    c
+    = c or Contract(n); key = n; n = c.name; t0 = time.process_time(); top = start or 1e9; res = []; nn
+    = 0; done = True"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/sweep.py", "line":
+    15, "text": "        if time.process_time() - t0 > secs: done = False; break"}, {"kind": "timing",
+    "path": "candidates/c3/x-f4d10f/planner/sweep.py", "line": 21, "text": "    if not quiet: print(key,
+    c.w, \"fixed %.1f\" % c.fixed, \"nodes\", nn, \"cpu %.1f\" % (time.process_time() - t0), \"all sets\"
+    if done else \"OUT OF TIME\", \"| best known\", linear(n, meas.best(n).read_text()), meas.best(n).stem)"},
+    {"kind": "timing", "path": "candidates/c3/x-f4d10f/red/counter-A/run/attack.py", "line": 167, "text":
+    "        t0=time.time(); ref_=Program(T/n/\"ours.hex\"); ours=Program(T/n/SRC[n]); r=random.Random(f\"{n}
+    {seed}\"); yes=diff=0; wm=wc=rm=rc=0; cs=[]; kinds={}; seen=set()"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/red/counter-A/run/attack.py",
+    "line": 187, "text": "        print(f\"{n}: {len(seen)} different contexts, {yes} allowed, purposes
+    {dict(sorted(kinds.items()))}, {diff} differences; worst of ours mem {wm} cpu {wc}, at most {rm:.2f}x
+    the organiser''s mem and {rc:.2f}x cpu; {time.time()-t0:.0f} s\",flush=True)"}, {"kind": "timing",
+    "path": "candidates/c3/x-f4d10f/red/counter-A/run/extra.py", "line": 105, "text": "FAR+=[A,scr(OWN)];
+    r=random.Random(f\"extra {seed}\"); t0=time.time()"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/red/counter-A/run/extra.py",
+    "line": 119, "text": "print(tot,\"mutants caught\",sum(m[2]>0 for m in MM),\"of\",len(MM),[m[0] for
+    m in MM if not m[2]],RAT,DEAR,f\"{time.time()-t0:.0f} s\")"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/red/counter-A/trace/attack.py",
+    "line": 167, "text": "        t0=time.time(); ref_=Program(T/n/\"ours.hex\"); ours=Program(T/n/SRC[n]);
+    r=random.Random(f\"{n} {seed}\"); yes=diff=0; wm=wc=rm=rc=0; cs=[]; kinds={}; seen=set()"}, {"kind":
+    "timing", "path": "candidates/c3/x-f4d10f/red/counter-A/trace/attack.py", "line": 187, "text": "        print(f\"{n}:
+    {len(seen)} different contexts, {yes} allowed, purposes {dict(sorted(kinds.items()))}, {diff} differences;
+    worst of ours mem {wm} cpu {wc}, at most {rm:.2f}x the organiser''s mem and {rc:.2f}x cpu; {time.time()-t0:.0f}
+    s\",flush=True)"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/scan.py", "line": 14, "text":
+    "    if \"UNSAFE\" in f.name or time.time() - f.stat().st_mtime > new * 60: continue"}, {"kind": "monkeypatch",
+    "path": "candidates/c3/x-f4d10f/whole/pos.py", "line": 9, "text": "    uplc.bits = b; n = b(t); uplc.bits
+    = real; print(f.split(\"/\")[-1], n, \"total,\", out, \"filler,\", -(n + 1) % 8, \"spare\")"}, {"kind":
+    "timing", "path": "lab/c3/build.py", "line": 173, "text": "    lev, *fs = fs; import tempfile; T =
+    Path(tempfile.mkdtemp(prefix=\"c3build.\", dir=\"/tmp\")); t0 = time.time(); rng = random.Random(1);
+    specs = [load(f) for f in fs]"}, {"kind": "timing", "path": "lab/c3/build.py", "line": 179, "text":
+    "        while time.time() - t0 < o[\"secs\"] and stale < 6:"}, {"kind": "timing", "path": "lab/c3/build.py",
+    "line": 202, "text": "    print(f\"{len(seen)} layouts in {time.time() - t0:.0f}s, {gen} rounds\")"},
+    {"kind": "timing", "path": "lab/c3/climb.py", "line": 47, "text": "    lev, *files = files; T = Path(tempfile.mkdtemp(prefix=\"c3climb.\",
+    dir=\"/tmp\")); t0 = time.time(); n = [0]; seen = set(); left = lambda: o[\"secs\"] - (time.time()
+    - t0)"}, {"kind": "timing", "path": "lab/c3/climb.py", "line": 71, "text": "            new.sort();
+    m = min(best.values()); print(f\"round {rnd}: {len(beam)} programs, {parts[1]} of {parts[0]} parts
+    finished, {len(new)} new; cheapest {m[0]:.1f}, smooth {min([low] + [x[0] for x in new[:1]]):.1f}  [{time.time()
+    - t0:.0f}s]\", flush=True)"}, {"kind": "timing", "path": "lab/c3/rivals.py", "line": 51, "text": "    src
+    = a[a.index(\"--from\") + 1] if \"--from\" in a else None; end = time.time() + 60 * float(a[a.index(\"--watch\")
+    + 1]) if \"--watch\" in a else 0"}, {"kind": "timing", "path": "lab/c3/rivals.py", "line": 54, "text":
+    "    while time.time() < end:"}]'
+  snapshot: {}

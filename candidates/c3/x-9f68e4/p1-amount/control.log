@@ -1,0 +1,7 @@
+warning: `loopdp` (bin "loopdp") generated 5 warnings (run `cargo fix --bin "loopdp" -p loopdp` to apply 1 suggestion)
+    Finished `release` profile [optimized + debuginfo] target(s) in 8.16s
+ok     5934.68 789 bits wanted 5934.68 | shop --beat 5935 --bodies 0 --openers 2
+ok     6229.18 847 bits wanted 6229.18 | swap --beat 6229.2 --bodies 0 --openers 2
+ok     6009.84 792 bits wanted 6009.84 | shop --beat 5967 --bodies 0 --openers 2 --forma
+ok     6293.95 849 bits wanted 6293.95 | swap --beat 6294 --bodies 0 --openers 2 --forma
+../slot.sh sh -c   24.50s user 0.46s system 65% cpu 38.175 total

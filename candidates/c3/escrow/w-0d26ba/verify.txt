@@ -1,0 +1,40 @@
+=== candidates/c3/escrow/best-10301.src
+  ok    price           award 11116  186 bytes (1471 bits, 1 spare)  33204 mem  14091243 cpu  322.8 steps  refund 9675
+  ok    fast.sh         0 WRONG      candidates/c3/escrow/best-10301.src: approx 11115.8 bits 1471 steps 322.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 0 [11.
+  ok    trap2           reference [0, 0, 0]; best-10301.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; best-10301.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+=== candidates/r2-steps/a1.src
+  ok    price           award 11133  188 bytes (1481 bits, 7 spare)  32108 mem  13980623 cpu  311.8 steps  refund 9695
+  ok    fast.sh         0 WRONG      candidates/r2-steps/a1.src: approx 11132.6 bits 1481 steps 311.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 0 [11.2s]
+  ok    trap2           reference [0, 0, 0]; a1.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; a1.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+=== candidates/c3/escrow/w-0d26ba/v1.src
+  ok    price           award 11154  188 bytes (1480 bits, 8 spare)  32408 mem  14028623 cpu  314.8 steps  refund 9716
+  ok    fast.sh         0 WRONG      candidates/c3/escrow/w-0d26ba/v1.src: approx 11153.4 bits 1480 steps 314.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refuses 0 [6.
+  ok    trap2           reference [0, 0, 0]; v1.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; v1.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+=== candidates/c3/escrow/w-0d26ba/dl-third.src
+  ok    price           award 11248  189 bytes (1491 bits, 5 spare)  33204 mem  14091243 cpu  322.8 steps  refund 9767
+  FAIL  fast.sh         WRONG        candidates/c3/escrow/w-0d26ba/dl-third.src: approx 11247.8 bits 1491 steps 322.8 | 6 of 143416 wrong (10637 allowed): lets out 6, refuses
+  ok    trap2           reference [0, 0, 0]; dl-third.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; dl-third.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> FAILED: fast.sh

@@ -1,0 +1,42 @@
+sum of the best help for each pair of parts -456.9
+help
+ -111.229  option=late  +  hname=first
+ -111.229  pick=state, work=hit, option=late  +  hname=first
+ -111.229  pick=state, work=hit, option=late, place=out  +  hname=first
+ -111.229  pick=end-number, work=number, option=late  +  hname=first
+ -111.229  pick=list, work=list, option=late  +  hname=first
+ -111.229  pick=list, work=list, option=late, place=out  +  hname=first
+ -111.229  tx=each  +  hname=first
+  -69.688  elem=twice  +  hname=first
+  -69.688  elem=twice-J  +  hname=first
+  -68.847  ilist=head  +  hname=both
+  -59.271  elem=twice  +  hname=both
+  -59.271  elem=twice-J  +  hname=both
+  -46.847  ilist=head  +  hname=yes
+  -45.424  pick=state, work=hit, option=late  +  hname=both
+  -45.424  pick=state, work=hit, option=late, place=out  +  hname=both
+  -45.424  option=late  +  hname=both
+  -38.500  ilist=head  +  hname=second
+  -38.500  option=late  +  hname=second
+  -38.500  pick=end-number, work=number, option=late  +  hname=second
+  -38.500  pick=list, work=list, option=late  +  hname=second
+  -38.500  pick=list, work=list, option=late, place=out  +  hname=second
+  -38.500  pick=state, work=hit, option=late  +  hname=second
+  -38.500  pick=state, work=hit, option=late, place=out  +  hname=second
+  -38.500  elem=twice  +  hname=second
+  -38.500  elem=twice-J  +  hname=second
+hurt
+   45.424  pick=datum, datum=J, work=list  +  hname=both
+   45.424  pick=datum, datum=J, work=list, place=out  +  hname=both
+   45.424  pick=outs, V=opened  +  hname=both
+   45.424  pick=outs, V=opened, place=out  +  hname=both
+   46.847  pick=list, datum=J, work=list  +  hname=yes
+   46.847  pick=list, datum=J, work=list, place=out  +  hname=yes
+   68.847  pick=list, datum=J, work=list  +  hname=both
+   68.847  pick=list, datum=J, work=list, place=out  +  hname=both
+   93.082  ilist=head  +  ctx=list
+   93.082  ilist=head  +  ctx=again
+  108.771  who=o+o  +  search=twice
+  115.189  ilist=head  +  search=twice
+exclude {('frame', 'ctx'): 4, ('work', 'tx'): 20, ('work', 'outs'): 20, ('work', 'hname'): 15, ('tx', 'map'): 4, ('tx', 'outs'): 4}
+pairs 2451 of which add up exactly 2232

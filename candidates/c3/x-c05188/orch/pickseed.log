@@ -1,0 +1,5 @@
+## 14:52 size
+escrow candidates/c3/tools-b87ff1/out/escrow.pick.91850.out finished:0
+the front (bits, run cost, price):;  1459 2172.45 10312.45;  1462 2069.74 10209.74;  1469 2069.28 10253.28;  1489 2048.97 10364.97;end: opened 21, priced 2759, right 550; 10209.738 -> 10209.738;
+## 14:58 parts
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.pick.c051-pick.25889: 94 regions tried, 94 complete, 729.969833ms

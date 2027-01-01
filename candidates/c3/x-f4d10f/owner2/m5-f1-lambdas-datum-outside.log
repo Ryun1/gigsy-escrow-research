@@ -1,0 +1,35 @@
+start 3391.9 490 bits, smooth 3270.9, 0 wrong of 10002
+  FOUND 3360.0 487 bits: (\ v1 (case [#sndPair [#unConstrData v1]] (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v2] (\ v8 [#dropList 8]))]] [v7 v7])) (\ v9 v10 v11 (case [#equalsData v10 (case [#unConstrData v5] (\ v12 #headList))] (case v11 [v9 v9]) unit))])))))
+    level 1, 0 s, by idiom
+level 1: opened 1 of 1, 57 priced, kept 25 right [5, 4, 8, 8] and 6 not yet, left 26; best 3360.0, smooth 3266.5; 0 s
+  FOUND 3349.6 485 bits: (\ v1 (case (case [#unConstrData v1] #dropList) (\ v2 v3 (case (case [#unConstrData (case v3 (\ v4 #headList))] #dropList) (\ v5 v6 [(\ v7 (case [#unListData [#headList (case [#unConstrData v2] (\ v8 [#dropList 8]))]] [v7 v7])) (\ v9 v10 v11 (case [#equalsData v10 (case [#unConstrData v5] (\ v12 #headList))] (case v11 [v9 v9]) unit))])))))
+    level 2, 1 s, by local inner tail
+level 2: opened 31 of 31, 931 priced, kept 33 right [9, 8, 8, 8] and 13 not yet, left 334; best 3349.6, smooth 3245.1; 1 s
+level 3: opened 46 of 46, 1417 priced, kept 28 right [4, 8, 8, 8] and 12 not yet, left 357; best 3349.6, smooth 3245.1; 3 s
+level 4: opened 40 of 40, 1237 priced, kept 28 right [4, 8, 8, 8] and 11 not yet, left 341; best 3349.6, smooth 3245.1; 4 s
+level 5: opened 39 of 39, 1045 priced, kept 24 right [0, 8, 8, 8] and 12 not yet, left 263; best 3349.6, smooth 3245.1; 5 s
+round 2 from 3 programs, width 60
+level 6: opened 3 of 3, 120 priced, kept 40 right [4, 12, 12, 12] and 10 not yet, left 64; best 3349.6, smooth 3245.1; 5 s
+level 7: opened 50 of 50, 1256 priced, kept 40 right [4, 12, 12, 12] and 12 not yet, left 531; best 3349.6, smooth 3245.1; 8 s
+level 8: opened 52 of 52, 1290 priced, kept 36 right [0, 12, 12, 12] and 12 not yet, left 409; best 3349.6, smooth 3245.1; 12 s
+round 3 from 3 programs, width 90
+level 9: opened 3 of 3, 119 priced, kept 50 right [4, 12, 16, 18] and 10 not yet, left 53; best 3349.6, smooth 3245.1; 12 s
+level 10: opened 60 of 60, 1324 priced, kept 58 right [4, 18, 18, 18] and 12 not yet, left 566; best 3349.6, smooth 3245.1; 15 s
+level 11: opened 70 of 70, 1444 priced, kept 52 right [0, 16, 18, 18] and 12 not yet, left 483; best 3349.6, smooth 3245.1; 19 s
+round 4 from 3 programs, width 135
+level 12: opened 3 of 3, 119 priced, kept 59 right [4, 12, 16, 27] and 10 not yet, left 44; best 3349.6, smooth 3245.1; 20 s
+level 13: opened 69 of 69, 1408 priced, kept 78 right [4, 20, 27, 27] and 14 not yet, left 585; best 3349.6, smooth 3245.1; 25 s
+level 14: opened 92 of 92, 1667 priced, kept 70 right [0, 16, 27, 27] and 12 not yet, left 579; best 3349.6, smooth 3245.1; 29 s
+round 5 from 3 programs, width 202
+level 15: opened 3 of 3, 120 priced, kept 72 right [4, 12, 16, 40] and 10 not yet, left 32; best 3349.6, smooth 3245.1; 29 s
+level 16: opened 82 of 82, 1515 priced, kept 103 right [4, 20, 39, 40] and 14 not yet, left 642; best 3349.6, smooth 3245.1; 32 s
+level 17: opened 117 of 117, 1825 priced, kept 96 right [0, 16, 40, 40] and 14 not yet, left 611; best 3349.6, smooth 3245.1; 35 s
+round 6 from 3 programs, width 303
+level 18: opened 3 of 3, 119 priced, kept 75 right [4, 12, 16, 43] and 10 not yet, left 28; best 3349.6, smooth 3245.1; 36 s
+level 19: opened 85 of 85, 1544 priced, kept 123 right [4, 20, 39, 60] and 14 not yet, left 639; best 3349.6, smooth 3245.1; 41 s
+level 20: opened 137 of 137, 1994 priced, kept 132 right [0, 16, 56, 60] and 14 not yet, left 690; best 3349.6, smooth 3245.1; 46 s
+round 7 from 3 programs, width 454
+level 21: opened 3 of 3, 119 priced, kept 75 right [4, 12, 16, 43] and 10 not yet, left 28; best 3349.6, smooth 3245.1; 47 s
+level 22: opened 85 of 85, 1542 priced, kept 151 right [4, 20, 39, 88] and 15 not yet, left 605; best 3349.6, smooth 3245.1; 51 s
+level 23: opened 119 of 166, 1284 priced, kept 162 right [0, 16, 56, 90] and 15 not yet, left 602; best 3349.6, smooth 3245.1; 56 s
+end (time): made 737474, repeats 421062, priced 23496, tested 14984, right 1610; 3391.9 -> 3349.6; moves that helped {"idiom": 1, "inner": 1, "local": 1, "tail": 1}

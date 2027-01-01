@@ -1,0 +1,70 @@
+theirs: one lock (19027, 6048007) and a stranger before the owner (3130, 903053)
+== j-datum-in-self: one lock (6469, 2833961), a stranger (1965, 1528118); dearer than theirs from this many strangers (mem, cpu): [None, 6]; each part at most 62.8% of their mem, 169.2% of their cpu
+   owner locks alone, mem: a batch that just fits theirs takes at most 61.9% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+   owner locks alone, cpu: a batch that just fits theirs takes at most 78.9% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+== n-nil-eaten-by-hit: one lock (6469, 2833961), a stranger (1965, 1528118); dearer than theirs from this many strangers (mem, cpu): [None, 6]; each part at most 62.8% of their mem, 169.2% of their cpu
+   owner locks alone, mem: a batch that just fits theirs takes at most 61.9% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+   owner locks alone, cpu: a batch that just fits theirs takes at most 78.9% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 397504, 306929443)
+== c3-bytes-key-outside: one lock (7165, 1966070), a stranger (1533, 289197); dearer than theirs from this many strangers (mem, cpu): [None, None]; each part at most 49.0% of their mem, 32.5% of their cpu
+   owner locks alone, mem: a batch that just fits theirs takes at most 48.6% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200', 641897, 185755554, 312232, 59516273)
+   owner locks alone, cpu: a batch that just fits theirs takes at most 17.0% of the limit with ours (weight 1.0 on their mem), worst run: ('', '0 before the owner of 1', 19027, 6048007, 7165, 1966070)
+9298 contexts, all on scalus, 7107 possible, 408 of those opened by theirs
+== j-datum-in-self: HOLES 0, notes 62, engine against scalus 0 different; possible [contexts, theirs opens, ours opens]: {'spend': [1022, 408, 408], 'spend without a datum': [77, 0, 0], 'mint': [70, 0, 0], 'withdraw': [64, 0, 0], 'vote': [132, 0, 0], 'certificate': [4020, 0, 0], 'proposal': [1722, 0, 0]}
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+== n-nil-eaten-by-hit: HOLES 0, notes 62, engine against scalus 0 different; possible [contexts, theirs opens, ours opens]: {'spend': [1022, 408, 408], 'spend without a datum': [77, 0, 0], 'mint': [70, 0, 0], 'withdraw': [64, 0, 0], 'vote': [132, 0, 0], 'certificate': [4020, 0, 0], 'proposal': [1722, 0, 0]}
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+== c3-bytes-key-outside: HOLES 0, notes 62, engine against scalus 0 different; possible [contexts, theirs opens, ours opens]: {'spend': [1022, 408, 408], 'spend without a datum': [77, 0, 0], 'mint': [70, 0, 0], 'withdraw': [64, 0, 0], 'vote': [132, 0, 0], 'certificate': [4020, 0, 0], 'proposal': [1722, 0, 0]}
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc))
+== j-datum-in-self
+   caught: only the first signer counts: 293 possible, 46 notes, opens wrongly on 0
+   caught: nobody signing opens: 246 possible, 166 notes, opens wrongly on 246
+   caught: the first signer is skipped: 115 possible, 46 notes, opens wrongly on 0
+   caught: the redeemer read as the info: 396 possible, 54 notes, opens wrongly on 4
+   caught: first field, whatever the purpose: 432 possible, 110 notes, opens wrongly on 24
+   caught: last field, whatever the purpose: 24 possible, 154 notes, opens wrongly on 24
+   caught: answers swapped: 486 possible, 135 notes, opens wrongly on 404
+   caught: the end of the signers opens: 404 possible, 151 notes, opens wrongly on 404
+   caught: a missing datum opens: 57 possible, 62 notes, opens wrongly on 57
+   caught: compares with the whole Option: 444 possible, 40 notes, opens wrongly on 36
+   caught: not a spend opens: 5038 possible, 1630 notes, opens wrongly on 5038
+   caught: the leftover taken for the datum: 408 possible, 30 notes, opens wrongly on 0
+   12 of 12
+== n-nil-eaten-by-hit
+   caught: only the first signer counts: 293 possible, 46 notes, opens wrongly on 0
+   caught: nobody signing opens: 246 possible, 166 notes, opens wrongly on 246
+   caught: the first signer is skipped: 115 possible, 46 notes, opens wrongly on 0
+   caught: the redeemer read as the info: 396 possible, 54 notes, opens wrongly on 4
+   caught: first field, whatever the purpose: 432 possible, 110 notes, opens wrongly on 24
+   caught: last field, whatever the purpose: 24 possible, 154 notes, opens wrongly on 24
+   caught: answers swapped: 486 possible, 135 notes, opens wrongly on 404
+   caught: the end of the signers opens: 404 possible, 151 notes, opens wrongly on 404
+   caught: a missing datum opens: 57 possible, 62 notes, opens wrongly on 57
+   caught: compares with the whole Option: 444 possible, 40 notes, opens wrongly on 36
+   caught: not a spend opens: 5938 possible, 1906 notes, opens wrongly on 5938
+   caught: a hit eats nothing: 408 possible, 30 notes, opens wrongly on 0
+   caught: a hit eats two: 408 possible, 30 notes, opens wrongly on 0
+   caught: a hit answers the leftover: 408 possible, 30 notes, opens wrongly on 0
+   14 of 14
+== c3-bytes-key-outside
+   caught: only the first signer counts: 293 possible, 46 notes, opens wrongly on 0
+   caught: nobody signing opens: 210 possible, 142 notes, opens wrongly on 210
+   caught: the first signer is skipped: 115 possible, 46 notes, opens wrongly on 0
+   caught: the redeemer read as the info: 396 possible, 54 notes, opens wrongly on 4
+   caught: first field, whatever the purpose: 432 possible, 110 notes, opens wrongly on 24
+   caught: last field, whatever the purpose: 24 possible, 154 notes, opens wrongly on 24
+   caught: answers swapped: 486 possible, 130 notes, opens wrongly on 404
+   caught: the end of the signers opens: 404 possible, 146 notes, opens wrongly on 404
+   caught: a missing datum opens: 77 possible, 62 notes, opens wrongly on 77
+   caught: not a spend opens: 5938 possible, 1906 notes, opens wrongly on 5938
+   caught: smaller counts as equal: 295 possible, 70 notes, opens wrongly on 295
+   caught: compares with the redeemer: 588 possible, 86 notes, opens wrongly on 186
+   12 of 12

@@ -1,0 +1,24 @@
+== p3: 88 bytes, .hex the same: True
+   13200 contexts, all on scalus, 10632 possible, 590 of them opened by theirs. HOLES 0, notes 19. engine against scalus 0 different. endless 0. opened and ours dearer in mem 0, cpu 40
+   possible [contexts, theirs opens, ours opens]: {'spend': [3846, 590, 590], 'spend without a datum': [60, 0, 0], 'mint': [78, 0, 0], 'withdraw': [72, 0, 0], 'vote': [150, 0, 0], 'certificate': [4500, 0, 0], 'proposal': [1926, 0, 0]}
+     note theirs 0 ours 1 Constr0(Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+     note theirs 0 ours 1 Constr0(Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+     note theirs 0 ours 1 Constr2(0, 0, Constr0(Constr0(#db4a2d8dda8a4fa09f64fbf5fd4dc19816f6255f3cc57587a984b2cc, 1800000000000)))
+     note theirs 0 ours 1 Constr0(Constr0(Constr0(#05000000000000000000000000000000000000000000000000000000, 1800000000000)))
+   theirs one lock, a stranger: ((28527, 9865350), (3130, 903053)) ours: ((14110, 4751128), (1301, 1324380)) dearer from (mem, cpu): [None, 13]
+   time-lock alone, mem: a batch that just fits theirs takes at most 49.5% of the limit with ours (weight 1.0 on their mem), worst run: ('', '0 before the owner of 1, opens 0', 28527, 9865350, 14110, 4751128)
+   time-lock alone, cpu: a batch that just fits theirs takes at most 68.0% of the limit with ours (weight 1.0 on their mem), worst run: ('', '199 before the owner of 200, opens 0', 651397, 189572897, 273009, 268302748)
+   caught: start must be later than opens: 238 possible, 55 notes, opens wrongly on 0
+   caught: time not checked: 960 possible, 145 notes, opens wrongly on 960
+   caught: comparison the other way round: 936 possible, 123 notes, opens wrongly on 584
+   caught: the end instead of the start: 726 possible, 119 notes, opens wrongly on 376
+   caught: no start counts as long ago: 376 possible, 79 notes, opens wrongly on 376
+   caught: only the first signer counts: 360 possible, 55 notes, opens wrongly on 0
+   caught: the end of the signers opens: 590 possible, 112 notes, opens wrongly on 590
+   caught: nobody signing opens: 274 possible, 67 notes, opens wrongly on 274
+   caught: answers swapped: 798 possible, 152 notes, opens wrongly on 590
+   caught: the redeemer read as the info: 586 possible, 95 notes, opens wrongly on 0
+   caught: records opened without looking at their tag: 590 possible, 105 notes, opens wrongly on 0
+   caught: opens is not read from the datum but 0: 584 possible, 117 notes, opens wrongly on 584
+   12 of 12, on 13200 contexts

@@ -1,0 +1,57 @@
+id: Q197
+track: research
+title: 'Escrow: other frames around the fail-by-type layout'
+status: refuted
+created: '2026-12-31T14:16:36+00:00'
+updated: '2026-12-31T14:16:49+00:00'
+hypothesis: A different frame around the tag-chosen last argument is cheaper than FIND-10174
+prediction: a right program under 10,173.78
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- fail-by-type
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/escrow2/memo.md
+  at: '2026-12-31T14:16:48+00:00'
+  session: x9ee-escrow2
+  summary: Ten other frames, nearest right one 10,316.11 (fc.src). In FIND-10174 the tag costs 15 bits,
+    one redeemer and the poster test about 37 each; the other proofs are free
+  closure_kind: slope
+  reopen_condition: a frame that needs 28 bits less than fc.src at its run, or a fifth free use of the
+    named first-field branch
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - fail-by-type
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T14:16:36+00:00'
+  kind: queued->in-progress
+  who: x9ee-escrow2
+  detail: 'Escrow: other frames around the fail-by-type layout'
+  snapshot: {}
+- at: '2026-12-31T14:16:49+00:00'
+  kind: in-progress->refuted
+  who: x9ee-escrow2
+  detail: ''
+  snapshot: {}

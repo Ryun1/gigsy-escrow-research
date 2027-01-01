@@ -1,0 +1,58 @@
+id: Q200
+track: research
+title: 'Escrow: own input''s value and the payment built another way'
+status: refuted
+created: '2026-12-31T14:44:24+00:00'
+updated: '2026-12-31T14:44:25+00:00'
+hypothesis: Looking up our own value inside or beside the payment search is cheaper than the live nested
+  search
+prediction: a right program under 10,173.78
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- own-value
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/ownvalue/memo.md
+  at: '2026-12-31T14:44:25+00:00'
+  session: x9ee-ownvalue
+  summary: Nearest right 10,343.86 (a1). A lookup that answers with a bool costs 21 bits net. Drafts UNSAFE-n4
+    10,121.14 and UNSAFE-n1 9,991.98 refuse awards with a start time
+  closure_kind: slope
+  reopen_condition: a field that always holds Constr 0 [] together with a proof that nothing follows the
+    winner, in 35 bits; or 28 bits off a1.src
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - own-value
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T14:44:24+00:00'
+  kind: queued->in-progress
+  who: x9ee-ownvalue
+  detail: 'Escrow: own input''s value and the payment built another way'
+  snapshot: {}
+- at: '2026-12-31T14:44:25+00:00'
+  kind: in-progress->refuted
+  who: x9ee-ownvalue
+  detail: ''
+  snapshot: {}

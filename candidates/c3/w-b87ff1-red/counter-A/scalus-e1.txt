@@ -1,0 +1,1 @@
+/private/tmp/claude-501/s/007087833111/scratchpad/redA/e1new.txt {"counter":{"contexts":4512,"allowed":1321,"differ":0,"engineWrong":0}}

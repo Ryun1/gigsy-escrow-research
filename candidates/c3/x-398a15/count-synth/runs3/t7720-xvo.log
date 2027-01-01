@@ -1,0 +1,32 @@
+== t7720-xvo: --w xvo --beat 7720.3 --show 12
+Thu 31 Dec 2026 04:15:20 GMT
+form xvo: 384 bits fixed, bound for the rest 5432.86, lower bound at the start 5381.54
+bound 5432.9: 47367 states, 103378 solved, 0 answers, 0.7s
+   25735 136.7 names {INSD RT} waiting [A2OUT' JUNK] facts 1 want A2OUT (take)
+   24324 474.0 names {TF1 INSD} waiting [K INSL' RT] facts 0 want A2OUT (finder)
+    9035 4309.4 names {TF1 INSD} waiting [K OUTSL' TF2] facts 7 want DIFF (finder)
+    6130 1123.7 names {TF1 OUT} waiting [VAL VV NF2 T2 RT] facts 7 want DF0 (pop)
+    1983 553.9 names {TF1 OUT} waiting [OUT' RT NF2 T2] facts 3 want DF0 (take)
+    1924 389.6 names {TF1 REDD VAL KN} waiting [UNIT' VAL' RT JUNK] facts 5 want DF0 (args)
+    1828 574.3 names {TF1 SOME SF0 N1} waiting [SOME' JUNK RT] facts 1 want DIFF (take)
+    1545 425.2 names {C1 INSD REDD} waiting [INFO JUNK JUNK] facts 1 want SF0 (pop)
+    1482 356.1 names {TF1 RT} waiting [JUNK TF2 TF2] facts 1 want OUTSL (pop)
+    1359 298.4 names {TF1 TF2} waiting [TF3 TF3 TF3] facts 0 want TF8 *
+    1349 4026.1 names {TF1 INSD REDD} waiting [K OUTSL' JUNK] facts 14 want RT (finder)
+    1233 86.8 names {TF2} waiting [JUNK JUNK TF2 JUNK] facts 0 want TF2 (pop)
+     857 2769.0 names {C1 INSD OUTSD RT N} waiting [TF3 JUNK OUT JUNK JUNK] facts 15 want UNIT *
+     732 781.0 names {C1 TF1 TF2 INSD} waiting [K INSL'] facts 0 want A2N (finder)
+     703 950.8 names {C2 INSD N1} waiting [JUNK] facts 0 want DIFF *
+     679 148.7 names {TF2 RT} waiting [TF2 JUNK] facts 1 want OUTSD *
+     673 1767.5 names {OUTSD OUT} waiting [OUT' JUNK] facts 6 want DF0 (take)
+     672 3197.2 names {C1 TF1 INSD SOME} waiting [OUTSD TF3 OUT JUNK JUNK] facts 14 want TF8 (pop)
+     661 57.8 names {T} waiting [JUNK TF0 TF0 TF1] facts 0 want TF1 (pop)
+     641 661.3 names {TF1 OUT} waiting [NF2 T2 JUNK] facts 2 want DF0 *
+     632 766.0 names {TF1} waiting [JUNK TF2 TF2] facts 0 want A2OUTSD (pop)
+     629 262.0 names {C1 REDD} waiting [C2 RT JUNK] facts 1 want A2INFO *
+     615 290.9 names {C1 REDD} waiting [JUNK RT JUNK C2] facts 0 want A2INFO (pop)
+     598 139.9 names {RT NF2} waiting [DAT JUNK] facts 1 want DF0 (pop)
+     593 254.3 names {INSD REDD} waiting [JUNK RT JUNK] facts 1 want INSL (pop)
+exit 0
+Thu 31 Dec 2026 04:15:21 GMT
+finished

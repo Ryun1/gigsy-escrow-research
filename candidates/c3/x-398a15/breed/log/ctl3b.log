@@ -1,0 +1,18 @@
+20075 parts of its own, 0 from others
+181 recipients, 181 donors, 20075 parts; best 7774.860, smooth 7648.36; target 7756.6; 7 s
+1: opened 7648.36 smooth, 969 bits, gen 0 [best-7775.src]: 44 new right, 52 new parts, pool 225, 14 s
+2: opened 7648.36 smooth, 969 bits, gen 1 [best-7775.src/compare@57]: 18 new right, 42 new parts, pool 243, 20 s
+3: opened 7644.27 smooth, 969 bits, gen 1 [best-7775.src/compare@33]: 13 new right, 0 new parts, pool 256, 26 s
+4: opened 7670.36 smooth, 973 bits, gen 0 [counter-973.src]: 4 new right, 0 new parts, pool 260, 30 s
+5: opened 7648.36 smooth, 969 bits, gen 1 [best-7775.src/compare@102]: 18 new right, 6 new parts, pool 278, 36 s
+6: opened 7644.17 smooth, 969 bits, gen 1 [best-7775.src/compare@33]: 13 new right, 0 new parts, pool 291, 41 s
+7: opened 7681.36 smooth, 975 bits, gen 0 [counter-975.src]: 0 new right, 0 new parts, pool 291, 46 s
+8: opened 7670.36 smooth, 973 bits, gen 1 [best-7775.src/lam@68]: 3 new right, 0 new parts, pool 294, 51 s
+9: opened 7644.78 smooth, 969 bits, gen 1 [best-7775.src/compare@33]: 16 new right, 0 new parts, pool 310, 56 s
+10: opened 7648.36 smooth, 969 bits, gen 1 [best-7775.src/local]: 7 new right, 0 new parts, pool 317, 61 s
+11: opened 7685.94 smooth, 976 bits, gen 0 [counter-976.src]: 3 new right, 0 new parts, pool 320, 65 s
+12: opened 7517.59 smooth, 949 bits, gen 1 [best-7775.src/part@108]: 21 new right, 0 new parts, pool 341, 72 s
+20: opened 7670.36 smooth, 973 bits, gen 1 [best-7775.src/part@57]: 1 new right, 0 new parts, pool 376, 119 s
+35 opened, made 26651886, past the first transaction 392211, new right 36; 7774.860 -> 7774.860; from {"compare": 2, "drop": 3, "frame": 1, "head": 2, "idiom": 3, "lam": 2, "leaf": 9, "local": 1, "part": 8, "tail": 5}
+  969 bits, run 2318.860, price 7774.860 (+18.260), 2 over [best-7775.src]
+  976 bits, run 2317.942, price 7817.942 (+61.342), 1 over [counter-976.src]

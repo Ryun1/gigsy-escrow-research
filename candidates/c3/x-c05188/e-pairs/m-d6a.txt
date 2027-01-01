@@ -1,0 +1,12 @@
+start 10185.1 1463 bits, smooth 10091.6, 0 wrong of 17418
+level 1: opened 1 of 1, 127 priced, kept 35 right [6, 12, 5, 12] and 11 not yet, left 70; best 10185.1, smooth 10091.6; 1 s
+  FOUND 10182.00 1460 bits: [(\ v1 [(\ v2 [v2 [v2 (\ v3 v4 v5 (case v5 (\ v6 (case [#unConstrData v6] (\ v7 v8 v9 (case v9 [v2 (\ v10 v11 v12 (case v11 [v2 [v2 (\ v13 v14 v15 v16 (case [#dropList 6 v4] [v2 [v2 (\ v17 v18 v19 v20 (case [(case v8 (\ v21 v22 [#equalsData (case [#unConstrData (case [#unConstrData v21] (\ v23 #headList))] (\ v24 [v1 [#equalsData [#constrData v24 [#mkCons v21 [#mkCons [v2 (\ v25 #headList) [v1 [v2 (\ v26 v27 (case [#equalsData v26 v10] false (constr 1 v27)))] v3]] [#mkCons [#constrData v24 v22] v18]]]]] (case v4 (\ v28 #headList))]))]) [#lessThanEqualsInteger [#unIData (case [#unConstrData v17] (\ v29 #headList))]]) (case [(case v7 #tailList (\ v30 v14)) [#unMapData (case v20 [v1 [#equalsData v13]])]] (\ v31 v32 [#unIData v31]) v13)] unit))]]))]]))]))))))]]) (\ v33 v34 (case [#unConstrData v34] (\ v35 v36 (case v36 v33))))]) (\ v37 v38 (case [#unListData v38] [(\ v39 [v39 v39]) (\ v40 v41 v42 (case [v37 v41] (case v42 [v40 v40]) #headList))]))]
+    level 2, 25 s, by pass unflip
+level 2: opened 46 of 46, 7850 priced, kept 45 right [9, 12, 12, 12] and 16 not yet, left 3319; best 10182.0, smooth 10072.0; 25 s
+level 3: opened 44 of 61, 3099 priced, kept 42 right [6, 12, 12, 12] and 18 not yet, left 2470; best 10182.0, smooth 10072.0; 41 s
+level 4: opened 29 of 60, 2371 priced, kept 44 right [8, 12, 12, 12] and 17 not yet, left 1917; best 10182.0, smooth 10072.0; 50 s
+level 5: opened 16 of 61, 1394 priced, kept 44 right [8, 12, 12, 12] and 18 not yet, left 1104; best 10182.0, smooth 10072.0; 55 s
+round 2 from 2 programs, width 90
+level 6: opened 2 of 2, 226 priced, kept 60 right [6, 18, 18, 18] and 13 not yet, left 127; best 10182.0, smooth 10072.0; 56 s
+level 7: opened 7 of 73, 712 priced, kept 62 right [8, 18, 18, 18] and 13 not yet, left 528; best 10182.0, smooth 10072.0; 58 s
+end (time): made 1333394, repeats 714410, priced 15779, tested 6244, right 332; 10185.1 -> 10182.0; moves that helped {"pass": 1, "unflip": 1}

@@ -1,0 +1,14 @@
+; l9 with early exit: the handler gets the walker and the rest, and "walker rest" stands in for I
+(\ ctx
+ (let (I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W (\ key V k [(\ z [z z]) (\ z l (case l (\ h [(case [I h] (\ a r (case [#equalsData a key] (\ x x) (case r (case V k))))) [z z]]) I))]))
+     [(case [I [#headList [#tailList q]]] W)
+       (\ opt _ o _ _ _ [(case [I o] W)
+          (\ val _ v D L t
+            (case [#equalsData v val] error
+             (case [#subtractInteger [#unIData [#headList [L t [#headList D]]]] [#unIData [#headList [I opt]]]] error unit)))
+          [#unListData [#headList [#tailList T]]]])
+       [#unListData ins]]))))))))

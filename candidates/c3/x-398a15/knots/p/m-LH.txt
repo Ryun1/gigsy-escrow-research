@@ -1,0 +1,11 @@
+; LH on the stack
+loops
+need 2
+leaves T
+probe hit 0 40 1 keys:hm [?P L H]
+probe hit 0 60 0 keys:mhm [?P L H]
+probe hit 0 80 0 keys:mmhm [?P L H]
+probe hit 0 40 0 keys:hh [?P L H]
+probe end 1 30 0 keys: [?P L H]
+probe end 1 50 0 keys:m [?P L H]
+probe end 1 70 0 keys:mm [?P L H]

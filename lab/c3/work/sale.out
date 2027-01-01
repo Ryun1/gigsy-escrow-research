@@ -1,0 +1,11 @@
+Could not open contract 4 yet: ENOENT: no such file or directory, open '/Users/xxxx/auto-research/gigsy-escrow-research/lab/c3/practice/drafts/4.json'
+3002 transactions, 2194 allowed
+reference.hex: 22973  444 bytes (3521 bits, 7 spare)  41029 mem  14824312 cpu  388.0 steps
+sale.hex: 7033  130 bytes (1023 bits, 1 spare)  15002 mem  6193406 cpu  141.0 steps
+reference.hex: other uses all refused, of 2496
+sale.hex: other uses all refused, of 2496
+Could not open contract 4 yet: ENOENT: no such file or directory, open '/Users/xxxx/auto-research/gigsy-escrow-research/lab/c3/practice/drafts/4.json'
+{"file":"candidates/c3/practice/sale.hex","ok":true,"mem":15002,"cpu":6193406,"bytes":130,"cost":7033,"par":22973,"checks":20002,"extra":60000,"allowed":43188}
+2496 other uses added, all refused by the reference
+5498 transactions, 2194 allowed, 2 scored, 0 left out (whole numbers past 64 bits)
+same: sale.src: engine 7033, 0 wrong; search 7032.2, 0 wrong

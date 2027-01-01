@@ -1,0 +1,33 @@
+== control amt
+c051-shop-live-amt-k2
+to beat 5936  31 regions tried, 22 complete, 48.272686042s
+== control swap
+c051-swap-live-amt-k2
+to beat 6230  38 regions tried, 28 complete, 47.325029292s
+c051-swap-live-addr-k2
+   5 FOUND 6229.178 847 bits
+   2 FOUND 6229.283 847 bits
+c051-swap-live-addr-k2
+to beat 6229.1  48 regions tried, 39 complete, 45.248412083s
+c051-swap-loop-addr-k2
+to beat 6229.1  45 regions tried, 36 complete, 48.244991458s
+c051-swap-info-addr-k2
+to beat 6229.1  49 regions tried, 40 complete, 45.549083583s
+c051-swap-value-addr-k2
+to beat 6229.1  36 regions tried, 29 complete, 42.610493042s
+c051-shop-live-addr-k2
+to beat 5934.6  33 regions tried, 26 complete, 46.547698583s
+c051-shop-value-addr-k2
+to beat 5934.6  29 regions tried, 22 complete, 39.770352291s
+c051-swap-live-amt-k2
+to beat 6229.1  37 regions tried, 29 complete, 45.961486333s
+c051-swap-loop-amt-k2
+to beat 6229.1  34 regions tried, 29 complete, 34.04656575s
+c051-swap-info-amt-k2
+to beat 6229.1  39 regions tried, 30 complete, 48.880037667s
+c051-swap-value-amt-k2
+to beat 6229.1  21 regions tried, 17 complete, 21.067825084s
+c051-shop-live-amt-k2
+c051-shop-value-amt-k2
+to beat 5934.6  21 regions tried, 17 complete, 21.428122959s
+DONE

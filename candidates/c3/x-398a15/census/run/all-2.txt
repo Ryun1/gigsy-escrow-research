@@ -1,0 +1,5 @@
+swap k1 12-54: 86 of 96 complete; 96 regions tried, 86 complete, 97.949757042s 
+escrow.early k1 12-54: 158 of 161 complete; 161 regions tried, 158 complete, 98.981726834s   FOUND 10368.6 1469 bits: [(\ v0 [(\ v1
+two-of-three.681 k1 12-54: 46 of 51 complete; 51 regions tried, 46 complete, 43.912794292s   FOUND 5103.6 651 bits: (\ v0 (case (ca
+counter.t1 k1 12-54: 109 of 112 complete; 112 regions tried, 109 complete, 95.11857675s   FOUND 7860.4 962 bits: [(\ v0 [(\ v1 [
+time is up before time-lock.fA k1

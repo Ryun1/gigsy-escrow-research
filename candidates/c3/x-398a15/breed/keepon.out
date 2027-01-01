@@ -1,0 +1,2 @@
+./batch.sh: line 7: 50471 Abort trap: 6           $B/crate/bin/breed-ekt breed lab/c3/work/$c.cases $B/lib/$r $B/lib/$d $t $B/out/$n.tsv --secs $s $o > $B/log/$n.log 2>&1
+turns over,        8 jobs left

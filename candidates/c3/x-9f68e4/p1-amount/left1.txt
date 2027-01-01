@@ -1,0 +1,24 @@
+shop --beat 5934.6 --bodies 2 --two --part 0/6
+swap --beat 6229.1 --bodies 2 --two --part 0/6
+shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 0/6
+swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 0/6
+shop --beat 5934.6 --bodies 2 --two --part 1/6
+swap --beat 6229.1 --bodies 2 --two --part 1/6
+shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 1/6
+swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 1/6
+shop --beat 5934.6 --bodies 2 --two --part 2/6
+swap --beat 6229.1 --bodies 2 --two --part 2/6
+shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 2/6
+swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 2/6
+shop --beat 5934.6 --bodies 2 --two --part 3/6
+swap --beat 6229.1 --bodies 2 --two --part 3/6
+shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 3/6
+swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 3/6
+shop --beat 5934.6 --bodies 2 --two --part 4/6
+swap --beat 6229.1 --bodies 2 --two --part 4/6
+shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 4/6
+swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 4/6
+shop --beat 5934.6 --bodies 2 --two --part 5/6
+swap --beat 6229.1 --bodies 2 --two --part 5/6
+shop --beat 5934.6 --bodies 1 --openers 3 --cross --part 5/6
+swap --beat 6229.1 --bodies 1 --openers 3 --cross --part 5/6

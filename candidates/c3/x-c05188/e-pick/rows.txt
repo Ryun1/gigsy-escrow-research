@@ -1,0 +1,133 @@
+| frame | pick | map=m, one=pick, winner=o | +2 | +27.734 | +38.7 | 10209.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| frame | swap | map=m, one=pick, winner=o | +2 | +27.734 | +38.7 | 10209.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| frame | both | map=m, one=pick, winner=o, refund=whole, cred=drop, rtag=case | +25 | +32.057 | +169.6 | 10346.06 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| frame | null | map=m, one=pick, winner=o, refund=whole | +34 | +27.734 | +214.7 | 10385.74 | 102 of 17418 wrong: lets out 102, refuses 0 |
+| frame | open | map=m, one=pick, winner=o | +16 | +27.734 | +115.7 | 10297.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| frame | flag | map=m, one=pick, winner=o, refund=whole, cred=drop | +70 | +161.045 | +546.0 | 10739.05 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| frame | two-a | map=m, one=pick, winner=o | -2 | +27.734 | +16.7 | 10209.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| frame | two-b | map=m, one=pick, winner=o | -2 | +27.734 | +16.7 | 10209.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | m | map=m, one=pick, winner=o, frame=pick | +2 | +27.734 | +38.7 | 10209.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | tail | map=m, one=pick, winner=o, frame=two-a | +11 | +61.512 | +122.0 | 10287.52 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | tailcase | map=m, one=pick, winner=o, frame=pick | +42 | +48.505 | +279.5 | 10450.51 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | made | map=m, one=pick, winner=o, frame=two-a | -2 | +53.778 | +42.8 | 10235.78 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | early | map=m, one=pick, winner=o, frame=two-a | -2 | +36.469 | +25.5 | 10218.47 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | split | map=m, one=pick, winner=o, frame=two-a | -2 | +39.930 | +28.9 | 10221.93 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | pk | map=m, one=pick, winner=o, frame=pick | +2 | +39.930 | +50.9 | 10221.93 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | list-case |  | +3 | +3.056 | +19.6 | 10185.06 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| map | list-pair |  | +3 | +3.056 | +19.6 | 10185.06 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| one | pick | map=m, one=pick, winner=o, frame=two-a | -2 | +27.734 | +16.7 | 10209.74 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| one | testcase | map=m, one=pick, winner=first, frame=two-a | +26 | +1.705 | +144.7 | 10315.71 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| winner | o |  | +0 | +30.697 | +30.7 | 10212.70 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| winner | pair | map=m, one=pick, winner=o, frame=two-a | +25 | +6.963 | +144.5 | 10320.97 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| winner | drop | map=m, one=pick, winner=o, frame=two-a | +20 | +7.824 | +117.8 | 10321.83 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| winner | snd | map=m, one=pick, winner=o, frame=two-a | +22 | +13.005 | +134.0 | 10327.01 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| winner | fs | map=m, one=pick, winner=o, frame=two-a | +37 | +52.426 | +255.9 | 10454.43 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| winner | fsplain |  | -1 | +34.618 | +29.1 | 10216.62 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| refund | swapped | map=m, one=pick, winner=o, frame=two-a | +18 | +38.119 | +137.1 | 10308.12 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| refund | flip | map=m, one=pick, winner=o, frame=two-a | +18 | +38.119 | +137.1 | 10308.12 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| refund | whole | map=m, one=pick, winner=o, frame=two-a | +18 | +38.119 | +137.1 | 10308.12 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| refund | record | map=m, one=pick, winner=o, frame=two-a | -2 | +58.431 | +47.4 | 10240.44 | 174 of 17418 wrong: lets out 174, refuses 0 |
+| refund | record-drop | {} | excluded |
+| refund | hands | map=m, one=pick, winner=o, frame=two-a | +15 | +34.658 | +117.2 | 10304.66 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| refund | hands-lit | map=m, one=pick, winner=o, frame=two-a | +18 | +38.119 | +137.1 | 10308.12 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| refund | eaten | map=m, one=pick, winner=o, frame=pick | +26 | +79.202 | +222.2 | 10393.21 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| rtag | case | map=m, one=pick, winner=o, frame=both, refund=whole, cred=drop | +25 | +32.057 | +169.6 | 10346.06 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| rtag | mk | map=m, one=pick, winner=o, frame=both, refund=whole, cred=drop | +72 | +67.676 | +463.7 | 10645.68 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| rtag | dd | map=m, one=pick, winner=o, frame=both, refund=whole, cred=drop, datum=list | +96 | +41.289 | +569.3 | 10751.29 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| start | o |  | +0 | +30.697 | +30.7 | 10212.70 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| start | sndhead |  | +17 | +16.427 | +109.9 | 10286.43 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| dl | case | map=m, one=pick, winner=o, frame=two-a | +5 | +27.275 | +54.8 | 10253.28 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| opener | drop | info=head | +32 | +4.286 | +180.3 | 10362.29 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| opener | snd |  | -3 | +96.672 | +80.2 | 10278.68 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| opener | all |  | +208 | +0.000 | +1144.0 | 11326.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| ctx | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| ctx | drop |  | +42 | -19.049 | +212.0 | 10382.96 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| ctx | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| ctx | list |  | +99 | +50.194 | +594.7 | 10760.20 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| tx | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| tx | drop |  | +42 | -19.049 | +212.0 | 10382.96 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| tx | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| tx | list |  | +75 | -15.707 | +396.8 | 10562.30 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| info | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| info | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| info | list |  | +59 | -5.654 | +318.8 | 10484.35 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| info | each |  | +56 | -20.101 | +287.9 | 10469.90 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| info | second | somev=value | +53 | +48.190 | +339.7 | 10538.19 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| info | straight | opener=drop, info=straight, ours=more | +28 | +27.031 | +181.0 | 10385.03 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| info | head |  | +37 | -7.769 | +195.7 | 10394.24 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| ours | more | opener=drop, info=straight, ours=more | +28 | +27.031 | +181.0 | 10385.03 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| ours | key | opener=drop, info=straight, ours=more, map=list-pair | +35 | +35.667 | +228.2 | 10393.67 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| ours | key-case | opener=drop, info=straight, ours=more, map=list-pair | +38 | +29.628 | +238.6 | 10431.63 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| ours | whole | opener=drop, info=straight, ours=more, map=list-pair | +67 | +49.509 | +418.0 | 10583.51 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| infov | value |  | +13 | +21.689 | +93.2 | 10291.69 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| some | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| some | drop |  | +42 | -19.049 | +212.0 | 10382.96 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| some | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| somev | value |  | +13 | +21.689 | +93.2 | 10291.69 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| datum | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| datum | drop |  | +42 | -19.049 | +212.0 | 10382.96 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| datum | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| datum | list | map=m, one=pick, winner=o, frame=two-a | +63 | +25.649 | +372.1 | 10559.65 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| datum | named | map=m, one=pick, winner=o, frame=two-a | +78 | +60.424 | +489.4 | 10682.43 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| range | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| range | drop |  | +42 | -19.049 | +212.0 | 10382.96 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| range | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| range | list |  | +80 | +21.689 | +461.7 | 10643.69 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | pair |  | +47 | -20.771 | +237.7 | 10425.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | drop |  | +42 | -19.049 | +212.0 | 10382.96 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | snd |  | +44 | -8.687 | +233.3 | 10437.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | list |  | +59 | -19.907 | +304.6 | 10470.10 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | each |  | +60 | -40.677 | +289.3 | 10493.33 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | const |  | +87 | -58.343 | +420.2 | 10607.66 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | shut |  | +120 | -81.301 | +578.7 | 10760.70 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| bound | shut-const |  | +103 | -125.468 | +441.0 | 10628.54 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| elem | pair |  | +47 | -10.385 | +248.1 | 10435.62 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| elem | drop |  | +42 | -9.524 | +221.5 | 10392.48 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| elem | snd |  | +44 | -4.343 | +237.7 | 10441.66 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| elem | twice |  | +60 | +6.136 | +336.1 | 10540.14 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| red | early-list |  | +12 | +29.530 | +95.5 | 10299.53 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| red | datum |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| red | core |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| red | inner |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| order | range-datum |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| place | in |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| g | values |  | +52 | +70.965 | +357.0 | 10560.97 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| cred | fields |  | +20 | +10.385 | +120.4 | 10324.39 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| cred | drop |  | +15 | +11.246 | +93.7 | 10281.25 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| cred | hit | opener=drop, info=head | +32 | +35.844 | +211.8 | 10393.85 | 3 of 17418 wrong: lets out 0, refuses 3 |
+| slot | inner |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| slot | outer |  | +0 | +0.000 | +0.0 | 10182.00 | 6 of 17418 wrong: lets out 6, refuses 0 |
+| slot | miss |  | +1 | +0.000 | +5.5 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| outs | head-tail |  | +13 | +10.791 | +82.3 | 10280.80 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| outs | case-case |  | +27 | +9.926 | +158.4 | 10323.93 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| outs | fee |  | +26 | +13.847 | +156.8 | 10327.85 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| value | inside |  | +7 | -0.459 | +38.0 | 10225.55 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| value | tail |  | +20 | -20.365 | +89.6 | 10293.64 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| value | pair |  | +27 | -20.771 | +127.7 | 10293.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| value | drop |  | +22 | -19.910 | +101.1 | 10294.09 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| value | nest |  | +24 | +17.309 | +149.3 | 10331.31 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| own | own-r |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| loop | last |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| loop | old |  | +18 | +41.542 | +140.5 | 10311.55 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| loop | raw |  | +18 | +41.542 | +140.5 | 10311.55 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| loop | knot |  | +20 | +20.771 | +130.8 | 10334.78 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| loop | bool | value=nest | +28 | +17.309 | +171.3 | 10375.31 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| signers | inline |  | +153 | -20.771 | +820.7 | 10997.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| payment | inline |  | +153 | -10.385 | +831.1 | 11007.62 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| inputs | inline |  | +133 | -20.771 | +710.7 | 10909.23 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| eqname | yes |  | +20 | +20.771 | +130.8 | 10334.78 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| cname | yes |  | +5 | +3.462 | +31.0 | 10229.47 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| mkname | yes |  | +14 | +17.309 | +94.3 | 10287.31 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| raw | out | g=values | +82 | +70.965 | +522.0 | 10692.97 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| pairs | yes |  | +8 | +83.083 | +127.1 | 10309.09 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| pairs | eat |  | +40 | +103.854 | +323.9 | 10505.86 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| left | end |  | +0 | +0.000 | +0.0 | 10182.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | N |  | -1 | +20.771 | +15.3 | 10202.78 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | H |  | +8 | +0.000 | +44.0 | 10226.00 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | NH |  | +16 | +20.771 | +108.8 | 10290.78 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | F |  | +16 | +41.542 | +129.5 | 10311.55 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | FN |  | +22 | +62.312 | +183.3 | 10376.32 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | FO |  | -4 | +82.165 | +60.2 | 10264.17 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | FON |  | +9 | +102.936 | +152.4 | 10328.94 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | I |  | -3 | +51.468 | +35.0 | 10233.47 | 0 of 17418 wrong: lets out 0, refuses 0 |
+| names | IN |  | +3 | +72.239 | +88.7 | 10254.24 | 0 of 17418 wrong: lets out 0, refuses 0 |

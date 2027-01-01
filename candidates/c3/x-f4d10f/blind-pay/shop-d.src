@@ -1,0 +1,8 @@
+; b, but lovelace by hand instead of the Value builtins
+(\ c (let (u (\ l [#sndPair [#unConstrData [#headList l]]]))
+ (case [#unConstrData c] (\ z f
+ (case [u [u [#tailList [u [#tailList [#tailList f]]]]]] (\ s p
+ (case [#tailList [#tailList [u f]]] (\ outs t
+ (case [#tailList [#unMapData [#headList [#dropList 6 t]]]] error
+ (let (g (\ g l (case [#lessThanEqualsInteger [#unIData [#headList p]] (case [u l] (\ a w (case [#equalsData a s] z [#unIData [#sndPair [#headList [#unMapData [#sndPair [#headList [#unMapData [#headList w]]]]]]]])))] [g g [#tailList l]] unit)))
+ [g g [#unListData outs]]))))))))))

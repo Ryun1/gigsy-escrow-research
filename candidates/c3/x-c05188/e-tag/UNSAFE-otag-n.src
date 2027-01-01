@@ -1,0 +1,4 @@
+# UNSAFE: an award with any tag
+(let (N (\ _ #headList) W (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))])) O (\ k x (case [#unConstrData x] (\ tg fs (case fs k tg)))))
+[O [O (\ ins tx cr (case cr (\ red more (case more [O (\ own opt _ (case opt [O [O (\ cre dl nil _ (case [#dropList 6 tx] [O [O (\ bnd closed _ g
+ (case [(case [O (\ w ex (case [#equalsData cre (case [#unConstrData (case [#unConstrData w] N)] (\ kt [W [#equalsData [#constrData kt [#mkCons w [#mkCons [O N [W [O (\ r res (case [#equalsData r own] false (constr 1 res)))] ins]] [#mkCons [#constrData kt ex] closed]]]]] (case tx N)]))] closed)) red] (\ _ _ #tailList) (\ _ [#lessThanInteger [#unIData [#headList dl]] [#unIData (case [#unConstrData bnd] N)]])) [#unMapData (case g [W [#equalsData cre]])]] error unit))]]))]]))]))))]])

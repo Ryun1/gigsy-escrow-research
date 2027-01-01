@@ -1,0 +1,25 @@
+c-alone.src: 7069.7 879 bits; lets out 370 {'alone': 370}; refuses 0 good ones
+c-second.src: 7720.4 975 bits; lets out 0 {}; refuses 0 good ones
+c-next.src: 7411.0 926 bits; lets out 190 {'next': 190}; refuses 0 good ones
+c-value.src: 7515.4 956 bits; lets out 357 {'value': 357}; refuses 0 good ones
+c-inline.src: 7720.4 975 bits; lets out 0 {}; refuses 0 good ones
+c-address.src: 7720.4 975 bits; lets out 0 {}; refuses 0 good ones
+c-spend.src: 7720.4 975 bits; lets out 0 {}; refuses 0 good ones
+t-distinct.src: 4262.9 623 bits; lets out 630 {'second/distinct': 215, 'first/second/distinct': 415}; refuses 0 good ones
+t-second.src: 4262.9 623 bits; lets out 630 {'second/distinct': 215, 'first/second/distinct': 415}; refuses 0 good ones
+t-first.src: 5002.5 668 bits; lets out 0 {}; refuses 0 good ones
+t-spend.src: 5000.4 703 bits; lets out 0 {}; refuses 0 good ones
+e-signed.src: 9788.9 1431 bits; lets out 559 {'signed': 559}; refuses 0 good ones
+e-tag.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-one.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-wallet.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-notposter.src: 9990.7 1438 bits; lets out 72 {'notposter': 72}; refuses 0 good ones
+e-own.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-value.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-plain.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-winner.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-nofield.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-strict.src: 10173.7 1463 bits; lets out 46 {'after/strict': 46}; refuses 0 good ones
+e-after.src: 10173.7 1463 bits; lets out 46 {'after/strict': 46}; refuses 0 good ones
+e-start.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones
+e-spend.src: 10173.8 1463 bits; lets out 0 {}; refuses 0 good ones

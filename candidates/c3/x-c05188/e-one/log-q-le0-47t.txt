@@ -1,0 +1,19 @@
+44 cases, 15 values
+cost 20: 35 terms, 2 open, 39 tried, 0 s
+cost 40: 245 terms, 49 open, 830 tried, 0 s
+cost 60: 3488 terms, 548 open, 14630 tried, 0 s
+cost 80: 25939 terms, 3193 open, 189709 tried, 0 s
+cost 100: 113312 terms, 11709 open, 1117935 tried, 1 s
+cost 120: 345297 terms, 18467 open, 4086849 tried, 3 s
+cost 140: 721748 terms, 18467 open, 10325576 tried, 7 s
+cost 160: 1085038 terms, 18467 open, 17260317 tried, 13 s
+cost 180: 1363267 terms, 18467 open, 23227302 tried, 20 s
+cost 200: 1702430 terms, 18467 open, 30390335 tried, 30 s
+cost 220: 2209412 terms, 18467 open, 42053424 tried, 45 s
+cost 240: 2539859 terms, 18467 open, 50142554 tried, 61 s
+cost 260: 2689493 terms, 18467 open, 53703406 tried, 78 s
+cost 280: 2807370 terms, 18467 open, 56334440 tried, 97 s
+cost 300: 2963163 terms, 18467 open, 60051516 tried, 118 s
+cost 320: 3009375 terms, 18467 open, 61173167 tried, 138 s
+dead 141737136 cuts 3084391 824029 12
+complete: 3021019 terms, 61322894 tried, 146.4 s

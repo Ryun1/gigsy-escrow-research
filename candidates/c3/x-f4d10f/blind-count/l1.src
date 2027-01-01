@@ -1,0 +1,14 @@
+(\ ctx
+ (let (P (\ l [#sndPair [#unConstrData [#headList l]]])
+       F [#sndPair [#unConstrData ctx]])
+  (case [P F] (\ ins T
+   (case [P [#tailList [#tailList F]]] (\ ref S
+    (case [#unMapData [#headList [#dropList 8 T]]] (\ _ u
+     (case u error
+      [(\ w [w w ref (\ r (case [P r] (\ addr V [w w addr (\ R
+            (case R (\ v D
+            (case [#equalsData v [#headList V]] error
+             (case [#subtractInteger [#unIData [#headList [P D]]] [#unIData [#headList [P S]]]] error unit)))))
+            [#unListData [#headList [#tailList T]]]])))
+          [#unListData ins]])
+       (\ w key k l (case l (\ h t (case [P l] (\ a r [w w key (case [#equalsData a key] k [k r]) t]))) k))])))))))))

@@ -1,0 +1,33 @@
+45 cases (8 good), 18 values, 5 pairs, joins up to 50, base 337, fixed 1060, least run 2612.8 1338.3
+cost 25: 45 terms, 2+0 open, 58 tried, 434 values, 0 s
+cost 50: 1035 terms, 287+0 open, 2358 tried, 3703 values, 0 s
+cost 75: 12192 terms, 751+0 open, 57761 tried, 48440 values, 0 s
+cost 100: 81612 terms, 1822+0 open, 459529 tried, 125705 values, 1 s
+cost 125: 236504 terms, 1822+0 open, 1492624 tried, 179884 values, 2 s
+cost 150: 418822 terms, 1822+0 open, 2640597 tried, 241750 values, 5 s
+cost 175: 571627 terms, 1822+0 open, 3749379 tried, 320947 values, 11 s
+cost 200: 874289 terms, 1822+0 open, 6198100 tried, 394132 values, 22 s
+cost 225: 1245369 terms, 1822+0 open, 8949695 tried, 426444 values, 32 s
+cost 250: 1438539 terms, 1822+0 open, 10502008 tried, 451056 values, 38 s
+cost 275: 1632790 terms, 1822+0 open, 12359052 tried, 470647 values, 46 s
+cost 300: 1855911 terms, 1822+0 open, 14352034 tried, 483822 values, 56 s
+looked at only 0, replaced 26334, dead 21497470, cut by price 589833, split on one path 1969696, function on one path 1674567, comparison that never varies 0, idle 328014, branches of two kinds 906737, constr 381752, thrown away 13981640, tag compared or start counted 559, choice always the same 12
+STOPPED on time: 1911406 terms, 486653 values, 14740785 tried, 60.0 s
+     3038.19 real        59.54 user         0.58 sys
+           775749632  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               47532  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               44131  involuntary context switches
+        399662038435  instructions retired
+        142837723592  cycles elapsed
+           775635904  peak memory footprint

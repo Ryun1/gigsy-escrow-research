@@ -1,0 +1,59 @@
+id: Q184
+track: research
+title: 'C3 N1 (two-of-three, counter, escrow): running for ever as the refusal'
+status: refuted
+created: '2026-12-31T13:16:19+00:00'
+updated: '2026-12-31T13:34:37+00:00'
+hypothesis: Letting a program loop until the budget is gone, for transactions that must be refused, removes
+  end branches or state that a stop costs
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- endless
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/endless/memo.md
+  at: '2026-12-31T13:34:37+00:00'
+  session: x9ee-endless
+  summary: Fair endless orders without a memory bit exist and are right (swap2-bca 5,996.87, transpose
+    6,161.43, 0 wrong on check.sh) but the cheapest is about 1,000 over; the best right repair of the
+    later-keys idea stays 5,183.11. In counter and escrow the refusals already cost 0 to 5 bits
+  closure_kind: slope
+  reopen_condition: A fair endless order that costs 1 bit and 35 of run or less over UNSAFE-asc-d (686
+    bits), or a start of about 654 bits at 1,086
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - endless
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:19+00:00'
+  kind: queued->in-progress
+  who: x9ee-endless
+  detail: 'C3 N1 (two-of-three, counter, escrow): running for ever as the refusal'
+  snapshot: {}
+- at: '2026-12-31T13:34:37+00:00'
+  kind: in-progress->refuted
+  who: x9ee-endless
+  detail: ''
+  snapshot: {}

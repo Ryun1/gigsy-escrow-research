@@ -1,0 +1,159 @@
+../e-pairs/d6b (1460, 2042.0042558, 10182.0042558, 1460) (1460, 2042.0042558, 10182.0042558, 1460)
+../e-pairs/d6b-n (1459, 2062.7750558000002, 10202.7750558, 1459) (1459, 2062.7750558000002, 10202.7750558, 1459)
+../e-pairs/d6a (1463, 2045.0606686, 10185.0606686, 1463) (1463, 2045.0606686, 10185.0606686, 1463)
+../e-pairs/d6i (1457, 2093.4722983, 10233.4722983, 1457) (1457, 2093.4722983, 10233.4722983, 1457)
+../e-pairs/d6i-n (1463, 2114.2430983, 10254.2430983, 1463) (1463, 2114.2430983, 10254.2430983, 1463)
+../e-tag/two-a (1458, 2069.7382792, 10209.738279199999, 1458) (1458, 2069.7382792, 10209.738279199999, 1458)
+../e-tag/two-b (1458, 2069.7382792, 10209.738279199999, 1458) (1458, 2069.7382792, 10209.738279199999, 1458)
+../e-tag/two-t (1458, 2081.9345744, 10221.9345744, 1458) (1458, 2081.9345744, 10221.9345744, 1458)
+../e-tag/p-pk (1462, 2081.9345744, 10221.9345744, 1462) (1462, 2081.9345744, 10221.9345744, 1462)
+pick (1462, 2069.7382792, 10209.738279199999, 1462) (1462, 2069.7382792, 10209.738279199999, 1462)
+pick-test-named (1467, 2083.5854792, 10267.5854792, 1467) (1467, 2083.5854792, 10267.5854792, 1467)
+pick-open (1476, 2069.7382792, 10297.738279199999, 1476) (1476, 2069.7382792, 10297.738279199999, 1476)
+pick-made (1482, 2080.1236792, 10352.1236792, 1482) (1482, 2080.1236792, 10352.1236792, 1482)
+false-plain (1483, 2044.1141902, 10316.1141902, 1483) (1483, 2044.1141902, 10316.1141902, 1483)
+UNSAFE-pick-no-tag None (1447, 2055.8910792, 10107.8910792, 1447)
+../../coord-f46f26/repair/two/pick-tagex None (1447, 2055.8910792, 10107.8910792, 1447)
+d6b + {'opener': 'drop', 'info': 'snd'} (39, 3.37, 10405.37)
+d6b + {'opener': 'drop', 'info': 'head'} (32, 4.29, 10362.29)
+d6b + {'opener': 'drop', 'info': 'head', 'cred': 'hit'} (32, 35.84, 10393.85)
+d6b + {'opener': 'drop', 'info': 'snd', 'cred': 'hit'} (39, 34.93, 10436.93)
+d6b + {'opener': 'drop', 'info': 'straight', 'ours': 'more'} (28, 27.03, 10385.03)
+d6b + {'opener': 'drop', 'info': 'straight', 'ours': 'more', 'cred': 'hit'} (28, 58.59, 10416.59)
+d6b + {'opener': 'drop', 'info': 'straight', 'ours': 'more', 'cred': 'hit', 'names': 'N'} (27, 79.36, 10393.36)
+d6b + {'opener': 'drop', 'info': 'straight', 'ours': 'key', 'map': 'list-pair', 'cred': 'hit'} (35, 67.22, 10425.23)
+d6b + {'opener': 'drop', 'info': 'straight', 'ours': 'key-case', 'map': 'list-pair', 'cred': 'hit'} (38, 61.19, 10463.19)
+d6b + {'opener': 'drop', 'info': 'straight', 'ours': 'whole', 'map': 'list-pair', 'cred': 'hit'} (67, 81.07, 10615.07)
+frame    pick         excluded
+frame    swap         excluded
+frame    both         excluded
+frame    null         excluded
+frame    open         excluded
+frame    flag         excluded
+frame    two-a        excluded
+frame    two-b        excluded
+map      m            excluded
+map      tail         excluded
+map      tailcase     excluded
+map      made         excluded
+map      early        excluded
+map      split        excluded
+map      pk           excluded
+map      list-case      +3    +3.056    +19.56
+map      list-pair      +3    +3.056    +19.56
+one      pick         excluded
+one      testcase     excluded
+winner   o              +0   +30.697    +30.70
+winner   pair         excluded
+winner   drop         excluded
+winner   snd           +17   +16.427   +109.93
+winner   fs           excluded
+winner   fsplain        -1   +34.618    +29.12
+refund   swapped      excluded
+refund   flip         excluded
+refund   whole        excluded
+refund   record       excluded
+refund   record-drop  excluded
+refund   hands        excluded
+refund   hands-lit    excluded
+refund   eaten        excluded
+rtag     case         excluded
+rtag     mk           excluded
+rtag     dd           excluded
+start    o              +0   +30.697    +30.70
+start    sndhead       +17   +16.427   +109.93
+dl       case         excluded
+opener   drop         excluded
+opener   snd            -3   +96.672    +80.17
+opener   all          +208    +0.000  +1144.00
+ctx      pair          +47   -20.771   +237.73
+ctx      drop          +42   -19.049   +211.95
+ctx      snd           +44    -8.687   +233.31
+ctx      list          +99   +50.194   +594.69
+tx       pair          +47   -20.771   +237.73
+tx       drop          +42   -19.049   +211.95
+tx       snd           +44    -8.687   +233.31
+tx       list          +75   -15.707   +396.79
+info     pair          +47   -20.771   +237.73
+info     snd           +44    -8.687   +233.31
+info     list          +59    -5.654   +318.85
+info     each          +56   -20.101   +287.90
+info     second       excluded
+info     straight     excluded
+info     head          +37    -7.769   +195.73
+ours     more         excluded
+ours     key          excluded
+ours     key-case     excluded
+ours     whole        excluded
+infov    value         +13   +21.689    +93.19
+some     pair          +47   -20.771   +237.73
+some     drop          +42   -19.049   +211.95
+some     snd           +44    -8.687   +233.31
+somev    value         +13   +21.689    +93.19
+datum    pair          +47   -20.771   +237.73
+datum    drop          +42   -19.049   +211.95
+datum    snd           +44    -8.687   +233.31
+datum    list         excluded
+datum    named        excluded
+range    pair          +47   -20.771   +237.73
+range    drop          +42   -19.049   +211.95
+range    snd           +44    -8.687   +233.31
+range    list          +80   +21.689   +461.69
+bound    pair          +47   -20.771   +237.73
+bound    drop          +42   -19.049   +211.95
+bound    snd           +44    -8.687   +233.31
+bound    list          +59   -19.907   +304.59
+bound    each          +60   -40.677   +289.32
+bound    const         +87   -58.343   +420.16
+bound    shut         +120   -81.301   +578.70
+bound    shut-const   +103  -125.468   +441.03
+elem     pair          +47   -10.385   +248.11
+elem     drop          +42    -9.524   +221.48
+elem     snd           +44    -4.343   +237.66
+elem     twice         +60    +6.136   +336.14
+red      early-list    +12   +29.530    +95.53
+red      datum          +0    +0.000     +0.00
+red      core           +0    +0.000     +0.00
+red      inner          +0    +0.000     +0.00
+order    range-datum    +0    +0.000     +0.00
+g        values        +52   +70.965   +356.96
+cred     fields        +20   +10.385   +120.39
+cred     drop          +15   +11.246    +93.75
+cred     hit          excluded
+slot     inner          +0    +0.000     +0.00
+slot     outer          +0    +0.000     +0.00
+slot     miss           +1    +0.000     +5.50
+outs     head-tail     +13   +10.791    +82.29
+outs     case-case     +27    +9.926   +158.43
+outs     fee           +26   +13.847   +156.85
+value    inside         +7    -0.459    +38.04
+value    tail          +20   -20.365    +89.63
+value    pair          +27   -20.771   +127.73
+value    drop          +22   -19.910   +101.09
+value    nest          +24   +17.309   +149.31
+own      own-r          +0    +0.000     +0.00
+loop     last           +0    +0.000     +0.00
+loop     old           +18   +41.542   +140.54
+loop     raw           +18   +41.542   +140.54
+loop     knot          +20   +20.771   +130.77
+loop     bool         excluded
+signers  inline       +153   -20.771   +820.73
+payment  inline       +153   -10.385   +831.11
+inputs   inline       +133   -20.771   +710.73
+eqname   yes           +20   +20.771   +130.77
+cname    yes            +5    +3.462    +30.96
+mkname   yes           +14   +17.309    +94.31
+raw      out          excluded
+pairs    yes            +8   +83.083   +127.08
+pairs    eat           +40  +103.854   +323.85
+left     end            +0    +0.000     +0.00
+names    N              -1   +20.771    +15.27
+names    H              +8    +0.000    +44.00
+names    NH            +16   +20.771   +108.77
+names    F             +16   +41.542   +129.54
+names    FN            +22   +62.312   +183.31
+names    FO             -4   +82.165    +60.17
+names    FON            +9  +102.936   +152.44
+names    I              -3   +51.468    +34.97
+names    IN             +3   +72.239    +88.74
+0.0005120382164463853

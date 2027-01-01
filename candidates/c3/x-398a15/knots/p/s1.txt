@@ -1,0 +1,13 @@
+loops
+scan
+leaves G
+bi #equalsData
+eqneed
+hneed 1
+nv 218
+nl 1274
+probe hit 0 140 1 cnt:hm [(\ o [?W X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 240 1 cnt:mhm [(\ o [?W X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 140 0 cnt:hh [(\ o [?W X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 120 0 cnt: [(\ o [?W X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 240 0 cnt:mm [(\ o [?W X N H L]) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]

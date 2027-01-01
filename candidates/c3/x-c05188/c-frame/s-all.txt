@@ -1,0 +1,2 @@
+all: start 8290.849; 114 frames and 408 ways of working within 200, 35 others, 3 fail alone (tx=late; elem=rest-open; hname=first); 61036 programs priced; 0 sets that could come within 90 of 7,720.39 (0 don't build), 1 nodes; guess off by 0.00 to 0.00; 1.8 + 48.1 + 0.0 s
+nothing at 7,720 or less

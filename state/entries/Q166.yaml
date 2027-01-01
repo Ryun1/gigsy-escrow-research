@@ -1,0 +1,61 @@
+id: Q166
+track: research
+title: 'C3 E2 (escrow): blind design with nested search as its core (outputs times inputs, no expected
+  record)'
+status: refuted
+created: '2026-12-30T23:39:56+00:00'
+updated: '2026-12-31T08:29:00+00:00'
+hypothesis: Testing an output against an input in a nested search drops the built record, the named value
+  and one start
+prediction: An exact escrow below 10,288.57
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-escrow-layout
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/e2-blind/memo.md
+  at: '2026-12-31T08:29:00+00:00'
+  session: x9f6-E2
+  summary: Blind design reached 10,754.15 (v4a, 1,545 bits) against 10,288.57. Four forms that avoid building
+    the expected record cost 11,296 to 12,474
+  closure_kind: cell
+  reopen_condition: 'Band: blind hand designs to 31 December 2026 with a nested or handed-on search; five
+    frames, four of them without the expected record. Reopen if the annealer takes v4a or v3b under 10,288.57,
+    or a frame without the record gets under 10,754'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-escrow-layout
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:39:56+00:00'
+  kind: queued->in-progress
+  who: x9f6-E2
+  detail: 'C3 E2 (escrow): blind design with nested search as its core (outputs times inputs, no expected
+    record)'
+  snapshot: {}
+- at: '2026-12-31T08:29:00+00:00'
+  kind: in-progress->refuted
+  who: x9f6-E2
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,15 @@
+d6-J1 w1 p2.d6-J1.c05188-w1.42154: 108 regions tried, 108 complete, 1.3424755s
+d6-J1 w2 p2.d6-J1.c05188-w2.42248: 4 regions tried, 4 complete, 6.991380958s
+d6-J1 k1 p2.d6-J1.c05188-k1.42614: 134 regions tried, 134 complete, 2.218310208s
+d6-J1 k2 p2.d6-J1.c05188-k2.42718: 49 regions tried, 49 complete, 51.584878791s
+d6-O+FO w1 p2.d6-O+FO.c05188-w1.45109: 111 regions tried, 111 complete, 1.774090375s
+d6-O+FO w2 p2.d6-O+FO.c05188-w2.45229: 3 regions tried, 3 complete, 3.674226125s
+d6-O+FO k1 p2.d6-O+FO.c05188-k1.45464: 137 regions tried, 137 complete, 2.721210625s
+d6-O+FO k2 p2.d6-O+FO.c05188-k2.45622: 43 regions tried, 40 complete, 57.127589625s
+d6-J1 t1 p2.d6-J1.c05188-t1.48697: 94 regions tried, 94 complete, 1.659532875s
+d6-J1 t2 p2.d6-J1.c05188-t2.48807: 21 regions tried, 21 complete, 5.90285825s
+d6b-n t1 p2.d6b-n.c05188-t1.49089: 88 regions tried, 88 complete, 1.123206125s
+d6b-n t2 p2.d6b-n.c05188-t2.49187: 21 regions tried, 21 complete, 7.22409575s
+d6-O+FO t1 p2.d6-O+FO.c05188-t1.49498: 87 regions tried, 87 complete, 1.707035s
+d6-O+FO t2 p2.d6-O+FO.c05188-t2.49594: 26 regions tried, 26 complete, 8.925380584s
+DONE

@@ -1,0 +1,59 @@
+id: Q162
+track: research
+title: 'C3 H18 (owner): Loops outside the searched class (a carried value, a pick, arrays, strings) reach
+  471 bits'
+status: refuted
+created: '2026-12-30T22:29:07+00:00'
+updated: '2026-12-30T23:33:44+00:00'
+hypothesis: Loops outside the searched class (a carried value, a pick, arrays, strings) reach 471 bits
+prediction: 'An exact program cheaper than the best for: owner'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-small
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/small/memo.md
+  at: '2026-12-30T23:33:44+00:00'
+  session: x398-H18
+  summary: 'Ten owner programs outside the searched class (arrays, bytes, folds, three helpers, helper
+    in helper, built Data): nearest exact 3,337.5 at the same 478 bits. A clean 3,307 needs the key shared
+    for 1 bit; the cheapest way costs 7, or 3 if the leftover list were free.'
+  closure_kind: slope
+  reopen_condition: A value shared out of the owner's loop for 1 bit, against 3 to 7 counted
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-small
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:07+00:00'
+  kind: queued->in-progress
+  who: x398-H18
+  detail: 'C3 H18 (owner): Loops outside the searched class (a carried value, a pick, arrays, strings)
+    reach 471 bits'
+  snapshot: {}
+- at: '2026-12-30T23:33:44+00:00'
+  kind: in-progress->refuted
+  who: x398-H18
+  detail: ''
+  snapshot: {}

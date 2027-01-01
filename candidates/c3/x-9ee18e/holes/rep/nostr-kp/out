@@ -1,0 +1,26 @@
+base price 4694.515 bits 613 steps 118.0 wrong Some(Ok(10)) in 78.417µs
+1471 mutants, 0 exact, 0 cheaper; 5 sharp cases (4 allowed) in 12.971292ms
+repair: the start is wrong on 1297, to beat 5011
+32 regions
+#0 region 19 bits, searched to 54 COMPLETE 0.2s tests 453439 tabs 7 sols 169 sharp 18 | [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] | keep [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]
+#1 region 19 bits, searched to 54 COMPLETE 0.2s tests 482025 tabs 4 sols 0 sharp 18 | [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]] (\ v4 #headList))] | keep (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]] (\ v4 #headList))
+#2 region 19 bits, searched to 54 COMPLETE 0.2s tests 481981 tabs 4 sols 0 sharp 18 | [#unConstrData [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]] | keep [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]
+#3 region 19 bits, searched to 54 COMPLETE 0.2s tests 451836 tabs 4 sols 0 sharp 18 | [#unConstrData (case v2 (\ v4 #headList))] | keep (case v2 (\ v4 #headList))
+#4 region 20 bits, searched to 54 COMPLETE 2.5s tests 3920542 tabs 36 sols 75 sharp 19 | [v3 (\ v4 v5 v6 v7 (case [#equalsData v7 v5] [(case v6 [v4 v4]) v7] (\ v8 v8)))] | keep (\ v4 v5 v6 v7 (case [#equalsData v7 v5] [(case v6 [v4 v4]) v7] (\ v8 v8)))
+#5 region 20 bits, searched to 0 6.1s tests 7424640 tabs 24 sols 6597 sharp 19 | (\ v4 v5 v6 v7 (case [#equalsData v7 v5] [(case v6 [v4 v4]) v7] (\ v8 v8))) | keep (case [#equalsData v7 v5] [(case v6 [v4 v4]) v7] (\ v8 v8))
+#6 region 20 bits, searched to 0 8.0s tests 104927 tabs 3 sols 9 sharp 19 | [#equalsData v7 v5] | keep [#equalsData v7]
+#7 region 20 bits, searched to 0 6.1s tests 1112111 tabs 7 sols 1380 sharp 19 | [(case v6 [v4 v4]) v7] | keep (case v6 [v4 v4])
+#8 region 22 bits, searched to 54 COMPLETE 0.3s tests 414508 tabs 7 sols 625 sharp 19 | [(\ v5 unit) (case (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) v4)] | keep (case (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) v4)
+#9 region 22 bits, searched to 54 COMPLETE 0.5s tests 160951 tabs 8 sols 14255 sharp 19 | (case (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) v4) | keep (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4)
+#10 region 22 bits, searched to 54 COMPLETE 0.3s tests 495863 tabs 25 sols 1293 sharp 19 | (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) | keep [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]]
+#11 region 22 bits, searched to 0 6.5s tests 1177204 tabs 6 sols 1254 sharp 19 | (case v6 [v4 v4]) | keep [v4 v4]
+#12 region 22 bits, searched to 54 COMPLETE 0.3s tests 680773 tabs 4 sols 0 sharp 19 | (case v2 (\ v4 #headList)) | keep (\ v4 #headList)
+#13 region 23 bits, searched to 54 COMPLETE 0.3s tests 510859 tabs 25 sols 93 sharp 19 | [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))] | keep (case [#unConstrData v1] (\ v5 [#dropList 8]))
+#14 region 23 bits, searched to 54 COMPLETE 0.3s tests 645374 tabs 10 sols 1 sharp 19 | [#dropList 8] | keep 8
+#15 region 23 bits, searched to 54 COMPLETE 0.3s tests 533419 tabs 22 sols 0 sharp 19 | [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)] | keep (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)
+#16 region 24 bits, searched to 0 6.0s tests 872415 tabs 1069 sols 84 sharp 19 | [v3 (\ v4 v5 v6 v7 (case [#equalsData v7 v5] [(case v6 [v4 v4]) v7] (\ v8 v8)))] | keep (\ v5 v6 v7 (case [#equalsData v7 v5] [(case v6 [v4 v4]) v7] (\ v8 v8)))
+#17 region 25 bits, searched to 54 COMPLETE 0.2s tests 374823 tabs 9 sols 0 sharp 19 | (case [#unConstrData v0] #dropList) | keep [#unConstrData v0]
+#18 region 25 bits, searched to 54 COMPLETE 0.2s tests 501091 tabs 15 sols 0 sharp 19 | (case [#unConstrData (case v2 (\ v4 #headList))] #dropList) | keep [#unConstrData (case v2 (\ v4 #headList))]
+#19 region 26 bits, searched to 54 COMPLETE 4.6s tests 430022 tabs 1607 sols 1043 sharp 19 | (\ v4 [(\ v5 unit) (case (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) v4)]) | keep (case (case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v4) v4)
+stopped before region 20
+20 regions tried, 15 complete, 58.562703417s

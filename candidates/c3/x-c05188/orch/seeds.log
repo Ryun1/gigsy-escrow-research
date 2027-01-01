@@ -1,0 +1,12 @@
+## 13:30 swap swap-chain-in-loop.src size
+swap candidates/c3/tools-b87ff1/out/swap.swap-chain-in-loop.93835.out finished:0
+the front (bits, run cost, price):;  847 1477.18 6229.18;  848 1469.34 6265.34;  855 1468.42 6264.42;  862 1467.50 6307.50;end: opened 74, priced 10486, right 753; 6229.178 -> 6229.178;
+## 13:42 swap swap-chain-in-loop.src parts
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/parts.swap-chain-in-loop.whole.72902: 53 regions tried, 53 complete, 635.479459ms
+## 13:54 swap w-info-as-value.src size
+swap candidates/c3/tools-b87ff1/out/swap.w-info-as-value.28604.out finished:0
+the front (bits, run cost, price):;  847 1477.29 6229.29;  848 1469.44 6265.44;  855 1468.53 6264.53;  862 1467.61 6307.61;end: opened 116, priced 14504, right 882; 6229.285 -> 6229.285;
+## 14:16 swap w-info-as-value.src parts
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/parts.w-info-as-value.whole.41652: 54 regions tried, 54 complete, 559.255167ms
+## 14:22 time-lock t-context-twice.src size
+x-398a15/slot.sh: line 11: 56589 Terminated: 15          nice -n 10 "$@"

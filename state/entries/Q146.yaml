@@ -1,0 +1,60 @@
+id: Q146
+track: research
+title: 'C3 H2 (shop, swap, counter, escrow): The same finds a record opener below 74 bits, or one leaving
+  no [] behind'
+status: refuted
+created: '2026-12-30T22:28:54+00:00'
+updated: '2026-12-31T01:37:56+00:00'
+hypothesis: The same finds a record opener below 74 bits, or one leaving no [] behind
+prediction: 'An exact program cheaper than the best for: shop, swap, counter, escrow'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-knots
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/knots/memo.md
+  at: '2026-12-31T01:37:56+00:00'
+  session: x398-H2
+  summary: 'Machine enumeration of openers to 92 bits: nothing under the known 74 (tag 0) and one new
+    size, 76 bits for any tag, against J''s 79, at 12.1 lovelace more an opening. By hand count it loses
+    on the escrow and the counter. The whole context-to-datum chain wasn''t searched.'
+  closure_kind: slope
+  reopen_condition: A program with 5 or fewer openings and under 8 bits to a byte, where the 76-bit opener
+    for any tag pays its extra 12 lovelace an opening
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-knots
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:28:54+00:00'
+  kind: queued->in-progress
+  who: x398-H2
+  detail: 'C3 H2 (shop, swap, counter, escrow): The same finds a record opener below 74 bits, or one leaving
+    no [] behind'
+  snapshot: {}
+- at: '2026-12-31T01:37:56+00:00'
+  kind: in-progress->refuted
+  who: x398-H2
+  detail: ''
+  snapshot: {}

@@ -1,0 +1,18 @@
+(\ ctx (let (
+ L (\ s key k l (case l
+     (\ h t (case (case [#unConstrData h] #dropList) (\ a r
+        [s s key (case [#equalsData a key] k [k r]) t])))
+     k))
+ N (\ x [#unIData [#headList [#sndPair [#unConstrData [#headList x]]]]]))
+ (case (case [#unConstrData ctx] #dropList) (\ tx f1
+  (case (case [#unConstrData tx] #dropList) (\ ins r
+   (case [#unConstrData [#headList [#tailList f1]]] (\ _ i
+    (case i (\ own s
+     [L L own
+      (\ r1 (case (case [#unConstrData [#headList r1]] #dropList) (\ addr v
+        [L L addr
+          (\ v2 (case v2 (\ val q
+             (case [#equalsData [#headList v] val] error
+              (case [#subtractInteger [N q] [N s]] error unit)))))
+          [#unListData (case [#tailList r] (case [#unMapData [#headList [#dropList 8 r]]] (\ _ #chooseList)))]])))
+      [#unListData ins]]))))))))))

@@ -1,0 +1,169 @@
+## time-lock --beat 4995.6 --bodies 2 --cap 7 --loose 20
+== loopdp time-lock --beat 4995.6 --bodies 2 --cap 7 --loose 20
+195 sets of value helpers, 195 sets with openers tried in this part, 2.2s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 0 --openers 3 --cross --cap 7
+== loopdp time-lock --beat 4995.6 --bodies 0 --openers 3 --cross --cap 7
+1 sets of value helpers, 719 sets with openers tried in this part, 3.6s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 3 --cap 7
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 3 --cap 7
+736 sets of value helpers, 736 sets with openers tried in this part, 1.4s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 0 --openers 3 --cross --cap 7
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 0 --openers 3 --cross --cap 7
+1 sets of value helpers, 711 sets with openers tried in this part, 1.9s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3306.5 --bodies 0 --openers 3 --cross
+== loopdp owner --beat 3306.5 --bodies 0 --openers 3 --cross
+1 sets of value helpers, 711 sets with openers tried in this part, 1.5s
+NOTHING at or under 3306.5 with these helpers
+   finished
+## owner --beat 3306.5 --cap 8 --loose 60
+== loopdp owner --beat 3306.5 --cap 8 --loose 60
+bound for the whole program: 3203.32 (looking under 3306.5)
+15 labels, 12 scopes solved, 58 values, 0.0s
+NOTHING at or under 3306.5 (1 dearer ones only)
+   dearer: 3306.51 C3 { b: 478, m: 6401, c: 2901111 } (\ x24 (case (case [#unConstrData x24] #dropList) (\ x19 (\ x28 [(\ x7003 (case [#unListData [#headList (case [#unConstrData x19] (\ x8000 [#dropList 8]))]] [x7003 x7003])) (\ x7001 (\ x18 (\ x7002 (case [[#equalsData x18] (case [#unConstrData [#headList (case [#unConstrData (case x28 (\ x8000 #headList))] #dropList)]] (\ x8000 #headList))] (case x7002 [x7001 x7001]) unit))))]))))
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --cap 8 --loose 60
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --cap 8 --loose 60
+bound for the whole program: 3203.32 (looking under 3349.55)
+33 labels, 20 scopes solved, 58 values, 0.0s
+NOTHING at or under 3349.55 (1 dearer ones only)
+   dearer: 3349.59 C3 { b: 485, m: 6469, c: 2833961 } (\ x24 (case (case [#unConstrData x24] #dropList) (\ x19 (\ x28 (case (case [#unConstrData (case x28 (\ x8000 #headList))] #dropList) (\ x22 (\ x32 [(\ x7003 (case [#unListData [#headList (case [#unConstrData x19] (\ x8000 [#dropList 8]))]] [x7003 x7003])) (\ x7001 (\ x18 (\ x7002 (case [[#equalsData x18] (case [#unConstrData x22] (\ x8000 #headList))] (case x7002 [x7001 x7001]) unit))))])))))))
+   finished
+## time-lock --beat 4995.6 --bodies 4 --part 0/6
+== loopdp time-lock --beat 4995.6 --bodies 4 --part 0/6
+3222 sets of value helpers, 537 sets with openers tried in this part, 8.5s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 4 --part 1/6
+== loopdp time-lock --beat 4995.6 --bodies 4 --part 1/6
+3222 sets of value helpers, 537 sets with openers tried in this part, 12.9s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 4 --part 2/6
+== loopdp time-lock --beat 4995.6 --bodies 4 --part 2/6
+3222 sets of value helpers, 537 sets with openers tried in this part, 10.4s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 4 --part 3/6
+== loopdp time-lock --beat 4995.6 --bodies 4 --part 3/6
+3222 sets of value helpers, 537 sets with openers tried in this part, 11.7s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 4 --part 4/6
+== loopdp time-lock --beat 4995.6 --bodies 4 --part 4/6
+3222 sets of value helpers, 537 sets with openers tried in this part, 12.9s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 4 --part 5/6
+== loopdp time-lock --beat 4995.6 --bodies 4 --part 5/6
+3222 sets of value helpers, 537 sets with openers tried in this part, 15.8s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 0/3
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 0/3
+2089 sets of value helpers, 696 sets with openers tried in this part, 9.3s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3306.5 --bodies 4 --part 0/3
+== loopdp owner --beat 3306.5 --bodies 4 --part 0/3
+2089 sets of value helpers, 696 sets with openers tried in this part, 8.8s
+NOTHING at or under 3306.5 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 1/3
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 1/3
+2089 sets of value helpers, 697 sets with openers tried in this part, 7.8s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3306.5 --bodies 4 --part 1/3
+== loopdp owner --beat 3306.5 --bodies 4 --part 1/3
+2089 sets of value helpers, 697 sets with openers tried in this part, 6.8s
+NOTHING at or under 3306.5 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 2/3
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 4 --part 2/3
+2089 sets of value helpers, 696 sets with openers tried in this part, 8.4s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3306.5 --bodies 4 --part 2/3
+== loopdp owner --beat 3306.5 --bodies 4 --part 2/3
+2089 sets of value helpers, 696 sets with openers tried in this part, 7.7s
+NOTHING at or under 3306.5 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 2 --two --part 0/6
+== loopdp time-lock --beat 4995.6 --bodies 2 --two --part 0/6
+18915 sets of value helpers, 3152 sets with openers tried in this part, 10.6s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 2 --two --part 1/6
+== loopdp time-lock --beat 4995.6 --bodies 2 --two --part 1/6
+18915 sets of value helpers, 3153 sets with openers tried in this part, 13.8s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 2 --two --part 2/6
+== loopdp time-lock --beat 4995.6 --bodies 2 --two --part 2/6
+18915 sets of value helpers, 3153 sets with openers tried in this part, 12.1s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 2 --two --part 3/6
+== loopdp time-lock --beat 4995.6 --bodies 2 --two --part 3/6
+18915 sets of value helpers, 3153 sets with openers tried in this part, 12.3s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 2 --two --part 4/6
+== loopdp time-lock --beat 4995.6 --bodies 2 --two --part 4/6
+18915 sets of value helpers, 3152 sets with openers tried in this part, 11.7s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 2 --two --part 5/6
+== loopdp time-lock --beat 4995.6 --bodies 2 --two --part 5/6
+18915 sets of value helpers, 3152 sets with openers tried in this part, 11.9s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 0/3
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 0/3
+14535 sets of value helpers, 4845 sets with openers tried in this part, 13.1s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 1/3
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 1/3
+14535 sets of value helpers, 4845 sets with openers tried in this part, 10.6s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 2/3
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 2 --two --part 2/3
+14535 sets of value helpers, 4845 sets with openers tried in this part, 14.4s
+NOTHING at or under 3349.55 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 3 --openers 2 --part 0/4
+== loopdp time-lock --beat 4995.6 --bodies 3 --openers 2 --part 0/4
+977 sets of value helpers, 1464 sets with openers tried in this part, 17.9s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 3 --openers 2 --part 1/4
+== loopdp time-lock --beat 4995.6 --bodies 3 --openers 2 --part 1/4
+977 sets of value helpers, 1470 sets with openers tried in this part, 14.1s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 3 --openers 2 --part 2/4
+== loopdp time-lock --beat 4995.6 --bodies 3 --openers 2 --part 2/4
+977 sets of value helpers, 1464 sets with openers tried in this part, 9.8s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## time-lock --beat 4995.6 --bodies 3 --openers 2 --part 3/4
+== loopdp time-lock --beat 4995.6 --bodies 3 --openers 2 --part 3/4
+977 sets of value helpers, 1464 sets with openers tried in this part, 9.2s
+NOTHING at or under 4995.6 with these helpers
+   finished
+## owner --beat 3349.55 --miss 3252,1980467 --bodies 3 --openers 2 --part 0/1
+== loopdp owner --beat 3349.55 --miss 3252,1980467 --bodies 3 --openers 2 --part 0/1
+736 sets of value helpers, 4416 sets with openers tried in this part, 11.0s
+NOTHING at or under 3349.55 with these helpers
+   finished

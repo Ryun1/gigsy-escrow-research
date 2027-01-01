@@ -1,0 +1,11 @@
+(let (open (\ k x (case [#unConstrData x] (\ _ fs (case fs k))))
+      find (\ key act [(\ w [w w]) (\ w l (case l [open (\ f rest (case [#equalsData f key] [w w] (case rest act)))] act))]))
+ [open [open (\ ins t ri (case [#tailList [#unMapData [#headList
+   (case t (\ _ t (case t (\ outs
+     [open (\ own opts (case opts [open (\ n _ _
+        [find own [open (\ addr v _ _
+             [find addr (\ val rd (case [#equalsData val [#headList v]] error
+                                  (case rd [open (\ m _ _ (case [#subtractInteger [#unIData m] [#unIData n]] error [find addr [#dropList 6]]))])))
+                [#unListData outs]])]
+           [#unListData ins]])]))
+       (case ri (\ _ #headList))]))))]]] error unit))]])

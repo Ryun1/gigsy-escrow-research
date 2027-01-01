@@ -1,0 +1,14 @@
+O+D least 1471 programs 15 run 15 1s bits: least run [(1471, 2116.9)] best 10300.86
+Os+N least 1459 programs 15 run 15 1s bits: least run [(1459, 2151.2)] best 10291.22
+O+M least 1479 programs 3 run 3 1s bits: least run [(1479, 2137.6)] best 10365.64
+O+E least 1485 programs 8 run 8 1s bits: least run [(1485, 2116.9)] best 10388.86
+O+F least 1479 programs 15 run 15 2s bits: least run [(1479, 2075.3)] best 10303.32
+O+J least 1531 programs 6 run 6 1s bits: least run [(1531, 2175.1)] best 10711.11
+Od+N least 1482 programs 8 run 8 2s bits: least run [(1482, 2085.0)] best 10357.04
+Od+F least 1483 programs 8 run 8 2s bits: least run [(1483, 2112.7)] best 10384.74
+O+C least 1491 programs 2 run 2 2s bits: least run [(1491, 2116.9)] best 10432.86
+O+U least 1503 programs 15 run 15 3s bits: least run [(1503, 2220.7)] best 10580.72
+J+F least 1519 programs 60 run 60 2s bits: least run [(1519, 2147.5)] best 10595.46
+O+OS least 1511 programs 15 run 15 1s bits: least run [(1511, 2220.7)] best 10624.72
+Os+RS least 1495 programs 15 run 15 1s bits: least run [(1495, 2344.2)] best 10660.2
+Os+N+D least 1467 programs 15 run 15 1s bits: least run [(1467, 2234.3)] best 10418.31

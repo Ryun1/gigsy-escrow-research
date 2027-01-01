@@ -1,0 +1,9 @@
+; no opener: nested cases all the way
+(\ c (case [#unConstrData c] (\ z f (case f (\ tx r
+ (case [#unConstrData [#headList [#tailList r]]] (\ _ i
+ (case [#unConstrData [#headList [#tailList i]]] (\ _ d
+ (case [#unConstrData [#headList d]] (\ _ d (case d (\ s p
+ (case [#unConstrData tx] (\ _ x (case [#tailList [#tailList x]] (\ outs t
+ (case [#tailList [#unMapData [#headList [#dropList 6 t]]]] error
+ (let (g (\ g o t (case [#lessThanEqualsInteger [#unIData [#headList p]] (case [#unConstrData o] (\ _ f (case f (\ a w (case [#equalsData a s] z [#lookupCoin $ $ [#unValueData [#headList w]]])))))] (case t [g g]) unit)))
+ (case [#unListData outs] [g g]))))))))))))))))))))

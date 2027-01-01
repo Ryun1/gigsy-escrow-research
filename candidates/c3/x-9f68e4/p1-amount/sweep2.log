@@ -1,0 +1,24 @@
+## shop --beat 5934.6 --pair
+== loopdp2 shop --beat 5934.6 --pair
+bound for the whole program: 5769.19 (looking under 5934.6)
+87 labels, 58 scopes solved, 69 values, 0.6s
+NOTHING at or under 5934.6 (0 dearer ones only)
+   finished
+## shop --beat 5934.6 --left --pair
+== loopdp2 shop --beat 5934.6 --left --pair
+bound for the whole program: 5769.19 (looking under 5934.6)
+87 labels, 58 scopes solved, 69 values, 0.6s
+NOTHING at or under 5934.6 (0 dearer ones only)
+   finished
+## swap --beat 6229.1 --pair
+== loopdp2 swap --beat 6229.1 --pair
+bound for the whole program: 6168.39 (looking under 6229.1)
+12 labels, 8 scopes solved, 68 values, 0.3s
+NOTHING at or under 6229.1 (0 dearer ones only)
+   finished
+## swap --beat 6229.1 --left --pair
+== loopdp2 swap --beat 6229.1 --left --pair
+bound for the whole program: 6168.39 (looking under 6229.1)
+12 labels, 8 scopes solved, 68 values, 0.3s
+NOTHING at or under 6229.1 (0 dearer ones only)
+   finished

@@ -1,0 +1,60 @@
+id: Q174
+track: research
+title: 'C3 R1 (all): research on superoptimisation and program synthesis applied to UPLC'
+status: refuted
+created: '2026-12-30T23:40:00+00:00'
+updated: '2026-12-31T11:06:59+00:00'
+hypothesis: A published method (stochastic, enumerative with observational equivalence, library learning,
+  CPS or defunctionalisation) covers a class ours leaves out
+prediction: A method with a small working trial on a known contract
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-literature
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/r1-superopt/memo.md
+  at: '2026-12-31T11:06:59+00:00'
+  session: x9f6-R1
+  summary: Break-and-mend, the method picked from the literature, passed 3 of 4 first controls and one
+    tuned chain control but failed both untuned ones, and found nothing cheaper. Its nothing isn't evidence
+    of a floor
+  closure_kind: cell
+  reopen_condition: 'Band: break-and-mend (mend-v1, v2) as built on 31 December 2026, one job on a shared
+    core. Reopen if a version takes time-lock 5,168 to 4,996 or two-of-three 5,116 to 5,089 without being
+    tuned on them'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-literature
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:40:00+00:00'
+  kind: queued->in-progress
+  who: x9f6-R1
+  detail: 'C3 R1 (all): research on superoptimisation and program synthesis applied to UPLC'
+  snapshot: {}
+- at: '2026-12-31T11:06:59+00:00'
+  kind: in-progress->refuted
+  who: x9f6-R1
+  detail: ''
+  snapshot: {}

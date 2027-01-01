@@ -1,0 +1,14 @@
+; from the right: an empty rest is the function I, a match turns it into unit, and the datum check uses "the rest" where it needs I
+(\ ctx
+ (let (I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W (\ key V k [(\ z [z z]) (\ z l (case l (\ h t [(case [I h] (\ a r (case [#equalsData a key] (\ x x) (case r (case V k))))) [z z t]]) I))]))
+     [(case [I [#headList [#tailList q]]] W)
+       (\ opt _ o _ _ [(case [I o] W)
+          (\ val _ v D R
+            (case [#equalsData v val] error
+             (case [#subtractInteger [#unIData [#headList [R [#headList D]]]] [#unIData [#headList [I opt]]]] error unit)))
+          [#unListData [#headList [#tailList T]]]])
+       [#unListData ins]]))))))))

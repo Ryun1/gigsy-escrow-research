@@ -1,0 +1,14 @@
+base price 5337.4 bits 790 steps 100.0 wrong None in 5.861166ms
+2847 mutants, 0 exact, 0 cheaper; 6 sharp cases (5 allowed) in 17.606375ms
+7 regions
+#0 region 44 bits, searched to 44 COMPLETE 0.0s tests 38417 tabs 1 sols 278 sharp 6 | [v11 v11 v14] | keep 
+#1 region 46 bits, searched to 46 COMPLETE 0.0s tests 53349 tabs 1 sols 1 sharp 6 | [#unConstrData [#headList v6]] | keep 
+#2 region 46 bits, searched to 46 COMPLETE 0.0s tests 79506 tabs 1 sols 1 sharp 6 | [#unBData [#headList v10]] | keep 
+#3 region 50 bits, searched to 50 COMPLETE 0.0s tests 184618 tabs 1 sols 2 sharp 6 | [#headList [#tailList v8]] | keep 
+  FOUND 5271.8 782 bits: (\ v0 (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case v4 (\ v5 v6 (case [#unConstrData [#headList v6]] (\ v7 v8 (case [#unConstrData (case v8 (\ v9 #headList))] (\ v9 v10 [(\ v11 [v11 v11 [#unListData [#headList [#dropList 2 [#sndPair [#unConstrData v3]]]]]]) (\ v11 v12 (case v12 (\ v13 v14 (case [#lessThanEqualsInteger v7 [#lookupCoin [#unBData [#headList v10]] (bytes 746f6b656e) [#unValueData [#headList [#tailList [#sndPair [#unConstrData v13]]]]]]] [v11 v11 v14] unit))))])))))))))))
+#4 region 50 bits, searched to 50 COMPLETE 0.0s tests 218776 tabs 1 sols 2 sharp 6 | [#sndPair [#unConstrData v3]] | keep 
+  FOUND 5327.0 790 bits: (\ v0 (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case v4 (\ v5 v6 (case [#unConstrData [#headList v6]] (\ v7 v8 (case [#unConstrData [#headList [#tailList v8]]] (\ v9 v10 [(\ v11 [v11 v11 [#unListData [#headList [#dropList 2 (case [#unConstrData v3] #dropList)]]]]) (\ v11 v12 (case v12 (\ v13 v14 (case [#lessThanEqualsInteger v7 [#lookupCoin [#unBData [#headList v10]] (bytes 746f6b656e) [#unValueData [#headList [#tailList [#sndPair [#unConstrData v13]]]]]]] [v11 v11 v14] unit))))])))))))))))
+#5 region 50 bits, searched to 50 COMPLETE 0.0s tests 249432 tabs 1 sols 2 sharp 6 | [#sndPair [#unConstrData v13]] | keep 
+  FOUND 5327.0 788 bits: (\ v0 (case [#unConstrData v0] (\ v1 v2 (case v2 (\ v3 v4 (case v4 (\ v5 v6 (case [#unConstrData [#headList v6]] (\ v7 v8 (case [#unConstrData [#headList [#tailList v8]]] (\ v9 v10 [(\ v11 [v11 v11 [#unListData [#headList [#dropList 2 [#sndPair [#unConstrData v3]]]]]]) (\ v11 v12 (case v12 (\ v13 v14 (case [#lessThanEqualsInteger v7 [#lookupCoin [#unBData [#headList v10]] (bytes 746f6b656e) [#unValueData [#headList [#tailList (case [#unConstrData v13] #dropList)]]]]] [v11 v11 v14] unit))))])))))))))))
+#6 region 61 bits, searched to 0 2.1s tests 7102577 tabs 85 sols 667 sharp 6 | [#lookupCoin [#unBData [#headList v10]]] | keep 
+7 regions tried, 6 complete, 2.180727833s

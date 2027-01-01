@@ -1,0 +1,22 @@
+== two-of-three UNSAFE-endless-lazy.src under 5000.005: --names --to 110 --secs 6 --total 70
+start 4911.27 664 bits, 1297 wrong of 10003
+a wrong start: repairing
+1459 wanted runs go wrong, of 1297 wrong cases; steps allowed there 326
+51 jobs
+stopped at job 27
+best 1000000000.00; 15 jobs finished, 12 cut off, 15 of the finished ones lost the start
+== two-of-three UNSAFE-endless-lazy.src under 5000.005: --pairs --to 70 --secs 1.5 --total 75
+start 4911.27 664 bits, 1297 wrong of 10003
+a wrong start: repairing
+1459 wanted runs go wrong, of 1297 wrong cases; steps allowed there 326
+1080 jobs
+stopped at job 216
+best 1000000000.00; 187 jobs finished, 29 cut off, 187 of the finished ones lost the start
+== two-of-three UNSAFE-endless-lazy.src under 5000.005: --triples --to 50 --secs 1 --total 75
+start 4911.27 664 bits, 1297 wrong of 10003
+a wrong start: repairing
+1459 wanted runs go wrong, of 1297 wrong cases; steps allowed there 326
+3949 jobs
+stopped at job 129
+best 1000000000.00; 70 jobs finished, 59 cut off, 70 of the finished ones lost the start
+exit 0

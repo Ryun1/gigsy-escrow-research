@@ -1,0 +1,37 @@
+45 cases (8 good), 18 values, 5 pairs, joins up to 35, base 372, fixed 1060, least run 2592.0 1317.5
+cost 25: 46 terms, 2+0 open, 60 tried, 435 values, 0 s
+cost 50: 1148 terms, 392+0 open, 2716 tried, 3745 values, 0 s
+cost 75: 10948 terms, 1581+0 open, 56462 tried, 38564 values, 0 s
+cost 100: 45579 terms, 3492+0 open, 282818 tried, 80433 values, 0 s
+cost 125: 119036 terms, 3492+0 open, 714989 tried, 94560 values, 1 s
+cost 150: 189465 terms, 3492+0 open, 1173264 tried, 106202 values, 2 s
+cost 175: 243838 terms, 3492+0 open, 1610098 tried, 117726 values, 2 s
+cost 200: 368797 terms, 3492+0 open, 2635047 tried, 138565 values, 4 s
+cost 225: 626107 terms, 3492+0 open, 4461616 tried, 170858 values, 7 s
+cost 250: 880794 terms, 3492+0 open, 6084841 tried, 191032 values, 12 s
+cost 275: 1033190 terms, 3492+0 open, 7256870 tried, 203861 values, 19 s
+cost 300: 1193908 terms, 3492+0 open, 8660366 tried, 209968 values, 25 s
+cost 325: 1350071 terms, 3492+0 open, 9734349 tried, 215744 values, 32 s
+cost 350: 1401241 terms, 3492+0 open, 10031881 tried, 219344 values, 37 s
+cost 375: 1447410 terms, 3492+0 open, 10350379 tried, 222084 values, 42 s
+cost 400: 1479336 terms, 3492+0 open, 10570470 tried, 223506 values, 47 s
+looked at only 5180, replaced 29000, dead 16640206, cut by price 216522, split on one path 1496690, function on one path 1440436, comparison that never varies 0, idle 260813, branches of two kinds 467185, constr 165446, thrown away 17684940, tag compared or start counted 249, choice always the same 5
+complete: 1480825 terms, 223631 values, 10590465 tried, 48.7 s
+      948.85 real        48.45 user         0.24 sys
+           588382208  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               36097  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               15102  involuntary context switches
+        444905933524  instructions retired
+        125357974857  cycles elapsed
+           588170032  peak memory footprint

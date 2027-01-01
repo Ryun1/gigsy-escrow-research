@@ -1,0 +1,11 @@
+start 5110.87 718 bits (718 before the constant), smooth 5011.87, right
+names worked out again: 0 right programs, 1 s; 220 names, 78 ruled out, 0 cut short, 24621704 terms
+one mend: 605 breaks, 42049 pairs, 0 cut short; 6 right programs in all, 6 s
+  BEST 5110.87 718 bits (718 before the constant), smooth 5011.87, 36 s: (\ v0 (case (case [#unConstrData v0] #dropList) (\ v1 v2 [(\ v3 [(\ v4 unit) [(case [(case [#unListData [#headList (case [#unConstrData v1] (\ v4 [#dropList 8]))]] v3) v3] v3) v3]]) [(\ v3 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]] (\ v4 #headList))] [v3 v3])) (\ v3 v4 v5 v6 (case [#equalsByteString [#unBData v4] [#unBData v6]] [(case v5 [v3 v3] (\ v7 v8 v9 [(case v8 v9) v9])) v6] (\ v7 v8 v7)))]])))
+    first: (one step)
+    then: broke (case [#equalsByteString [#unBData v10] [#unBData v12]] [(case v11 [.. -> (\ v16 v17 v16); mended (\ v16 v17 v16) -> (case [#equalsByteString [#unBData v10] [#unBData v12]] [(case v11 [v9 v9] (\ v13 v14 v15 [(case v14 v15) v15])) v12] (\ v16 v17 v16))
+  find 5110.87 718 bits (718 before the constant), smooth 5011.87, 36 s: (\ v0 (case (case [#unConstrData v0] #dropList) (\ v1 v2 [(\ v3 [(\ v4 unit) [(case [(case [#unListData [#headList (case [#unConstrData v1] (\ v4 [#dropList 8]))]] v3) v3] v3) v3]]) [(\ v3 (case [#unListData (case [#unConstrData [#headList (case [#unConstrData (case v2 (\ v4 #headList))] #dropList)]] (\ v4 #headList))] [v3 v3])) (\ v3 v4 v5 v6 (case [#equalsByteString [#unBData v4] [#unBData v6]] [(case v5 [v3 v3] (\ v7 v8 v9 [(case v8 v9) v9])) v6] (\ v7 v8 v7)))]])))
+    first: (one step)
+    then: broke (\ v3 [(\ v4 unit) [(case [(case [#unListData [#headList (case [#unC.. -> (\ v4 unit); mended (\ v4 unit) -> (\ v3 [(\ v4 unit) [(case [(case [#unListData [#headList (case [#unConstrData v1] (\ v5 [#dropList 8]))]] v3) v3] v3) v3]])
+dropped checks from the start: 11 breaks, 618 pairs, 1 cut short, 36 s
+end: second step from 6 (dropped checks) and 6 (every break) of 6 programs, 3952 breaks, 281903 pairs, 111771 ruled out by angelic runs, 1 cut short, 85148073 terms, 780485 whole checks, 71 s; start 5110.87, best 5110.87

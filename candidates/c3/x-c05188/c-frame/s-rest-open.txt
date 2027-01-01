@@ -1,0 +1,26 @@
+rest-open: start 7733.426; 2 frames and 24 ways of working within 120, 37 others, 1 fail alone (tx=late); 2813 programs priced; 74 sets that could come within 90 of 7,720.39 (0 don't build), 344 nodes; guess off by 0.00 to 0.00; 1.0 + 0.6 + 0.0 s
+  963 bits: least run 2412.593, 7824.593 | pick=datum, datum=J, work=list; search=twice
+  967 bits: least run 2339.738, 7751.738 | pick=datum, datum=J, work=list
+  970 bits: least run 2350.281, 7806.281 | search=twice
+  971 bits: least run 2374.098, 7830.098 | opener=snd
+  973 bits: least run 2346.520, 7802.520 | pick=datum, datum=J, work=list; map=case7
+  974 bits: least run 2277.426, 7733.426 | as now
+  980 bits: least run 2284.208, 7784.208 | map=case7
+  981 bits: least run 2276.508, 7776.508 | map=case8
+  985 bits: least run 2277.426, 7821.426 | hname=yes
+  990 bits: least run 2256.655, 7800.655 | search=karg
+  994 bits: least run 2236.802, 7824.802 | option=late
+ 0 7733.426 974 2277.426 as now  (6 alike)
+ 1 7751.738 967 2339.738 pick=datum, datum=J, work=list  (4 alike)
+ 2 7776.508 981 2276.508 map=case8  (6 alike)
+ 3 7784.208 980 2284.208 map=case7  (6 alike)
+ 4 7794.820 974 2338.820 pick=list, datum=J, work=list  (8 alike)
+ 5 7798.196 980 2298.196 hname=second  (6 alike)
+ 6 7800.655 990 2256.655 search=karg  (6 alike)
+ 7 7802.520 973 2346.520 pick=datum, datum=J, work=list; map=case7  (4 alike)
+ 8 7806.281 970 2350.281 search=twice  (6 alike)
+ 9 7821.426 985 2277.426 hname=yes  (6 alike)
+10 7824.593 963 2412.593 pick=datum, datum=J, work=list; search=twice  (4 alike)
+11 7824.802 994 2236.802 option=late  (6 alike)
+12 7830.098 971 2374.098 opener=snd  (6 alike)
+nothing at 7,720 or less

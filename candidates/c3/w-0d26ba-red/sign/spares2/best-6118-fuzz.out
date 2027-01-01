@@ -1,0 +1,15 @@
+best-6118 starts from 1966 allowed transactions
+21363 different transactions, 15426 allowed by theirs, differences {}, 0 changes not made; dearer than theirs in 0, worst ratio mem 0.54 cpu 0.83; 44s
+240 one-node changes: 172 open none of 40 allowed transactions, 58 caught, 10 not told apart; 51s
+  same? branch copied into a second (case v3 v1) (lam  =>  (case v3 v1 v1) (lam
+  same? branch copied into a second v3 v1) (lam v4  =>  v3 v1) (lam v4 (force (builtin tailList))) (lam v4
+  same? branch copied into a second (con unit ()))))])))))))))) (lam  =>  (con unit ()))))]))))) (lam v4 (lam v5 (case (case (case (case (case v3 (lam v6 (force (builtin tailList)))) v1) v1) v1) (lam v6 (lam v7 [(lam v8 [[v8 v8] [(builtin unListData) v4]]) (lam v8 (lam v9 (case (case (case v9 v1) (lam v10 (lam v11 (case [[(builtin equalsData) v10] v6] v9 (case [[(builtin lessThanInteger) [[[(builtin lookupCoin) (con bytestring #)] (con bytestring #)] [(builtin unValueData) [(force (builtin headList)) v11]]]] [(builtin unIData) [(force (builtin headList)) v7]]] [(force (builtin tailList)) [(builtin unMapData) [(force (builtin headList)) [[(force (builtin dropList)) (con integer 6)] v5]]]] v9))))) (lam v10 [v8 v8]) (con unit ()))))])))))))))) (lam
+  same? branch copied into a second (case v3 (lam v6  =>  (case v3 (lam v6 (force (builtin tailList))) (lam v6
+  same? branch copied into a second (builtin tailList)))) v1) v1)  =>  (builtin tailList)))) v1 v1) v1)
+  same? branch copied into a second tailList)))) v1) v1) v1)  =>  tailList)))) v1) v1 v1) v1)
+  same? branch copied into a second v1) v1) v1) (lam  =>  v1) v1) v1 v1) (lam
+  same? branch copied into a second (con unit ()))))])))))))))) (lam  =>  (con unit ()))))])) (lam v6 (lam v7 [(lam v8 [[v8 v8] [(builtin unListData) v4]]) (lam v8 (lam v9 (case (case (case v9 v1) (lam v10 (lam v11 (case [[(builtin equalsData) v10] v6] v9 (case [[(builtin lessThanInteger) [[[(builtin lookupCoin) (con bytestring #)] (con bytestring #)] [(builtin unValueData) [(force (builtin headList)) v11]]]] [(builtin unIData) [(force (builtin headList)) v7]]] [(force (builtin tailList)) [(builtin unMapData) [(force (builtin headList)) [[(force (builtin dropList)) (con integer 6)] v5]]]] v9))))) (lam v10 [v8 v8]) (con unit ()))))])))))))))) (lam
+  same? branch copied into a second (case v9 v1) (lam  =>  (case v9 v1 v1) (lam
+  same? branch copied into a second 6)] v5]]]] v9))))) (lam  =>  6)] v5]]]] v9)))) (lam v10 (lam v11 (case [[(builtin equalsData) v10] v6] v9 (case [[(builtin lessThanInteger) [[[(builtin lookupCoin) (con bytestring #)] (con bytestring #)] [(builtin unValueData) [(force (builtin headList)) v11]]]] [(builtin unIData) [(force (builtin headList)) v7]]] [(force (builtin tailList)) [(builtin unMapData) [(force (builtin headList)) [[(force (builtin dropList)) (con integer 6)] v5]]]] v9))))) (lam
+best-6118 12000 on scalus, allowed 8636 | theirs and ours differ 0 | engine differs 0
+{}

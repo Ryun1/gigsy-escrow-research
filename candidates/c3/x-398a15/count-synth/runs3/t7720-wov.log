@@ -1,0 +1,32 @@
+== t7720-wov: --w wov --beat 7720.3 --show 12
+Thu 31 Dec 2026 04:14:51 GMT
+form wov: 360 bits fixed, bound for the rest 5564.86, lower bound at the start 5383.99
+bound 5564.9: 430296 states, 845221 solved, 0 answers, 6.5s
+   99922 618.0 names {INSD RT} waiting [] facts 1 want A2OUT *
+   95267 766.0 names {TF1 INSD} waiting [TF2 TF2 TF3 TF3] facts 0 want A2OUT *
+   90363 3713.9 names {TF1 INSD RT} waiting [K OUTSL' TF2 JUNK] facts 7 want DIFF (finder)
+   80763 861.4 names {C1 TF1 INSD N1} waiting [INFO JUNK TF2 RT JUNK] facts 1 want DIFF (pop)
+   60946 1650.0 names {TF1 OUT NF2 VV} waiting [OUT' VAL JUNK T2 OF0] facts 7 want DF0 (take)
+   22148 423.0 names {TF1 FO NF2 T2} waiting [A2DAT' T2'] facts 3 want DF0 (finder)
+   21395 1089.3 names {TF1 VAL VV DAT} waiting [DAT'] facts 5 want DF0 (take)
+   19256 620.1 names {C1 INSD IF0 N1} waiting [SOME' JUNK] facts 0 want DIFF (take)
+   18203 1052.2 names {C1 TF1 INSD N1} waiting [INFO' RT JUNK] facts 9 want UNIT (take)
+   14680 3888.7 names {TF1 INSD} waiting [INSL' TF2 RT] facts 14 want RT (k)
+   14552 934.3 names {C1 TF1 INSD N1} waiting [INFO JUNK JUNK RT] facts 8 want RT (pop)
+   14418 3948.4 names {INSD OUTSD RT} waiting [OUTSL' TF3 C1] facts 15 want UNIT (k)
+   11155 1382.4 names {C1 TF1 INSD FO NF2} waiting [DAT JUNK JUNK T2 JUNK SOME JUNK JUNK RT] facts 3 want DIFF (pop)
+   10701 334.4 names {C1 INSD REDD IF1} waiting [SOME JUNK JUNK] facts 1 want SF0 (pop)
+    8778 930.4 names {C1 TF1 INSD OUT} waiting [A6DAT' JUNK SOME JUNK JUNK RT] facts 5 want DIFF (take)
+    7502 679.2 names {TF1 NF1} waiting [DAT'] facts 1 want DF0 (take)
+    7443 143.2 names {TF1} waiting [JUNK TF3 RT JUNK] facts 1 want UNIT (take)
+    6972 423.0 names {FO NF2 T2} waiting [DAT' JUNK] facts 2 want DF0 (take)
+    6780 794.9 names {C1 TF1 INSD} waiting [JUNK TF3 C2 TF3] facts 0 want A2N (pop)
+    6562 833.2 names {VAL FO VV DAT T2} waiting [] facts 6 want DF0 *
+    5931 3921.4 names {INSD OUTSD} waiting [] facts 6 want DIFF
+    5248 115.7 names {TF1} waiting [TF3 JUNK JUNK JUNK JUNK RT] facts 0 want RT *
+    5217 1074.5 names {C1 TF1 INSD FO N1} waiting [N JUNK JUNK JUNK JUNK JUNK T2 JUNK SOME JUNK JUNK] facts 2 want DIFF (pop)
+    5098 240.5 names {TF1} waiting [TF3'] facts 0 want TF8 (take)
+    4828 4027.4 names {TF1 TF2 INSD OUTSD} waiting [OUTSL' TF3] facts 14 want TF8 (k)
+exit 0
+Thu 31 Dec 2026 04:14:57 GMT
+finished

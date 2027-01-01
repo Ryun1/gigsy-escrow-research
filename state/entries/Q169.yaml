@@ -1,0 +1,38 @@
+id: Q169
+track: research
+title: 'C3 T1 (two-of-three): two value helpers, helpers that call each other, literals as arguments,
+  equalsData with fewer comparisons'
+status: queued
+created: '2026-12-30T23:39:57+00:00'
+updated: '2026-12-31T12:59:21+00:00'
+hypothesis: A two-of-three outside synth-two's class has 679 bits at 6 more steps
+prediction: An exact two-of-three below 5,086.73
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-two-helpers
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T23:39:57+00:00'
+  kind: queued->in-progress
+  who: x9f6-T1
+  detail: 'C3 T1 (two-of-three): two value helpers, helpers that call each other, literals as arguments,
+    equalsData with fewer comparisons'
+  snapshot: {}
+- at: '2026-12-31T12:59:21+00:00'
+  kind: in-progress->queued
+  who: x9f6-T1
+  detail: Paused by Ryan 31 Dec 12:58 UTC, unfinished. Go on from candidates/c3/x-9f68e4/HANDOVER.md
+  snapshot: {}
+- at: '2026-12-31T12:59:21.325422+00:00'
+  kind: released
+  who: x9f6-T1
+  detail: Paused by Ryan 31 Dec 12:58 UTC, unfinished. Go on from candidates/c3/x-9f68e4/HANDOVER.md
+  snapshot: {}

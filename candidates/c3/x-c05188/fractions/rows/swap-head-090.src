@@ -1,0 +1,2 @@
+; lookup=constr
+[(\ o [o [o (\ inp t i [[o [o [o (\ m f _ _ [(\ s (case [#unListData (case t (\ _ #headList))] [s s])) (\ s [o (\ a v r (case (case [#equalsData a m] false (case f (\ p g [#lessThanEqualsInteger [#unIData (case g (\ _ #headList))] (case (constr 0 [#unBData p] [#unBData [#headList g]] [#unValueData (case v (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))]) #lookupCoin)]))) (case r [s s]) unit))])])]]] (case i (\ _ #headList))])]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

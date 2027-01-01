@@ -1,0 +1,11 @@
+start 10309.9 1472 bits, smooth 10177.9, 0 wrong of 14046
+level 1: opened 1 of 1, 243 priced, kept 30 right [6, 8, 8, 8] and 9 not yet, left 54; best 10309.9, smooth 10177.9; 4 s
+level 2: opened 21 of 39, 4608 priced, kept 32 right [8, 8, 8, 8] and 11 not yet, left 1456; best 10309.9, smooth 10177.9; 57 s
+level 3: opened 17 of 43, 3751 priced, kept 32 right [8, 8, 8, 8] and 12 not yet, left 1141; best 10309.9, smooth 10177.9; 86 s
+round 2 from 1 programs, width 60
+  FOUND 10309.5 1479 bits: [(\ v1 [(\ v2 [v2 [v2 (\ v3 v4 v5 (case v5 (\ v6 (case [#unConstrData v6] (\ v7 v8 v9 (case v9 [v2 (\ v10 v11 v12 (case v11 [v2 [v2 (\ v13 v14 v15 v16 (case [#dropList 6 v4] [v2 [v2 (\ v17 v18 v19 v20 (case [(case [#unMapData (case v20 [v1 [#equalsData v13]])] (\ v21 (case v8 (\ v22 (case [#equalsData v13 (case [#unConstrData (case [#unConstrData v22] (\ v23 #headList))] (\ v24 [v1 [#equalsData [#constrData v24 [#mkCons v22 [#mkCons [v1 [v2 (\ v25 v26 (case [#equalsData v25 v10] false (case v26 [v2 (\ v27 v28 v29 (constr 1 v28))])))] v3] [#mkCons [#constrData v7 v15] v18]]]]] (case v4 (\ v30 #headList))]))] #chooseList)) (\ v31 [v2 (\ v32 v33 (case [#lessThanEqualsInteger [#unIData v32] [#unIData [#headList v14]]] v7))])))) v17] error unit))]]))]]))]))))))]]) (\ v34 v35 (case [#unConstrData v35] (\ v36 v37 (case v37 v34))))]) (\ v38 v39 (case [#unListData v39] [(\ v40 [v40 v40]) (\ v41 v42 v43 (case [v38 v42] (case v43 [v41 v41]) #headList))]))]
+    level 4, 88 s, by (round 2) entry in
+level 4: opened 1 of 1, 243 priced, kept 42 right [6, 12, 12, 12] and 9 not yet, left 42; best 10309.5, smooth 10177.9; 88 s
+level 5: opened 10 of 51, 2241 priced, kept 44 right [8, 12, 12, 12] and 12 not yet, left 714; best 10309.5, smooth 10177.9; 104 s
+level 6: opened 6 of 56, 1313 priced, kept 44 right [8, 12, 12, 12] and 6 not yet, left 388; best 10309.5, smooth 10177.9; 112 s
+end (time): made 667642, repeats 347202, priced 12399, tested 8604, right 224; 10309.9 -> 10309.5; moves that helped {"entry": 1, "in": 1}

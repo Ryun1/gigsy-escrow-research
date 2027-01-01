@@ -1,0 +1,2 @@
+; datum=pair
+(\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r (case [g (case [g r] (\ _ g))] (\ _ z (case z (\ owner q [(\ s [(case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanInteger [#unIData (case [g [g [#unConstrData range]]] (\ _ #headList))] [#unIData [#headList q]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s] unit))]))))))) (\ p [#unConstrData (case p (\ _ #headList))])])

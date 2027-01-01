@@ -1,0 +1,59 @@
+id: Q144
+track: research
+title: 'Challenge 3: an owner that reads its key once at 3,307''s size'
+status: refuted
+created: '2026-12-30T20:43:03+00:00'
+updated: '2026-12-30T20:43:04+00:00'
+hypothesis: The key can leave the loop within one bit of 3,307's 478 bits
+prediction: A clean program at 479 bits or less, 3,307
+confidence: 0.4
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-owner-loop
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-f4d10f/owner-two/memo.md
+  at: '2026-12-30T20:43:04+00:00'
+  session: x-owner-two
+  summary: 24 more layouts, nothing clean under 3,349.59. A clean miss may cost 3,252 mem and 1,980,467
+    cpu; 3,307 costs 3,265 and 2,029,674. Handing a value to later rounds costs 7 bits by case, 16 on
+    the stack, 20 by lambda, 36 as an argument, and only 1 is free. The live 3,307 stays up by Ryan's
+    decision.
+  closure_kind: slope
+  reopen_condition: A way to give a value to later rounds for 1 bit or less; the least found is 7 bits,
+    by case on the option's list
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-owner-loop
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T20:43:04+00:00'
+  kind: queued->in-progress
+  who: x-owner-two
+  detail: 'Challenge 3: an owner that reads its key once at 3,307''s size'
+  snapshot: {}
+- at: '2026-12-30T20:43:04+00:00'
+  kind: in-progress->refuted
+  who: x-owner-two
+  detail: ''
+  snapshot: {}

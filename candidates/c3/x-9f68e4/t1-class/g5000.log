@@ -1,0 +1,11 @@
+## GS-xnyms-h10-miss | --under 5000.005 --smem 6700 --lets 2 | 1901 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnyms-h10-hit | --under 5000.005 --smem 6700 --lets 2 | 2092 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnyms-h01-miss | --under 5000.005 --smem 6700 --lets 2 | 1901 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnyms-h01-hit | --under 5000.005 --smem 6700 --lets 2 | 2092 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnsym-h10-miss | --under 5000.005 --smem 6700 --lets 2 | 1901 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnsym-h10-hit | --under 5000.005 --smem 6700 --lets 2 | 2092 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnsym-h01-miss | --under 5000.005 --smem 6700 --lets 2 | 738007 choices, 0.5s, finished: 0 right, 30 that open too much, 0 too dear for strangers
+## GS-xnsym-h01-hit | --under 5000.005 --smem 6700 --lets 2 | 1221028 choices, 0.8s, finished: 0 right, 62 that open too much, 0 too dear for strangers
+## GS-xnsy-h10-miss | --under 5000.005 --smem 6700 --lets 2 | 3625 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnsy-h10-hit | --under 5000.005 --smem 6700 --lets 2 | 3971 choices, 0.0s, finished: 0 right, 0 that open too much, 0 too dear for strangers
+## GS-xnsy-h01-miss | --under 5000.005 --smem 6700 --lets 2 | 12201192 choices, 8.8s, finished: 0 right, 243 that open too much, 0 too dear for strangers

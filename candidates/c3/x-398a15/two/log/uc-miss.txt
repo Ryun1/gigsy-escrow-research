@@ -1,0 +1,3 @@
+[(\ g [(\ u unit) [(case [(case KEYS g) g] g) g]]) (\ x m z [(\ h [(case SIGNERS h) h]) (\ y n h (case (T x y) ? m))])] --ts 13 --vs 8 --glue 5 --first 14 --under 5087 --ucase --eqd 0
+442368 choices, 8.1s, CUT OFF, so no find says nothing: 1 right, 137 that open too much
+FOUND 5086.71 core 329 bits run 764.894 vk 3 vs 8 t 13/3 : [(\ y1 [(\ u unit) [(case [(case KEYS y1) y1] y1) y1]]) (\ y3 (\ y4 (\ y5 [(\ y6 [(case SIGNERS y6) y6]) (\ y7 (\ y8 (\ y9 (case [#equalsByteString [#unBData y3] [#unBData y7]] [(case y8 y9 (case y4 y5)) y9] y4))))])))]

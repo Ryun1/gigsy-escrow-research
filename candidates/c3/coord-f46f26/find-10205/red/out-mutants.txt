@@ -1,0 +1,30 @@
+21370 contexts {'award': 26392, 'random': 35923, 'leftover payment': 21594, "refund's end": 19758, 'redeemer': 33975, 'refund': 2706, 'own input': 243, 'several locks': 3456, 'certificate': 312, 'proposal': 48, 'mint': 6, 'vote': 18, 'withdrawal': 6, 'signers': 24, 'no datum': 6, 'other purpose': 1}
+by hand: a script can win (both tags from the redeemer) | plain award, refund: [True, True] | CAUGHT {('award', 'theirs refuses'): 160, ('random', 'theirs refuses'): 31, ('own input', 'theirs refuses'): 11, ('redeemer', 'theirs refuses'): 1}
+by hand: leftover redeemer fields not checked on an award | plain award, refund: [True, True] | CAUGHT {('leftover payment', 'theirs refuses'): 2, ('redeemer', 'theirs refuses'): 38}
+by hand: award with other redeemers in the transaction | plain award, refund: [True, True] | CAUGHT {('award', 'theirs refuses'): 405, ('several locks', 'theirs refuses'): 970, ('random', 'theirs refuses'): 57, ('own input', 'theirs refuses'): 16, ("refund's end", 'theirs refuses'): 1}
+by hand: award allowed with at most two redeemers | plain award, refund: [True, True] | CAUGHT {('award', 'theirs refuses'): 296, ('random', 'theirs refuses'): 30, ('own input', 'theirs refuses'): 16, ('several locks', 'theirs refuses'): 35, ("refund's end", 'theirs refuses'): 1}
+by hand: the poster can win | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 22, ('award', 'theirs refuses'): 49, ("refund's end", 'theirs refuses'): 2, ('redeemer', 'theirs refuses'): 1, ('own input', 'theirs refuses'): 11}
+by hand: any winner key passes, the poster's own only is refused by the whole credential | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 22, ('award', 'theirs refuses'): 49, ("refund's end", 'theirs refuses'): 2, ('redeemer', 'theirs refuses'): 1, ('own input', 'theirs refuses'): 11}
+by hand: the first input's value is taken for ours | plain award, refund: [False, True] | CAUGHT {('award', 'theirs accepts'): 118, ('refund', 'theirs accepts'): 385, ('random', 'theirs accepts'): 29, ('random', 'theirs refuses'): 9, ('own input', 'theirs refuses'): 4, ('own input', 'theirs accepts'): 4, ('leftover payment', 'theirs accepts'): 1, ('redeemer', 'theirs accepts'): 1, ('signers', 'theirs accepts'): 5}
+by hand: anyone can sign | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 290, ('award', 'theirs refuses'): 67, ('several locks', 'theirs refuses'): 172, ('signers', 'theirs refuses'): 12}
+by hand: nobody need sign an award | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 69, ('award', 'theirs refuses'): 67, ('signers', 'theirs refuses'): 6}
+by hand: nobody need sign a refund | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 221, ('several locks', 'theirs refuses'): 172, ('signers', 'theirs refuses'): 6}
+by hand: only the first signer is looked at | plain award, refund: [True, True] | MISSED {('random', 'theirs accepts'): 316, ('several locks', 'theirs accepts'): 315, ('award', 'theirs accepts'): 48, ('signers', 'theirs accepts'): 8}
+by hand: refund at the deadline itself | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 146, ('refund', 'theirs refuses'): 216, ('several locks', 'theirs refuses'): 130}
+by hand: tag 2 also refunds | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 3}
+by hand: a refund with leftover fields | plain award, refund: [True, True] | CAUGHT {('leftover payment', 'theirs refuses'): 826, ("refund's end", 'theirs refuses'): 1104, ('redeemer', 'theirs refuses'): 368, ('random', 'theirs refuses'): 10}
+by hand: refund before the deadline | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 293, ('random', 'theirs accepts'): 31, ('refund', 'theirs accepts'): 90, ('several locks', 'theirs refuses'): 475, ('refund', 'theirs refuses'): 738}
+by hand: award without the payment | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 204, ('leftover payment', 'theirs refuses'): 496, ('award', 'theirs refuses'): 291, ("refund's end", 'theirs refuses'): 37, ('redeemer', 'theirs refuses'): 124, ('own input', 'theirs refuses'): 55, ('other purpose', 'theirs refuses'): 1}
+by hand: the payment's value is not compared (taken from the first output) | plain award, refund: [True, True] | CAUGHT {('random', 'theirs refuses'): 20, ('award', 'theirs refuses'): 25, ('own input', 'theirs refuses'): 22, ('award', 'theirs accepts'): 5, ('random', 'theirs accepts'): 15}
+SURVIVES: branch copied into a second |  14
+SURVIVES: branch copied into a second |  31
+SURVIVES: branch copied into a second |  53
+SURVIVES: branch copied into a second |  100
+caught: variable 9 -> 1 in branch 0 by random theirs False
+caught: variable 9 -> 5 in branch 0 by random theirs False
+caught: variable 9 -> 12 in branch 0 by random theirs False
+caught: variable 9 -> 16 in branch 0 by random theirs False
+caught: variable 9 -> 19 in branch 0 by random theirs False
+caught: variable 1 -> 16 in branch 0 by random theirs False
+SURVIVES: variable 0 -> 16 in branch 0 |  257
+.venv/bin/python $D/mutants.py  144.52s user 38.68s system 58% cpu 5:12.07 total

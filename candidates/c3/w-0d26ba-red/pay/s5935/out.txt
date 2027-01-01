@@ -1,0 +1,73 @@
+sha256 of the hex text, no newline: 15251bca177eb2460bd7afd8c0d3f3f6add04e5b4cd170a806868c169e4b8212 101 bytes with the CBOR head
+5,946 with only the loop's own argument moved is p0.src, letter for letter: True
+group: contexts, allowed, differences
+  rows, one redeemer                   85 45 0
+  rows, no redeemers (impossible)      85 0 0
+  rows, two redeemers                  850 0 0
+  rows, three                          85 0 0
+  rows, six                            85 0 0
+  rows without change, one redeemer    84 45 0
+  rows without change, two             840 0 0
+  long rows, one hit or none           73 61 0
+  the same, two redeemers              2501 0 0
+  each purpose beside ours             1106 0 0
+  one redeemer, not ours (impossible)  294 210 0
+  many redeemers                       14 0 0
+  two redeemers, price 0, -1, 1        105 0 0
+  any redeemer                         140 100 0
+  price x ADA x tokens                 1648 499 0
+  two halves                           1 0 0
+  what follows the value               388 194 0
+  address x address                    563 27 0
+  other purposes, alone                1554 0 0
+  another purpose beside a spend       777 0 0
+  datum of our coin                    7 3 0
+  place of our coin, two locks         14 8 0
+  random                               14961 4633 0
+total 26260 5825 0
+  mutant no redeemers check                                 caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant guard computed, picked element unused              caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant one or two redeemers                               caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant guard only when there is a later output            caught, first by: rows without change, two | right ones it allows: 46, looked at 1109
+  mutant guard only on the last output                      caught, first by: rows, two redeemers | right ones it allows: 1, looked at 17
+  mutant price 0 or less: no look at the value              caught, first by: two redeemers, price 0, -1, 1 | right ones it allows: 151, looked at 2338
+  mutant any address                                        caught, first by: rows, one redeemer | right ones it allows: 1, looked at 40
+  mutant credential only                                    caught, first by: rows, one redeemer | right ones it allows: 7, looked at 209
+  mutant more than, not at least                            caught, first by: rows, one redeemer | right ones it allows: 1, looked at 3541
+  mutant price one lower                                    caught, first by: rows, one redeemer | right ones it allows: 6, looked at 144
+  mutant price ignored                                      caught, first by: rows, one redeemer | right ones it allows: 6, looked at 131
+  mutant first output only                                  caught, first by: rows, one redeemer | right ones it allows: 5, looked at 222
+  mutant no hit at all opens                                caught, first by: rows, one redeemer | right ones it allows: 1, looked at 14
+  mutant a hit leaves a function                            caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant another address gives up                           caught, first by: rows, one redeemer | right ones it allows: 35, looked at 846
+  mutant too little gives up                                caught, first by: rows, one redeemer | right ones it allows: 22, looked at 482
+  mutant last output only                                   caught, first by: rows, one redeemer | right ones it allows: 1, looked at 170
+  mutant first output skipped                               caught, first by: rows, one redeemer | right ones it allows: 1, looked at 92
+  mutant opener ignores tags                                caught, first by: rows, one redeemer | right ones it allows: 0, looked at 9000
+  mutant opens for any mint                                 caught, first by: other purposes, alone | right ones it allows: 971, looked at 8571
+  mutant opens for any withdrawal                           caught, first by: other purposes, alone | right ones it allows: 971, looked at 8697
+  mutant opens for any certificate                          caught, first by: other purposes, alone | right ones it allows: 971, looked at 8823
+  mutant opens for any vote                                 caught, first by: other purposes, alone | right ones it allows: 971, looked at 10524
+  mutant opens for any proposal                             caught, first by: other purposes, alone | right ones it allows: 971, looked at 10650
+impossible on the ledger, notes
+  output fields 1 one redeemer 0 0 two 0 0
+  output fields 2 one redeemer 1 1 two 0 0
+  output fields 3 one redeemer 1 1 two 0 0
+  output fields 5 one redeemer 1 1 two 0 0
+  no ADA entry, a token, price 2000000: organiser 0 ours 0
+  no ADA entry, a token, price 0: organiser 1 ours 1
+  empty value, price 2000000: organiser 0 ours 0
+  empty value, price 0: organiser 1 ours 1
+  ADA 0, price 2000000: organiser 0 ours 0
+  ADA 0, price 0: organiser 1 ours 0
+  datum with tag 1: organiser 1 ours 0
+  datum with tag 1, a field in front: organiser 0 ours 1
+  datum with a field too many: organiser 1 ours 1
+budget, % of 16.5M mem and 10G cpu: organiser, ours
+  440 to the seller, last enough             1 63.6 41.3   1 16.2 18.5  
+  440 elsewhere, last right                  1 12.5 12.7   1 6.6 8.7  
+  225 of one token                           1 32.6 21.2   1 8.4 10.3  
+  3 values of 1,250 tokens                   1 0.6 0.4   1 0.7 7.5  
+  3 values of 145 policies                   1 0.6 0.4   1 0.2 1.3  
+  60 values of 60 tokens                     1 8.8 5.7   1 2.7 9.5  
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/w-0d26ba-red/pay/s5935/cases.txt {"shop":{"contexts":10672,"allowed":1974,"differ":0,"engineWrong":0}}

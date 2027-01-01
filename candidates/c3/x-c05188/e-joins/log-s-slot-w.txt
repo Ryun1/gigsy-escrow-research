@@ -1,0 +1,26 @@
+45 cases (8 good), 18 values, 5 pairs, joins up to 79, base 308, fixed 1060, least run 2612.8 1338.3
+cost 25: 47 terms, 2+0 open, 61 tried, 450 values, 0 s
+cost 50: 1086 terms, 287+0 open, 2589 tried, 3882 values, 0 s
+cost 75: 14648 terms, 750+0 open, 74666 tried, 52050 values, 0 s
+cost 100: 155800 terms, 1820+0 open, 1103976 tried, 187512 values, 2 s
+cost 125: 1401186 terms, 1820+0 open, 12222045 tried, 636135 values, 21 s
+looked at only 0, replaced 28956, dead 21964672, cut by price 1094350, split on one path 2034200, function on one path 4508743, comparison that never varies 0, idle 812345, branches of two kinds 2404206, constr 1333928, thrown away 755170, tag compared or start counted 138, choice always the same 115
+STOPPED on terms: 3000001 terms, 894350 values, 27892866 tried, 34.7 s
+     1716.62 real        34.26 user         0.55 sys
+          1290928128  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               78978  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+               27694  involuntary context switches
+        234188585730  instructions retired
+         84316264126  cycles elapsed
+          1291093336  peak memory footprint

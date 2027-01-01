@@ -1,0 +1,14 @@
+; a match leaves the loop: the handler gets the rest of the list. For inputs it drops it, for outputs it walks on with the state unit
+(\ ctx
+ (let (I (\ x (case [#unConstrData x] (\ _ f f))))
+  (case [I ctx] (\ tx q
+  (case [I tx] (\ ins T
+   (case [#tailList [#unMapData [#headList [#dropList 8 T]]]] error
+    (let (W (\ key V k [(\ z [z z]) (\ z l (case l (\ h (case [I h] (\ a r (case [#equalsData a key] [z z] (case r (case V k)))))) k))]))
+     [(case [I [#headList [#tailList q]]] W)
+       (\ opt _ o _ _ (let (G (case [I o] W)) [G
+          (\ val _ v D
+            (case [#equalsData v val] error
+             (case [#subtractInteger [#unIData [#headList [I [#headList D]]]] [#unIData [#headList [I opt]]]] error [G unit])))
+          [#unListData [#headList [#tailList T]]]]))
+       [#unListData ins]]))))))))

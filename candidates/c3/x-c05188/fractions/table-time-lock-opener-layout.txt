@@ -1,0 +1,17 @@
+| tx | tx=chained | -1 | +70.817 | 686 bits, 5099.520 | 0 of 10002 wrong |
+| info | info=tail | +0 | -0.107 | 687 bits, 5028.596 | 0 of 10002 wrong |
+| option | option=value | +55 | -62.199 | 742 bits, 5274.505 | 0 of 10002 wrong |
+| kind | kind=head | +70 | -39.706 | 757 bits, 5384.998 | 0 of 10002 wrong |
+| fields | fields=drop0 | +15 | +22.493 | 702 bits, 5139.196 | 0 of 10002 wrong |
+| leftovers | leftovers=end | +0 | +0.000 | 687 bits, 5028.703 | 0 of 10002 wrong |
+| opens | opens=case | +7 | -0.918 | 694 bits, 5071.785 | 0 of 10002 wrong |
+| last | last=case | +27 | +19.853 | 714 bits, 5224.556 | 0 of 10002 wrong |
+| rest | rest=named | +20 | +20.771 | 707 bits, 5181.474 | 0 of 10002 wrong |
+| cmp | cmp=le | +5 | -0.105 | 692 bits, 5072.599 | 0 of 10002 wrong |
+| loop | loop=C | +0 | +0.000 | 687 bits, 5028.703 | 0 of 10002 wrong |
+| loop | loop=A | +18 | +20.771 | 705 bits, 5181.474 | 0 of 10002 wrong |
+| loop | loop=T | +2 | +20.771 | 689 bits, 5093.474 | 0 of 10002 wrong |
+| key | key=bytes | +30 | -44.104 | 717 bits, 5160.599 | 0 of 10002 wrong |
+| hname | hname=yes | +11 | +0.000 | 698 bits, 5116.703 | 0 of 10002 wrong |
+| hname | hname=second | +13 | +20.771 | 700 bits, 5137.474 | 0 of 10002 wrong |
+| hname | hname=both | +27 | +20.771 | 714 bits, 5225.474 | 0 of 10002 wrong |

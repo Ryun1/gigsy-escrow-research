@@ -1,0 +1,7 @@
+(\ c (case (case [#unConstrData c] #dropList) (\ tx r (case [#unConstrData (case r (\ _ #headList))] (\ one i (case (case [#unConstrData tx] #dropList) (\ ins g
+ (case [#tailList [#unMapData [#headList [#dropList 8 g]]]] error
+ [(\ s [s s [#headList i] (\ out _ _ (case (case [#unConstrData out] #dropList) (\ A h
+    [s s A (\ v e (case [#equalsData v [#headList h]] error (case [#equalsInteger [#unIData (case [#unConstrData [#headList e]] (\ _ #headList))] [#addInteger one [#unIData (case [#unConstrData (case i (\ _ #headList))] (\ _ #headList))]]] error [s s A unit])))
+      [#unListData (case g (\ _ #headList))]])))
+    [#unListData ins]])
+  (\ s t k l (case l (\ o (case (case [#unConstrData o] #dropList) (\ a f (case [#equalsData a t] [s s t k] (case f k))))) k))]))))))))

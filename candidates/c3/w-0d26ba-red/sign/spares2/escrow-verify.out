@@ -1,0 +1,11 @@
+=== candidates/c3/w-0d26ba-red/sign/spares2/skelA.src
+  ok    price           award 11116  186 bytes (1471 bits, 1 spare)  33204 mem  14091243 cpu  322.8 steps  refund 9675
+  ok    fast.sh         0 WRONG      candidates/c3/w-0d26ba-red/sign/spares2/skelA.src: approx 11115.8 bits 1471 steps 322.8 | 0 of 143416 wrong (10637 allowed): lets out 0, 
+  ok    trap2           reference [0, 0, 0]; skelA.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; skelA.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run
+exit 0

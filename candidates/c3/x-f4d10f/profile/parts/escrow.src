@@ -1,0 +1,6 @@
+(let (search @helper-search (\ test raw (case [#unListData raw] [(\ p [p p]) (\ s h t (case [test h] (case t [s s]) #headList))])) open @helper-open (\ k x (case [#unConstrData x] (\ _ fs (case fs k)))))
+@open-context [open [open (\ ins txr cr (case cr (\ red more (case more [open (\ own opt _ (case opt [open @datum [open (\ poster dl nil _ @open-tx (case [#dropList 6 txr] [open @R-time [open (\ bnd closed _ g
+ @end (case [@signer-search (case [#unMapData (case g [search [#equalsData poster]])] (\ _ @branch (case [#unConstrData red] (\ tag fields (case fields
+   @A-winner-is-key [open (\ c _ (case [#equalsData poster (case [#unConstrData c] (\ kt @A-output-search [search [#equalsData @A-build-output [#constrData kt [#mkCons [#headList fields] [#mkCons @A-locked-value [open (\ _ #headList) [search [open (\ r res (case [#equalsData r own] false (constr 1 res)))] ins]] [#mkCons [#constrData tag nil] closed]]]]] @A-output-search (case txr (\ _ #headList))]))] @A-one-redeemer #chooseList))]
+   @R-refund (\ _ [open (\ s _ (case [#lessThanEqualsInteger [#unIData s] [#unIData [#headList dl]]] tag))])
+ ))))) bnd] error unit))]]))]]))]))))]])

@@ -1,0 +1,60 @@
+id: Q155
+track: research
+title: 'C3 H11 (counter): Inputs and outputs in one run of the loop, which changes its own key after the
+  first hit'
+status: refuted
+created: '2026-12-30T22:29:01+00:00'
+updated: '2026-12-30T23:10:24+00:00'
+hypothesis: Inputs and outputs in one run of the loop, which changes its own key after the first hit
+prediction: 'An exact program cheaper than the best for: counter'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-count-hand
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/count-hand/memo.md
+  at: '2026-12-30T23:10:24+00:00'
+  session: x398-H11
+  summary: Six layouts with 0 wrong on the quick check, best h5 at 7,823.78 (992 bits) against 7,720.39.
+    Telling the two phases apart costs more than two handlers; s1 has the fewest bits of all (961) but
+    walks the inputs after ours, about 335 lovelace.
+  closure_kind: slope
+  reopen_condition: A free way to tell an input from an output inside one loop, or to leave the walk over
+    the inputs early for under 24 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-count-hand
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:01+00:00'
+  kind: queued->in-progress
+  who: x398-H11
+  detail: 'C3 H11 (counter): Inputs and outputs in one run of the loop, which changes its own key after
+    the first hit'
+  snapshot: {}
+- at: '2026-12-30T23:10:24+00:00'
+  kind: in-progress->refuted
+  who: x398-H11
+  detail: ''
+  snapshot: {}

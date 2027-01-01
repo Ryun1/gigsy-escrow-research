@@ -1,0 +1,11 @@
+start 10233.5 1457 bits, smooth 10107.0, 0 wrong of 17418
+  FOUND 10212.70 1460 bits: [(\ v1 [(\ v2 [v2 [v2 (\ v3 v4 v5 (case v5 (\ v6 (case [#unConstrData v6] (\ v7 v8 v9 (case v9 [v2 (\ v10 v11 v12 (case v11 [v2 [v2 (\ v13 v14 v15 v16 (case [#dropList 6 v4] [v2 [v2 (\ v17 v18 v19 v20 (case [(case v8 (\ v21 v22 [#equalsData (case [#unConstrData (case [#unConstrData v21] (\ v23 #headList))] (\ v24 [v1 [#equalsData [#constrData v24 [#mkCons v21 [#mkCons [v2 (\ v25 #headList) [v1 [v2 (\ v26 v27 (case [#equalsData v26 v10] false (constr 1 v27)))] v3]] [#mkCons [#constrData v24 v22] v18]]]]] (case v4 (\ v28 #headList))]))]) [#lessThanEqualsInteger [v2 (\ v29 v30 [#unIData v29]) v17]]) (case [(case v7 #tailList (\ v31 v14)) [#unMapData (case v20 [v1 [#equalsData v13]])]] (\ v29 v30 [#unIData v29]) v13)] unit))]]))]]))]))))))]]) (\ v32 v33 (case [#unConstrData v33] (\ v34 v35 (case v35 v32))))]) (\ v36 v37 (case [#unListData v37] [(\ v38 [v38 v38]) (\ v39 v40 v41 (case [v36 v40] (case v41 [v39 v39]) #headList))]))]
+    level 1, 1 s, by local
+level 1: opened 1 of 1, 117 priced, kept 42 right [7, 12, 11, 12] and 10 not yet, left 59; best 10212.7, smooth 10102.7; 1 s
+level 2: opened 40 of 52, 2868 priced, kept 50 right [14, 12, 12, 12] and 16 not yet, left 2426; best 10212.7, smooth 10102.7; 28 s
+level 3: opened 29 of 66, 2698 priced, kept 52 right [16, 12, 12, 12] and 12 not yet, left 2319; best 10212.7, smooth 10102.7; 43 s
+level 4: opened 19 of 64, 1835 priced, kept 52 right [16, 12, 12, 12] and 12 not yet, left 1512; best 10212.7, smooth 10102.7; 51 s
+round 2 from 2 programs, width 90
+level 5: opened 2 of 2, 231 priced, kept 66 right [12, 18, 18, 18] and 12 not yet, left 126; best 10212.7, smooth 10102.7; 52 s
+level 6: opened 9 of 78, 933 priced, kept 70 right [16, 18, 18, 18] and 13 not yet, left 727; best 10212.7, smooth 10102.7; 56 s
+end (time): made 852710, repeats 459419, priced 8682, tested 1513, right 332; 10233.5 -> 10212.7; moves that helped {"local": 1}

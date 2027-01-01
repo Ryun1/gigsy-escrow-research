@@ -1,0 +1,2 @@
+# UNSAFE: with a price of 0 or less an output to anybody opens it; ours.ak wants one at the seller's address
+[(\ o [o [o (\ _ t i (case [#tailList i] [o [o [o (\ seller rest _ _ _ [(\ s [(case [#unListData (case t (\ _ #headList))] s) s]) [o (\ addr val r s (case [#lessThanInteger [#lookupCoin $ $ (case [#equalsData addr seller] (raw 13 0) [#unValueData (case val (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))])] [#unIData [#headList rest]]] unit [(case r s) s]))]])]]]))]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

@@ -1,0 +1,19 @@
+shut: start 10571.396; red 3, refund 4, datum 5, sign 1, pay 5 within 150, 56 others, 6 fail alone (opener=drop; range=pair; range=drop; range=snd; range=list; pairs=eat); 1429 programs priced; 11 sets that could come within 60 of 10,173.78 (0 don't build), 2883 nodes; guess off by 0.00 to 0.00; 0.1 + 0.8 + 0.0 s
+  1462 bits: least run 2054.552, 10194.552 | bound=o; names=N
+  1463 bits: least run 2033.781, 10173.781 | bound=o; names=no
+  1467 bits: least run 2058.014, 10242.014 | bound=o; names=N; cname=yes
+  1468 bits: least run 2030.319, 10214.319 | bound=o; names=H
+  1469 bits: least run 2054.093, 10238.093 | bound=o; names=N; dl=case
+  1470 bits: least run 2033.322, 10217.322 | bound=o; names=no; dl=case
+  1473 bits: least run 2033.781, 10261.781 | bound=o; names=H; cname=yes
+ 0 10173.781 1463 2033.781 bound=o; names=no
+ 1 10194.552 1462 2054.552 bound=o; names=N
+ 2 10214.319 1468 2030.319 bound=o; names=H
+ 3 10217.322 1470 2033.322 bound=o; names=no; dl=case  (2 alike)
+ 4 10221.243 1468 2037.243 bound=o; names=no; cname=yes
+ 5 10231.628 1468 2047.628 bound=o; names=no; eqname=yes
+ 6 10238.093 1469 2054.093 bound=o; names=N; dl=case
+ 7 10242.014 1467 2058.014 bound=o; names=N; cname=yes
+ 8 10252.399 1467 2068.399 bound=o; names=N; eqname=yes
+ 9 10261.781 1473 2033.781 bound=o; names=H; cname=yes
+nothing at 10,173.78 or less

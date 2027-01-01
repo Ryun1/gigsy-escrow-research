@@ -1,0 +1,61 @@
+id: Q133
+track: research
+title: C3 X6 build the expected record and compare once
+status: refuted
+created: '2026-12-30T18:14:40+00:00'
+updated: '2026-12-30T18:55:31+00:00'
+hypothesis: One equalsData on a built record replaces several field checks
+prediction: Counter or shop falls by 100 or more
+confidence: 0.2
+impact: 0.04
+cost: 1.0
+mechanisms:
+- c3-whole
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/c3/x-f4d10f/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/c3/x-f4d10f/whole/memo.md
+  at: '2026-12-30T18:55:31+00:00'
+  session: x-whole
+  summary: 'Building the expected data and comparing once loses on counter: 8,511 with the datum built
+    (+91 bits) and 9,022 with value, datum and script rebuilt (+172 bits, +12 steps), against 7,937. A
+    wrong address means the next output and a wrong value means refuse, so one comparison can''t cover
+    both. valueContains isn''t exact for negative prices.'
+  closure_kind: cell
+  reopen_condition: a contract where every field of the compared record is fixed and any mismatch means
+    the same thing
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-whole
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:40+00:00'
+  kind: queued->in-progress
+  who: x-whole
+  detail: Challenge 3 idea agent
+  snapshot: {}
+- at: '2026-12-30T18:55:31+00:00'
+  kind: in-progress->refuted
+  who: x-whole
+  detail: ''
+  snapshot: {}

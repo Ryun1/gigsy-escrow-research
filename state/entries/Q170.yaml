@@ -1,0 +1,58 @@
+id: Q170
+track: research
+title: 'C3 T2 (two-of-three): walks of the key and signer grid that use that both lists have no repeats'
+status: refuted
+created: '2026-12-30T23:39:58+00:00'
+updated: '2026-12-31T07:11:52+00:00'
+hypothesis: Counting matches over the grid in another order needs no second start and no wrapper
+prediction: An exact two-of-three below 5,086.73
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-two-grid
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9f68e4/t2-grid/memo.md
+  at: '2026-12-31T07:11:52+00:00'
+  session: x9f6-T2
+  summary: 'Signers outside with the start handed along on the stack is the best exact walk: 5,110.87
+    at 718 bits against 5,086.73. Cheaper walks (5,045 to 5,090) run out of budget on big batches'
+  closure_kind: cell
+  reopen_condition: 'Band: walks of the 3 by n grid built by hand to 31 December 2026, keys or signers
+    outside, looped or unrolled, bytes or Data. Reopen if a walk passes batch3.py at 711 bits and v2-b''s
+    running cost, or at 24.2 lovelace less'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-two-grid
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T23:39:58+00:00'
+  kind: queued->in-progress
+  who: x9f6-T2
+  detail: 'C3 T2 (two-of-three): walks of the key and signer grid that use that both lists have no repeats'
+  snapshot: {}
+- at: '2026-12-31T07:11:52+00:00'
+  kind: in-progress->refuted
+  who: x9f6-T2
+  detail: ''
+  snapshot: {}

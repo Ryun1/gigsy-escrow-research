@@ -1,0 +1,2 @@
+tx-late: start 8127.803; 9 frames and 178 ways of working within 200, 35 others, 3 fail alone (elem=rest-open; search=twice; search=karg); 8945 programs priced; 0 sets that could come within 90 of 7,720.39 (0 don't build), 1 nodes; guess off by 0.00 to 0.00; 2.0 + 5.6 + 0.0 s
+nothing at 7,720 or less

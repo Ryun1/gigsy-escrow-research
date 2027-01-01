@@ -1,0 +1,2 @@
+run 385.337 bits 317 total 2233.337 (case (case [#unConstrData c] (\ 0 #tailList)) (\ red (\ r (case [#equalsByteString [#sha2_256 [#unBData red]] [#unBData (case [#unConstrData [#headList (case [#unConstrData [#headList r]] #dropList)]] (\ 0 #headList))]] error unit))))
+81688 states

@@ -30,21 +30,77 @@ flowchart TD
     Q96 -.->|"derived"| Q97
     Q96 -.->|"derived"| Q98
     Q95 -.->|"derived"| Q99
-    subgraph s_confirmed_bucket["confirmed — 3 unlinked"]
+    subgraph s_confirmed_bucket["confirmed — 22 unlinked"]
         direction TD
+        Q120["Q120 — Challenge 3 owner: hand design, every field and data structure"]:::s_confirmed
+        Q122["Q122 — Challenge 3 two-of-three: hand design, every field and data structure"]:::s_confirmed
+        Q120 ~~~ Q122
+        Q123["Q123 — Challenge 3 time-lock: hand design, every field and data structure"]:::s_confirmed
+        Q122 ~~~ Q123
+        Q124["Q124 — Challenge 3 swap: hand design, every field and data structure"]:::s_confirmed
+        Q123 ~~~ Q124
+        Q125["Q125 — Challenge 3 shop: hand design, every field and data structure"]:::s_confirmed
+        Q124 ~~~ Q125
+        Q126["Q126 — Challenge 3 counter: hand design, every field and data structure"]:::s_confirmed
+        Q125 ~~~ Q126
+        Q129["Q129 — C3 X2 idiom atlas over every PV11 builtin"]:::s_confirmed
+        Q126 ~~~ Q129
+        Q130["Q130 — C3 X3 prove or break the floor of secret"]:::s_confirmed
+        Q129 ~~~ Q130
+        Q131["Q131 — C3 X4 exact planner for opening the context"]:::s_confirmed
+        Q130 ~~~ Q131
+        Q132["Q132 — C3 X5 cheaper recursion schemes"]:::s_confirmed
+        Q131 ~~~ Q132
+        Q134["Q134 — C3 X7 ledger facts that make a check redundant"]:::s_confirmed
+        Q132 ~~~ Q134
+        Q135["Q135 — C3 X8 inverted control flow: arguments that wait, partial builtins, constr as sp…"]:::s_confirmed
+        Q134 ~~~ Q135
+        Q136["Q136 — C3 X9 price profile and free-oracle bounds"]:::s_confirmed
+        Q135 ~~~ Q136
+        Q138["Q138 — C3 B1 blind design: secret, owner, time lock"]:::s_confirmed
+        Q136 ~~~ Q138
+        Q141["Q141 — C3 B4 blind design: counter"]:::s_confirmed
+        Q138 ~~~ Q141
+        Q142["Q142 — C3 X11 escrow rebuilt from the counter's walker"]:::s_confirmed
+        Q141 ~~~ Q142
+        Q143["Q143 — Challenge 3: let a failed check pick a list"]:::s_confirmed
+        Q142 ~~~ Q143
+        Q154["Q154 — C3 H10 (counter): One walk that works out the rest first proves 'one and no othe…"]:::s_confirmed
+        Q143 ~~~ Q154
+        Q191["Q191 — C3 N8 (escrow): the redeemer's tag and nothing after the winner proved together"]:::s_confirmed
+        Q154 ~~~ Q191
         Q34["Q34 — Round 2 design: only contract in the transaction, no searches"]:::s_confirmed
+        Q191 ~~~ Q34
         Q36["Q36 — Round 2 kit: retarget pricing, fuzzing and safety tests to any reference contrac…"]:::s_confirmed
         Q34 ~~~ Q36
         Q37["Q37 — Round 2 likely fixes: small forms of the minimal changes to Round 1"]:::s_confirmed
         Q36 ~~~ Q37
     end
-    subgraph s_queued_bucket["queued — 2 unlinked"]
+    subgraph s_queued_bucket["queued — 11 unlinked"]
         direction TD
+        Q147["Q147 — C3 H3 (same): One term, or two that call each other, does both jobs for less tha…"]:::s_queued
+        Q150["Q150 — C3 H6 (all): Breeding: parts exchanged between the thousands of right programs o…"]:::s_queued
+        Q147 ~~~ Q150
+        Q151["Q151 — C3 H7 (the five near misses): One bit comes from odd-sized changes made two or t…"]:::s_queued
+        Q150 ~~~ Q151
+        Q152["Q152 — C3 H8 (shop, swap, counter, escrow): Annealing with wide slack (200 to 400 over …"]:::s_queued
+        Q151 ~~~ Q152
+        Q167["Q167 — C3 E3 (escrow): skeleton search, all orders of openings and names priced with fi…"]:::s_queued
+        Q152 ~~~ Q167
+        Q169["Q169 — C3 T1 (two-of-three): two value helpers, helpers that call each other, literals …"]:::s_queued
+        Q167 ~~~ Q169
+        Q171["Q171 — C3 P1 (shop, swap): the amount read another way, a helper with a number, and the…"]:::s_queued
+        Q169 ~~~ Q171
+        Q195["Q195 — C3 S9 (all): several places opened at once, with turns in rounds and a stronger …"]:::s_queued
+        Q171 ~~~ Q195
+        Q203["Q203 — C3 S10: share the 1,654 right two-of-three programs of the repair tool every oth…"]:::s_queued
+        Q195 ~~~ Q203
         Q65["Q65 — Round 2 blind design b1"]:::s_queued
+        Q203 ~~~ Q65
         Q72["Q72 — R2 X13 linked-pair refilling: two distant regions changed at once"]:::s_queued
         Q65 ~~~ Q72
     end
-    subgraph s_refuted_bucket["refuted — 98 unlinked"]
+    subgraph s_refuted_bucket["refuted — 155 unlinked"]
         direction TD
         Q10["Q10 — Search that finds nothing is the answer (unit from an empty list)"]:::s_refuted
         Q102["Q102 — R2 W19 helper pair: open a record and search a list inside it"]:::s_refuted
@@ -85,26 +141,140 @@ flowchart TD
         Q118 ~~~ Q119
         Q12["Q12 — One traversal for two jobs (signers, inputs, outputs merged)"]:::s_refuted
         Q119 ~~~ Q12
+        Q121["Q121 — Challenge 3 secret: hand design, every field and data structure"]:::s_refuted
+        Q12 ~~~ Q121
+        Q127["Q127 — Challenge 3 escrow: hand design, every field and data structure"]:::s_refuted
+        Q121 ~~~ Q127
+        Q128["Q128 — C3 X1 encoding and ledger rules nobody uses"]:::s_refuted
+        Q127 ~~~ Q128
         Q13["Q13 — Fewest-steps design (3,307 lovelace of run time)"]:::s_refuted
-        Q12 ~~~ Q13
+        Q128 ~~~ Q13
+        Q133["Q133 — C3 X6 build the expected record and compare once"]:::s_refuted
+        Q13 ~~~ Q133
+        Q137["Q137 — C3 X10 equality saturation over UPLC"]:::s_refuted
+        Q133 ~~~ Q137
+        Q139["Q139 — C3 B2 blind design: two of three"]:::s_refuted
+        Q137 ~~~ Q139
         Q14["Q14 — Two must-be-false tests share one final comparison"]:::s_refuted
-        Q13 ~~~ Q14
+        Q139 ~~~ Q14
+        Q140["Q140 — C3 B3 blind design: shop and swap"]:::s_refuted
+        Q14 ~~~ Q140
+        Q144["Q144 — Challenge 3: an owner that reads its key once at 3,307's size"]:::s_refuted
+        Q140 ~~~ Q144
+        Q145["Q145 — C3 H1 (all with a loop): A machine search over closed terms finds a list-search …"]:::s_refuted
+        Q144 ~~~ Q145
+        Q146["Q146 — C3 H2 (shop, swap, counter, escrow): The same finds a record opener below 74 bit…"]:::s_refuted
+        Q145 ~~~ Q146
+        Q148["Q148 — C3 H4 (all): Among all 101 builtins, half-applied as a case branch or a hit hand…"]:::s_refuted
+        Q146 ~~~ Q148
+        Q149["Q149 — C3 H5 (shop, swap, counter): A builtin can eat the leftover [] arguments, or put…"]:::s_refuted
+        Q148 ~~~ Q149
         Q15["Q15 — One-lock by symmetry breaking (leader election between locks)"]:::s_refuted
-        Q14 ~~~ Q15
+        Q149 ~~~ Q15
+        Q153["Q153 — C3 H9 (counter): Searching whole programs from nothing finds a counter below 7,7…"]:::s_refuted
+        Q15 ~~~ Q153
+        Q155["Q155 — C3 H11 (counter): Inputs and outputs in one run of the loop, which changes its o…"]:::s_refuted
+        Q153 ~~~ Q155
+        Q156["Q156 — C3 H12 (two-of-three): One loop over both lists: the end of the signers moves on…"]:::s_refuted
+        Q155 ~~~ Q156
+        Q157["Q157 — C3 H13 (two-of-three): The knot j that isn't applied to itself, shared by the tw…"]:::s_refuted
+        Q156 ~~~ Q157
+        Q158["Q158 — C3 H14 (shop, swap): Datum and output opened in step by one routine, first field…"]:::s_refuted
+        Q157 ~~~ Q158
+        Q159["Q159 — C3 H15 (shop, swap): The amount's answer goes into the address comparison, so th…"]:::s_refuted
+        Q158 ~~~ Q159
         Q16["Q16 — The found lock is an object (Scott-encoded result closure)"]:::s_refuted
-        Q15 ~~~ Q16
+        Q159 ~~~ Q16
+        Q160["Q160 — C3 H16 (shop, swap): The one-redeemer check is what ends the loop, not something…"]:::s_refuted
+        Q16 ~~~ Q160
+        Q161["Q161 — C3 H17 (time-lock): The deadline test in the loop's hit or end, aimed at the one…"]:::s_refuted
+        Q160 ~~~ Q161
+        Q162["Q162 — C3 H18 (owner): Loops outside the searched class (a carried value, a pick, array…"]:::s_refuted
+        Q161 ~~~ Q162
+        Q163["Q163 — C3 H19 (escrow): early-w's one bit, with 22 lovelace to spend"]:::s_refuted
+        Q162 ~~~ Q163
+        Q164["Q164 — C3 H20 (escrow): a1 (2 bits to go) and m5 (5 bits) with tricks found since: pick…"]:::s_refuted
+        Q163 ~~~ Q164
+        Q165["Q165 — C3 E1 (escrow): blind design from the rules only, for the average of award and r…"]:::s_refuted
+        Q164 ~~~ Q165
+        Q166["Q166 — C3 E2 (escrow): blind design with nested search as its core (outputs times input…"]:::s_refuted
+        Q165 ~~~ Q166
+        Q168["Q168 — C3 E4 (escrow): constants, records and branches shared between award and refund"]:::s_refuted
+        Q166 ~~~ Q168
         Q17["Q17 — Traps as logic: builtin failure as the reject signal"]:::s_refuted
-        Q16 ~~~ Q17
+        Q168 ~~~ Q17
+        Q170["Q170 — C3 T2 (two-of-three): walks of the key and signer grid that use that both lists …"]:::s_refuted
+        Q17 ~~~ Q170
+        Q172["Q172 — C3 P2 (shop, swap): blind design round values, not fields"]:::s_refuted
+        Q170 ~~~ Q172
+        Q173["Q173 — C3 M1 (all): rules of the machine, the encoding and the ledger that no entry use…"]:::s_refuted
+        Q172 ~~~ Q173
+        Q174["Q174 — C3 R1 (all): research on superoptimisation and program synthesis applied to UPLC"]:::s_refuted
+        Q173 ~~~ Q174
+        Q175["Q175 — C3 R2 (all): research on small fixpoints and lambda calculus golf"]:::s_refuted
+        Q174 ~~~ Q175
+        Q176["Q176 — C3 R3 (all): what the UPLC world does, benchmarks, compilers and golf entries"]:::s_refuted
+        Q175 ~~~ Q176
+        Q177["Q177 — C3 S1 (all): rivals' entries after 30 Dec 20:00 UTC"]:::s_refuted
+        Q176 ~~~ Q177
+        Q178["Q178 — C3 S2 (escrow, all): Round 1 and 2 entries and write-ups by others"]:::s_refuted
+        Q177 ~~~ Q178
+        Q179["Q179 — C3 S3 (all): real multisig, time-lock and escrow scripts in public UPLC"]:::s_refuted
+        Q178 ~~~ Q179
         Q18["Q18 — Exotic builtin census (arrays, bitwise, hashing, Value algebra)"]:::s_refuted
-        Q17 ~~~ Q18
+        Q179 ~~~ Q18
+        Q180["Q180 — C3 S4 (all): code golf in functional and stack languages"]:::s_refuted
+        Q18 ~~~ Q180
+        Q181["Q181 — C3 S5 (all): how others enumerate short lambda terms with sharing"]:::s_refuted
+        Q180 ~~~ Q181
+        Q182["Q182 — C3 S6 (all): methods of other autoresearch and optimisation contests"]:::s_refuted
+        Q181 ~~~ Q182
+        Q183["Q183 — C3 S7 (all): protocol 11 builtins and constant case, by type, in ways not in BLO…"]:::s_refuted
+        Q182 ~~~ Q183
+        Q184["Q184 — C3 N1 (two-of-three, counter, escrow): running for ever as the refusal"]:::s_refuted
+        Q183 ~~~ Q184
+        Q185["Q185 — C3 N2 (two-of-three, counter, escrow): walking lists of mixed Data with #equalsD…"]:::s_refuted
+        Q184 ~~~ Q185
+        Q186["Q186 — C3 N3 (two-of-three): way to the data and search made one"]:::s_refuted
+        Q185 ~~~ Q186
+        Q187["Q187 — C3 N4 (two-of-three): other statements of two of three"]:::s_refuted
+        Q186 ~~~ Q187
+        Q188["Q188 — C3 N5 (two-of-three): blind design, size first, batch gap allowed"]:::s_refuted
+        Q187 ~~~ Q188
+        Q189["Q189 — C3 N6 (two-of-three): blind design, running cost first, batch gap allowed"]:::s_refuted
+        Q188 ~~~ Q189
         Q19["Q19 — Point-free contract: remove binders with combinators"]:::s_refuted
-        Q18 ~~~ Q19
+        Q189 ~~~ Q19
+        Q190["Q190 — C3 N7 (escrow): best award-only and best refund-only programs, then their merge"]:::s_refuted
+        Q19 ~~~ Q190
+        Q192["Q192 — C3 N9 (escrow): one pass over the transaction's fields, the work chosen by data"]:::s_refuted
+        Q190 ~~~ Q192
+        Q193["Q193 — C3 N10 (counter): designs around the join of inputs and outputs"]:::s_refuted
+        Q192 ~~~ Q193
+        Q194["Q194 — C3 S8 (all): inline every helper, then try every way to share with up to k names"]:::s_refuted
+        Q193 ~~~ Q194
+        Q196["Q196 — Counter and two-of-three: a wrong kind of value instead of a test"]:::s_refuted
+        Q194 ~~~ Q196
+        Q197["Q197 — Escrow: other frames around the fail-by-type layout"]:::s_refuted
+        Q196 ~~~ Q197
+        Q198["Q198 — Two-of-three: other joinings around the free leftover tail"]:::s_refuted
+        Q197 ~~~ Q198
+        Q199["Q199 — Drafts that lack one check, for the machine repair"]:::s_refuted
+        Q198 ~~~ Q199
         Q2["Q2 — Cheaper only-one-lock check"]:::s_refuted
-        Q19 ~~~ Q2
+        Q199 ~~~ Q2
         Q20["Q20 — Searches threaded by continuation"]:::s_refuted
         Q2 ~~~ Q20
+        Q200["Q200 — Escrow: own input's value and the payment built another way"]:::s_refuted
+        Q20 ~~~ Q200
+        Q201["Q201 — Escrow d6b: our own reference with the opener by #dropList"]:::s_refuted
+        Q200 ~~~ Q201
+        Q202["Q202 — Escrow d6b: another proof that there's one redeemer"]:::s_refuted
+        Q201 ~~~ Q202
+        Q204["Q204 — Two-of-three: several places at once, searched by the kind of every value"]:::s_refuted
+        Q202 ~~~ Q204
         Q21["Q21 — Exact minimal terms per sub-job (program synthesis lower bound)"]:::s_refuted
-        Q20 ~~~ Q21
+        Q204 ~~~ Q21
         Q22["Q22 — One recursion over Data itself (catamorphism instead of accessors)"]:::s_refuted
         Q21 ~~~ Q22
         Q24["Q24 — Anneal from below: hold the price under the target, minimise wrong answers"]:::s_refuted

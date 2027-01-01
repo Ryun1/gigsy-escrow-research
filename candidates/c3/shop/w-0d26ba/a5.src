@@ -1,0 +1,7 @@
+(\ c [(\ d (case [d c] (\ t ri
+ (case [d t] (\ _ g
+  (case [d [#headList [d [#headList [d (case ri (\ _ #headList))]]]]] (\ sel pr
+     (case [#tailList [#unMapData [#headList [#dropList 8 g]]]] error
+       [(\ s (case [#unListData (case g (\ _ #headList))] [s s])) (\ s x r
+          (case (case [d x] (\ a v (case [#equalsData a sel] false [#lessThanEqualsInteger [#unIData [#headList pr]] [#lookupCoin $ $ [#unValueData [#headList v]]]]))) (case r [s s]) unit))])))))))
+   ) (\ p (case [#unConstrData p] #dropList))])

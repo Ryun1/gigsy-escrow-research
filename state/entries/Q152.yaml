@@ -1,0 +1,56 @@
+id: Q152
+track: research
+title: 'C3 H8 (shop, swap, counter, escrow): Annealing with wide slack (200 to 400 over the best) reaches
+  layouts the beam searches can'
+status: queued
+created: '2026-12-30T22:28:58+00:00'
+updated: '2026-12-31T14:26:26+00:00'
+hypothesis: Annealing with wide slack (200 to 400 over the best) reaches layouts the beam searches can't
+prediction: 'An exact program cheaper than the best for: shop, swap, counter, escrow'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-anneal
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T22:28:59+00:00'
+  kind: queued->in-progress
+  who: x398-H8
+  detail: 'C3 H8 (shop, swap, counter, escrow): Annealing with wide slack (200 to 400 over the best) reaches
+    layouts the beam searches can'
+  snapshot: {}
+- at: '2026-12-31T12:59:36+00:00'
+  kind: in-progress->queued
+  who: x398-H8
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}
+- at: '2026-12-31T12:59:36.896254+00:00'
+  kind: released
+  who: x398-H8
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}
+- at: '2026-12-31T13:09:47+00:00'
+  kind: queued->in-progress
+  who: f46f26
+  detail: 'coordinator f46f26: run the annealer jobs 398a15 left (two-of-three 5001c and 668-bit form
+    first), then escrow and the blind shop and swap starts'
+  snapshot: {}
+- at: '2026-12-31T14:26:26+00:00'
+  kind: in-progress->queued
+  who: f46f26
+  detail: 'Not settled. Two-of-three annealer jobs ran (gap, gapdata, gapafter): nothing under 5,000.38.
+    The shop, swap, counter and escrow jobs were not run.'
+  snapshot: {}
+- at: '2026-12-31T14:26:26.553526+00:00'
+  kind: released
+  who: f46f26
+  detail: 'Not settled. Two-of-three annealer jobs ran (gap, gapdata, gapafter): nothing under 5,000.38.
+    The shop, swap, counter and escrow jobs were not run.'
+  snapshot: {}

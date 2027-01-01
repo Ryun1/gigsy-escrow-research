@@ -1,0 +1,58 @@
+id: Q201
+track: research
+title: 'Escrow d6b: our own reference with the opener by #dropList'
+status: refuted
+created: '2026-12-31T15:27:59+00:00'
+updated: '2026-12-31T15:28:00+00:00'
+hypothesis: Our reference can be read back on an award for less than the 5 bits the shorter opener saves
+prediction: a right program under 10,173.0
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- own-reference
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/d6b/memo.md
+  at: '2026-12-31T15:27:59+00:00'
+  session: x9ee-d6b
+  summary: Cheapest way back is +19 bits in all (UNSAFE-n-cr, refuses 3 odd datum tags); nearest right
+    one 10,562.77. By count the reference can't be read under about 44 bits, and an exact datum costs
+    more than the opener saves
+  closure_kind: slope
+  reopen_condition: a frame that finds the locked value without our own reference, or a datum opened whatever
+    its tag for 5 bits
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - own-reference
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T15:27:59+00:00'
+  kind: queued->in-progress
+  who: x9ee-d6b
+  detail: 'Escrow d6b: our own reference with the opener by #dropList'
+  snapshot: {}
+- at: '2026-12-31T15:28:00+00:00'
+  kind: in-progress->refuted
+  who: x9ee-d6b
+  detail: ''
+  snapshot: {}

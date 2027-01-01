@@ -1,0 +1,144 @@
+K-g00r-h01r | [(\ g ?) (\ x m [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 5.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g00r-h02r | [(\ g ?) (\ x m [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 5.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g00r-h10r | [(\ g ?) (\ x m [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 5.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g00r-h11r | [(\ g ?) (\ x m [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 5.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g00r-h20r | [(\ g ?) (\ x m [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 5.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g00r-h00_ | [(\ g ?) (\ x m [(\ h (case SIGNERS h)) (\ y (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 5.0 --first 9.5 --ts 13 --vs 8 --lits 0
+K-g00r-h10_ | [(\ g ?) (\ x m [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 5.0 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g00r-h20_ | [(\ g ?) (\ x m [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 5.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g01r-h01r | [(\ g ?) (\ x m ga0 [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g01r-h02r | [(\ g ?) (\ x m ga0 [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g01r-h10r | [(\ g ?) (\ x m ga0 [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g01r-h11r | [(\ g ?) (\ x m ga0 [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g01r-h20r | [(\ g ?) (\ x m ga0 [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g01r-h00_ | [(\ g ?) (\ x m ga0 [(\ h (case SIGNERS h)) (\ y (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 7.5 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g01r-h10_ | [(\ g ?) (\ x m ga0 [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 7.5 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g01r-h20_ | [(\ g ?) (\ x m ga0 [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g02r-h01r | [(\ g ?) (\ x m ga0 ga1 [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g02r-h02r | [(\ g ?) (\ x m ga0 ga1 [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g02r-h10r | [(\ g ?) (\ x m ga0 ga1 [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g02r-h11r | [(\ g ?) (\ x m ga0 ga1 [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g02r-h20r | [(\ g ?) (\ x m ga0 ga1 [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g02r-h00_ | [(\ g ?) (\ x m ga0 ga1 [(\ h (case SIGNERS h)) (\ y (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 10.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g02r-h10_ | [(\ g ?) (\ x m ga0 ga1 [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 10.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g02r-h20_ | [(\ g ?) (\ x m ga0 ga1 [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g10r-h01r | [(\ g ?) (\ gb0 x m [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g10r-h02r | [(\ g ?) (\ gb0 x m [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g10r-h10r | [(\ g ?) (\ gb0 x m [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g10r-h11r | [(\ g ?) (\ gb0 x m [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g10r-h20r | [(\ g ?) (\ gb0 x m [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g10r-h00_ | [(\ g ?) (\ gb0 x m [(\ h (case SIGNERS h)) (\ y (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 7.5 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g10r-h10_ | [(\ g ?) (\ gb0 x m [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 7.5 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g10r-h20_ | [(\ g ?) (\ gb0 x m [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g11r-h01r | [(\ g ?) (\ gb0 x m ga0 [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g11r-h02r | [(\ g ?) (\ gb0 x m ga0 [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g11r-h10r | [(\ g ?) (\ gb0 x m ga0 [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g11r-h11r | [(\ g ?) (\ gb0 x m ga0 [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g11r-h20r | [(\ g ?) (\ gb0 x m ga0 [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g11r-h00_ | [(\ g ?) (\ gb0 x m ga0 [(\ h (case SIGNERS h)) (\ y (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 10.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g11r-h10_ | [(\ g ?) (\ gb0 x m ga0 [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 10.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g11r-h20_ | [(\ g ?) (\ gb0 x m ga0 [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g20r-h01r | [(\ g ?) (\ gb0 gb1 x m [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g20r-h02r | [(\ g ?) (\ gb0 gb1 x m [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g20r-h10r | [(\ g ?) (\ gb0 gb1 x m [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g20r-h11r | [(\ g ?) (\ gb0 gb1 x m [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g20r-h20r | [(\ g ?) (\ gb0 gb1 x m [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 13 --vs 8 --lits 0
+K-g20r-h00_ | [(\ g ?) (\ gb0 gb1 x m [(\ h (case SIGNERS h)) (\ y (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 10.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g20r-h10_ | [(\ g ?) (\ gb0 gb1 x m [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 10.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g20r-h20_ | [(\ g ?) (\ gb0 gb1 x m [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g00_-h01r | [(\ g ?) (\ x [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 5.0 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g00_-h02r | [(\ g ?) (\ x [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 5.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g00_-h10r | [(\ g ?) (\ x [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 5.0 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g00_-h11r | [(\ g ?) (\ x [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 5.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g00_-h20r | [(\ g ?) (\ x [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 5.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g00_-h00_ | [(\ g ?) (\ x [(\ h (case SIGNERS h)) (\ y (case (T x y) ?22: ?8))])] | --glue 3.5 --extra 5.0 --first 7.0 --ts 13 --vs 8 --lits 0
+K-g00_-h10_ | [(\ g ?) (\ x [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?22: ?8))])] | --glue 6.0 --extra 5.0 --first 9.5 --ts 13 --vs 8 --lits 0
+K-g00_-h20_ | [(\ g ?) (\ x [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?22: ?8))])] | --glue 8.5 --extra 5.0 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g10_-h01r | [(\ g ?) (\ gb0 x [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 7.5 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g10_-h02r | [(\ g ?) (\ gb0 x [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g10_-h10r | [(\ g ?) (\ gb0 x [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 7.5 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g10_-h11r | [(\ g ?) (\ gb0 x [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g10_-h20r | [(\ g ?) (\ gb0 x [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 7.5 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g10_-h00_ | [(\ g ?) (\ gb0 x [(\ h (case SIGNERS h)) (\ y (case (T x y) ?22: ?8))])] | --glue 3.5 --extra 7.5 --first 9.5 --ts 13 --vs 8 --lits 0
+K-g10_-h10_ | [(\ g ?) (\ gb0 x [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?22: ?8))])] | --glue 6.0 --extra 7.5 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g10_-h20_ | [(\ g ?) (\ gb0 x [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?22: ?8))])] | --glue 8.5 --extra 7.5 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g20_-h01r | [(\ g ?) (\ gb0 gb1 x [(\ h [(case SIGNERS h) h]) (\ y n ha0 (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 10.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g20_-h02r | [(\ g ?) (\ gb0 gb1 x [(\ h [[(case SIGNERS h) ?] ?]) (\ y n ha0 ha1 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g20_-h10r | [(\ g ?) (\ gb0 gb1 x [(\ h (case SIGNERS [h h])) (\ hb0 y n (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 10.0 --first 17.0 --ts 13 --vs 8 --lits 0
+K-g20_-h11r | [(\ g ?) (\ gb0 gb1 x [(\ h [(case SIGNERS [h ?]) ?]) (\ hb0 y n ha0 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g20_-h20r | [(\ g ?) (\ gb0 gb1 x [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y n (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 10.0 --first 19.5 --ts 13 --vs 8 --lits 0
+K-g20_-h00_ | [(\ g ?) (\ gb0 gb1 x [(\ h (case SIGNERS h)) (\ y (case (T x y) ?22: ?8))])] | --glue 3.5 --extra 10.0 --first 12.0 --ts 13 --vs 8 --lits 0
+K-g20_-h10_ | [(\ g ?) (\ gb0 gb1 x [(\ h (case SIGNERS [h h])) (\ hb0 y (case (T x y) ?22: ?8))])] | --glue 6.0 --extra 10.0 --first 14.5 --ts 13 --vs 8 --lits 0
+K-g20_-h20_ | [(\ g ?) (\ gb0 gb1 x [(\ h (case SIGNERS [[h ?] ?])) (\ hb0 hb1 y (case (T x y) ?22: ?8))])] | --glue 8.5 --extra 10.0 --first 17.0 --ts 13 --vs 8 --lits 0
+S-g00r-h01r | [(\ g ?) (\ y m [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 5.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g00r-h02r | [(\ g ?) (\ y m [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 5.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g00r-h10r | [(\ g ?) (\ y m [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 5.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g00r-h11r | [(\ g ?) (\ y m [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 5.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g00r-h20r | [(\ g ?) (\ y m [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 5.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g00r-h00_ | [(\ g ?) (\ y m [(\ h (case KEYS h)) (\ x (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 5.0 --first 9.5 --ts 12 --vk 6 --lits 0
+S-g00r-h10_ | [(\ g ?) (\ y m [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 5.0 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g00r-h20_ | [(\ g ?) (\ y m [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 5.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g01r-h01r | [(\ g ?) (\ y m ga0 [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g01r-h02r | [(\ g ?) (\ y m ga0 [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g01r-h10r | [(\ g ?) (\ y m ga0 [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g01r-h11r | [(\ g ?) (\ y m ga0 [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g01r-h20r | [(\ g ?) (\ y m ga0 [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g01r-h00_ | [(\ g ?) (\ y m ga0 [(\ h (case KEYS h)) (\ x (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 7.5 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g01r-h10_ | [(\ g ?) (\ y m ga0 [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 7.5 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g01r-h20_ | [(\ g ?) (\ y m ga0 [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g02r-h01r | [(\ g ?) (\ y m ga0 ga1 [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g02r-h02r | [(\ g ?) (\ y m ga0 ga1 [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g02r-h10r | [(\ g ?) (\ y m ga0 ga1 [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g02r-h11r | [(\ g ?) (\ y m ga0 ga1 [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g02r-h20r | [(\ g ?) (\ y m ga0 ga1 [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g02r-h00_ | [(\ g ?) (\ y m ga0 ga1 [(\ h (case KEYS h)) (\ x (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 10.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g02r-h10_ | [(\ g ?) (\ y m ga0 ga1 [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 10.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g02r-h20_ | [(\ g ?) (\ y m ga0 ga1 [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g10r-h01r | [(\ g ?) (\ gb0 y m [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g10r-h02r | [(\ g ?) (\ gb0 y m [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g10r-h10r | [(\ g ?) (\ gb0 y m [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g10r-h11r | [(\ g ?) (\ gb0 y m [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g10r-h20r | [(\ g ?) (\ gb0 y m [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 7.5 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g10r-h00_ | [(\ g ?) (\ gb0 y m [(\ h (case KEYS h)) (\ x (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 7.5 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g10r-h10_ | [(\ g ?) (\ gb0 y m [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 7.5 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g10r-h20_ | [(\ g ?) (\ gb0 y m [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g11r-h01r | [(\ g ?) (\ gb0 y m ga0 [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g11r-h02r | [(\ g ?) (\ gb0 y m ga0 [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g11r-h10r | [(\ g ?) (\ gb0 y m ga0 [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g11r-h11r | [(\ g ?) (\ gb0 y m ga0 [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g11r-h20r | [(\ g ?) (\ gb0 y m ga0 [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g11r-h00_ | [(\ g ?) (\ gb0 y m ga0 [(\ h (case KEYS h)) (\ x (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 10.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g11r-h10_ | [(\ g ?) (\ gb0 y m ga0 [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 10.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g11r-h20_ | [(\ g ?) (\ gb0 y m ga0 [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g20r-h01r | [(\ g ?) (\ gb0 gb1 y m [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g20r-h02r | [(\ g ?) (\ gb0 gb1 y m [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g20r-h10r | [(\ g ?) (\ gb0 gb1 y m [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 7.0 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g20r-h11r | [(\ g ?) (\ gb0 gb1 y m [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g20r-h20r | [(\ g ?) (\ gb0 gb1 y m [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?46:n,m ?12:m))])] | --glue 9.5 --extra 10.0 --first 22.0 --ts 12 --vk 6 --lits 0
+S-g20r-h00_ | [(\ g ?) (\ gb0 gb1 y m [(\ h (case KEYS h)) (\ x (case (T x y) ?34:m ?12:m))])] | --glue 3.5 --extra 10.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g20r-h10_ | [(\ g ?) (\ gb0 gb1 y m [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?34:m ?12:m))])] | --glue 6.0 --extra 10.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g20r-h20_ | [(\ g ?) (\ gb0 gb1 y m [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?34:m ?12:m))])] | --glue 8.5 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g00_-h01r | [(\ g ?) (\ y [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 5.0 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g00_-h02r | [(\ g ?) (\ y [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 5.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g00_-h10r | [(\ g ?) (\ y [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 5.0 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g00_-h11r | [(\ g ?) (\ y [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 5.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g00_-h20r | [(\ g ?) (\ y [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 5.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g00_-h00_ | [(\ g ?) (\ y [(\ h (case KEYS h)) (\ x (case (T x y) ?22: ?8))])] | --glue 3.5 --extra 5.0 --first 7.0 --ts 12 --vk 6 --lits 0
+S-g00_-h10_ | [(\ g ?) (\ y [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?22: ?8))])] | --glue 6.0 --extra 5.0 --first 9.5 --ts 12 --vk 6 --lits 0
+S-g00_-h20_ | [(\ g ?) (\ y [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?22: ?8))])] | --glue 8.5 --extra 5.0 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g10_-h01r | [(\ g ?) (\ gb0 y [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 7.5 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g10_-h02r | [(\ g ?) (\ gb0 y [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g10_-h10r | [(\ g ?) (\ gb0 y [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 7.5 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g10_-h11r | [(\ g ?) (\ gb0 y [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g10_-h20r | [(\ g ?) (\ gb0 y [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 7.5 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g10_-h00_ | [(\ g ?) (\ gb0 y [(\ h (case KEYS h)) (\ x (case (T x y) ?22: ?8))])] | --glue 3.5 --extra 7.5 --first 9.5 --ts 12 --vk 6 --lits 0
+S-g10_-h10_ | [(\ g ?) (\ gb0 y [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?22: ?8))])] | --glue 6.0 --extra 7.5 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g10_-h20_ | [(\ g ?) (\ gb0 y [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?22: ?8))])] | --glue 8.5 --extra 7.5 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g20_-h01r | [(\ g ?) (\ gb0 gb1 y [(\ h [(case KEYS h) h]) (\ x n ha0 (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 10.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g20_-h02r | [(\ g ?) (\ gb0 gb1 y [(\ h [[(case KEYS h) ?] ?]) (\ x n ha0 ha1 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g20_-h10r | [(\ g ?) (\ gb0 gb1 y [(\ h (case KEYS [h h])) (\ hb0 x n (case (T x y) ?34:n ?8))])] | --glue 7.0 --extra 10.0 --first 17.0 --ts 12 --vk 6 --lits 0
+S-g20_-h11r | [(\ g ?) (\ gb0 gb1 y [(\ h [(case KEYS [h ?]) ?]) (\ hb0 x n ha0 (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g20_-h20r | [(\ g ?) (\ gb0 gb1 y [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x n (case (T x y) ?34:n ?8))])] | --glue 9.5 --extra 10.0 --first 19.5 --ts 12 --vk 6 --lits 0
+S-g20_-h00_ | [(\ g ?) (\ gb0 gb1 y [(\ h (case KEYS h)) (\ x (case (T x y) ?22: ?8))])] | --glue 3.5 --extra 10.0 --first 12.0 --ts 12 --vk 6 --lits 0
+S-g20_-h10_ | [(\ g ?) (\ gb0 gb1 y [(\ h (case KEYS [h h])) (\ hb0 x (case (T x y) ?22: ?8))])] | --glue 6.0 --extra 10.0 --first 14.5 --ts 12 --vk 6 --lits 0
+S-g20_-h20_ | [(\ g ?) (\ gb0 gb1 y [(\ h (case KEYS [[h ?] ?])) (\ hb0 hb1 x (case (T x y) ?22: ?8))])] | --glue 8.5 --extra 10.0 --first 17.0 --ts 12 --vk 6 --lits 0

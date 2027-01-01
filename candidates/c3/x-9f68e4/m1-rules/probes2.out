@@ -1,0 +1,35 @@
+    15 over-applied: [ifThenElse true f g unit]                       judge yes 1501 300149                                node yes 1501 300149
+    16 over-applied: [headList l x] on Data                           judge no: [object Object]                            node no:  An error has occurred: Attempted to apply a non-function. Caused by: (con data (Constr 0 [ List [ Constr 0 [ 
+    12 force after the arguments                                      judge no: [object Object]                            node no:  An error has occurred: A builtin received a term argument when something else was expected Caused by: [ (buil
+    18 chooseList: second force after the list                        judge no: [object Object]                            node no:  An error has occurred: A builtin received a term argument when something else was expected Caused by: [ (forc
+     9 a builtin one force short, unused                              judge yes 900 128100                                 node yes 900 128100
+    10 case (constr 2) picks branch 2                                 judge yes 700 96100                                  node yes 700 96100
+     9 case (constr 1), one branch                                    judge no: [object Object]                            node no:  An error has occurred: Case expression missing the branch required by the scrutinee tag: 1 Caused by: (constr
+    10 constr's fields are run first                                  judge no: [object Object]                            node no:  An error has occurred: The machine terminated because of an error, either from a built-in function or from an
+    12 too many fields for the branch                                 judge no: [object Object]                            node no:  An error has occurred: Attempted to apply a non-function. Caused by: (con unit ()) Script execution logs: Scr
+    11 too few fields: a function comes back                          judge no: [object Object]                            node no:  The evaluation finished but the result value is not valid. Plutus V3 scripts must return BuiltinUnit. Returni
+    18 case on a number of 2^64                                       judge no: [object Object]                            node no:  An error has occurred: 'case' over a value of a built-in type failed with 'case 18446744073709551616' is out 
+     9 case on a function                                             judge no: [object Object]                            node no:  An error has occurred: A non-constructor/non-builtin value was scrutinized in a case expression Caused by: (l
+     8 case on a partial builtin                                      judge no: [object Object]                            node no:  An error has occurred: A non-constructor/non-builtin value was scrutinized in a case expression Caused by: (b
+     8 case on an empty Value                                         judge no: [object Object]                            node no:  An error has occurred: 'case' over a value of a built-in type failed with value isn't supported in 'case' Cau
+    10 case on an empty array                                         judge no: [object Object]                            node no:  An error has occurred: 'case' over a value of a built-in type failed with (array data) isn't supported in 'ca
+    12 case on a constant pair (unit, unit)                           judge yes 900 128100                                 node yes 900 128100
+    14 case on a constant list of numbers                             judge yes 1100 160100                                node yes 1100 160100
+    14 a list of units, one long, as a branch counter                 judge yes 1100 160100                                node yes 1100 160100
+    20 dropList -1 keeps the list                                     judge yes 2036 447356                                node yes 2036 447356
+    20 dropList 0                                                     judge yes 2036 445399                                node yes 2036 445399
+    19 dropList 3 of 3                                                judge yes 1836 419270                                node yes 1836 419270
+    19 dropList 9 of 3                                                judge yes 1836 431012                                node yes 1836 431012
+    15 equalsData, small on the left                                  judge yes 1333 1241942                               node yes 1333 1241942
+    15 equalsData, small on the right                                 judge yes 1333 1241942                               node yes 1333 1241942
+    13 equalsData, itself (the whole context)                         judge yes 1101 12515428                              node yes 1101 12515428
+    17 lookupCoin in an empty Value                                   judge yes 1301 412051                                node yes 1301 412051
+    14 unValueData of a map with no ADA (the mint's shape)            judge yes 1476 380671                                node yes 1476 380671
+    20 insertCoin 0 into an empty Value                               judge yes 1645 597024                                node yes 1645 597024
+    22 a constant list of two Data, (con (list data) [C0 [], C1 []])  judge yes 900 128100                                 node yes 900 128100
+    21 [unListData (data [C0 [], C1 []])]                             judge yes 1132 186033                                node yes 1132 186033
+    15 lessThanInteger                                                judge yes 1101 205390                                node yes 1101 205390
+    15 lessThanEqualsInteger                                          judge yes 1101 203937                                node yes 1101 203937
+    15 subtractInteger 5 4                                            judge yes 1102 261308                                node yes 1102 261308
+     8 arguments after a failing function aren't reached              judge no: [object Object]                            node no:  An error has occurred: The machine terminated because of an error, either from a built-in function or from an
+     8 the program is a case that gives a function                    judge yes 700 96100                                  node yes 700 96100

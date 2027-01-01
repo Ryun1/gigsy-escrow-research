@@ -1,0 +1,61 @@
+id: Q128
+track: research
+title: C3 X1 encoding and ledger rules nobody uses
+status: refuted
+created: '2026-12-30T18:14:38+00:00'
+updated: '2026-12-30T19:05:18+00:00'
+hypothesis: The flat encoding, the script wrapper or the final-result rule leaves bits our compiler doesn't
+  use
+prediction: At least 8 bits off several contracts at once
+confidence: 0.2
+impact: 0.03
+cost: 1.0
+mechanisms:
+- c3-law
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/c3/x-f4d10f/BRIEF.md
+result:
+  verdict: refuted
+  memo: candidates/c3/x-f4d10f/law/memo.md
+  at: '2026-12-30T19:05:18+00:00'
+  session: x-law
+  summary: The compiler already writes the shortest form of every node; no bits to win from the encoding,
+    wrapper or result rule. cardano-cli 11's own Plutus machine gives the judge's mem and cpu on the seven
+    contracts tried (not escrow). Secret alone has a 47-byte minimum, because the bot reads 100 or more
+    hex characters.
+  closure_kind: cell
+  reopen_condition: a protocol version with new term encodings, or a program form tohex.py doesn't emit
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-law
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:38+00:00'
+  kind: queued->in-progress
+  who: x-law
+  detail: Challenge 3 idea agent
+  snapshot: {}
+- at: '2026-12-30T19:05:18+00:00'
+  kind: in-progress->refuted
+  who: x-law
+  detail: ''
+  snapshot: {}

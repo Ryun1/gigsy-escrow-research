@@ -1,0 +1,27 @@
+old: start 7774.860; 7 frames and 170 ways of working within 150, 36 others, 2 fail alone (elem=rest-open; hname=first); 8442 programs priced; 64 sets that could come within 40 of 7,720.39 (0 don't build), 897 nodes; guess off by 0.00 to 0.00; 1.4 + 3.5 + 0.0 s
+  965 bits: least run 2339.631, 7751.631 | work=end, V=opened, place=in
+  968 bits: least run 2326.701, 7782.701 | work=end, place=in
+  969 bits: least run 2318.860, 7774.860 | as now
+  975 bits: least run 2264.389, 7720.389 | pick=value, datum=first, work=end, place=in
+  976 bits: least run 2256.548, 7756.548 | pick=end-number, datum=first, work=number, place=in
+  977 bits: least run 2246.030, 7746.030 | pick=state, datum=first, place=in
+  981 bits: least run 2271.172, 7771.172 | pick=value, datum=first, work=end, place=in; map=case7
+  982 bits: least run 2263.330, 7763.330 | pick=end-number, datum=first, work=number, place=in; map=case7
+  983 bits: least run 2252.813, 7752.813 | pick=state, datum=first, place=in; map=case7
+  984 bits: least run 2245.112, 7789.112 | pick=state, datum=first, place=in; map=case8
+ 0 7720.389 975 2264.389 pick=value, datum=first, work=end, place=in  (2 alike)
+ 1 7746.030 977 2246.030 pick=state, datum=first, place=in  (4 alike)
+ 2 7751.631 965 2339.631 work=end, V=opened, place=in  (4 alike)
+ 3 7752.813 983 2252.813 pick=state, datum=first, place=in; map=case7  (4 alike)
+ 4 7755.630 983 2255.630 pick=end-number, datum=first, work=number, place=in; map=case8  (6 alike)
+ 5 7755.737 983 2255.737 pick=end-number, datum=first, work=number, place=in; ilist=case  (6 alike)
+ 6 7756.548 976 2256.548 pick=end-number, datum=first, work=number, place=in  (6 alike)
+ 7 7763.330 982 2263.330 pick=end-number, datum=first, work=number, place=in; map=case7  (6 alike)
+ 8 7763.471 982 2263.471 pick=value, datum=first, work=end, place=in; map=case8  (2 alike)
+ 9 7763.578 982 2263.578 pick=value, datum=first, work=end, place=in; ilist=case  (2 alike)
+10 7771.172 981 2271.172 pick=value, datum=first, work=end, place=in; map=case7  (2 alike)
+11 7774.860 969 2318.860 as now  (8 alike)
+12 7782.701 968 2326.701 work=end, place=in  (4 alike)
+13 7789.112 984 2245.112 pick=state, datum=first, place=in; map=case8  (4 alike)
+14 7789.219 984 2245.219 pick=state, datum=first, place=in; ilist=case  (4 alike)
+nothing at 7,720 or less

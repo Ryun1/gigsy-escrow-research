@@ -1,0 +1,11 @@
+loops
+leaves L T H
+hneed 1
+nl 56
+probe hit 0 60 1 recs:hm [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 99 0 recs:mhm [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 120 0 recs:mmhm [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe hit 0 60 0 recs:hh [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 60 0 recs: [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 90 0 recs:m [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]
+probe end 1 120 0 recs:mm [(\ o ?P) (\ k x (case [#unConstrData x] (\ _ f (case f k))))]

@@ -1,0 +1,112 @@
+opener   pair         +0    +0.000 | 10173.781 1463  2033.781  as now
+opener   drop          not alone     | none from this start
+opener   snd          -3   +96.672 | 10270.453 1460  2130.453  opener=snd
+opener   all        +208    +0.000 | 11293.954 1670  2009.954  opener=all; names=H; value=tail
+ctx      o            +0    +0.000 | 10173.781 1463  2033.781  as now
+ctx      pair        +47   -20.771 | 10417.010 1510  2013.010  ctx=pair
+ctx      drop        +42   -19.049 | 10415.271 1510  2011.271  ctx=drop; names=H
+ctx      snd         +44    -8.687 | 10429.094 1507  2025.094  ctx=snd
+ctx      list        +99   +50.194 | 10785.590 1564  2073.590  ctx=list; names=H
+tx       o            +0    +0.000 | 10173.781 1463  2033.781  as now
+tx       pair        +47   -20.771 | 10417.010 1510  2013.010  tx=pair
+tx       drop        +42   -19.049 | 10415.271 1510  2011.271  tx=drop; names=H
+tx       snd         +44    -8.687 | 10429.094 1507  2025.094  tx=snd
+tx       list        +75   -15.707 | 10591.151 1540  2011.151  tx=list; names=H
+info     o            +0    +0.000 | 10173.781 1463  2033.781  as now
+info     pair        +47   -20.771 | none from this start
+info     snd         +44    -8.687 | none from this start
+info     list        +59    -5.654 | none from this start
+info     each        +56   -20.101 | none from this start
+info     second        not alone     | none from this start
+infov    case         +0    +0.000 | 10173.781 1463  2033.781  as now
+infov    value       +13   +21.689 | 10273.084 1478  2045.084  infov=value; names=H
+some     o            +0    +0.000 | 10173.781 1463  2033.781  as now
+some     pair        +47   -20.771 | none from this start
+some     drop        +42   -19.049 | none from this start
+some     snd         +44    -8.687 | none from this start
+somev    case         +0    +0.000 | 10173.781 1463  2033.781  as now
+somev    value       +13   +21.689 | 10273.084 1478  2045.084  somev=value; names=H
+datum    o            +0    +0.000 | 10173.781 1463  2033.781  as now
+datum    pair        +47   -20.771 | none from this start
+datum    drop        +42   -19.049 | none from this start
+datum    snd         +44    -8.687 | none from this start
+datum    list        +65    -2.085 | none from this start
+datum    named       +80   +32.690 | none from this start
+range    o            +0    +0.000 | 10173.781 1463  2033.781  as now
+range    pair        +47   -20.771 | 10417.010 1510  2013.010  range=pair
+range    drop        +42   -19.049 | 10415.271 1510  2011.271  range=drop; names=H
+range    snd         +44    -8.687 | 10429.094 1507  2025.094  range=snd
+range    list        +80   +21.689 | 10635.470 1543  2055.470  range=list
+bound    o            +0    +0.000 | 10173.781 1463  2033.781  as now
+bound    pair        +47   -20.771 | 10417.010 1510  2013.010  bound=pair
+bound    drop        +42   -19.049 | 10415.271 1510  2011.271  bound=drop; names=H
+bound    snd         +44    -8.687 | 10429.094 1507  2025.094  bound=snd
+bound    list        +59   -19.907 | 10498.951 1524  2006.951  bound=list; names=H
+bound    each        +60   -40.677 | 10461.875 1515  2013.875  bound=each; names=N
+bound    const       +87   -58.343 | 10599.438 1546  1975.438  bound=const
+bound    shut       +120   -81.301 | 10517.178 1527  2025.178  bound=shut; names=F
+bound    shut-const +107  -125.468 | 10550.626 1538  1970.626  bound=shut-const; names=F
+elem     o            +0    +0.000 | 10173.781 1463  2033.781  as now
+elem     pair        +47   -10.385 | 10427.396 1510  2023.396  elem=pair
+elem     drop        +42    -9.524 | 10424.795 1510  2020.795  elem=drop; names=H
+elem     snd         +44    -4.343 | 10433.438 1507  2029.438  elem=snd
+elem     twice       +60    +6.136 | 10508.688 1515  2060.688  elem=twice; names=N
+red      early        +0    +0.000 | 10173.781 1463  2033.781  as now
+red      early-list  +12   +29.530 | 10268.082 1467  2084.082  red=early-list; names=N
+red      value         not alone     | none from this start
+order    datum-range  +0    +0.000 | 10173.781 1463  2033.781  as now
+g        case         +0    +0.000 | 10173.781 1463  2033.781  as now
+g        values      +52   +70.965 | none from this start
+refund   number       +0    +0.000 | 10173.781 1463  2033.781  as now
+refund   record       +0   +30.697 | 10204.478 1463  2064.478  refund=record
+refund   whole       +20   +10.385 | 10316.167 1483  2044.167  refund=whole
+refund   swapped     +20   +10.385 | 10316.167 1483  2044.167  refund=swapped
+start    first        +0    +0.000 | 10173.781 1463  2033.781  as now
+start    o            +0   +30.697 | 10204.478 1463  2064.478  start=o
+start    drop0         not alone     | none from this start
+start    sndhead     +17   +16.427 | 10312.827 1479  2084.827  start=sndhead; winner=fs
+dl       b            +0    +0.000 | 10173.781 1463  2033.781  as now
+dl       case         +7    -0.459 | 10217.322 1470  2033.322  dl=case
+winner   named        +0    +0.000 | 10173.781 1463  2033.781  as now
+winner   fs           -1   +34.618 | 10208.399 1462  2068.399  winner=fs
+winner   o            +0   +30.697 | 10204.478 1463  2064.478  winner=o
+cred     arg          +0    +0.000 | 10173.781 1463  2033.781  as now
+cred     fields      +20   +10.385 | 10316.167 1483  2044.167  cred=fields
+cred     drop        +15   +11.246 | 10273.028 1478  2045.028  cred=drop
+slot     kt           +0    +0.000 | 10173.781 1463  2033.781  as now
+outs     case         +0    +0.000 | 10173.781 1463  2033.781  as now
+outs     head-tail   +13   +10.791 | 10272.572 1476  2044.572  outs=head-tail
+outs     case-case   +27    +9.926 | 10359.708 1490  2043.708  outs=case-case
+value    o            +0    +0.000 | 10173.781 1463  2033.781  as now
+value    inside       +7    -0.459 | 10217.322 1470  2033.322  value=inside
+value    tail        +20   -20.365 | 10285.416 1483  2013.416  value=tail
+value    pair        +27   -20.771 | 10325.549 1495  2009.549  value=pair; names=H
+value    drop        +22   -19.910 | 10285.871 1485  2013.871  value=drop
+own      r-own        +0    +0.000 | 10173.781 1463  2033.781  as now
+loop     pp           +0    +0.000 | 10173.781 1463  2033.781  as now
+loop     old         +18   +41.542 | 10343.861 1486  2071.861  loop=old; names=H
+loop     raw         +18   +41.542 | 10343.861 1486  2071.861  loop=raw; names=H
+signers  W            +0    +0.000 | 10173.781 1463  2033.781  as now
+signers  inline     +153   -20.771 | none from this start
+payment  W            +0    +0.000 | 10173.781 1463  2033.781  as now
+payment  inline     +153   -10.385 | 11020.167 1615  2044.167  payment=inline; names=N
+inputs   W            +0    +0.000 | 10173.781 1463  2033.781  as now
+inputs   inline     +133   -20.771 | 10897.549 1598  2009.549  inputs=inline; names=H
+eqname   no           +0    +0.000 | 10173.781 1463  2033.781  as now
+eqname   yes          +5   +13.847 | 10231.628 1468  2047.628  eqname=yes
+cname    no           +0    +0.000 | 10173.781 1463  2033.781  as now
+cname    yes          +5    +3.462 | 10221.243 1468  2037.243  cname=yes
+mkname   no           +0    +0.000 | 10173.781 1463  2033.781  as now
+mkname   yes         +14   +17.309 | 10279.090 1477  2051.090  mkname=yes
+raw      in           +0    +0.000 | 10173.781 1463  2033.781  as now
+raw      out           not alone     | none from this start
+pairs    no           +0    +0.000 | 10173.781 1463  2033.781  as now
+pairs    yes          +8   +83.083 | 10300.864 1471  2116.864  pairs=yes
+pairs    eat         +40  +103.854 | 10497.635 1503  2137.635  pairs=eat
+left     front        +0    +0.000 | 10173.781 1463  2033.781  as now
+names    no           +0    +0.000 | 10173.781 1463  2033.781  as now
+names    N            -1   +20.771 | 10194.552 1462  2054.552  names=N
+names    H            +5    -3.462 | 10214.319 1468  2030.319  names=H
+names    NH          +13   +17.309 | 10279.090 1476  2051.090  names=NH
+names    F           +16   +41.542 | 10303.323 1479  2075.323  names=F
+names    FN          +22   +62.312 | 10368.094 1485  2096.094  names=FN

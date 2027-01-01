@@ -1,0 +1,214 @@
+id: Q131
+track: research
+title: C3 X4 exact planner for opening the context
+status: confirmed
+created: '2026-12-30T18:14:39+00:00'
+updated: '2026-12-30T19:07:29+00:00'
+hypothesis: Choosing how to reach a set of fields is a small optimisation problem that random layouts
+  don't solve optimally
+prediction: A cheaper access plan for at least one contract
+confidence: 0.25
+impact: 0.04
+cost: 1.0
+mechanisms:
+- c3-planner
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- candidates/c3/x-f4d10f/BRIEF.md
+result:
+  verdict: confirmed
+  memo: candidates/c3/x-f4d10f/planner/memo.md
+  at: '2026-12-30T19:02:12+00:00'
+  session: x-planner
+  summary: Exact solver for opening the context. Its counter plan, planner/cl1.src, is 7,937 on --check
+    (0 wrong of 10,002). Session 0d26ba's W01, the same design and price in another order, is the one
+    that passed the full check. It reaches the known time-lock (4,996) and swap (6,321), and says the
+    escrow's plan is already the cheapest for its skeleton at 10,301; the next helper set costs 10,454.
+    It doesn't model byte alignment of empty strings or batch budgets.
+  closure_kind: null
+  reopen_condition: ''
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-planner
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:39+00:00'
+  kind: queued->in-progress
+  who: x-planner
+  detail: Challenge 3 idea agent
+  snapshot: {}
+- at: '2026-12-30T19:05:16+00:00'
+  kind: in-progress->confirmed
+  who: x-planner
+  detail: ''
+  snapshot: {}
+- at: '2026-12-30T19:05:16+00:00'
+  kind: tamper-scan
+  who: x-planner
+  detail: '[{"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g10.py", "line": 2, "text":
+    "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g11.py", "line":
+    2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g12.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g8.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/counter/w-0d26ba/g9.py",
+    "line": 2, "text": "g.OK=g.OK[:60]"}, {"kind": "monkeypatch", "path": "candidates/c3/escrow/w-0d26ba/prof.py",
+    "line": 7, "text": "engine.spine = lambda t: None; old = engine.comp; cnt = Counter(); which = [0];
+    bi = Counter()"}, {"kind": "monkeypatch", "path": "candidates/c3/escrow/w-0d26ba/prof.py", "line":
+    12, "text": "engine.comp = comp"}, {"kind": "monkeypatch", "path": "candidates/c3/shop/w-0d26ba/pad.py",
+    "line": 9, "text": "    uplc.bits=bits; n=bits(uplc.parse(open(f).read())); uplc.bits=o"}, {"kind":
+    "test", "path": "candidates/c3/tests/mutants.py", "line": 1, "text": "#!/usr/bin/env python3"}, {"kind":
+    "test", "path": "candidates/c3/tests/wrong/counter.tok", "line": 1, "text": "l a l c 2 a v 1 v 0 a
+    l a l l l c 1 a b unConstrData c 1 v 5 l v 2 l l c 1 c 1 a b unConstrData v 4 b dropList l l c 2 a
+    b tailList a b unMapData a v 2 a a b dropList ki 8 v 9 e a a v 3 l l c 1 v 11 l l c 1 a v 1 v 12 l
+    l c 1 a v 1 a v 2 v 15 l l c 2 a a b equalsData v 14 a v 2 v 7 a a v 3 v 10 v 13 a a v 3 l l c 1 v
+    19 l c 1 a v 1 v 20 l l a v 3 c 1 v 22 l l c 2 a a b equalsData v 21 v 16 v 18 c 2 a a b equalsData
+    v 23 a v 2 v 17 e c 2 a a b equalsData a v 2 v 24 a a b constrData ki 2 a a b mkCons a b iData a a
+    b addInteger v 6 a b unIData c 1 a b unConstrData c 1 v 7 l v 2 l v 2 kn e l l c 2 v 26 l c 1 a a
+    b equalsData c 1 a b unConstrData v 27 l v 2 v 16 a v 25 v 25 ku a b unListData c 1 v 9 l v 2 a b
+    unListData v 8 l a v 3 v 3 b headList ku l c 1 a b unConstrData v 1 l l v 3"}, {"kind": "test", "path":
+    "candidates/c3/tests/wrong/counter.txt", "line": 1, "text": "0\tempty list lets it through at (case
+    [v1 v0] [(\\ v2 [(\\ v3 v4 v5 (case [#unConstrData (case v5 (\\ v6 v2))] (\\ v6 v7 (case\t(\\ v0 [(\\
+    v1 (case [v1 v0] [(\\ v2 [(\\ v3 v4 v5 (case [#unConstrData (case v5 (\\ v6 v2))] (\\ v6 v7 (case
+    (case [#unConstrData v4] #dropList) (\\ v8 v9 (case [#tailList [#unMapData [v2 [#dropList 8 v9]]]]
+    error [v3 (\\ v10 v11 (case v11 (\\ v12 v13 (case [v1 v12] (\\ v14 v15 (case [v1 [v2 v15]] (\\ v16
+    v17 (case [#equalsData v14 [v2 v7]] [v3 v10 v13] [v3 (\\ v18 v19 (case v19 (\\ v20 (case [v1 v20]
+    (\\ v21 v22 [v3 (case v22 (\\ v23 v24 (case [#equalsData v21 v16] v18 (case [#equalsData v23 [v2 v17]]
+    error (case [#equalsData [v2 v24] [#constrData 2 [#mkCons [#iData [#addInteger v6 [#unIData (case
+    [#unConstrData (case v7 (\\ v25 v2))] (\\ v25 v2))]]] nil]]] error (\\ v25 v26 (case v26 (\\ v27 (case
+    [#equalsData (case [#unConstrData v27] (\\ v28 v2)) v16] [v25 v25])) unit)))))))]))))) [#unListData
+    (case v9 (\\ v18 v2))]])))))))) [#unListData v8]])))))) (\\ v3 [v3 v3])]) #headList] unit)) (\\ v1
+    (case [#unConstrData v1] (\\ v2 v3 v3)))])"}, {"kind": "test", "path": "candidates/c3/tests/wrong/owner.tok",
+    "line": 1, "text": "l c 2 a b unConstrData v 0 l l c 1 v 2 l l a l a a v 5 v 5 a b unListData a b
+    headList c 1 a b unConstrData v 3 l a b dropList ki 8 l l c 1 v 6 l c 2 a a b equalsData v 7 c 1 a
+    b unConstrData a b headList c 1 a b unConstrData c 1 v 4 l b headList b dropList l b headList a v
+    5 v 5 l ku ku"}, {"kind": "test", "path": "candidates/c3/tests/wrong/owner.txt", "line": 1, "text":
+    "0\tempty list lets it through at (case [#unConstrData v0] (\\ v1 v2 (case v2 (\\ v3 v4 [(\\ v5 [v5
+    v5 [#unListData [#headList \t(\\ v0 (case [#unConstrData v0] (\\ v1 v2 (case v2 (\\ v3 v4 [(\\ v5
+    [v5 v5 [#unListData [#headList (case [#unConstrData v3] (\\ v6 [#dropList 8]))]]]) (\\ v5 v6 (case
+    v6 (\\ v7 (case [#equalsData v7 (case [#unConstrData [#headList (case [#unConstrData (case v4 (\\
+    v8 #headList))] #dropList)]] (\\ v8 #headList))] [v5 v5] (\\ v8 unit)))))]))) unit))"}, {"kind": "test",
+    "path": "candidates/c3/tests/wrong/secret.tok", "line": 1, "text": "l e"}, {"kind": "test", "path":
+    "candidates/c3/tests/wrong/secret.txt", "line": 1, "text": "0\talways branch 1 of (case (case (case
+    [#unConstrData v0] (\\ v1 #tailList)) (\\ v1 v2 [#equalsByteString [#sha2_\t(\\ v0 error)"}, {"kind":
+    "test", "path": "candidates/c3/tests/wrong/shop.tok", "line": 1, "text": "l c 2 c 1 a b unConstrData
+    v 0 b dropList l l c 1 c 1 a b unConstrData v 1 l a b dropList ki 2 l l a l c 1 a b sndPair a v 5
+    c 1 a v 5 v 2 l v 5 l l c 2 a b tailList a b unMapData a b headList a a b dropList ki 6 v 4 e a l
+    a a v 8 v 8 a b unListData v 3 l l c 1 v 9 l c 2 c 1 a b unConstrData v 10 l l c 1 v 12 l l c 2 a
+    a b equalsData v 13 v 6 kf a a b lessThanEqualsInteger a b unIData a b headList v 7 c 1 a b headList
+    c 1 a b headList a b unMapData a b headList v 14 l b unMapData l b unIData a v 8 v 8 l ku l a b unConstrData
+    c 1 v 5 l b headList ku"}, {"kind": "test", "path": "candidates/c3/tests/wrong/shop.txt", "line":
+    1, "text": "0\tempty list lets it through at (case (case [#unConstrData v0] #dropList) (\\ v1 v2 (case
+    (case [#unConstrData v1] (\\ v3 [#\t(\\ v0 (case (case [#unConstrData v0] #dropList) (\\ v1 v2 (case
+    (case [#unConstrData v1] (\\ v3 [#dropList 2])) (\\ v3 v4 [(\\ v5 (case [#sndPair [v5 (case [v5 v2]
+    (\\ v6 v5))]] (\\ v6 v7 (case [#tailList [#unMapData [#headList [#dropList 6 v4]]]] error [(\\ v8
+    [v8 v8 [#unListData v3]]) (\\ v8 v9 (case v9 (\\ v10 (case (case [#unConstrData v10] (\\ v11 v12 (case
+    v12 (\\ v13 v14 (case [#equalsData v13 v6] false [#lessThanEqualsInteger [#unIData [#headList v7]]
+    (case [#headList (case [#headList [#unMapData [#headList v14]]] (\\ v15 #unMapData))] (\\ v15 #unIData))])))))
+    [v8 v8] (\\ v11 unit)))))])))) (\\ v5 [#unConstrData (case v5 (\\ v6 #headList))])]))) unit))"}, {"kind":
+    "test", "path": "candidates/c3/tests/wrong/swap.tok", "line": 1, "text": "a l l c 2 c 1 a b unConstrData
+    v 1 b dropList l l c 1 c 1 a v 0 c 1 a v 0 v 3 l v 0 l l v 5 l l c 1 v 5 l l c 1 v 7 l l c 1 c 1 a
+    b unConstrData v 2 l a b dropList ki 2 l l c 2 a b tailList a b unMapData a b headList a a b dropList
+    ki 6 v 11 e a l a a v 12 v 12 a b unListData v 10 l l c 1 v 13 l c 2 c 1 c 1 a b unConstrData v 14
+    b dropList l l c 2 a a b equalsData v 15 v 4 kf a a b lessThanEqualsInteger a b unIData a b headList
+    v 9 a a a b lookupCoin a b unBData v 6 a b unBData v 8 a b unValueData a b headList v 16 a v 12 v
+    12 l ku ku l a b unConstrData c 1 v 0 l b headList"}, {"kind": "test", "path": "candidates/c3/tests/wrong/swap.txt",
+    "line": 1, "text": "0\tempty list lets it through at (case (case [#unConstrData v1] #dropList) (\\
+    v2 v3 (case (case [v0 (case [v0 v3] (\\ v4 v0)\t[(\\ v0 v1 (case (case [#unConstrData v1] #dropList)
+    (\\ v2 v3 (case (case [v0 (case [v0 v3] (\\ v4 v0))] (\\ v4 v5 v5)) (\\ v4 v5 (case v5 (\\ v6 v7 (case
+    v7 (\\ v8 v9 (case (case [#unConstrData v2] (\\ v10 [#dropList 2])) (\\ v10 v11 (case [#tailList [#unMapData
+    [#headList [#dropList 6 v11]]]] error [(\\ v12 [v12 v12 [#unListData v10]]) (\\ v12 v13 (case v13
+    (\\ v14 (case (case (case [#unConstrData v14] #dropList) (\\ v15 v16 (case [#equalsData v15 v4] false
+    [#lessThanEqualsInteger [#unIData [#headList v9]] [#lookupCoin [#unBData v6] [#unBData v8] [#unValueData
+    [#headList v16]]]]))) [v12 v12] (\\ v15 unit)))))])))))))))) unit)) (\\ v0 [#unConstrData (case v0
+    (\\ v1 #headList))])]"}, {"kind": "test", "path": "candidates/c3/tests/wrong/time-lock.tok", "line":
+    1, "text": "l a l c 2 c 1 a b unConstrData v 0 b dropList l l c 1 c 1 a v 1 c 1 a v 1 v 3 l v 1 l
+    l v 5 l l c 1 c 1 a b unConstrData v 2 l a b dropList ki 7 l l c 1 a a b lessThanInteger a b unIData
+    c 1 a v 1 a v 1 a b unConstrData v 6 l b headList a b unIData a b headList v 5 a l a a v 8 v 8 a b
+    unListData a b headList v 7 l l c 1 v 9 l c 2 a a b equalsData v 10 v 4 a v 8 v 8 l ku ku l a b unConstrData
+    c 1 v 1 l b headList"}, {"kind": "test", "path": "candidates/c3/tests/wrong/time-lock.txt", "line":
+    1, "text": "0\tempty list lets it through at (case (case [#unConstrData v1] #dropList) (\\ v3 v4 (case
+    (case [g2 (case [g2 v4] (\\ v5 g2)\t(\\ v1 [(\\ g2 (case (case [#unConstrData v1] #dropList) (\\ v3
+    v4 (case (case [g2 (case [g2 v4] (\\ v5 g2))] (\\ v6 v7 v7)) (\\ v8 v9 (case (case [#unConstrData
+    v3] (\\ v10 [#dropList 7])) (\\ v11 v12 (case [#lessThanInteger [#unIData (case [g2 [g2 [#unConstrData
+    v11]]] (\\ v13 #headList))] [#unIData [#headList v9]]] [(\\ v14 [v14 v14 [#unListData [#headList v12]]])
+    (\\ v15 v16 (case v16 (\\ v17 (case [#equalsData v17 v8] [v15 v15] (\\ v18 unit)))))])))))) unit))
+    (\\ p19 [#unConstrData (case p19 (\\ v20 #headList))])])"}, {"kind": "test", "path": "candidates/c3/tests/wrong/two-of-three.tok",
+    "line": 1, "text": "l c 2 a b unConstrData v 0 l l c 1 v 2 l l c 1 c 1 a b unConstrData c 1 v 4 l
+    b headList b dropList l l c 1 a b unListData c 1 a b unConstrData v 5 l b headList l l c 1 v 8 l l
+    a l a a a v 11 v 11 a a v 11 v 11 l ku a b unListData a b headList c 1 a b unConstrData v 3 l a b
+    dropList ki 8 l l l c 1 v 13 l c 2 a l c 2 a v 15 v 7 c 2 a v 15 v 9 a v 15 a b headList v 10 kt kt
+    a b equalsData v 14 a a v 11 v 11 v 12 v 12 ku"}, {"kind": "test", "path": "candidates/c3/tests/wrong/two-of-three.txt",
+    "line": 1, "text": "0\tempty list lets it through at (case [#unConstrData v1] (\\ v2 v3 (case v3 (\\
+    v4 v5 (case (case [#unConstrData (case v5 (\\\t(\\ v1 (case [#unConstrData v1] (\\ v2 v3 (case v3
+    (\\ v4 v5 (case (case [#unConstrData (case v5 (\\ v6 #headList))] #dropList) (\\ v7 v8 (case [#unListData
+    (case [#unConstrData v7] (\\ v9 #headList))] (\\ v10 v11 (case v11 (\\ v12 v13 [(\\ v14 [v14 v14 [v14
+    v14 (\\ v15 unit)] [#unListData [#headList (case [#unConstrData v4] (\\ v16 [#dropList 8]))]]]) (\\
+    v17 v18 v19 (case v19 (\\ v20 (case [(\\ c21 (case [c21 v10] (case [c21 v12] [c21 [#headList v13]]
+    true) true)) [#equalsData v20]] [v17 v17 v18] v18))))]))))))))) unit))"}, {"kind": "timing", "path":
+    "candidates/c3/x-f4d10f/planner/dbg.py", "line": 4, "text": "    t=time.time(); c=Contract(n); print(n,
+    c.w,c.fixed,time.time()-t, flush=True); sv=c.solver(); print(len(sv.vals)); r=sv.best(); print(sv.nodes,
+    r, linear(n, sv.write(r[0],c.tree)), r[0][0]+c.fixed, linear(n,meas.best(n).read_text()),time.time()-t);
+    print(sv.write(r[0],c.tree))"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/fast.py",
+    "line": 184, "text": "    c = contract(key, tmpl); PL.BIT = 5.5; fixed = c.fixed; PL.BIT = bit; t0
+    = time.process_time(); res = []; full = True"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/fast.py",
+    "line": 186, "text": "        if time.process_time() - t0 > secs: full = False; break"}, {"kind":
+    "timing", "path": "candidates/c3/x-f4d10f/planner/fast.py", "line": 196, "text": "    return out,
+    dict(cpu=round(time.process_time() - t0, 1), sets=len(res), full=full, w=c.w, fixed=round(fixed or
+    0, 1))"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/go1.py", "line": 60, "text":
+    "        t0 = time.process_time(); c = Contract(n); sv = c.solver(); r = sv.best(keep=3, slack=40)"},
+    {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/go1.py", "line": 63, "text": "            x
+    = sv.write(p, c.tree); print(\"  model %.2f measured %s award %s\" % (p[0] + c.fixed, linear(n, x),
+    (meas.score(n, x) or {}).get(''award'')), sv.nodes, round(time.process_time() - t0, 2)); print(\"   \",
+    x)"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/sweep.py", "line": 13, "text": "    c
+    = c or Contract(n); key = n; n = c.name; t0 = time.process_time(); top = start or 1e9; res = []; nn
+    = 0; done = True"}, {"kind": "timing", "path": "candidates/c3/x-f4d10f/planner/sweep.py", "line":
+    15, "text": "        if time.process_time() - t0 > secs: done = False; break"}, {"kind": "timing",
+    "path": "candidates/c3/x-f4d10f/planner/sweep.py", "line": 21, "text": "    if not quiet: print(key,
+    c.w, \"fixed %.1f\" % c.fixed, \"nodes\", nn, \"cpu %.1f\" % (time.process_time() - t0), \"all sets\"
+    if done else \"OUT OF TIME\", \"| best known\", linear(n, meas.best(n).read_text()), meas.best(n).stem)"},
+    {"kind": "timing", "path": "candidates/c3/x-f4d10f/scan.py", "line": 14, "text": "    if \"UNSAFE\"
+    in f.name or time.time() - f.stat().st_mtime > new * 60: continue"}, {"kind": "monkeypatch", "path":
+    "candidates/c3/x-f4d10f/whole/pos.py", "line": 9, "text": "    uplc.bits = b; n = b(t); uplc.bits
+    = real; print(f.split(\"/\")[-1], n, \"total,\", out, \"filler,\", -(n + 1) % 8, \"spare\")"}, {"kind":
+    "timing", "path": "lab/c3/build.py", "line": 173, "text": "    lev, *fs = fs; import tempfile; T =
+    Path(tempfile.mkdtemp(prefix=\"c3build.\", dir=\"/tmp\")); t0 = time.time(); rng = random.Random(1);
+    specs = [load(f) for f in fs]"}, {"kind": "timing", "path": "lab/c3/build.py", "line": 179, "text":
+    "        while time.time() - t0 < o[\"secs\"] and stale < 6:"}, {"kind": "timing", "path": "lab/c3/build.py",
+    "line": 202, "text": "    print(f\"{len(seen)} layouts in {time.time() - t0:.0f}s, {gen} rounds\")"},
+    {"kind": "timing", "path": "lab/c3/climb.py", "line": 47, "text": "    lev, *files = files; T = Path(tempfile.mkdtemp(prefix=\"c3climb.\",
+    dir=\"/tmp\")); t0 = time.time(); n = [0]; seen = set(); left = lambda: o[\"secs\"] - (time.time()
+    - t0)"}, {"kind": "timing", "path": "lab/c3/climb.py", "line": 71, "text": "            new.sort();
+    m = min(best.values()); print(f\"round {rnd}: {len(beam)} programs, {parts[1]} of {parts[0]} parts
+    finished, {len(new)} new; cheapest {m[0]:.1f}, smooth {min([low] + [x[0] for x in new[:1]]):.1f}  [{time.time()
+    - t0:.0f}s]\", flush=True)"}, {"kind": "timing", "path": "lab/c3/rivals.py", "line": 51, "text": "    src
+    = a[a.index(\"--from\") + 1] if \"--from\" in a else None; end = time.time() + 60 * float(a[a.index(\"--watch\")
+    + 1]) if \"--watch\" in a else 0"}, {"kind": "timing", "path": "lab/c3/rivals.py", "line": 54, "text":
+    "    while time.time() < end:"}]'
+  snapshot: {}
+- at: '2026-12-30T19:07:29+00:00'
+  kind: correction
+  who: cli
+  detail: 'summary="Exact solver for opening the context. Its counter plan, planner/cl1.src, is 7,937
+    on --check (0 wrong of 10,002). Session 0d26ba''s W01, the same design and price in another order,
+    is the one that passed the full check. It reaches the known time-lock (4,996) and swap (6,321), and
+    says the escrow''s plan is already the cheapest for its skeleton at 10,301; the next helper set costs
+    10,454. It doesn''t model byte alignment of empty strings or batch budgets.": the full check was passed
+    by 0d26ba''s W01, a different program of the same design and price, not by cl1'
+  snapshot: {}

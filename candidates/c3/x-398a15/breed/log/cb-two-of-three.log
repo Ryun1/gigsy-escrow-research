@@ -1,0 +1,377 @@
+9295 parts of its own, 0 from others
+16 recipients, 79 donors, 9295 parts; best 5086.734, smooth 4961.96; target 5086; 1 s
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for k5.src, 681 bits, run 1216.456: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@65]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@66]
+   +14 (mod 4: 2) +6.924 [bind@0]
+   +15 (mod 4: 3) +18.134 [wrap@25]
+   +17 (mod 4: 1) +13.847 [bind@7]
+   +18 (mod 4: 2) +13.847 [feed]
+   +20 (mod 4: 0) +0.000 [frame@82]
+1: opened 4961.96 smooth, 681 bits, gen 0 [k5.src]: 69 new right, 93 new parts, pool 85, 3 s
+  3 useful changes in different places: part@66 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-683.src, 683 bits, run 1226.818: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [part@50]
+   +0 (mod 4: 0) +0.000 [compare@65]
+   +4 (mod 4: 0) +0.000 [wait]
+   +7 (mod 4: 3) -0.918 [head@34]
+   +8 (mod 4: 0) +0.000 [part@53]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@66]
+   +14 (mod 4: 2) +6.924 [bind@0]
+   +15 (mod 4: 3) +18.134 [wrap@25]
+   +17 (mod 4: 1) +13.847 [bind@0]
+2: opened 4983.32 smooth, 683 bits, gen 0 [two-of-three-683.src]: 56 new right, 0 new parts, pool 141, 5 s
+  5 useful changes in different places: idiom@65 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-685.src, 685 bits, run 1216.456: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [idiom]
+   +0 (mod 4: 0) +0.000 [compare@64]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +7 (mod 4: 3) -0.918 [head@34]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@65]
+   +14 (mod 4: 2) +6.924 [bind@0]
+   +15 (mod 4: 3) +18.134 [wrap@25]
+   +17 (mod 4: 1) +13.847 [bind@7]
+3: opened 4983.96 smooth, 685 bits, gen 0 [two-of-three-685.src]: 55 new right, 71 new parts, pool 196, 8 s
+  2 useful changes in different places: idiom@68 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for m5087.src, 686 bits, run 1214.734: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [idiom]
+   +0 (mod 4: 0) +0.000 [compare@67]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +8 (mod 4: 0) +0.000 [part@55]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@68]
+   +14 (mod 4: 2) +6.924 [bind@0]
+   +15 (mod 4: 3) +18.134 [wrap@27]
+4: opened 4987.73 smooth, 686 bits, gen 0 [m5087.src]: 47 new right, 0 new parts, pool 243, 9 s
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for k5d.src, 651 bits, run 1407.556: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [hoist]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +7 (mod 4: 3) -0.918 [head@34]
+   +8 (mod 4: 0) +0.000 [frame@62]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@66]
+   +14 (mod 4: 2) +6.924 [bind@0]
+   +15 (mod 4: 3) +18.134 [wrap@25]
+5: opened 4988.06 smooth, 651 bits, gen 0 [k5d.src]: 47 new right, 42 new parts, pool 290, 11 s
+  11 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@45 +20 bits -49.79; unloop@47 +20 bits -20.44; unloop@48 +20 bits -20.44; unloop@62 +20 bits -20.44
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for n5b.src, 697 bits, run 1160.210: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@65]
+   +2 (mod 4: 2) +10.362 [frame@0]
+   +4 (mod 4: 0) +0.000 [bind@22]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +7 (mod 4: 3) -0.918 [head@29]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +12 (mod 4: 0) +0.000 [miss]
+   +13 (mod 4: 1) +0.000 [constr@66]
+   +14 (mod 4: 2) +0.000 [bind@0]
+   +16 (mod 4: 0) +0.000 [miss]
+   +17 (mod 4: 1) +0.000 [miss]
+   +20 (mod 4: 0) -49.795 [unloop]
+6: opened 4993.71 smooth, 697 bits, gen 0 [n5b.src]: 58 new right, 99 new parts, pool 348, 12 s
+  3 useful changes in different places: part@68 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-688.tok, 688 bits, run 1215.538: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [part@52]
+   +0 (mod 4: 0) +0.000 [compare@67]
+   +4 (mod 4: 0) +5.871 [inner tail]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +8 (mod 4: 0) +0.000 [part@55]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@68]
+   +14 (mod 4: 2) +6.924 [bind@0]
+7: opened 4999.54 smooth, 688 bits, gen 0 [two-of-three-688.tok]: 39 new right, 0 new parts, pool 387, 14 s
+  2 useful changes in different places: part@68 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for 1950-ramosn-8232740598.src, 686 bits, run 1214.734: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [part@52]
+   +0 (mod 4: 0) +0.000 [compare@67]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +8 (mod 4: 0) +0.000 [part@55]
+   +11 (mod 4: 3) +0.000 [nilunit@7]
+   +12 (mod 4: 0) +0.000 [frame@5]
+   +13 (mod 4: 1) +0.000 [constr@68]
+   +15 (mod 4: 3) +18.134 [wrap@27]
+8: opened 4987.73 smooth, 686 bits, gen 0 [1950-ramosn-8232740598.src]: 15 new right, 12 new parts, pool 402, 15 s
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three.681-k1a.log, 651 bits, run 1407.556: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [hoist]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +8 (mod 4: 0) +0.000 [frame@62]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@66]
+   +15 (mod 4: 3) +18.134 [wrap@25]
+9: opened 4988.06 smooth, 651 bits, gen 0 [two-of-three.681-k1a.log]: 15 new right, 69 new parts, pool 417, 16 s
+  8 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@45 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for n5.src, 667 bits, run 1336.628: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@65]
+   +2 (mod 4: 2) +10.362 [frame@0]
+   +4 (mod 4: 0) +0.000 [bind@22]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +7 (mod 4: 3) -0.918 [head@29]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +12 (mod 4: 0) +0.000 [miss]
+   +13 (mod 4: 1) +0.000 [constr@66]
+   +14 (mod 4: 2) +0.000 [bind@0]
+   +20 (mod 4: 0) -49.795 [unloop]
+10: opened 5005.13 smooth, 667 bits, gen 0 [n5.src]: 43 new right, 94 new parts, pool 460, 17 s
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-689.tok, 689 bits, run 1216.456: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [compare@63]
+   +7 (mod 4: 3) -0.918 [idiom]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@64]
+   +14 (mod 4: 2) +6.924 [bind@0]
+11: opened 5005.96 smooth, 689 bits, gen 0 [two-of-three-689.tok]: 31 new right, 71 new parts, pool 491, 18 s
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-653.src, 653 bits, run 1417.918: change in bits, in run, by
+   +0 (mod 4: 0) +0.000 [hoist]
+   +4 (mod 4: 0) +0.000 [wait]
+   +7 (mod 4: 3) -0.918 [head@34]
+   +8 (mod 4: 0) +0.000 [frame@62]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@66]
+12: opened 5009.42 smooth, 653 bits, gen 0 [two-of-three-653.src]: 21 new right, 2 new parts, pool 512, 19 s
+  4 useful changes in different places: part@65 -26 bits +191.10; idiom@67 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-690.src, 690 bits, run 1214.734: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [idiom]
+   -26 (mod 4: 2) +191.100 [part@64]
+   +0 (mod 4: 0) +0.000 [compare@66]
+   +7 (mod 4: 3) -0.918 [head@36]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +13 (mod 4: 1) +0.000 [constr@67]
+  12 useful changes in different places: lift@1 -20 bits +160.97; idiom@9 -50 bits +337.38; inline@9 -20 bits +160.97; wait@9 -16 bits +160.97; idiom@50 -30 bits +176.42
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for n5kb.src, 710 bits, run 1111.333: change in bits, in run, by
+   -50 (mod 4: 2) +337.385 [idiom]
+   -30 (mod 4: 2) +176.418 [idiom]
+   -20 (mod 4: 0) +160.967 [inline@9]
+   -16 (mod 4: 0) +160.967 [wait]
+   +0 (mod 4: 0) +0.000 [compare@49]
+   +2 (mod 4: 2) +10.362 [frame@0]
+   +4 (mod 4: 0) +0.000 [bind@13]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +7 (mod 4: 3) -0.918 [head@20]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +12 (mod 4: 0) +0.000 [miss]
+   +13 (mod 4: 1) +0.000 [constr@50]
+  1 useful changes in different places: idiom@70 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for two-of-three-693.src, 693 bits, run 1213.816: change in bits, in run, by
+   -30 (mod 4: 2) +191.100 [idiom]
+   +0 (mod 4: 0) +0.000 [compare@69]
+   +4 (mod 4: 0) +5.871 [inner tail]
+   +8 (mod 4: 0) +0.000 [part@57]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+  12 useful changes in different places: lift@1 -20 bits +160.97; idiom@9 -50 bits +337.38; local@9 -20 bits +160.97; wait@9 -16 bits +160.97; idiom@50 -30 bits +176.42
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+table for v1.src, 710 bits, run 1111.333: change in bits, in run, by
+   -50 (mod 4: 2) +337.385 [idiom]
+   -30 (mod 4: 2) +176.418 [idiom]
+   -20 (mod 4: 0) +160.967 [local]
+   -16 (mod 4: 0) +160.967 [wait]
+   +0 (mod 4: 0) +0.000 [compare@49]
+   +2 (mod 4: 2) +10.362 [frame@0]
+   +4 (mod 4: 0) +0.000 [bind@13]
+   +5 (mod 4: 1) -1.722 [pair@1]
+   +7 (mod 4: 3) -0.918 [head@20]
+   +10 (mod 4: 2) -1.722 [frame@0]
+   +11 (mod 4: 3) +0.000 [nilunit@1]
+   +12 (mod 4: 0) +0.000 [miss]
+   +13 (mod 4: 1) +0.000 [constr@50]
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@63 -22 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+20: opened 4983.96 smooth, 685 bits, gen 1 [two-of-three-685.src/compare@64]: 21 new right, 25 new parts, pool 735, 28 s
+  2 useful changes in different places: part@63 -22 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: part@65 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  8 useful changes in different places: unloop@19 +20 bits -32.23; unloop@20 +20 bits -32.23; unloop@45 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: part@63 -22 bits +191.10; part@66 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: idiom@65 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: part@63 -22 bits +191.10; part@64 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: part@65 -22 bits +191.10; part@66 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  0 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  6 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@45 +20 bits -49.79; part@66 -30 bits +176.42
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: part@2 -3 bits +12.08; part@6 -5 bits +1.72; part@65 -22 bits +191.10; part@66 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  9 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@46 +20 bits -49.79; part@67 -30 bits +176.42
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  8 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@45 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  10 useful changes in different places: unloop@44 +20 bits -32.23; unloop@45 +20 bits -32.23; unloop@47 +20 bits -20.44; unloop@48 +20 bits -20.44; unloop@62 +20 bits -20.44
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  6 useful changes in different places: frame@1 +3 bits -10.36; part@63 -22 bits +191.10; part@64 -26 bits +191.10; part@66 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: unloop@21 +20 bits -49.79; unloop@22 +20 bits -49.79; unloop@47 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: part@63 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+40: opened 4983.96 smooth, 685 bits, gen 1 [two-of-three-685.src/lower]: 12 new right, 18 new parts, pool 1166, 44 s
+  5 useful changes in different places: frame@1 +3 bits -10.36; part@34 -3 bits +6.79; part@65 -22 bits +191.10; part@66 -26 bits +191.10; part@68 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: frame@1 +3 bits -10.36
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: part@34 -3 bits +6.79; part@65 -26 bits +191.10; part@67 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  7 useful changes in different places: unloop@20 +20 bits -49.79; unloop@21 +20 bits -49.79; unloop@46 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: part@65 -26 bits +191.10; part@67 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: part@63 -22 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  0 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@34 -3 bits +6.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@65 -22 bits +191.10; part@66 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: part@34 -3 bits +6.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  6 useful changes in different places: frame@1 +3 bits -10.36; unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@45 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  8 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@46 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: frame@1 +3 bits -10.36
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: frame@34 -7 bits +0.92; part@67 -26 bits +191.10; part@69 -30 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  7 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@46 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  10 useful changes in different places: lift@1 -20 bits +160.97; local@9 -20 bits +160.97
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  7 useful changes in different places: unloop@44 +20 bits -32.23; unloop@45 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+60: opened 5005.13 smooth, 667 bits, gen 1 [n5.src/lower]: 21 new right, 13 new parts, pool 1527, 61 s
+  8 useful changes in different places: unloop@19 +20 bits -32.23; unloop@45 +20 bits -32.23; unloop@47 +20 bits -20.44; unloop@48 +20 bits -20.44; unloop@62 +20 bits -20.44
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: frame@1 +3 bits -10.36; part@63 -22 bits +191.10; part@64 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: frame@1 +3 bits -10.36
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: unloop@21 +20 bits -49.79; unloop@22 +20 bits -49.79; unloop@47 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@63 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: frame@1 +3 bits -10.36; part@65 -22 bits +191.10; part@66 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  5 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: frame@1 +3 bits -10.36
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  0 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: leaf@84 -6 bits +0.00
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: part@34 -3 bits +6.79; part@65 -22 bits +191.10; part@66 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: part@65 -22 bits +191.10; part@66 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+80: opened 4987.73 smooth, 686 bits, gen 1 [m5087.src/lower]: 12 new right, 18 new parts, pool 1764, 73 s
+  3 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@2 -3 bits +12.08
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: part@34 -3 bits +6.79; part@68 -26 bits +191.10
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  2 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  10 useful changes in different places: lift@1 -20 bits +160.97; frame@1 +3 bits -10.36; inline@9 -20 bits +160.97; part@50 -30 bits +176.42
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  1 useful changes in different places: 
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  11 useful changes in different places: lift@1 -20 bits +160.97; local@9 -20 bits +160.97; part@51 -30 bits +176.42
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  7 useful changes in different places: unloop@19 +20 bits -49.79; unloop@20 +20 bits -49.79; unloop@46 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  4 useful changes in different places: unloop@45 +20 bits -49.79
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+  3 useful changes in different places: local@9 -20 bits +160.97
+  0 sets add up to the target + 8, 0 built (0 overlap, 0 open), 0 right and new
+91 opened, made 10194314, past the first transaction 1566020, new right 1883; 5086.734 -> 5086.734; from {"bind": 273, "bind2": 13, "compare": 15, "constr": 57, "feed": 3, "frame": 202, "head": 47, "helper": 1, "hoist": 39, "idiom": 111, "inline": 2, "inner tail": 20, "lam": 6, "leaf": 48, "lift": 60, "liftpass": 16, "local": 113, "lower": 31, "miss": 99, "nilunit": 296, "pair": 45, "part": 221, "pass": 5, "selflast": 16, "share": 4, "unloop": 66, "wait": 46, "wrap": 28}
+  651 bits, run 1407.556, price 5103.556 (+17.556), 4 over [k5d.src]
+  656 bits, run 1405.834, price 5145.834 (+59.834), 1 over [m5087.src/idiom]
+  663 bits, run 1404.916, price 5144.916 (+58.916), 0 over [two-of-three-693.src/idiom]
+  667 bits, run 1336.628, price 5120.628 (+34.628), 4 over [n5.src]
+  672 bits, run 1334.906, price 5162.906 (+76.906), 1 over [n5.src/pair@1]
+  679 bits, run 1333.988, price 5161.988 (+75.988), 0 over [n5.src/pair@1/head@31]
+  680 bits, run 1287.751, price 5159.751 (+73.751), 1 over [n5kb.src/idiom]
+  681 bits, run 1216.456, price 5088.456 (+2.456), 2 over [k5.src]
+  686 bits, run 1214.734, price 5086.734 (+0.734), 7 over [m5087.src]
+  693 bits, run 1213.816, price 5129.816 (+43.816), 6 over [two-of-three-693.src]
+  697 bits, run 1160.210, price 5120.210 (+34.210), 2 over [n5b.src]
+  702 bits, run 1158.488, price 5118.488 (+32.488), 7 over [n5b.src/pair@1]
+  709 bits, run 1157.570, price 5161.570 (+75.570), 6 over [n5b.src/pair@1/head@31]
+  710 bits, run 1111.333, price 5115.333 (+29.333), 7 over [n5kb.src]
+  715 bits, run 1109.611, price 5157.611 (+71.611), 4 over [n5kb.src/pair@1]
+  722 bits, run 1108.693, price 5200.693 (+114.693), 3 over [n5b.src/pair@1/unloop]

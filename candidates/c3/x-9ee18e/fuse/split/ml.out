@@ -1,0 +1,13 @@
+ODD 36 [[(\ v0 w) SIGNERS] w]: note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 38 (case [(\ v0 w) SIGNERS] w): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 40 (\ v0 [[(\ v1 w) SIGNERS] w]): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 40 [[(\ v0 w) SIGNERS] (\ v0 w)]: note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 40 [[(\ v0 w) (\ v0 SIGNERS)] w]: note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 40 [[(\ v0 (\ v1 w)) SIGNERS] w]: note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 42 (\ v0 (case [(\ v1 w) SIGNERS] w)): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 42 (case [(\ v0 w) SIGNERS] (\ v0 w)): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 42 (case [(\ v0 w) (\ v0 SIGNERS)] w): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 42 (case [(\ v0 (\ v1 w)) SIGNERS] w): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 43 (case [(\ v0 error) SIGNERS] w w): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+ODD 43 (case [(\ v0 w) SIGNERS] w error): note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+under 5000.005, mains to 43 bits: 410 finished, 0 cut off, 0 with a right program

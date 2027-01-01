@@ -1,0 +1,7 @@
+main = [(\ op [(\ search num [op [op (\ ins tr more (case [#tailList more] [op (\ own opt _ (case @X error [search own @K1 [#unListData ins]]))]))]]) @search @num]) @op]
+op = (\ k x (case [#unConstrData x] (\ _ f (case f k))))
+num = [op (\ n _ _ [#unIData n])]
+search = (\ key k [(\ p [p p]) (\ s l (case l [op (\ a b (case [#equalsData a key] [s s] (case b k)))] k))])
+X = [#tailList [#unMapData [#headList [#dropList 8 tr]]]]
+K1 = [op (\ addr ir _ _ [search addr @K2 [#unListData (case tr (\ _ #headList))]])]
+K2 = (\ v d (case [#equalsData v [#headList ir]] error (case [#subtractInteger (case d num) (case opt num)] error [search addr unit])))

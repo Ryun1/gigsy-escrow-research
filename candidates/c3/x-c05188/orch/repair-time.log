@@ -1,0 +1,6 @@
+c051-tl-live-w: base price 3763.240 bits 529 steps 82.0 wrong Some(Ok(59)) in 295.667µs repair: the start is wrong on 237, to beat 4995.1  36 regions tried, 36 complete, 2.086571625s
+c051-tl-live-k: base price 3763.240 bits 529 steps 82.0 wrong Some(Ok(59)) in 187.167µs repair: the start is wrong on 237, to beat 4995.1  32 regions tried, 32 complete, 825.544208ms
+c051-tl-twice-w: base price 3771.331 bits 523 steps 88.0 wrong Some(Ok(59)) in 177µs repair: the start is wrong on 237, to beat 4995.1  36 regions tried, 36 complete, 2.528611333s
+c051-tl-twice-k: base price 3771.331 bits 523 steps 88.0 wrong Some(Ok(59)) in 286.25µs repair: the start is wrong on 237, to beat 4995.1  30 regions tried, 30 complete, 832.839958ms
+c051-tl-named-w: base price 3718.436 bits 527 steps 82.0 wrong Some(Ok(59)) in 214.542µs repair: the start is wrong on 237, to beat 4995.1  37 regions tried, 37 complete, 3.276976375s
+c051-tl-named-k: base price 3718.436 bits 527 steps 82.0 wrong Some(Ok(59)) in 229.542µs repair: the start is wrong on 237, to beat 4995.1  30 regions tried, 30 complete, 845.755917ms

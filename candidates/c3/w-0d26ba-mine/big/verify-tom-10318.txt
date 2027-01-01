@@ -1,0 +1,10 @@
+=== candidates/c3/w-0d26ba-mine/big/tom-10318.src
+  ok    price           award 11124  188 bytes (1487 bits, 1 spare)  32172 mem  13798249 cpu  312.8 steps  refund 9702
+  ok    fast.sh         0 WRONG      candidates/c3/w-0d26ba-mine/big/tom-10318.src: approx 11123.2 bits 1487 steps 312.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refu
+  ok    trap2           reference [0, 0, 0]; tom-10318.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; tom-10318.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run

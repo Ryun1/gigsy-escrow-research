@@ -1,0 +1,12 @@
+; S1: opener on lists; one list choice ends the search (outputs again, or the redeemers' tail)
+(\ ctx (let (X (\ l [#sndPair [#unConstrData [#headList l]]]))
+(case [#unConstrData ctx] (\ g fs
+(case [#dropList 2 [X fs]] (\ outs r
+(let (f (\ f h o
+  (case [X o] (\ a v
+  (case [X [X [#tailList [X [#dropList 2 fs]]]]] (\ m d
+  (case d (\ p e (case e (\ n g
+   (case (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList g]] [#lookupCoin [#unBData p] [#unBData n] [#unValueData [#headList v]]]])
+       o [#tailList [#unMapData [#headList [#dropList 6 r]]]])
+     [f f] unit)))))))))))
+ [f f f [#unListData outs]])))))))

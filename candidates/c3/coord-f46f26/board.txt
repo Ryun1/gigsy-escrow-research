@@ -1,0 +1,11 @@
+                  ours        ramosn   quant-1-tom         Ennyw      iamwilco       kenerik      angerman
+secret            2234          2277          2234          2234          2234          2277          2312   BEHIND by 0
+owner             3350          3349          3307          3307          3307          3307          3349   BEHIND by 43
+time-lock         4996          4996          4996          4996          4996          4996          4996   BEHIND by 0
+two-of-three      5087          5013          5001          5087          5087          5001          5191   BEHIND by 86
+shop              5935          5935          5935          5990          5935          5935          5935   BEHIND by 0
+swap              6230          6266          6230          6321          6230          6230          6266   BEHIND by 0
+counter           7721          7734          7721          7937          7721          7721          7721   BEHIND by 0
+escrow           10174         10215         10174         10289         10289         10174         10289   BEHIND by 0
+posted by us: owner 3307, time-lock 4996, two-of-three 5001, shop 5935, swap 6230, counter 7721, escrow 10174, secret 2234
+all eight        45727         45785         45598         46161         45799         45641         46059

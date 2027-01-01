@@ -1,0 +1,14 @@
+every program within 60 of the front was opened
+the front (bits, run cost, price):
+  real 693 pad 0 run 1147.12 price 5063.12 kept 4
+  real 695 pad 0 run 1157.49 price 5073.49 kept 4
+  real 697 pad 0 run 1147.12 price 5107.12 kept 6
+  real 698 pad 0 run 1145.40 price 5105.40 kept 10
+  real 699 pad 0 run 1157.49 price 5117.49 kept 4
+  real 700 pad 0 run 1146.21 price 5106.21 kept 12
+  real 701 pad 0 run 1153.00 price 5113.00 kept 2
+  real 702 pad 0 run 1145.40 price 5105.40 kept 16
+  real 704 pad 0 run 1146.21 price 5150.21 kept 6
+  real 720 pad 0 run 1052.50 price 5144.50 kept 2
+  real 723 pad 0 run 1029.51 price 5121.51 kept 2
+end: opened 68, priced 2748, right 67; 5063.125 -> 5063.125

@@ -1,0 +1,36 @@
+id: Q147
+track: research
+title: 'C3 H3 (same): One term, or two that call each other, does both jobs for less than the two together'
+status: queued
+created: '2026-12-30T22:28:55+00:00'
+updated: '2026-12-31T12:59:35+00:00'
+hypothesis: One term, or two that call each other, does both jobs for less than the two together
+prediction: 'An exact program cheaper than the best for: same'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-knots
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+history:
+- at: '2026-12-30T22:28:55+00:00'
+  kind: queued->in-progress
+  who: x398-H3
+  detail: 'C3 H3 (same): One term, or two that call each other, does both jobs for less than the two together'
+  snapshot: {}
+- at: '2026-12-31T12:59:35+00:00'
+  kind: in-progress->queued
+  who: x398-H3
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}
+- at: '2026-12-31T12:59:35.949784+00:00'
+  kind: released
+  who: x398-H3
+  detail: 'Paused at Ryan''s request, 31 Dec 12:58 UTC, not settled. State and how to go on: candidates/c3/x-398a15/HANDOVER.md'
+  snapshot: {}

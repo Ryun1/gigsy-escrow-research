@@ -1,0 +1,2 @@
+; option=field
+[(\ o [o [o (\ inp t i [[o (\ y [[o (\ m f _ [(\ s (case [#unListData (case t (\ _ #headList))] [s s])) (\ s [o (\ a v r (case (case [#equalsData a m] false (case f (\ p g [#lessThanEqualsInteger [#unIData (case g (\ _ #headList))] [#lookupCoin [#unBData p] [#unBData [#headList g]] [#unValueData (case v (case [#unMapData [#headList [#dropList 8 t]]] (\ _ #chooseList)))]]]))) (case r [s s]) unit))])])] (case [#unConstrData y] (\ _ #headList))])] (case i (\ _ #headList))])]]) (\ k x (case (case [#unConstrData x] #dropList) k))]

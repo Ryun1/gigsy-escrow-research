@@ -1,0 +1,232 @@
+293 sums
+1 | -1 | +0.00 | UNDO a value in hand for false
+1 | -1 | +7.84 | UNDO a head named by the case that is there (list named twice -> once)
+1 | -2 | -10.36 | UNDO fields by #sndPair, not by the tag
+1 | -3 | -6.92 | second branch for an argument that waits
+2 | -1 | -51.29 | UNDO tail by case + UNDO context opened twice, tx and rest unnamed (time-lock only)
+2 | -1 | -51.18 | UNDO head by case, tail thrown away + UNDO context opened twice, tx and rest unnamed (time-lock only)
+2 | -1 | -18.20 | a head named by the case that is there (list named twice -> once) + UNDO fields by #sndPair, not by the tag
+2 | -1 | -18.20 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO tag by #fstPair
+2 | -1 | -10.36 | UNDO fields by #sndPair, not by the tag + a value in hand for false
+2 | -1 | +0.80 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO second branch for an argument that waits
+2 | -1 | +2.82 | a record's field list named, both fields read from it, no #dropList + UNDO the open pair named, not opened twice
+2 | -1 | +3.44 | fields by #sndPair, not by the tag + second branch for an argument that waits
+2 | -1 | +3.82 | #ifThenElse picks the head, for a refusal with error + a record's field list named, both fields read from it, no #dropList
+2 | -1 | +6.12 | refusal turned round: false is good + a record's field list named, both fields read from it, no #dropList
+2 | -1 | +7.84 | UNDO open a tag-0 record by two cases + a record's field list named, both fields read from it, no #dropList
+2 | -2 | -15.38 | UNDO the open pair named, not opened twice + UNDO tag by #fstPair
+2 | -2 | -14.76 | a head named by the case that is there (list named twice -> once) + second branch for an argument that waits
+2 | -2 | -14.38 | #ifThenElse picks the head, for a refusal with error + UNDO tag by #fstPair
+2 | -2 | -12.08 | refusal turned round: false is good + UNDO tag by #fstPair
+2 | -2 | -10.36 | UNDO open a tag-0 record by two cases + UNDO tag by #fstPair
+2 | -2 | -6.92 | a value in hand for false + second branch for an argument that waits
+2 | -2 | -0.91 | UNDO tail by case + open a tag-0 record by two cases
+2 | -2 | -0.80 | UNDO head by case, tail thrown away + open a tag-0 record by two cases
+2 | -2 | +0.81 | UNDO tail by case + UNDO refusal turned round: false is good
+2 | -2 | +0.92 | UNDO head by case, tail thrown away + UNDO refusal turned round: false is good
+2 | -2 | +3.11 | UNDO tail by case + UNDO #ifThenElse picks the head, for a refusal with error
+2 | -2 | +3.22 | UNDO head by case, tail thrown away + UNDO #ifThenElse picks the head, for a refusal with error
+2 | -2 | +3.62 | UNDO the open pair named, not opened twice + UNDO second branch for an argument that waits
+2 | -2 | +4.11 | UNDO tail by case + the open pair named, not opened twice
+2 | -2 | +4.22 | UNDO head by case, tail thrown away + the open pair named, not opened twice
+2 | -2 | +4.24 | fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList
+2 | -2 | +4.24 | a head named by the case that is there (list named twice -> once) + tag by #fstPair
+2 | -2 | +4.62 | #ifThenElse picks the head, for a refusal with error + UNDO second branch for an argument that waits
+2 | -2 | +6.92 | refusal turned round: false is good + UNDO second branch for an argument that waits
+2 | -2 | +7.84 | UNDO a head named by the case that is there (list named twice -> once) + UNDO a value in hand for false
+2 | -3 | -13.96 | a head named by the case that is there (list named twice -> once) + UNDO a record's field list named, both fields read from it, no #dropList
+2 | -3 | -10.36 | UNDO fields by #sndPair, not by the tag + UNDO a value in hand for false
+2 | -3 | -6.12 | UNDO a record's field list named, both fields read from it, no #dropList + a value in hand for false
+2 | -3 | -2.52 | UNDO a head named by the case that is there (list named twice -> once) + UNDO fields by #sndPair, not by the tag
+2 | -3 | +6.00 | head by case, tail thrown away + UNDO three arguments by constr
+2 | -3 | +6.11 | tail by case + UNDO three arguments by constr
+2 | -3 | +6.93 | UNDO tail by case + a record's field list named, both fields read from it, no #dropList
+2 | -3 | +7.04 | UNDO head by case, tail thrown away + a record's field list named, both fields read from it, no #dropList
+2 | -3 | +7.06 | fields by #sndPair, not by the tag + UNDO the open pair named, not opened twice
+3 | -1 | -65.76 | UNDO fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO the open pair named, not opened twice
+3 | -1 | -65.14 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO context opened twice, tx and rest unnamed (time-lock only) + second branch for an argument that waits
+3 | -1 | -64.76 | #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -1 | -62.46 | refusal turned round: false is good + UNDO fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -1 | -60.74 | UNDO open a tag-0 record by two cases + UNDO fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -1 | -57.26 | UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO three arguments by constr + UNDO tag by #fstPair
+3 | -1 | -46.14 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO context opened twice, tx and rest unnamed (time-lock only) + tag by #fstPair
+3 | -1 | -38.26 | UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO three arguments by constr + UNDO second branch for an argument that waits
+3 | -1 | -23.22 | a head named by the case that is there (list named twice -> once) + UNDO the open pair named, not opened twice + UNDO tag by #fstPair
+3 | -1 | -22.22 | a head named by the case that is there (list named twice -> once) + #ifThenElse picks the head, for a refusal with error + UNDO tag by #fstPair
+3 | -1 | -19.92 | a head named by the case that is there (list named twice -> once) + refusal turned round: false is good + UNDO tag by #fstPair
+3 | -1 | -19.00 | UNDO a value in hand for false + UNDO tag by #fstPair + second branch for an argument that waits
+3 | -1 | -18.20 | a head named by the case that is there (list named twice -> once) + UNDO open a tag-0 record by two cases + UNDO tag by #fstPair
+3 | -1 | -18.20 | open a tag-0 record by two cases + UNDO fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -1 | -16.48 | UNDO refusal turned round: false is good + UNDO fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -1 | -15.38 | UNDO the open pair named, not opened twice + a value in hand for false + UNDO tag by #fstPair
+3 | -1 | -14.76 | a head named by the case that is there (list named twice -> once) + a value in hand for false + second branch for an argument that waits
+3 | -1 | -14.38 | #ifThenElse picks the head, for a refusal with error + a value in hand for false + UNDO tag by #fstPair
+3 | -1 | -14.18 | UNDO #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -1 | -13.18 | UNDO fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList + the open pair named, not opened twice
+3 | -1 | -12.23 | UNDO tail by case + UNDO a record's field list named, both fields read from it, no #dropList + three arguments by constr
+3 | -1 | -12.12 | UNDO head by case, tail thrown away + UNDO a record's field list named, both fields read from it, no #dropList + three arguments by constr
+3 | -1 | -12.08 | refusal turned round: false is good + a value in hand for false + UNDO tag by #fstPair
+3 | -1 | -11.16 | UNDO a head named by the case that is there (list named twice -> once) + UNDO tag by #fstPair + second branch for an argument that waits
+3 | -1 | -11.16 | UNDO fields by #sndPair, not by the tag + a record's field list named, both fields read from it, no #dropList + second branch for an argument that waits
+3 | -1 | -11.14 | head by case, tail thrown away + UNDO the open pair named, not opened twice + second branch for an argument that waits
+3 | -1 | -11.03 | tail by case + UNDO the open pair named, not opened twice + second branch for an argument that waits
+3 | -1 | -10.36 | UNDO open a tag-0 record by two cases + a value in hand for false + UNDO tag by #fstPair
+3 | -1 | -10.14 | head by case, tail thrown away + #ifThenElse picks the head, for a refusal with error + second branch for an argument that waits
+3 | -1 | -10.03 | tail by case + #ifThenElse picks the head, for a refusal with error + second branch for an argument that waits
+3 | -1 | -8.75 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + open a tag-0 record by two cases
+3 | -1 | -8.64 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + open a tag-0 record by two cases
+3 | -1 | -7.84 | head by case, tail thrown away + refusal turned round: false is good + second branch for an argument that waits
+3 | -1 | -7.73 | tail by case + refusal turned round: false is good + second branch for an argument that waits
+3 | -1 | -7.03 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + UNDO refusal turned round: false is good
+3 | -1 | -6.92 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + UNDO refusal turned round: false is good
+3 | -1 | -6.12 | head by case, tail thrown away + UNDO open a tag-0 record by two cases + second branch for an argument that waits
+3 | -1 | -6.01 | tail by case + UNDO open a tag-0 record by two cases + second branch for an argument that waits
+3 | -1 | -5.02 | open a tag-0 record by two cases + UNDO the open pair named, not opened twice + UNDO a value in hand for false
+3 | -1 | -4.73 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + UNDO #ifThenElse picks the head, for a refusal with error
+3 | -1 | -4.62 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + UNDO #ifThenElse picks the head, for a refusal with error
+3 | -1 | -4.35 | UNDO tail by case + UNDO tag by #fstPair + UNDO second branch for an argument that waits
+3 | -1 | -4.24 | UNDO head by case, tail thrown away + UNDO tag by #fstPair + UNDO second branch for an argument that waits
+3 | -1 | -4.22 | a head named by the case that is there (list named twice -> once) + UNDO the open pair named, not opened twice + UNDO second branch for an argument that waits
+3 | -1 | -4.02 | open a tag-0 record by two cases + #ifThenElse picks the head, for a refusal with error + UNDO a value in hand for false
+3 | -1 | -3.73 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + the open pair named, not opened twice
+3 | -1 | -3.62 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + the open pair named, not opened twice
+3 | -1 | -3.60 | a head named by the case that is there (list named twice -> once) + fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -1 | -3.30 | UNDO refusal turned round: false is good + UNDO the open pair named, not opened twice + UNDO a value in hand for false
+3 | -1 | -3.22 | a head named by the case that is there (list named twice -> once) + #ifThenElse picks the head, for a refusal with error + UNDO second branch for an argument that waits
+3 | -1 | -2.30 | UNDO refusal turned round: false is good + #ifThenElse picks the head, for a refusal with error + UNDO a value in hand for false
+3 | -1 | -1.72 | open a tag-0 record by two cases + refusal turned round: false is good + UNDO a value in hand for false
+3 | -1 | -1.00 | UNDO #ifThenElse picks the head, for a refusal with error + UNDO the open pair named, not opened twice + UNDO a value in hand for false
+3 | -1 | -0.92 | a head named by the case that is there (list named twice -> once) + refusal turned round: false is good + UNDO second branch for an argument that waits
+3 | -1 | -0.91 | UNDO tail by case + open a tag-0 record by two cases + a value in hand for false
+3 | -1 | -0.80 | UNDO head by case, tail thrown away + open a tag-0 record by two cases + a value in hand for false
+3 | -1 | -0.11 | head by case, tail thrown away + UNDO tail by case + UNDO a value in hand for false
+3 | -1 | +0.11 | UNDO head by case, tail thrown away + tail by case + UNDO a value in hand for false
+3 | -1 | +0.80 | a head named by the case that is there (list named twice -> once) + UNDO open a tag-0 record by two cases + UNDO second branch for an argument that waits
+3 | -1 | +0.81 | UNDO tail by case + UNDO refusal turned round: false is good + a value in hand for false
+3 | -2 | -62.32 | UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO the open pair named, not opened twice + second branch for an argument that waits
+3 | -2 | -61.32 | #ifThenElse picks the head, for a refusal with error + UNDO context opened twice, tx and rest unnamed (time-lock only) + second branch for an argument that waits
+3 | -2 | -59.02 | refusal turned round: false is good + UNDO context opened twice, tx and rest unnamed (time-lock only) + second branch for an argument that waits
+3 | -2 | -57.30 | UNDO open a tag-0 record by two cases + UNDO context opened twice, tx and rest unnamed (time-lock only) + second branch for an argument that waits
+3 | -2 | -51.29 | UNDO tail by case + UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO a value in hand for false
+3 | -2 | -51.18 | UNDO head by case, tail thrown away + UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO a value in hand for false
+3 | -2 | -43.45 | UNDO a head named by the case that is there (list named twice -> once) + UNDO tail by case + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -2 | -43.34 | UNDO a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -2 | -43.32 | UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO the open pair named, not opened twice + tag by #fstPair
+3 | -2 | -42.32 | #ifThenElse picks the head, for a refusal with error + UNDO context opened twice, tx and rest unnamed (time-lock only) + tag by #fstPair
+3 | -2 | -40.02 | refusal turned round: false is good + UNDO context opened twice, tx and rest unnamed (time-lock only) + tag by #fstPair
+3 | -2 | -38.30 | UNDO open a tag-0 record by two cases + UNDO context opened twice, tx and rest unnamed (time-lock only) + tag by #fstPair
+3 | -2 | -34.82 | fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO three arguments by constr
+3 | -2 | -29.36 | UNDO fields by #sndPair, not by the tag + UNDO tag by #fstPair + second branch for an argument that waits
+3 | -2 | -18.20 | a head named by the case that is there (list named twice -> once) + UNDO fields by #sndPair, not by the tag + UNDO a value in hand for false
+3 | -2 | -18.20 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO a value in hand for false + UNDO tag by #fstPair
+3 | -2 | -15.38 | open a tag-0 record by two cases + UNDO fields by #sndPair, not by the tag + UNDO the open pair named, not opened twice
+3 | -2 | -14.76 | open a tag-0 record by two cases + UNDO a record's field list named, both fields read from it, no #dropList + second branch for an argument that waits
+3 | -2 | -14.38 | open a tag-0 record by two cases + #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag
+3 | -2 | -13.96 | a head named by the case that is there (list named twice -> once) + UNDO a record's field list named, both fields read from it, no #dropList + a value in hand for false
+3 | -2 | -13.66 | UNDO refusal turned round: false is good + UNDO fields by #sndPair, not by the tag + UNDO the open pair named, not opened twice
+3 | -2 | -13.04 | UNDO refusal turned round: false is good + UNDO a record's field list named, both fields read from it, no #dropList + second branch for an argument that waits
+3 | -2 | -12.66 | UNDO refusal turned round: false is good + #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag
+3 | -2 | -12.08 | open a tag-0 record by two cases + refusal turned round: false is good + UNDO fields by #sndPair, not by the tag
+3 | -2 | -11.36 | UNDO #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag + UNDO the open pair named, not opened twice
+3 | -2 | -10.74 | UNDO #ifThenElse picks the head, for a refusal with error + UNDO a record's field list named, both fields read from it, no #dropList + second branch for an argument that waits
+3 | -2 | -10.47 | head by case, tail thrown away + UNDO tail by case + UNDO fields by #sndPair, not by the tag
+3 | -2 | -10.36 | UNDO a head named by the case that is there (list named twice -> once) + UNDO a record's field list named, both fields read from it, no #dropList + UNDO tag by #fstPair
+3 | -2 | -10.34 | head by case, tail thrown away + UNDO a record's field list named, both fields read from it, no #dropList + UNDO the open pair named, not opened twice
+3 | -2 | -10.25 | UNDO head by case, tail thrown away + tail by case + UNDO fields by #sndPair, not by the tag
+3 | -2 | -10.23 | tail by case + UNDO a record's field list named, both fields read from it, no #dropList + UNDO the open pair named, not opened twice
+3 | -2 | -9.74 | UNDO a record's field list named, both fields read from it, no #dropList + the open pair named, not opened twice + second branch for an argument that waits
+3 | -2 | -9.41 | UNDO tail by case + UNDO the open pair named, not opened twice + three arguments by constr
+3 | -2 | -9.36 | #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag + the open pair named, not opened twice
+3 | -2 | -9.34 | head by case, tail thrown away + #ifThenElse picks the head, for a refusal with error + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -2 | -9.30 | UNDO head by case, tail thrown away + UNDO the open pair named, not opened twice + three arguments by constr
+3 | -2 | -9.23 | tail by case + #ifThenElse picks the head, for a refusal with error + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -2 | -8.64 | UNDO open a tag-0 record by two cases + UNDO refusal turned round: false is good + UNDO fields by #sndPair, not by the tag
+3 | -2 | -8.41 | UNDO tail by case + #ifThenElse picks the head, for a refusal with error + three arguments by constr
+3 | -2 | -8.30 | UNDO head by case, tail thrown away + #ifThenElse picks the head, for a refusal with error + three arguments by constr
+3 | -2 | -8.06 | refusal turned round: false is good + UNDO #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag
+3 | -2 | -7.06 | refusal turned round: false is good + UNDO fields by #sndPair, not by the tag + the open pair named, not opened twice
+3 | -2 | -7.04 | head by case, tail thrown away + refusal turned round: false is good + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -2 | -6.93 | tail by case + refusal turned round: false is good + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -2 | -6.88 | open a tag-0 record by two cases + UNDO three arguments by constr + UNDO tag by #fstPair
+3 | -2 | -6.34 | UNDO open a tag-0 record by two cases + UNDO #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag
+3 | -2 | -6.11 | UNDO tail by case + refusal turned round: false is good + three arguments by constr
+3 | -2 | -6.00 | UNDO head by case, tail thrown away + refusal turned round: false is good + three arguments by constr
+3 | -2 | -5.34 | UNDO open a tag-0 record by two cases + UNDO fields by #sndPair, not by the tag + the open pair named, not opened twice
+3 | -2 | -5.32 | head by case, tail thrown away + UNDO open a tag-0 record by two cases + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -2 | -5.21 | tail by case + UNDO open a tag-0 record by two cases + UNDO a record's field list named, both fields read from it, no #dropList
+3 | -2 | -5.16 | UNDO refusal turned round: false is good + UNDO three arguments by constr + UNDO tag by #fstPair
+3 | -2 | -4.39 | UNDO tail by case + UNDO open a tag-0 record by two cases + three arguments by constr
+3 | -2 | -4.28 | UNDO head by case, tail thrown away + UNDO open a tag-0 record by two cases + three arguments by constr
+3 | -2 | -2.86 | UNDO #ifThenElse picks the head, for a refusal with error + UNDO three arguments by constr + UNDO tag by #fstPair
+3 | -2 | -2.52 | UNDO a head named by the case that is there (list named twice -> once) + UNDO fields by #sndPair, not by the tag + a value in hand for false
+3 | -2 | -1.86 | the open pair named, not opened twice + UNDO three arguments by constr + UNDO tag by #fstPair
+3 | -2 | -1.84 | a head named by the case that is there (list named twice -> once) + head by case, tail thrown away + UNDO three arguments by constr
+3 | -2 | -1.73 | a head named by the case that is there (list named twice -> once) + tail by case + UNDO three arguments by constr
+3 | -2 | -0.91 | UNDO tail by case + fields by #sndPair, not by the tag + UNDO tag by #fstPair
+3 | -2 | -0.91 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + a record's field list named, both fields read from it, no #dropList
+3 | -2 | -0.80 | UNDO head by case, tail thrown away + fields by #sndPair, not by the tag + UNDO tag by #fstPair
+3 | -2 | -0.80 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + a record's field list named, both fields read from it, no #dropList
+3 | -2 | -0.78 | a head named by the case that is there (list named twice -> once) + fields by #sndPair, not by the tag + UNDO the open pair named, not opened twice
+3 | -2 | +0.22 | a head named by the case that is there (list named twice -> once) + #ifThenElse picks the head, for a refusal with error + fields by #sndPair, not by the tag
+3 | -2 | +0.80 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO a value in hand for false + UNDO second branch for an argument that waits
+3 | -3 | -61.65 | UNDO tail by case + UNDO fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -3 | -61.54 | UNDO head by case, tail thrown away + UNDO fields by #sndPair, not by the tag + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -3 | -61.52 | UNDO a record's field list named, both fields read from it, no #dropList + UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO the open pair named, not opened twice
+3 | -3 | -60.52 | #ifThenElse picks the head, for a refusal with error + UNDO a record's field list named, both fields read from it, no #dropList + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -3 | -58.22 | refusal turned round: false is good + UNDO a record's field list named, both fields read from it, no #dropList + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -3 | -56.50 | UNDO open a tag-0 record by two cases + UNDO a record's field list named, both fields read from it, no #dropList + UNDO context opened twice, tx and rest unnamed (time-lock only)
+3 | -3 | -53.02 | a head named by the case that is there (list named twice -> once) + UNDO context opened twice, tx and rest unnamed (time-lock only) + UNDO three arguments by constr
+3 | -3 | -45.18 | UNDO context opened twice, tx and rest unnamed (time-lock only) + a value in hand for false + UNDO three arguments by constr
+3 | -3 | -28.56 | UNDO fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList + UNDO tag by #fstPair
+3 | -3 | -19.11 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + UNDO tag by #fstPair
+3 | -3 | -19.00 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + UNDO tag by #fstPair
+3 | -3 | -15.38 | UNDO the open pair named, not opened twice + UNDO a value in hand for false + UNDO tag by #fstPair
+3 | -3 | -14.76 | a head named by the case that is there (list named twice -> once) + UNDO a value in hand for false + second branch for an argument that waits
+3 | -3 | -14.38 | #ifThenElse picks the head, for a refusal with error + UNDO a value in hand for false + UNDO tag by #fstPair
+3 | -3 | -12.08 | refusal turned round: false is good + UNDO a value in hand for false + UNDO tag by #fstPair
+3 | -3 | -11.94 | open a tag-0 record by two cases + UNDO the open pair named, not opened twice + second branch for an argument that waits
+3 | -3 | -11.27 | UNDO tail by case + a value in hand for false + UNDO tag by #fstPair
+3 | -3 | -11.16 | UNDO head by case, tail thrown away + a value in hand for false + UNDO tag by #fstPair
+3 | -3 | -11.14 | a head named by the case that is there (list named twice -> once) + UNDO the open pair named, not opened twice + a value in hand for false
+3 | -3 | -10.94 | open a tag-0 record by two cases + #ifThenElse picks the head, for a refusal with error + second branch for an argument that waits
+3 | -3 | -10.36 | UNDO open a tag-0 record by two cases + UNDO a value in hand for false + UNDO tag by #fstPair
+3 | -3 | -10.22 | UNDO refusal turned round: false is good + UNDO the open pair named, not opened twice + second branch for an argument that waits
+3 | -3 | -10.14 | a head named by the case that is there (list named twice -> once) + #ifThenElse picks the head, for a refusal with error + a value in hand for false
+3 | -3 | -9.56 | UNDO fields by #sndPair, not by the tag + UNDO a record's field list named, both fields read from it, no #dropList + UNDO second branch for an argument that waits
+3 | -3 | -9.22 | UNDO refusal turned round: false is good + #ifThenElse picks the head, for a refusal with error + second branch for an argument that waits
+3 | -3 | -8.64 | open a tag-0 record by two cases + refusal turned round: false is good + second branch for an argument that waits
+3 | -3 | -7.92 | UNDO #ifThenElse picks the head, for a refusal with error + UNDO the open pair named, not opened twice + second branch for an argument that waits
+3 | -3 | -7.84 | a head named by the case that is there (list named twice -> once) + refusal turned round: false is good + a value in hand for false
+3 | -3 | -7.54 | UNDO a head named by the case that is there (list named twice -> once) + UNDO the open pair named, not opened twice + UNDO tag by #fstPair
+3 | -3 | -7.54 | UNDO fields by #sndPair, not by the tag + a record's field list named, both fields read from it, no #dropList + UNDO the open pair named, not opened twice
+3 | -3 | -7.03 | head by case, tail thrown away + UNDO tail by case + second branch for an argument that waits
+3 | -3 | -6.81 | UNDO head by case, tail thrown away + tail by case + second branch for an argument that waits
+3 | -3 | -6.54 | UNDO a head named by the case that is there (list named twice -> once) + #ifThenElse picks the head, for a refusal with error + UNDO tag by #fstPair
+3 | -3 | -6.54 | #ifThenElse picks the head, for a refusal with error + UNDO fields by #sndPair, not by the tag + a record's field list named, both fields read from it, no #dropList
+3 | -3 | -6.52 | head by case, tail thrown away + #ifThenElse picks the head, for a refusal with error + UNDO the open pair named, not opened twice
+3 | -3 | -6.41 | tail by case + #ifThenElse picks the head, for a refusal with error + UNDO the open pair named, not opened twice
+3 | -3 | -6.12 | a head named by the case that is there (list named twice -> once) + UNDO open a tag-0 record by two cases + a value in hand for false
+3 | -3 | -5.92 | #ifThenElse picks the head, for a refusal with error + the open pair named, not opened twice + second branch for an argument that waits
+3 | -3 | -5.20 | UNDO open a tag-0 record by two cases + UNDO refusal turned round: false is good + second branch for an argument that waits
+3 | -3 | -4.62 | refusal turned round: false is good + UNDO #ifThenElse picks the head, for a refusal with error + second branch for an argument that waits
+3 | -3 | -4.24 | UNDO a head named by the case that is there (list named twice -> once) + refusal turned round: false is good + UNDO tag by #fstPair
+3 | -3 | -4.24 | refusal turned round: false is good + UNDO fields by #sndPair, not by the tag + a record's field list named, both fields read from it, no #dropList
+3 | -3 | -4.22 | head by case, tail thrown away + refusal turned round: false is good + UNDO the open pair named, not opened twice
+3 | -3 | -4.11 | tail by case + refusal turned round: false is good + UNDO the open pair named, not opened twice
+3 | -3 | -3.62 | refusal turned round: false is good + the open pair named, not opened twice + second branch for an argument that waits
+3 | -3 | -3.22 | head by case, tail thrown away + refusal turned round: false is good + #ifThenElse picks the head, for a refusal with error
+3 | -3 | -3.11 | tail by case + refusal turned round: false is good + #ifThenElse picks the head, for a refusal with error
+3 | -3 | -2.90 | UNDO open a tag-0 record by two cases + UNDO #ifThenElse picks the head, for a refusal with error + second branch for an argument that waits
+3 | -3 | -2.52 | UNDO a head named by the case that is there (list named twice -> once) + UNDO open a tag-0 record by two cases + UNDO tag by #fstPair
+3 | -3 | -2.52 | UNDO open a tag-0 record by two cases + UNDO fields by #sndPair, not by the tag + a record's field list named, both fields read from it, no #dropList
+3 | -3 | -2.50 | head by case, tail thrown away + UNDO open a tag-0 record by two cases + UNDO the open pair named, not opened twice
+3 | -3 | -2.39 | tail by case + UNDO open a tag-0 record by two cases + UNDO the open pair named, not opened twice
+3 | -3 | -1.90 | UNDO open a tag-0 record by two cases + the open pair named, not opened twice + second branch for an argument that waits
+3 | -3 | -1.50 | head by case, tail thrown away + UNDO open a tag-0 record by two cases + #ifThenElse picks the head, for a refusal with error
+3 | -3 | -1.39 | tail by case + UNDO open a tag-0 record by two cases + #ifThenElse picks the head, for a refusal with error
+3 | -3 | -0.91 | UNDO tail by case + open a tag-0 record by two cases + UNDO a value in hand for false
+3 | -3 | -0.80 | UNDO head by case, tail thrown away + open a tag-0 record by two cases + UNDO a value in hand for false
+3 | -3 | -0.11 | a head named by the case that is there (list named twice -> once) + UNDO tail by case + UNDO second branch for an argument that waits
+3 | -3 | +0.00 | a head named by the case that is there (list named twice -> once) + UNDO head by case, tail thrown away + UNDO second branch for an argument that waits
+3 | -3 | +0.80 | head by case, tail thrown away + UNDO open a tag-0 record by two cases + refusal turned round: false is good
+3 | -3 | +0.81 | UNDO tail by case + UNDO refusal turned round: false is good + UNDO a value in hand for false

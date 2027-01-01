@@ -1,0 +1,64 @@
+id: Q121
+track: research
+title: 'Challenge 3 secret: hand design, every field and data structure'
+status: refuted
+created: '2026-12-30T18:14:24+00:00'
+updated: '2026-12-30T18:24:13+00:00'
+hypothesis: An exact secret contract cheaper than 2234 lovelace (organiser's average price) exists, reachable
+  by a layout or data trick the searches have not tried
+prediction: a .src in candidates/c3/secret/w-0d26ba priced under 2234 that passes any.sh, with the purpose
+  argument written out
+bar: 'confirmed: any.sh exits 0 under 2234 and the exactness argument holds; refuted: no such file when
+  the agent has gone through every field and idea'
+confidence: 0.4
+impact: 0.02
+cost: 1.0
+mechanisms:
+- c3-hand-design
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+sources:
+- inbox/c3-handover.md
+result:
+  verdict: refuted
+  memo: inbox/Q121-c3-secret.md
+  at: '2026-12-30T18:24:13+00:00'
+  session: c3-orch-0d26ba
+  summary: 'No exact secret contract under 2,234 by hand: 11 other layouts priced 2,277 or more; paper
+    argument that 2,234 is the floor for programs that open the records in order. No exhaustive search
+    was run.'
+  closure_kind: cell
+  reopen_condition: a machine search or a new builtin trick gives an exact secret contract under 2,234,
+    or a program that doesn't open the records in order
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-hand-design
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T18:14:29+00:00'
+  kind: queued->in-progress
+  who: c3-secret-0d26ba
+  detail: hand design of Challenge 3 secret, by a subagent of session 0d26ba
+  snapshot: {}
+- at: '2026-12-30T18:24:13+00:00'
+  kind: in-progress->refuted
+  who: c3-orch-0d26ba
+  detail: ''
+  snapshot: {}

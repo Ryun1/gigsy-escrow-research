@@ -1,0 +1,61 @@
+id: Q185
+track: research
+title: 'C3 N2 (two-of-three, counter, escrow): walking lists of mixed Data with #equalsData, so nothing
+  is dug out first'
+status: refuted
+created: '2026-12-31T13:16:19+00:00'
+updated: '2026-12-31T13:28:58+00:00'
+hypothesis: '#equalsData accepts any two Data, so a search can walk a record''s own field list and the
+  way to the list needn''t be written'
+prediction: An exact design under the live price before rounding, or a new family within 100 of it
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- mixed-walk
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/mixed/memo.md
+  at: '2026-12-31T13:28:58+00:00'
+  session: x9ee-mixed
+  summary: 'Walking mixed lists with #equalsData instead of digging: each wrong element on every scored
+    run costs 28 to 51 bits (measured) and saves at most about 22. Six programs built, 0 wrong on check.sh,
+    nearest two-of-three 5,152.83 against 5,000.38'
+  closure_kind: slope
+  reopen_condition: A contract where the skipped digging is over 28 bits per wrong element passed, or
+    the wrong elements are passed on no scored run
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - mixed-walk
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:20+00:00'
+  kind: queued->in-progress
+  who: x9ee-mixed
+  detail: 'C3 N2 (two-of-three, counter, escrow): walking lists of mixed Data with #equalsData, so nothing
+    is dug out first'
+  snapshot: {}
+- at: '2026-12-31T13:28:58+00:00'
+  kind: in-progress->refuted
+  who: x9ee-mixed
+  detail: ''
+  snapshot: {}

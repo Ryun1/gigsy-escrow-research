@@ -1,0 +1,4 @@
+escrow candidates/c3/tools-b87ff1/out/escrow.best-10174.84354.out finished:0
+the front (bits, run cost, price):;  1459 2151.22 10291.22;  1460 2130.45 10270.45;  1462 2054.55 10194.55;  1463 2033.78 10173.78;  1470 2033.32 10217.32;  1477 2032.86 10260.86;  1490 2013.01 10329.01;end: opened 121, priced 14415, right 1012; 10173.781 -> 10173.781;
+two-of-three candidates/c3/tools-b87ff1/out/two-of-three.e2u-so-0-d.34591.out finished:0
+the front (bits, run cost, price):;  678 1273.90 5101.90;  683 1272.18 5144.18;  690 1271.26 5187.26;  697 1270.35 5230.35;  708 1097.49 5101.49;  713 1095.76 5143.76;  720 1094.85 5186.85;  727 1093.93 5185.93;end: opened 1175, priced 125365, right 4531; 5101.904 -> 5101.486;

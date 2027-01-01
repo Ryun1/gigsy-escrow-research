@@ -1,0 +1,2 @@
+; hname=second
+[(\ h2 (\ c [(\ g (case (case [#unConstrData c] #dropList) (\ tx r (case (case [g (case [g r] (\ _ g))] #dropList) (\ owner q [(\ s [(case [#unListData (case (case [#unConstrData tx] (\ _ [#dropList 7])) (\ range (case [#lessThanInteger [#unIData (case [g [g [#unConstrData range]]] h2)] [#unIData [#headList q]]] #headList)))] s) s]) (\ x r s (case [#equalsData x owner] [(case r s) s] unit))]))))) (\ p [#unConstrData (case p h2)])])) (\ _ #headList)]

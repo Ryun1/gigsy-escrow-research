@@ -1,0 +1,23 @@
+start 5016.4 701 bits, smooth 4911.9, 0 wrong of 10002
+  FOUND 4995.64 703 bits: (\ v1 [(\ v2 (case (case [#unConstrData v1] #dropList) (\ v3 v4 (case (case [v2 (case [v2 v4] (\ v5 v2))] #dropList) (\ v6 v7 [(\ v8 (case [#unListData (case (case [#unConstrData v3] (\ v9 [#dropList 7])) (\ v10 (case [#lessThanInteger [#unIData (case [v2 [v2 [#unConstrData v10]]] (\ v11 #headList))] [#unIData [#headList v7]]] #headList)))] [v8 v8])) (\ v12 v13 (case [#equalsData v13 v6] (\ v14 (case v14 [v12 v12])) (\ v15 unit)))]))))) (\ v16 [#unConstrData (case v16 (\ v17 #headList))])])
+    level 1, 0 s, by caseloop
+level 1: opened 1 of 1, 28 priced, kept 16 right [5, 7, 0, 4] and 6 not yet, left 5; best 4995.6, smooth 4902.1; 0 s
+level 2: opened 22 of 22, 713 priced, kept 33 right [9, 8, 8, 8] and 12 not yet, left 170; best 4995.6, smooth 4880.1; 2 s
+level 3: opened 45 of 45, 1865 priced, kept 28 right [4, 8, 8, 8] and 15 not yet, left 394; best 4995.6, smooth 4880.1; 5 s
+level 4: opened 43 of 43, 1038 priced, kept 28 right [4, 8, 8, 8] and 14 not yet, left 380; best 4995.6, smooth 4880.1; 8 s
+level 5: opened 42 of 42, 1538 priced, kept 28 right [4, 8, 8, 8] and 11 not yet, left 450; best 4995.6, smooth 4880.1; 11 s
+round 2 from 3 programs, width 60
+level 6: opened 3 of 3, 98 priced, kept 40 right [4, 12, 12, 12] and 8 not yet, left 31; best 4995.6, smooth 4880.1; 12 s
+level 7: opened 48 of 48, 1371 priced, kept 40 right [4, 12, 12, 12] and 17 not yet, left 454; best 4995.6, smooth 4880.1; 16 s
+level 8: opened 57 of 57, 2007 priced, kept 40 right [4, 12, 12, 12] and 16 not yet, left 534; best 4995.6, smooth 4880.1; 21 s
+round 3 from 3 programs, width 90
+level 9: opened 3 of 3, 99 priced, kept 51 right [4, 15, 14, 18] and 8 not yet, left 21; best 4995.6, smooth 4880.1; 22 s
+level 10: opened 59 of 59, 1538 priced, kept 58 right [4, 18, 18, 18] and 17 not yet, left 539; best 4995.6, smooth 4880.1; 28 s
+level 11: opened 75 of 75, 2419 priced, kept 58 right [4, 18, 18, 18] and 16 not yet, left 662; best 4995.6, smooth 4880.1; 33 s
+round 4 from 3 programs, width 135
+level 12: opened 3 of 3, 98 priced, kept 52 right [4, 15, 14, 19] and 8 not yet, left 19; best 4995.6, smooth 4880.1; 33 s
+level 13: opened 60 of 60, 1547 priced, kept 77 right [4, 19, 27, 27] and 17 not yet, left 521; best 4995.6, smooth 4880.1; 38 s
+level 14: opened 71 of 94, 1372 priced, kept 76 right [4, 18, 27, 27] and 8 not yet, left 679; best 4995.6, smooth 4880.1; 42 s
+round 5 from 3 programs, width 202
+level 15: opened 3 of 3, 98 priced, kept 52 right [4, 15, 14, 19] and 8 not yet, left 19; best 4995.6, smooth 4880.1; 42 s
+end (time): made 439730, repeats 249087, priced 15829, tested 10951, right 677; 5016.4 -> 4995.6; moves that helped {"caseloop": 1}

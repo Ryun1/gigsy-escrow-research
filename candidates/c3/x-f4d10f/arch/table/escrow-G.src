@@ -1,0 +1,4 @@
+[(\ N [(\ F [(\ J [J [J (\ ins T q (case q (\ red inf (case inf [J (\ own some _ (case some [J [J (\ cr dls _ _ 
+ [N (\ n R l k (case [#dropList n l] (\ h [k h R]))) (ints 1 4 0) T (\ outs R l [R l (\ tm _ r3 [J (\ lb _ @ebody) tm])])])]]))]))))]]) @o])
+ (\ test l [N (\ x R z (case [test x] [R z] #headList)) [#unListData l] unit])])
+ (\ f L (case L [(\ g [g g]) (\ s x r [f x (case r [s s] unit)])]))]

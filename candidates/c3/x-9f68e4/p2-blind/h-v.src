@@ -1,0 +1,8 @@
+; V: the walker eats the rest of the list itself
+(let (E (\ k h (case (case [#unConstrData h] #dropList) k)))
+[E [E (\ x v r
+   (case [#tailList r] [E [E [E (\ m d z1 z2 z3
+    (let (g (\ g l (case l [E (\ a w
+     (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList d]] [#lookupCoin $ $ [#unValueData [#headList w]]]]) [g g]
+     (case [#tailList [#unMapData [#headList [#dropList 8 v]]]] error (\ t unit))))])))
+     [g g [#unListData (case v (\ u #headList))]]))]]]))]])

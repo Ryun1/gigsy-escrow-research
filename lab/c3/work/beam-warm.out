@@ -1,0 +1,7 @@
+round 1: 8 programs, 346 of 351 parts finished, 12 new; cheapest 2210.4, smooth 2089.4  [8s]
+stopped: nothing better
+(\ v0 (case (case [#unConstrData v0] (\ v1 #tailList)) (\ v1 v2 (case [#unConstrData [#headList v2]] (\ v3 v4 (case v3 error (case [#equalsData v1 (case [#unConstrData (case v4 (\ v5 #headList))] (\ v5 #headList))] error unit)))))))
+end0.hex: 2211  41 bytes (306 bits, 6 spare)  4425 mem  2095520 cpu  42.0 steps
+end0.hex: other uses all refused, of 2656
+{"file":"/tmp/c3climb.kfo28q8r/end0.hex","ok":true,"mem":4425,"cpu":2095520,"bytes":41,"cost":2211,"par":6294,"checks":20002,"extra":60000,"allowed":48281}
+kept as candidates/c3/0/best-2211.src

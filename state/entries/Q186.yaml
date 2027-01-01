@@ -1,0 +1,60 @@
+id: Q186
+track: research
+title: 'C3 N3 (two-of-three): way to the data and search made one'
+status: refuted
+created: '2026-12-31T13:16:20+00:00'
+updated: '2026-12-31T13:44:57+00:00'
+hypothesis: The 330 bits that reach the signers and the keys can share binders, stack and starter with
+  the 320 bits of search
+prediction: 663 bits at a run of 1,260 or less
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- fused-prelude
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/fuse/memo.md
+  at: '2026-12-31T13:44:57+00:00'
+  session: x9ee-fuse
+  summary: '117 programs crossing 13 loop forms with every binder for a partly opened list, 112 right
+    on check.sh, none under g668''s 5,002.52. New: case on unit hands back an opened walk, so the keys
+    are dug once with nothing named: e2u-so-0-d, 678 bits, 5,101.90, one dummy argument (16 bits) over
+    a win by count'
+  closure_kind: slope
+  reopen_condition: 'A next-key round of at most 76 bits whose end sees no signer, with the walk opened
+    before the signer is known: e2u-so-0-d would then be about 662 bits and 4,993 by count'
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - fused-prelude
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T13:16:20+00:00'
+  kind: queued->in-progress
+  who: x9ee-fuse
+  detail: 'C3 N3 (two-of-three): way to the data and search made one'
+  snapshot: {}
+- at: '2026-12-31T13:44:57+00:00'
+  kind: in-progress->refuted
+  who: x9ee-fuse
+  detail: ''
+  snapshot: {}

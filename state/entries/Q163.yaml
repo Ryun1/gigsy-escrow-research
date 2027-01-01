@@ -1,0 +1,57 @@
+id: Q163
+track: research
+title: 'C3 H19 (escrow): early-w''s one bit, with 22 lovelace to spend'
+status: refuted
+created: '2026-12-30T22:29:08+00:00'
+updated: '2026-12-31T02:17:39+00:00'
+hypothesis: early-w's one bit, with 22 lovelace to spend
+prediction: 'An exact program cheaper than the best for: escrow'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-escrow
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/escrow/memo.md
+  at: '2026-12-31T02:17:39+00:00'
+  session: x398-H19
+  summary: '26,088 combinations of both escrow families'' parts, 1,509 right on 14,046 cases, none under
+    1,471 bits. Nearest: 1,471 bits at 10,300.6, 12.0 too dear, and 1,480 bits at 10,339.6.'
+  closure_kind: slope
+  reopen_condition: One bit less in early-w's search helper, opener or payment for under 22.6 lovelace
+    of run
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-escrow
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:29:08+00:00'
+  kind: queued->in-progress
+  who: x398-H19
+  detail: 'C3 H19 (escrow): early-w''s one bit, with 22 lovelace to spend'
+  snapshot: {}
+- at: '2026-12-31T02:17:39+00:00'
+  kind: in-progress->refuted
+  who: x398-H19
+  detail: ''
+  snapshot: {}

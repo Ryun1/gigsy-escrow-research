@@ -1,0 +1,10 @@
+=== /Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/escrow/w-0d26ba/m1-late-map.src
+  ok    price           award 11163  188 bytes (1485 bits, 3 spare)  32672 mem  13941176 cpu  317.8 steps  refund 9824
+  ok    fast.sh         0 WRONG      candidates/c3/escrow/w-0d26ba/m1-late-map.src: approx 11162.3 bits 1485 steps 317.8 | 0 of 143416 wrong (10637 allowed): lets out 0, refu
+  ok    trap2           reference [0, 0, 0]; m1-late-map.src [0, 0, 0]
+  ok    trap_refscript  reference [1, 0]; m1-late-map.src [1, 0]
+  ok    witness         36 cases, 0 differ
+  ok    refund batches  (511, 511) against the reference's (340, 340)
+  ok    large awards    10 kinds, 0 worse
+  ok    hostile tags    292 cases, 0 differ
+  ==> passed every quick check; full and judge (candidates/y0/run.sh) still to run

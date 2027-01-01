@@ -1,0 +1,7 @@
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-datum-inside.c05188-st-d-datum-inside-0.44435: 95 regions tried, 95 complete, 2.581925459s
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-datum-inside.c05188-st-d-datum-inside-1.44606: 155 regions tried, 145 complete, 60.925159625s
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-range-first.c05188-st-d-range-first-0.47959: 95 regions tried, 95 complete, 2.677277541s
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-range-first.c05188-st-d-range-first-1.48086: 158 regions tried, 147 complete, 62.617869833s
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-dl-late.c05188-st-d-dl-late-0.50881: 95 regions tried, 95 complete, 1.665119625s
+/Users/xxxx/auto-research/gigsy-escrow-research/candidates/c3/tools-b87ff1/out/p2.d-dl-late.c05188-st-d-dl-late-1.50982: 130 regions tried, 126 complete, 64.22789675s
+done

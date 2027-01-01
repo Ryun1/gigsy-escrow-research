@@ -1,0 +1,10 @@
+; S5: S4, the opener hands over two fields and the rest (one field if there's only one)
+(let (E (\ k h (case (case [#unConstrData h] #dropList) (\ a v (case v [k a] [k a])))))
+[E [E (\ x y u i s
+ (let (f (\ f [E (\ a w w2 t
+   (case s [E [E [E (\ m p e z1
+   (case e (\ n g
+   (case (case [#equalsData a m] false [#lessThanEqualsInteger [#unIData [#headList g]] [#lookupCoin [#unBData p] [#unBData n] [#unValueData w]]])
+     (case t [f f])
+     (case [#tailList [#unMapData [#headList [#dropList 7 u]]]] error unit))))) ]]]))]))
+  (case [#unListData [#headList u]] [f f])))]])

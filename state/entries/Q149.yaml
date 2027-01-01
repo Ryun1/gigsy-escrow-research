@@ -1,0 +1,60 @@
+id: Q149
+track: research
+title: 'C3 H5 (shop, swap, counter): A builtin can eat the leftover [] arguments, or put them to use,
+  for less than `\ _` each'
+status: refuted
+created: '2026-12-30T22:28:56+00:00'
+updated: '2026-12-31T01:37:57+00:00'
+hypothesis: A builtin can eat the leftover [] arguments, or put them to use, for less than `\ _` each
+prediction: 'An exact program cheaper than the best for: shop, swap, counter'
+confidence: 0.15
+impact: 0.01
+cost: 1.0
+mechanisms:
+- c3-census
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-398a15/census/memo.md
+  at: '2026-12-31T01:37:57+00:00'
+  session: x398-H5
+  summary: 'Skipping a leftover list costs 4 bits, the cheapest builtin that eats one 11. As the shop''s
+    false it costs 1 bit but moves the padding: 786 bits against 788 at 5,934.79 against 5,934.71. No
+    byte.'
+  closure_kind: slope
+  reopen_condition: Two more real bits off shop-h5-false (786 bits, 783 is a byte), or a loop that skips
+    an argument a round with a leftover list right before it
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - c3-census
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-30T22:28:56+00:00'
+  kind: queued->in-progress
+  who: x398-H5
+  detail: 'C3 H5 (shop, swap, counter): A builtin can eat the leftover [] arguments, or put them to use,
+    for less than `\ _` each'
+  snapshot: {}
+- at: '2026-12-31T01:37:57+00:00'
+  kind: in-progress->refuted
+  who: x398-H5
+  detail: ''
+  snapshot: {}

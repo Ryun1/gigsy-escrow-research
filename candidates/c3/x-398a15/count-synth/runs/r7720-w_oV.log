@@ -1,0 +1,32 @@
+== r7720-w_oV: --w w_oV --beat 7720
+Wed 30 Dec 2026 23:37:17 GMT
+form w_oV: 362 bits fixed, bound for the rest 5553.56, lower bound at the start 5521.69
+bound 5553.6: 102497 states, 213920 solved, 0 answers, 2.2s
+   51753 708.1 names {TF1 TF3 INSD} waiting [TF3] facts 1 want A2OUT *
+   51203 647.0 names {INSD REDD} waiting [RT JUNK] facts 0 want A2OUT *
+   20449 678.0 names {C1 TF1 INSD N1} waiting [A2SOME' IF0 JUNK] facts 1 want DIFF (take)
+   11590 276.6 names {INSD REDD} waiting [SOME' JUNK] facts 1 want SF0 (take)
+    9710 4186.7 names {TF1 INSD REDD} waiting [RT JUNK] facts 7 want DIFF *
+    7402 766.0 names {C1 TF1 TF2 INSD} waiting [TF2 C2 TF3 TF3] facts 0 want A2N *
+    5355 1134.3 names {TF1 INSD} waiting [N1 JUNK] facts 0 want DIFF (pop)
+    3446 832.2 names {TF1 SOME N1} waiting [SOME' JUNK JUNK JUNK RT] facts 8 want RT (take)
+    2674 86.8 names {TF1} waiting [TF2 JUNK TF2 JUNK] facts 0 want TF2 *
+    2644 298.4 names {TF1 TF2 TF3} waiting [JUNK TF2 TF2 TF3] facts 0 want TF8 (pop)
+    2553 708.1 names {TF1 TF2 N} waiting [TF3 JUNK] facts 1 want N *
+    2211 1165.0 names {C1 TF1 INSD N1} waiting [RT C2] facts 9 want UNIT *
+    2035 938.6 names {C1 TF1 TF2 INSD IF1} waiting [N JUNK JUNK] facts 1 want NI (pop)
+    1731 3959.9 names {TF1 INSD} waiting [K INSL' TF2 RT] facts 14 want RT (finder)
+    1497 912.1 names {TF1 INSD INFO} waiting [TF2] facts 1 want SOME *
+    1429 28.9 names {T} waiting [TF0 TF0 TF1] facts 0 want TF1 *
+    1423 398.3 names {C2 INSD} waiting [IF0 JUNK] facts 0 want N *
+    1390 57.8 names {INSD INFO} waiting [JUNK SF0 JUNK] facts 0 want SF0 (pop)
+    1262 644.3 names {TF1} waiting [] facts 0 want RT
+    1200 827.9 names {TF1} waiting [JUNK TF3 JUNK JUNK] facts 1 want UNIT (pop)
+    1198 621.3 names {TF1} waiting [K OUTSL' TF2] facts 1 want OUTSL (finder)
+    1124 327.4 names {INSD REDD INFO} waiting [INFO' RT] facts 1 want PSOME (take)
+    1075 28.9 names {INSD INFO} waiting [A2SOME' JUNK] facts 0 want SOME (take)
+     996 28.9 names {TF2} waiting [JUNK TF3] facts 0 want TF3 (pop)
+     975 1552.3 names {TF1 OF1 FO NF2 VV} waiting [K T2] facts 7 want DF0 (finder)
+exit 0
+Wed 30 Dec 2026 23:37:19 GMT
+finished

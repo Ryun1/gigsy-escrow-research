@@ -1,0 +1,57 @@
+id: Q198
+track: research
+title: 'Two-of-three: other joinings around the free leftover tail'
+status: refuted
+created: '2026-12-31T14:44:10+00:00'
+updated: '2026-12-31T14:44:11+00:00'
+hypothesis: Joining E, start and main another way brings the free-tail frame under 5,000.38
+prediction: a right program under 5,000.38
+confidence: 0.1
+impact: 0.01
+cost: 1.0
+mechanisms:
+- free-tail
+scaffold: false
+context:
+  baseline: ''
+  source_revision: ''
+  workload: ''
+  hardware: ''
+  parameters: {}
+result:
+  verdict: refuted
+  memo: candidates/c3/x-9ee18e/u1design/memo.md
+  at: '2026-12-31T14:44:11+00:00'
+  session: x9ee-u1design
+  summary: Nineteen programs, best exact n1.src 5,063.12 (693 bits); drafts UNSAFE-endless 4,801.58 and
+    UNSAFE-asc 4,844.67 go to the repair tool. Mending the hit alone costs 33 bits at least, room is 27
+  closure_kind: slope
+  reopen_condition: a repair of UNSAFE-asc that changes the hit and the end of the keys together within
+    27 bits, or 14 bits off n1.src
+  verification: {}
+  applicability:
+    baseline: ''
+    source_revision: ''
+    workload: ''
+    hardware: ''
+    parameters: {}
+  disposition: experiment
+  mechanisms:
+  - free-tail
+  evidence_class: null
+  pin:
+    evaluator_sha: 12ccb471196120d7
+    benchmark_revision: ''
+    source_revision: ''
+    core: 0.14.1+ga1b4df8
+history:
+- at: '2026-12-31T14:44:10+00:00'
+  kind: queued->in-progress
+  who: x9ee-u1design
+  detail: 'Two-of-three: other joinings around the free leftover tail'
+  snapshot: {}
+- at: '2026-12-31T14:44:11+00:00'
+  kind: in-progress->refuted
+  who: x9ee-u1design
+  detail: ''
+  snapshot: {}
